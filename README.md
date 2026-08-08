@@ -35,3 +35,7 @@ npm run dev
 Dữ liệu lưu bằng `localStorage` của trình duyệt. Vì vậy source GitHub không chứa bảng điểm, hóa đơn hay dữ liệu cá nhân. Khi đổi trình duyệt/điện thoại, dùng **Cài đặt → Xuất backup**, rồi nhập file đó ở thiết bị mới.
 
 > GitHub Pages là hosting tĩnh miễn phí, nên không có PHP/MySQL. Nếu sau này cần đồng bộ tự động giữa nhiều thiết bị, có thể bổ sung một backend miễn phí như Supabase/Firebase mà không cần đổi giao diện/logic GPA.
+
+
+## v5
+- Bỏ module Pin, làm mới giao diện sáng/tối, sửa sidebar desktop và thêm reset riêng dữ liệu Khoản phải trả.
