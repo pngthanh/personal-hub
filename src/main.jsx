@@ -1,12 +1,13 @@
 import React,{useEffect,useMemo,useRef,useState} from 'react';
 import {createRoot} from 'react-dom/client';
-import {Home,GraduationCap,Lightbulb,WalletCards,Wrench,Settings,Plus,Trash2,Pencil,Download,Upload,CheckCircle2,AlertTriangle,Menu,X,ChevronRight,Save,RotateCcw,Database,Moon,Sun,Droplets,Gauge,CreditCard} from 'lucide-react';
+import {Home,GraduationCap,Lightbulb,WalletCards,Wrench,Settings,Plus,Trash2,Pencil,Download,Upload,CheckCircle2,AlertTriangle,Menu,X,ChevronRight,Save,RotateCcw,Database,Moon,Sun,Droplets,Gauge,CreditCard,Cloud,LogOut,RefreshCw,LockKeyhole} from 'lucide-react';
 import './styles.css';
+import {supabase,supabaseConfigured} from './supabase.js';
 
 const KEY='pthanh_personal_hub_v2';
 const THEME_KEY='pthanh_personal_hub_theme';
 const emptyState={
-  version:5,
+  version:6,
   utilitySettings:{rent:0,electricPrice:0,waterPrice:0},
   utilityReadings:[],
   debtTrackers:[],
@@ -72,13 +73,85 @@ function migrateData(raw={}){
     if(gradingType(s)==='project' && (s.final===''||s.final==null) && s.mid!=='' && s.mid!=null) return {...s,final:s.mid,mid:''};
     return {...s};
   })}));
-  d.version=5;
+  d.version=6;
   return d;
 }
-function useStore(){
-  const [data,setData]=useState(()=>{try{return migrateData(JSON.parse(localStorage.getItem(KEY)||'{}'))}catch{return clone(emptyState)}});
-  useEffect(()=>localStorage.setItem(KEY,JSON.stringify(data)),[data]);
-  return[data,setData];
+const hasMeaningfulData=d=>(d.semesters?.length||d.forecasts?.length||d.utilityReadings?.length||d.debtPayments?.length||d.fixedExpenses?.length||d.debtTrackers?.length||d.maintenance?.length);
+function useCloudStore(user){
+  const [data,setDataState]=useState(()=>{try{return migrateData(JSON.parse(localStorage.getItem(KEY)||'{}'))}catch{return clone(emptyState)}});
+  const [cloudReady,setCloudReady]=useState(false);
+  const [syncing,setSyncing]=useState(false);
+  const [syncError,setSyncError]=useState('');
+  const lastRemoteRef=useRef('');
+  const saveTimer=useRef(null);
+  const suppressSave=useRef(true);
+
+  const saveCloud=async(next)=>{
+    if(!user||!supabaseConfigured)return false;
+    setSyncing(true);setSyncError('');
+    const {data:row,error}=await supabase.from('personal_hub_state')
+      .upsert({user_id:user.id,data:next},{onConflict:'user_id'})
+      .select('updated_at').single();
+    if(error)setSyncError(error.message||'Không thể đồng bộ');
+    else if(row?.updated_at)lastRemoteRef.current=row.updated_at;
+    setSyncing(false);
+    return !error;
+  };
+
+  const pullCloud=async({force=false}={})=>{
+    if(!user||!supabaseConfigured)return;
+    setSyncing(true);setSyncError('');
+    const {data:row,error}=await supabase.from('personal_hub_state')
+      .select('data,updated_at').eq('user_id',user.id).maybeSingle();
+    if(error){setSyncError(error.message||'Không thể tải dữ liệu cloud');setSyncing(false);setCloudReady(true);return;}
+    if(row?.data){
+      if(force||!lastRemoteRef.current||row.updated_at!==lastRemoteRef.current){
+        suppressSave.current=true;
+        const migrated=migrateData(row.data);
+        setDataState(migrated);
+        localStorage.setItem(KEY,JSON.stringify(migrated));
+        lastRemoteRef.current=row.updated_at||'';
+        queueMicrotask(()=>{suppressSave.current=false});
+      }
+    }else{
+      let local;
+      try{local=migrateData(JSON.parse(localStorage.getItem(KEY)||'{}'))}catch{local=clone(emptyState)}
+      const initial=hasMeaningfulData(local)?local:clone(emptyState);
+      await saveCloud(initial);
+      suppressSave.current=true;
+      setDataState(initial);
+      queueMicrotask(()=>{suppressSave.current=false});
+    }
+    setSyncing(false);setCloudReady(true);
+  };
+
+  useEffect(()=>{
+    suppressSave.current=true;
+    setCloudReady(false);
+    pullCloud({force:true}).finally(()=>setTimeout(()=>{suppressSave.current=false},0));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  },[user?.id]);
+
+  useEffect(()=>{
+    localStorage.setItem(KEY,JSON.stringify(data));
+    if(!user||!cloudReady||suppressSave.current)return;
+    clearTimeout(saveTimer.current);
+    saveTimer.current=setTimeout(()=>saveCloud(data),650);
+    return()=>clearTimeout(saveTimer.current);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  },[data,user?.id,cloudReady]);
+
+  useEffect(()=>{
+    if(!user||!cloudReady)return;
+    const onFocus=()=>pullCloud();
+    window.addEventListener('focus',onFocus);
+    const timer=setInterval(()=>{if(document.visibilityState==='visible')pullCloud()},30000);
+    return()=>{window.removeEventListener('focus',onFocus);clearInterval(timer)};
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  },[user?.id,cloudReady]);
+
+  const setData=updater=>setDataState(prev=>migrateData(typeof updater==='function'?updater(prev):updater));
+  return{data,setData,cloudReady,syncing,syncError,pullCloud,saveCloud};
 }
 
 function Card({title,value,sub,icon:Icon,tone='blue'}){return <div className={`metric ${tone}`}><div><small>{title}</small><strong>{value}</strong>{sub&&<span>{sub}</span>}</div><Icon size={26}/></div>}
@@ -95,7 +168,7 @@ function Dashboard({data,setPage}){
   const payments=data.debtPayments.filter(p=>p.year===now.getFullYear()&&p.month===now.getMonth()+1&&!p.paid);
   const debt=payments.reduce((a,p)=>a+Number(p.amount||0),0);
   const lastM=[...data.maintenance].sort((a,b)=>b.date.localeCompare(a.date))[0];
-  return <div className="stack"><section className="hero"><div><span className="eyebrow">PERSONAL HUB</span><h1>Chào bạn 👋</h1><p>Toàn bộ dữ liệu cá nhân của bạn trong một nơi, lưu ngay trên thiết bị.</p></div><div className="hero-date">{new Date().toLocaleDateString('vi-VN',{weekday:'long',day:'2-digit',month:'2-digit',year:'numeric'})}</div></section><div className="grid4"><Card title="GPA tích lũy" value={cum.pass?n2(cum.g4):'--'} sub="Hệ 4" icon={GraduationCap}/><Card title="Điện nước + trọ" value={money(util)} sub={latest?`Tháng ${latest.month}/${latest.year}`:'Chưa có dữ liệu'} icon={Lightbulb} tone="cyan"/><Card title="Khoản chưa trả" value={money(debt)} sub={`Tháng ${now.getMonth()+1}`} icon={WalletCards} tone="amber"/><Card title="Bảo trì gần nhất" value={lastM?`${Number(lastM.odometer||0).toLocaleString('vi-VN')} km`:'--'} sub={lastM?.activity||'Chưa có dữ liệu'} icon={Wrench} tone="green"/></div><section className="panel"><div className="panel-title"><div><h2>Truy cập nhanh</h2><p>Các khu vực dùng thường xuyên</p></div></div><div className="quick-grid">{[['gpa',GraduationCap,'GPA & điểm số','Theo dõi điểm, tín chỉ và dự đoán'],['utility',Lightbulb,'Điện nước','Chỉ số và chi phí hàng tháng'],['debt',WalletCards,'Khoản phải trả','Theo dõi chi phí và khoản vay'],['maintenance',Wrench,'Bảo trì xe','Nhật ký sửa chữa, thay nhớt']].map(([p,I,t,d])=><button key={p} className="quick" onClick={()=>setPage(p)}><I/><div><b>{t}</b><span>{d}</span></div><ChevronRight/></button>)}</div></section></div>
+  return <div className="stack"><section className="hero"><div><span className="eyebrow">PERSONAL HUB</span><h1>Chào bạn 👋</h1><p>Toàn bộ dữ liệu cá nhân trong một nơi, đồng bộ qua Supabase Cloud.</p></div><div className="hero-date">{new Date().toLocaleDateString('vi-VN',{weekday:'long',day:'2-digit',month:'2-digit',year:'numeric'})}</div></section><div className="grid4"><Card title="GPA tích lũy" value={cum.pass?n2(cum.g4):'--'} sub="Hệ 4" icon={GraduationCap}/><Card title="Điện nước + trọ" value={money(util)} sub={latest?`Tháng ${latest.month}/${latest.year}`:'Chưa có dữ liệu'} icon={Lightbulb} tone="cyan"/><Card title="Khoản chưa trả" value={money(debt)} sub={`Tháng ${now.getMonth()+1}`} icon={WalletCards} tone="amber"/><Card title="Bảo trì gần nhất" value={lastM?`${Number(lastM.odometer||0).toLocaleString('vi-VN')} km`:'--'} sub={lastM?.activity||'Chưa có dữ liệu'} icon={Wrench} tone="green"/></div><section className="panel"><div className="panel-title"><div><h2>Truy cập nhanh</h2><p>Các khu vực dùng thường xuyên</p></div></div><div className="quick-grid">{[['gpa',GraduationCap,'GPA & điểm số','Theo dõi điểm, tín chỉ và dự đoán'],['utility',Lightbulb,'Điện nước','Chỉ số và chi phí hàng tháng'],['debt',WalletCards,'Khoản phải trả','Theo dõi chi phí và khoản vay'],['maintenance',Wrench,'Bảo trì xe','Nhật ký sửa chữa, thay nhớt']].map(([p,I,t,d])=><button key={p} className="quick" onClick={()=>setPage(p)}><I/><div><b>{t}</b><span>{d}</span></div><ChevronRight/></button>)}</div></section></div>
 }
 
 function GPA({data,setData}){
@@ -173,19 +246,53 @@ function Maintenance({data,setData}){
   return <div className="stack"><header className="page-head"><div><span className="eyebrow">PHƯƠNG TIỆN</span><h1>Nhật ký bảo trì xe</h1></div></header><section className="panel"><div className="form3 maintenance-form">{renderFields(f,setF)}</div><button className="primary" onClick={saveNew}><Plus/> Thêm nhật ký</button></section><section className="panel"><div className="panel-title maintenance-title"><div><h2>Lịch sử xe</h2><p>{data.maintenance.length} bản ghi</p></div><div className="tabs compact">{[['all','Tất cả'],['oil','Thay nhớt'],['repair','Sửa chữa']].map(([k,t])=><button key={k} className={filter===k?'active':''} onClick={()=>setFilter(k)}>{t}</button>)}</div></div>{!logs.length?<Empty text="Chưa có lịch sử phù hợp."/>:<div className="timeline">{logs.map(l=><div className={`timeline-item maintenance-${l.category}`} key={l.id}><div className="dot"></div><div className="grow"><div className="maintenance-label">{l.category==='oil'?'THAY NHỚT':'SỬA CHỮA'}</div><b>{l.activity}</b><span>{new Date(l.date+'T00:00:00').toLocaleDateString('vi-VN')}{Number(l.odometer)>0?` · ${Number(l.odometer).toLocaleString('vi-VN')} km`:''}{l.location?` · ${l.location}`:''}</span>{l.notes&&<p>{l.notes}</p>}</div><b>{money(l.cost)}</b><button className="icon" onClick={()=>setEditing({...l})}><Pencil/></button><button className="icon danger" onClick={()=>setData(d=>({...d,maintenance:d.maintenance.filter(x=>x.id!==l.id)}))}><Trash2/></button></div>)}</div>}</section><Modal open={!!editing} onClose={()=>setEditing(null)} title="Sửa nhật ký bảo trì"><div className="modal-body"><div className="form2">{editing&&renderFields(editing,setEditing)}</div></div><div className="modal-foot"><button className="secondary" onClick={()=>setEditing(null)}>Hủy</button><button className="primary" onClick={saveEdit}><Save/> Lưu</button></div></Modal></div>
 }
 function Battery({data,setData}){const [b,setB]=useState(data.battery);useEffect(()=>setB(data.battery),[data.battery]);return <div className="stack"><header className="page-head"><div><span className="eyebrow">THIẾT BỊ</span><h1>Thông tin pin</h1><p>Hồ sơ pin và thông số thay thế.</p></div></header><section className="panel"><div className="form3">{[['deviceName','Thiết bị'],['replacementDate','Ngày thay pin'],['installationStatus','Tình trạng lắp'],['modelName','Model'],['ctLabel','CT Label'],['ctChip','CT Chip'],['barcode','Barcode'],['mfgDate','Ngày sản xuất'],['designCapacity','Dung lượng thiết kế'],['fullChargeCapacity','Dung lượng sạc đầy'],['cycleCount','Chu kỳ sạc'],['temperature','Nhiệt độ'],['notes','Ghi chú']].map(([k,l])=><Field key={k} label={l} value={b[k]||''} onChange={e=>setB({...b,[k]:e.target.value})}/>)}</div><button className="primary" onClick={()=>setData(d=>({...d,battery:b}))}><Save/> Lưu thông tin</button></section></div>}
-function SettingsPage({data,setData,theme,setTheme}){
+function SettingsPage({data,setData,theme,setTheme,user,syncing,syncError,pullCloud,saveCloud,onSignOut}){
   const input=useRef();
   const exportData=()=>{const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=`pthanh-backup-${today()}.json`;a.click();URL.revokeObjectURL(a.href)};
-  const importData=e=>{const file=e.target.files?.[0];if(!file)return;const r=new FileReader();r.onload=()=>{try{const x=JSON.parse(r.result);setData(migrateData(x));alert('Đã nhập dữ liệu thành công.')}catch{alert('File backup không hợp lệ.')}};r.readAsText(file)};
-  return <div className="stack"><header className="page-head"><div><span className="eyebrow">HỆ THỐNG</span><h1>Dữ liệu & cài đặt</h1><p>Dữ liệu nằm trong trình duyệt hiện tại. Hãy xuất backup định kỳ.</p></div></header><section className="panel setting-box"><div>{theme==='dark'?<Moon/>:<Sun/>}<div><h3>Giao diện {theme==='dark'?'tối':'sáng'}</h3><p>Đổi qua lại bất kỳ lúc nào, lựa chọn được ghi nhớ trên thiết bị.</p></div></div><button className="secondary" onClick={()=>setTheme(theme==='dark'?'light':'dark')}>{theme==='dark'?<Sun/>:<Moon/>} Chuyển sang {theme==='dark'?'sáng':'tối'}</button></section><section className="panel setting-box"><div><Download/><div><h3>Xuất bản sao lưu</h3><p>Tải toàn bộ dữ liệu thành một file JSON riêng tư.</p></div></div><button className="primary" onClick={exportData}><Download/> Xuất backup</button></section><section className="panel setting-box"><div><Upload/><div><h3>Nhập bản sao lưu</h3><p>Khôi phục hoặc chuyển dữ liệu sang điện thoại/máy tính khác.</p></div></div><input ref={input} type="file" accept="application/json" hidden onChange={importData}/><button className="secondary" onClick={()=>input.current.click()}><Upload/> Chọn file</button></section><section className="panel setting-box danger-zone"><div><RotateCcw/><div><h3>Xóa toàn bộ dữ liệu trên thiết bị</h3><p>Không thể hoàn tác nếu chưa có bản backup.</p></div></div><button className="danger-btn" onClick={()=>confirm('Xóa toàn bộ dữ liệu?')&&setData(clone(emptyState))}><Trash2/> Xóa sạch</button></section></div>
+  const importData=e=>{const file=e.target.files?.[0];if(!file)return;const r=new FileReader();r.onload=()=>{try{const x=migrateData(JSON.parse(r.result));setData(x);alert('Đã nhập dữ liệu. Hệ thống sẽ đồng bộ lên cloud.')}catch{alert('File backup không hợp lệ.')}};r.readAsText(file)};
+  return <div className="stack"><header className="page-head"><div><span className="eyebrow">HỆ THỐNG</span><h1>Dữ liệu & cài đặt</h1><p>Supabase là dữ liệu chính; trình duyệt giữ một bản cache để mở nhanh.</p></div></header>
+  <section className="panel setting-box cloud-box"><div><Cloud/><div><h3>Cloud Sync</h3><p>{user?.email||'Đã đăng nhập'} · {syncing?'Đang đồng bộ...':syncError?`Lỗi: ${syncError}`:'Đã kết nối Supabase'}</p></div></div><div className="setting-actions"><button className="secondary" disabled={syncing} onClick={()=>pullCloud({force:true})}><RefreshCw/> Tải từ cloud</button><button className="primary" disabled={syncing} onClick={()=>saveCloud(data)}><Cloud/> Lưu lên cloud</button><button className="secondary" onClick={onSignOut}><LogOut/> Đăng xuất</button></div></section>
+  <section className="panel setting-box"><div>{theme==='dark'?<Moon/>:<Sun/>}<div><h3>Giao diện {theme==='dark'?'tối':'sáng'}</h3><p>Đổi qua lại bất kỳ lúc nào, lựa chọn được ghi nhớ trên thiết bị.</p></div></div><button className="secondary" onClick={()=>setTheme(theme==='dark'?'light':'dark')}>{theme==='dark'?<Sun/>:<Moon/>} Chuyển sang {theme==='dark'?'sáng':'tối'}</button></section>
+  <section className="panel setting-box"><div><Download/><div><h3>Xuất bản sao lưu</h3><p>Tải toàn bộ dữ liệu thành một file JSON riêng tư.</p></div></div><button className="primary" onClick={exportData}><Download/> Xuất backup</button></section>
+  <section className="panel setting-box"><div><Upload/><div><h3>Nhập bản sao lưu</h3><p>Nhập JSON rồi hệ thống sẽ tự đồng bộ lên Supabase.</p></div></div><input ref={input} type="file" accept="application/json" hidden onChange={importData}/><button className="secondary" onClick={()=>input.current.click()}><Upload/> Chọn file</button></section>
+  <section className="panel setting-box danger-zone"><div><RotateCcw/><div><h3>Xóa toàn bộ dữ liệu</h3><p>Xóa dữ liệu trong app và đồng bộ trạng thái trống lên cloud. Nên xuất backup trước.</p></div></div><button className="danger-btn" onClick={()=>confirm('Xóa toàn bộ dữ liệu trên cloud và thiết bị?')&&setData(clone(emptyState))}><Trash2/> Xóa sạch</button></section></div>
 }
 
 const nav=[['home',Home,'Tổng quan'],['gpa',GraduationCap,'GPA'],['utility',Lightbulb,'Điện nước'],['debt',WalletCards,'Khoản phải trả'],['maintenance',Wrench,'Bảo trì'],['settings',Settings,'Cài đặt']];
+function LoginScreen({onSession}){
+  const [email,setEmail]=useState('');
+  const [password,setPassword]=useState('');
+  const [busy,setBusy]=useState(false);
+  const [error,setError]=useState('');
+  const login=async e=>{
+    e.preventDefault();setBusy(true);setError('');
+    const {data,error}=await supabase.auth.signInWithPassword({email:email.trim(),password});
+    if(error)setError(error.message||'Đăng nhập thất bại');
+    else if(data?.session)onSession?.(data.session);
+    setBusy(false);
+  };
+  if(!supabaseConfigured)return <div className="auth-shell"><div className="auth-card"><div className="auth-logo">PT</div><h1>Thiếu cấu hình Supabase</h1><p>GitHub Actions chưa truyền VITE_SUPABASE_URL hoặc VITE_SUPABASE_PUBLISHABLE_KEY vào lúc build.</p></div></div>;
+  return <div className="auth-shell"><form className="auth-card" onSubmit={login}><div className="auth-logo">PT</div><span className="eyebrow">PERSONAL HUB CLOUD</span><h1>Đăng nhập</h1><p>Dùng tài khoản bạn đã tạo trong Supabase để đồng bộ dữ liệu giữa điện thoại và laptop.</p><label className="field"><span>Email</span><input type="email" autoComplete="email" required value={email} onChange={e=>setEmail(e.target.value)} placeholder="Email"/></label><label className="field"><span>Mật khẩu</span><input type="password" autoComplete="current-password" required value={password} onChange={e=>setPassword(e.target.value)} placeholder="••••••••"/></label>{error&&<div className="auth-error"><AlertTriangle/>{error}</div>}<button className="primary auth-submit" disabled={busy}>{busy?<RefreshCw className="spin"/>:<LockKeyhole/>}{busy?' Đang đăng nhập...':' Đăng nhập'}</button><small>Dữ liệu được bảo vệ bằng tài khoản Supabase + Row Level Security.</small></form></div>
+}
 function App(){
-  const[data,setData]=useStore(),[page,setPage]=useState('home'),[open,setOpen]=useState(false),[theme,setThemeState]=useState(()=>localStorage.getItem(THEME_KEY)||'dark');
+  const [session,setSession]=useState(null),[authLoading,setAuthLoading]=useState(true);
+  const [page,setPage]=useState('home'),[open,setOpen]=useState(false),[theme,setThemeState]=useState(()=>localStorage.getItem(THEME_KEY)||'dark');
   const setTheme=t=>{setThemeState(t);localStorage.setItem(THEME_KEY,t)};
   useEffect(()=>{document.documentElement.dataset.theme=theme},[theme]);
-  const content=page==='home'?<Dashboard data={data} setPage={setPage}/>:page==='gpa'?<GPA data={data} setData={setData}/>:page==='utility'?<Utility data={data} setData={setData}/>:page==='debt'?<Debt data={data} setData={setData}/>:page==='maintenance'?<Maintenance data={data} setData={setData}/>:<SettingsPage data={data} setData={setData} theme={theme} setTheme={setTheme}/>;
-  return <div className="app"><aside className={open?'open':''}><div className="brand"><div className="logo">PT</div><div><b>PThanh</b><span>Personal Hub</span></div><button className="mobile-close icon" onClick={()=>setOpen(false)}><X/></button></div><nav>{nav.map(([p,I,t])=><button key={p} className={page===p?'active':''} onClick={()=>{setPage(p);setOpen(false)}}><I/><span>{t}</span></button>)}</nav><div className="side-tools"><button className="theme-mini" onClick={()=>setTheme(theme==='dark'?'light':'dark')}>{theme==='dark'?<Sun/>:<Moon/>}<span>{theme==='dark'?'Giao diện sáng':'Giao diện tối'}</span></button><div className="storage-note"><Database/><span>Dữ liệu lưu cục bộ<br/><b>Không cần hosting backend</b></span></div></div></aside><main><div className="mobile-top"><button className="icon" onClick={()=>setOpen(true)}><Menu/></button><b>PThanh Hub</b><button className="icon" onClick={()=>setTheme(theme==='dark'?'light':'dark')}>{theme==='dark'?<Sun/>:<Moon/>}</button></div>{content}</main>{open&&<div className="scrim" onClick={()=>setOpen(false)}/>}</div>
+  useEffect(()=>{
+    if(!supabaseConfigured){setAuthLoading(false);return}
+    supabase.auth.getSession().then(({data})=>{setSession(data.session||null);setAuthLoading(false)});
+    const {data:sub}=supabase.auth.onAuthStateChange((_event,next)=>{setSession(next);setAuthLoading(false)});
+    return()=>sub.subscription.unsubscribe();
+  },[]);
+  if(authLoading)return <div className="auth-shell"><div className="auth-card auth-loading"><RefreshCw className="spin"/><h2>Đang mở Personal Hub...</h2></div></div>;
+  if(!session)return <LoginScreen onSession={setSession}/>;
+  return <AuthenticatedApp session={session} page={page} setPage={setPage} open={open} setOpen={setOpen} theme={theme} setTheme={setTheme}/>;
+}
+function AuthenticatedApp({session,page,setPage,open,setOpen,theme,setTheme}){
+  const {data,setData,cloudReady,syncing,syncError,pullCloud,saveCloud}=useCloudStore(session.user);
+  if(!cloudReady)return <div className="auth-shell"><div className="auth-card auth-loading"><Cloud className="pulse"/><h2>Đang tải dữ liệu cloud...</h2><p>Chỉ mất vài giây ở lần mở đầu tiên.</p></div></div>;
+  const content=page==='home'?<Dashboard data={data} setPage={setPage}/>:page==='gpa'?<GPA data={data} setData={setData}/>:page==='utility'?<Utility data={data} setData={setData}/>:page==='debt'?<Debt data={data} setData={setData}/>:page==='maintenance'?<Maintenance data={data} setData={setData}/>:<SettingsPage data={data} setData={setData} theme={theme} setTheme={setTheme} user={session.user} syncing={syncing} syncError={syncError} pullCloud={pullCloud} saveCloud={saveCloud} onSignOut={()=>supabase.auth.signOut()}/>;
+  return <div className="app"><aside className={open?'open':''}><div className="brand"><div className="logo">PT</div><div><b>PThanh</b><span>Personal Hub</span></div><button className="mobile-close icon" onClick={()=>setOpen(false)}><X/></button></div><nav>{nav.map(([p,I,t])=><button key={p} className={page===p?'active':''} onClick={()=>{setPage(p);setOpen(false)}}><I/><span>{t}</span></button>)}</nav><div className="side-tools"><button className="theme-mini" onClick={()=>setTheme(theme==='dark'?'light':'dark')}>{theme==='dark'?<Sun/>:<Moon/>}<span>{theme==='dark'?'Giao diện sáng':'Giao diện tối'}</span></button><div className="storage-note"><Cloud/><span>{syncing?'Đang đồng bộ...':syncError?'Cloud có lỗi':'Supabase Cloud'}<br/><b>{syncError?'Mở Cài đặt để thử lại':'Laptop ↔ Điện thoại'}</b></span></div></div></aside><main><div className="mobile-top"><button className="icon" onClick={()=>setOpen(true)}><Menu/></button><b>PThanh Hub</b><button className="icon" onClick={()=>setTheme(theme==='dark'?'light':'dark')}>{theme==='dark'?<Sun/>:<Moon/>}</button></div>{content}</main>{open&&<div className="scrim" onClick={()=>setOpen(false)}/>}</div>
 }
 createRoot(document.getElementById('root')).render(<App/>);
