@@ -107,3 +107,87 @@
 :root[data-theme="light"] .auth-shell{background:radial-gradient(circle at 70% 15%,#d9efff 0,transparent 33%),linear-gradient(180deg,#f8fbff,#edf5fb)}
 :root[data-theme="light"] .auth-card{background:#fff;border-color:#d7e5f0;box-shadow:0 28px 80px #2c6a950f;color:#17304b}:root[data-theme="light"] .auth-card>p{color:#667f97}:root[data-theme="light"] .auth-card>small{color:#7a8fa3}:root[data-theme="light"] .auth-error{background:#fff2f4;border-color:#f1cdd2;color:#a64552}:root[data-theme="light"] .cloud-box{border-color:#cce4f3}
 @media(max-width:760px){.setting-box.cloud-box{align-items:stretch}.setting-actions{width:100%;display:grid!important;grid-template-columns:1fr}.setting-actions button{width:100%}}
+
+/* === GPA UI refinement v6.1 === */
+.gpa-overview-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:760px}
+.gpa-overview-grid .metric{min-height:150px}
+
+.grade-scale{padding:18px 20px}
+.grade-scale-head h2{margin:0 0 4px}
+.grade-scale-head p{margin:0;color:#7e90a8;font-size:12px}
+.grade-scale-grid{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:8px;margin-top:14px}
+.grade-chip{min-width:0;padding:11px 8px;border-radius:13px;background:#101e31;border:1px solid #21344d;text-align:center}
+.grade-chip b,.grade-chip span,.grade-chip small{display:block}
+.grade-chip b{font-size:15px;color:#eaf2ff}
+.grade-chip span{margin-top:4px;font-size:10px;color:#9babc0;white-space:nowrap}
+.grade-chip small{margin-top:3px;font-size:9px;color:#6f829d;white-space:nowrap}
+.grade-chip.fail{border-color:#50303a;background:#251921}
+.grade-chip.fail b{color:#ff96a4}
+
+.subject-cards{display:grid;gap:0;overflow:visible}
+.subject-record{padding:15px 18px;border-bottom:1px solid #1c2b41;background:transparent}
+.subject-record:last-child{border-bottom:0}
+.subject-record-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:11px}
+.subject-record-head>div>b{display:block;font-size:13px;color:#edf3fb;line-height:1.35}
+.subject-record-head .subject-kind{margin-top:4px!important}
+.letter-badge{flex:none;min-width:38px;height:30px;padding:0 9px;border-radius:10px;display:grid;place-items:center;background:#17375a;border:1px solid #28507b;color:#8fd3ff;font-weight:800;font-size:12px}
+.letter-badge.fail{background:#351e27;border-color:#64303d;color:#ff8d9d}
+.subject-score-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.score-cell{min-width:0;padding:9px 10px;border-radius:11px;background:#0b1728;border:1px solid #1c2e46}
+.score-cell small,.score-cell b{display:block}
+.score-cell small{font-size:9px;color:#6f829c;font-weight:700;text-transform:uppercase;letter-spacing:.3px}
+.score-cell b{margin-top:4px;font-size:12px;color:#dfe8f5;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.score-cell.score-total{background:#10243a;border-color:#284866}
+.score-cell.score-total b{color:#75cfff}
+
+.course-editor-card{display:grid!important;grid-template-columns:1fr!important;gap:9px!important;padding:10px!important}
+.course-name-row,.course-meta-row,.course-score-row{display:grid;gap:8px;min-width:0}
+.course-name-row{grid-template-columns:1fr}
+.course-meta-row{grid-template-columns:90px minmax(0,1fr)}
+.course-score-row{grid-template-columns:minmax(90px,1fr) minmax(90px,1fr) 82px 38px;align-items:center}
+.course-meta-row input,.course-meta-row select,.course-score-row input{min-width:0}
+.course-score-row .disabled-score{min-width:0;height:100%;display:grid;place-items:center;padding:10px 7px}
+.course-score-row .computed{padding:7px 5px;border-radius:10px;background:#0a1524;border:1px solid #1c3048}
+.course-score-row .computed b{font-size:13px;margin-top:2px}
+.course-score-row .icon{justify-self:end}
+
+:root[data-theme="light"] .grade-scale-head p{color:#70849a}
+:root[data-theme="light"] .grade-chip{background:#f7fbff;border-color:#d7e5f0}
+:root[data-theme="light"] .grade-chip b{color:#1d3854}
+:root[data-theme="light"] .grade-chip span{color:#617991}
+:root[data-theme="light"] .grade-chip small{color:#8596a8}
+:root[data-theme="light"] .grade-chip.fail{background:#fff3f4;border-color:#f0cfd4}
+:root[data-theme="light"] .grade-chip.fail b{color:#c34f60}
+:root[data-theme="light"] .subject-record{border-color:#e0e9f1}
+:root[data-theme="light"] .subject-record-head>div>b{color:#20354d}
+:root[data-theme="light"] .letter-badge{background:#e7f4ff;border-color:#c7e2f5;color:#2476aa}
+:root[data-theme="light"] .letter-badge.fail{background:#fff0f2;border-color:#edc9cf;color:#bf5060}
+:root[data-theme="light"] .score-cell{background:#f7fafc;border-color:#dce6ef}
+:root[data-theme="light"] .score-cell small{color:#71869b}
+:root[data-theme="light"] .score-cell b{color:#263b52}
+:root[data-theme="light"] .score-cell.score-total{background:#edf7ff;border-color:#cde3f2}
+:root[data-theme="light"] .score-cell.score-total b{color:#217bad}
+:root[data-theme="light"] .course-score-row .computed{background:#eef7fd;border-color:#d3e6f2}
+
+@media(max-width:1050px){
+  .grade-scale-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+}
+@media(max-width:760px){
+  .gpa-overview-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:none}
+  .gpa-overview-grid .metric{min-height:0;aspect-ratio:1/1;padding:15px;border-radius:18px}
+  .gpa-overview-grid .metric strong{font-size:27px;margin-top:12px}
+  .gpa-overview-grid .metric>svg{width:24px;height:24px}
+  .grade-scale{padding:15px}
+  .grade-scale-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+  .grade-chip{padding:10px 6px}
+  .subject-record{padding:14px 13px}
+  .subject-score-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+  .score-cell{padding:8px 9px}
+  .score-cell b{font-size:12px}
+  .course-meta-row{grid-template-columns:88px minmax(0,1fr)}
+  .course-score-row{grid-template-columns:minmax(74px,1fr) minmax(74px,1fr) 72px 36px;gap:6px}
+  .course-editor-card .course-meta-row select{grid-column:auto!important}
+  .course-editor-card .course-score-row input,.course-editor-card .course-score-row .disabled-score{font-size:12px;padding:10px 7px}
+  .course-score-row .computed small{font-size:8px}
+  .course-score-row .computed b{font-size:12px}
+}
