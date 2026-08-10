@@ -263,3 +263,39 @@
   .grade-chip span{font-size:7.5px}
   .grade-chip small{font-size:6.8px}
 }
+
+/* GPA overview cards — compact mobile, single-row desktop */
+.gpa-overview-grid{
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  max-width:none;
+  width:100%;
+  gap:14px;
+}
+.gpa-overview-grid .metric{
+  min-height:118px;
+  padding:17px 18px;
+}
+.gpa-overview-grid .metric strong{
+  margin-top:10px;
+}
+
+@media(max-width:760px){
+  .gpa-overview-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:10px;
+  }
+  .gpa-overview-grid .metric{
+    aspect-ratio:auto;
+    min-height:108px;
+    padding:14px 14px;
+    border-radius:17px;
+  }
+  .gpa-overview-grid .metric strong{
+    font-size:27px;
+    margin:9px 0 0;
+  }
+  .gpa-overview-grid .metric>svg{
+    width:22px;
+    height:22px;
+  }
+}
