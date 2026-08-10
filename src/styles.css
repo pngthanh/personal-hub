@@ -191,3 +191,75 @@
   .course-score-row .computed small{font-size:8px}
   .course-score-row .computed b{font-size:12px}
 }
+
+/* ===== Compact GPA grade reference (secondary information) ===== */
+.grade-scale{
+  padding:10px 12px;
+  border-radius:16px;
+}
+.grade-scale-head{
+  display:flex;
+  align-items:baseline;
+  gap:8px;
+}
+.grade-scale-head h2{
+  margin:0;
+  font-size:13px;
+  line-height:1.2;
+  font-weight:750;
+}
+.grade-scale-head p{
+  margin:0;
+  font-size:9px;
+  line-height:1.2;
+  opacity:.78;
+}
+.grade-scale-grid{
+  grid-template-columns:repeat(9,minmax(0,1fr));
+  gap:4px;
+  margin-top:7px;
+}
+.grade-chip{
+  padding:5px 3px;
+  border-radius:8px;
+  line-height:1.05;
+}
+.grade-chip b{
+  font-size:12px;
+  line-height:1;
+}
+.grade-chip span{
+  margin-top:3px;
+  font-size:8px;
+}
+.grade-chip small{
+  margin-top:2px;
+  font-size:7px;
+}
+
+@media (max-width:900px){
+  .grade-scale-grid{
+    grid-template-columns:repeat(5,minmax(0,1fr));
+  }
+}
+
+@media (max-width:600px){
+  .grade-scale{
+    padding:9px 10px;
+    border-radius:14px;
+  }
+  .grade-scale-head h2{font-size:12px}
+  .grade-scale-head p{font-size:8px}
+  .grade-scale-grid{
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:4px;
+    margin-top:6px;
+  }
+  .grade-chip{
+    padding:5px 2px;
+    border-radius:7px;
+  }
+  .grade-chip b{font-size:11px}
+  .grade-chip span{font-size:7.5px}
+  .grade-chip small{font-size:6.8px}
+}
