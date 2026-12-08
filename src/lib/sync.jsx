@@ -1,7 +1,7 @@
 import React, { createContext, useCallback, useContext, useEffect, useRef, useState } from 'react';
 import { createClient } from '@supabase/supabase-js';
 import { useData, useToast, api } from './store.jsx';
-import { resolveConfig, saveConfig, clearConfig, payloadOf, stampMissing, mergeRemote, sectionsToPush, isEmptyData, SYNC_SECTIONS, TABLE, MERGE_FN, OLD_TABLE } from './cloud.js';
+import { bumpStamp, resolveConfig, saveConfig, clearConfig, payloadOf, stampMissing, mergeRemote, sectionsToPush, isEmptyData, SYNC_SECTIONS, TABLE, MERGE_FN, OLD_TABLE } from './cloud.js';
 import { migrateV6 } from './data.js';
 import { Modal } from '../components/ui.jsx';
 
@@ -84,9 +84,10 @@ export function CloudProvider({ children }) {
   const takeRemote = useCallback((remote) => {
     update((d) => { for (const s of SYNC_SECTIONS) if (remote[s] !== undefined) d[s] = remote[s]; d.meta = { ...(d.meta || {}), updatedAt: { ...(remote.meta?.updatedAt || {}) } }; return d; }, { remote: true });
   }, [update]);
-  const pushLocalAsNewest = useCallback(() => {
+  // Dữ liệu máy này thắng: mốc mỗi phần phải lớn hơn mốc trên mạng (kể cả khi đồng hồ máy kia chạy nhanh).
+  const pushLocalAsNewest = useCallback((remote) => {
     const now = new Date().toISOString();
-    update((d) => { d.meta = { ...(d.meta || {}), updatedAt: Object.fromEntries(SYNC_SECTIONS.map((s) => [s, now])) }; return d; }, { remote: true });
+    update((d) => { d.meta = { ...(d.meta || {}), updatedAt: Object.fromEntries(SYNC_SECTIONS.map((s) => [s, bumpStamp(remote?.meta?.updatedAt?.[s], now)])) }; return d; }, { remote: true });
   }, [update]);
 
   // Lần đầu đăng nhập trên máy này: quyết định lấy dữ liệu trên mạng hay trên máy.
@@ -100,7 +101,7 @@ export function CloudProvider({ children }) {
         if (cancelled) return;
         const local = getLatest();
         const first = localStorage.getItem(SYNCED_KEY) !== uid;
-        if (!remote || isEmptyData(remote)) { if (first) pushLocalAsNewest(); else update((d) => stampMissing(d), { remote: true }); }
+        if (!remote || isEmptyData(remote)) { if (first) pushLocalAsNewest(remote); else update((d) => stampMissing(d), { remote: true }); }
         else if (first && isEmptyData(local)) takeRemote(remote);
         else if (first) { setChoice(remote); setStatus('choose'); return; }
         else { applyRemote(remote); }
@@ -128,7 +129,7 @@ export function CloudProvider({ children }) {
   const resolveChoice = async (which) => {
     const remote = choice;
     setChoice(null);
-    if (which === 'remote') { try { await api.backupNow?.(); } catch { /* bỏ qua */ } takeRemote(remote); } else pushLocalAsNewest();
+    if (which === 'remote') { try { await api.backupNow?.(); } catch { /* bỏ qua */ } takeRemote(remote); } else pushLocalAsNewest(remote);
     localStorage.setItem(SYNCED_KEY, uid);
     ready.current = true;
     setTimeout(() => push(), 50);
@@ -158,7 +159,7 @@ export function CloudProvider({ children }) {
     <Ctx.Provider value={value}>
       {children}
       {choice && (
-        <Modal title="Chọn dữ liệu để dùng" onClose={() => {}} footer={<><button className="btn" onClick={() => resolveChoice('local')}>Dùng dữ liệu máy này</button><button className="btn primary" onClick={() => resolveChoice('remote')}>Dùng dữ liệu trên mạng</button></>}>
+        <Modal title="Chọn dữ liệu để dùng" footer={<><button className="btn" onClick={() => resolveChoice('local')}>Dùng dữ liệu máy này</button><button className="btn primary" onClick={() => resolveChoice('remote')}>Dùng dữ liệu trên mạng</button></>}>
           <div className="callout">Tài khoản này đã có dữ liệu trên mạng (từ máy khác), và máy này cũng có dữ liệu riêng. Bạn muốn dùng bên nào?</div>
           <div className="note">• <b>Dữ liệu trên mạng</b>: thay dữ liệu máy này bằng bản trên mạng (máy này tự sao lưu trước, khôi phục được trong Cài đặt).<br />• <b>Dữ liệu máy này</b>: đưa dữ liệu của máy này lên mạng, thiết bị khác sẽ nhận bản này.</div>
         </Modal>
