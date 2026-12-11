@@ -1,17 +1,55 @@
-# PThanh Personal Hub v6
+# PThanh Hub v7
 
-React/Vite Personal Hub with Supabase Auth + cloud sync for GPA, forecasts, utilities, debts and maintenance.
+App quản lý cá nhân: học tập, chi tiêu, nhà trọ, bảo trì xe, thiết bị & bảo hành.
 
-## GitHub Pages
-Repository variables required:
-- `VITE_SUPABASE_URL`
-- `VITE_SUPABASE_PUBLISHABLE_KEY`
+- **Laptop (Windows):** app `.exe` (Electron). Dữ liệu lưu trong 1 file JSON trên máy (`%APPDATA%\PThanh Hub\data.json`), tự sao lưu mỗi ngày vào thư mục `backups` (giữ 30 bản).
+- **Điện thoại (iPhone):** bản web tại https://pngthanh.github.io/personal-hub/ — mở bằng Safari → Chia sẻ → *Thêm vào MH chính* để dùng như app.
+- **Đồng bộ:** đăng nhập cùng 1 tài khoản Supabase trên cả hai máy. Mỗi phần (Học tập, Chi tiêu, Nhà trọ, Xe, Thiết bị) được gộp riêng: phần nào sửa sau thì giữ phần đó. Mất mạng vẫn dùng được, có mạng lại tự đồng bộ. Cài đặt (giao diện, thông báo) giữ riêng từng máy.
 
-The included GitHub Actions workflow passes these variables to Vite during build.
+## Tính năng chính
 
-## Cloud behavior
-- Sign in with the Supabase user created in Authentication.
-- First login: if cloud state is empty, current local V5 data is uploaded automatically.
-- Later changes are cached locally and synced to `public.personal_hub_state`.
-- Returning to the app or another device pulls cloud data.
-- JSON export/import remains available as a private backup mechanism.
+- **Học tập** tính điểm đúng theo quy chế CTUET, đã đối chiếu với cổng sinh viên:
+  - điểm học phần = tổng thành phần × trọng số (mỗi môn có trọng số riêng), làm tròn 1 chữ số;
+  - GPA học kỳ tính cả môn F; GPA tích lũy chỉ tính môn đạt, lấy lần cao nhất; không tính GDTC, GDQP-AN, Sinh hoạt lớp.
+  - Tab **GPA chính thức**: bảng điểm theo học kỳ, biểu đồ, phân bố điểm chữ.
+  - Tab **Dự đoán & mục tiêu**: danh sách môn còn lại (đang học, phải học lại, chưa học, tự chọn, học kỳ 9), chọn điểm dự kiến, GPA tốt nghiệp tính lại ngay, máy tính "cuối kỳ cần bao nhiêu", gợi ý học cải thiện, cảnh báo mốc học lại 5%.
+  - Tab **Chương trình khung**: trạng thái từng môn.
+  - **Đồng bộ cổng SV**: mở cửa sổ đăng nhập `sinhvien.ctuet.edu.vn`, bạn tự đăng nhập, app đọc trang Kết quả học tập và Chương trình khung. App không lưu mật khẩu; phiên đăng nhập bị xóa sau khi đọc.
+  - **Nhập điểm tay**: môn có điểm tổng kết tự rời danh sách dự đoán.
+- **Chi tiêu**: khoản vay trả góp (mỗi khoản có ngày trả riêng), gói gia hạn (eSIM, iCloud+…), khoản cố định, khoản phát sinh. Tab Hàng tháng gom mọi khoản phải chi theo ngày, kèm lịch tháng.
+- **Nhà trọ**: số điện/nước cũ tự lấy từ số mới tháng trước; tiền trọ tự hiện ở Chi tiêu vào ngày đóng.
+- **Bảo trì xe**: tab Thay nhớt (khoảng km nên thay lần tới) và tab Bảo trì & sửa chữa.
+- **Thiết bị & bảo hành**: serial, hạn bảo hành, thông tin pin.
+- Thông báo Windows trước và đúng ngày phải đóng tiền; chạy nền ở khay hệ thống; tùy chọn khởi động cùng Windows.
+
+## Cài đặt đồng bộ (làm 1 lần)
+
+1. Supabase → SQL Editor → chạy file `supabase/pthanh_hub_v7.sql` (tạo bảng `pthanh_hub_v7`, không đụng bảng cũ `personal_hub_state`).
+2. GitHub → Settings → Secrets and variables → Actions → *Variables*: `VITE_SUPABASE_URL`, `VITE_SUPABASE_PUBLISHABLE_KEY` (đã có từ app cũ). Khi build Pages, app xuất thêm `config.json` để bản `.exe` tự lấy cấu hình.
+3. Đăng nhập trong app: điện thoại hiện màn hình đăng nhập; laptop vào **Cài đặt → Đồng bộ laptop ↔ điện thoại**.
+
+## Chạy và đóng gói
+
+```bash
+npm install
+npm test                 # kiểm thử lõi tính điểm, lịch chi tiêu, chuyển dữ liệu app cũ
+npm run dev              # chạy giao diện trên trình duyệt (dữ liệu lưu localStorage)
+npm start                # chạy app Electron
+npm run dist:win         # đóng gói Windows: release/win-unpacked + release/PThanh-Hub-Setup-<version>.exe
+```
+
+Bản build Windows dùng `electron-builder --win dir`, sau đó gắn icon bằng `resedit` (không cần Wine) và đóng bộ cài bằng NSIS (`build/installer.nsi`, chạy bằng `makensis`).
+
+## Cấu trúc
+
+```
+electron/      main.cjs (cửa sổ, khay, thông báo, IPC) · store.cjs (file JSON + sao lưu) · portal.cjs (đồng bộ cổng SV) · preload.cjs
+src/lib/       grading.js (tính điểm, dự đoán) · portal.js (gộp dữ liệu cổng) · money.js (lịch chi tiêu) · data.js (cấu trúc dữ liệu, chuyển từ app cũ)
+              cloud.js (gộp dữ liệu theo từng phần) · sync.jsx (đăng nhập, đồng bộ Supabase, realtime)
+public/        manifest + service worker cho iPhone (PWA)
+supabase/      pthanh_hub_v7.sql (bảng + hàm gộp + RLS)
+src/pages/     Overview · Study · Spending · Rent · Vehicle · Devices · Settings
+tests/         node --test
+```
+
+> `tests/fixtures/portal-raw.mjs`, `tests/portal-real.test.mjs` và `scripts/make-seed.mjs` dùng bảng điểm thật nên nằm trong `.gitignore`. Đừng đưa các file này lên repo công khai.
