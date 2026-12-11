@@ -1,0 +1,221 @@
+// Build lesson content from .txt sources into src/content/*.js and validate every exercise.
+import fs from 'node:fs';
+import path from 'node:path';
+import vm from 'node:vm';
+import { createRequire } from 'node:module';
+const require = createRequire(import.meta.url);
+const acorn = require('acorn');
+
+const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const SRC = path.join(ROOT, 'content-src');
+const OUT = path.join(ROOT, 'src', 'content');
+let errors = 0, warns = 0;
+const err = (m) => { errors++; console.log('  ✗ ' + m); };
+const warn = (m) => { warns++; console.log('  ! ' + m); };
+
+function lit(v) {
+  if (v === undefined) return 'undefined';
+  if (typeof v === 'number') { if (Number.isNaN(v)) return 'NaN'; if (v === Infinity) return 'Infinity'; if (v === -Infinity) return '-Infinity'; if (Object.is(v, -0)) return '-0'; return String(v); }
+  if (typeof v === 'string') return JSON.stringify(v).replace(/</g, '\\u003c');
+  if (v === null || typeof v === 'boolean') return String(v);
+  if (Array.isArray(v)) return '[' + v.map(lit).join(',') + ']';
+  if (typeof v === 'object') return '{' + Object.entries(v).filter(([, x]) => x !== undefined || true).map(([k, x]) => JSON.stringify(k) + ':' + lit(x)).join(',') + '}';
+  throw new Error('cannot serialize ' + typeof v);
+}
+function tidy(s) { return (s || '').replace(/^\s*\n/, '').replace(/\s+$/, ''); }
+
+function parse(text, file) {
+  const lessons = [], cheats = [];
+  let L = null, ctx = null, sec = null, ex = null, cmd = null, qq = null, iq = null, field = null, cheat = null;
+  const lines = text.replace(/\r/g, '').split('\n');
+  const app = (f, line) => { if (f.arr) f.arr[f.idx] += line + '\n'; else f.obj[f.key] = (f.obj[f.key] || '') + line + '\n'; };
+  for (let n = 0; n < lines.length; n++) {
+    const line = lines[n];
+    const m = line.match(/^::(\w+)\s*(.*)$/);
+    if (m) {
+      const [, kw, arg] = m;
+      const a = arg.trim();
+      switch (kw) {
+        case 'lesson': L = { id: a, sections: [], terms: [], tasks: [], cmd: [], ex: [], quiz: [], iv: [] }; lessons.push(L); ctx = 'lesson'; field = null; break;
+        case 'cheat': { const [cat, title, keys] = a.split('|').map(s => s.trim()); cheat = { cat, title, keys: keys || '', md: '' }; cheats.push(cheat); ctx = 'cheat'; field = { obj: cheat, key: 'md' }; break; }
+        case 'title': L.title = a; break;
+        case 'min': L.min = +a; break;
+        case 'exam': L.exam = +a; break;
+        case 'intro': field = { obj: L, key: 'intro' }; break;
+        case 'section': sec = { h: a, blocks: [{ t: 'md', s: '' }] }; L.sections.push(sec); ctx = 'section'; field = { obj: sec.blocks[0], key: 's' }; break;
+        case 'code': { if (ctx !== 'section') { err(`${file}:${n + 1} ::code outside section`); break; } const b = { t: 'code', s: '', err: a === 'err' }; sec.blocks.push(b); field = { obj: b, key: 's' }; break; }
+        case 'md': { const b = { t: 'md', s: '' }; sec.blocks.push(b); field = { obj: b, key: 's' }; break; }
+        case 'terms': ctx = 'terms'; field = null; break;
+        case 'task': L.tasks.push(''); field = { arr: L.tasks, idx: L.tasks.length - 1 }; ctx = 'task'; break;
+        case 'cmd': { const [id, title] = a.split('|').map(s => s.trim()); cmd = { id: 'c' + id, title, answers: [] }; L.cmd.push(cmd); ctx = 'cmd'; field = null; break; }
+        case 'ex': { const [id, title] = a.split('|').map(s => s.trim()); ex = { id, title, hints: [] }; L.ex.push(ex); ctx = 'ex'; field = null; break; }
+        case 'fn': ex.fn = a; break;
+        case 'out': ex.outMode = true; break;
+        case 'debug': ex.debug = true; break;
+        case 'prompt': field = { obj: ctx === 'cmd' ? cmd : ex, key: 'prompt' }; break;
+        case 'starter': field = { obj: ex, key: 'starter' }; break;
+        case 'sol': field = { obj: ex, key: 'sol' }; break;
+        case 'note': field = { obj: ex, key: 'note' }; break;
+        case 'expect': field = { obj: ex, key: 'out' }; break;
+        case 'tests': field = { obj: ex, key: 'testsRaw' }; break;
+        case 'answer': field = { obj: cmd, key: 'answersRaw' }; break;
+        case 'regex': cmd.regex = a; break;
+        case 'explain': field = { obj: cmd, key: 'explain' }; break;
+        case 'hint': if (ctx === 'cmd') { cmd.hint = a; field = null; } else { ex.hints.push(''); field = { arr: ex.hints, idx: ex.hints.length - 1 }; } break;
+        case 'quiz': ctx = 'quiz'; field = null; break;
+        case 'iv': ctx = 'iv'; field = null; break;
+        case 'q': if (ctx === 'quiz' || ctx === 'quizq') { qq = { q: a, o: [], a: -1 }; L.quiz.push(qq); ctx = 'quizq'; field = null; } else if (ctx === 'iv' || ctx === 'ivq') { iq = { q: a, a: '' }; L.iv.push(iq); ctx = 'ivq'; field = null; } else err(`${file}:${n + 1} ::q outside quiz/iv`); break;
+        case 'qcode': field = { obj: qq, key: 'code' }; break;
+        case 'opts': field = null; break;
+        case 'why': field = { obj: qq, key: 'why' }; break;
+        case 'a': field = { obj: iq, key: 'a' }; break;
+        default: err(`${file}:${n + 1} unknown directive ::${kw}`);
+      }
+      continue;
+    }
+    if (ctx === 'terms') { if (line.trim()) { const p = line.split('|').map(s => s.trim()); L.terms.push(p.length > 2 ? p : [p[0], p[1] || '']); } continue; }
+    if (ctx === 'quizq' && !field && /^[+-] /.test(line)) { if (line[0] === '+') qq.a = qq.o.length; qq.o.push(line.slice(2).trim()); continue; }
+    if (field) app(field, line);
+    else if (line.trim()) err(`${file}:${n + 1} stray text: ${line.slice(0, 60)}`);
+  }
+  return { lessons, cheats };
+}
+
+/* ---- runtime mirror of the in-app worker ---- */
+function eq(a, b) {
+  if (typeof a === 'number' && typeof b === 'number') return (Number.isNaN(a) && Number.isNaN(b)) || Math.abs(a - b) < 1e-9 || a === b;
+  if (a === b) return true;
+  if (typeof a !== typeof b || a === null || b === null || typeof a !== 'object') return false;
+  if (Array.isArray(a) !== Array.isArray(b)) return false;
+  if (Array.isArray(a)) return a.length === b.length && a.every((x, i) => eq(x, b[i]));
+  const ka = Object.keys(a), kb = Object.keys(b);
+  return ka.length === kb.length && ka.every(k => Object.prototype.hasOwnProperty.call(b, k) && eq(a[k], b[k]));
+}
+function fmtTop(v) { if (typeof v === 'string') return v; return fmtIn(v); }
+function fmtIn(v, d = 0) {
+  if (typeof v === 'string') return JSON.stringify(v);
+  if (v === undefined) return 'undefined'; if (v === null) return 'null';
+  if (typeof v === 'number' || typeof v === 'boolean') return String(v);
+  if (typeof v === 'function') return '[Function: ' + (v.name || 'anonymous') + ']';
+  if (Array.isArray(v)) return '[' + v.map(x => fmtIn(x, d + 1)).join(', ') + ']';
+  if (v instanceof Error) return v.name + ': ' + v.message;
+  const ks = Object.keys(v); if (!ks.length) return '{}';
+  return '{ ' + ks.map(k => (/^[A-Za-z_$][\w$]*$/.test(k) ? k : JSON.stringify(k)) + ': ' + fmtIn(v[k], d + 1)).join(', ') + ' }';
+}
+function runIn(code, mode, fn) {
+  const logs = [];
+  const con = { log: (...a) => logs.push(a.map(fmtTop).join(' ')), error: (...a) => logs.push('E:' + a.map(fmtTop).join(' ')), warn: (...a) => logs.push('W:' + a.map(fmtTop).join(' ')), info: (...a) => logs.push(a.map(fmtTop).join(' ')), table: (...a) => logs.push(a.map(fmtTop).join(' ')) };
+  const ctx = vm.createContext({ __con: con, structuredClone });
+  const body = mode === 'fn' ? code + '\n;return (typeof ' + fn + ' !== "undefined") ? ' + fn + ' : undefined;' : code;
+  let ret, error = null, f;
+  try { ret = vm.runInContext('(function(console){' + body + '\n})(__con)', ctx, { timeout: 2000 }); } catch (e) { error = e; }
+  return { ret, error, logs, ctx };
+}
+function runTests(code, fn, tests) {
+  const r = runIn(code, 'fn', fn);
+  if (r.error) return { ok: false, why: 'load error: ' + r.error.message };
+  if (typeof r.ret !== 'function') return { ok: false, why: 'function not found' };
+  r.ctx.__f = r.ret; r.ctx.__tests = tests.map(t => t[0]);
+  let out;
+  try { out = vm.runInContext('__tests.map(a => { try { return { v: __f(...structuredClone(a)) }; } catch (e) { return { e: e.message }; } })', r.ctx, { timeout: 3000 }); }
+  catch (e) { return { ok: false, why: 'timeout/crash: ' + e.message }; }
+  const fails = [];
+  tests.forEach((t, i) => {
+    const o = out[i];
+    if (o.e !== undefined) fails.push(`${fn}(${t[2]}) threw ${o.e}`);
+    else if (!eq(normalizeCross(o.v), t[1])) fails.push(`${fn}(${t[2]}) want ${t[3]} got ${fmtIn(normalizeCross(o.v))}`);
+  });
+  return { ok: !fails.length, why: fails.join(' | ') };
+}
+function normalizeCross(v) { // vm-context arrays/objects fail Array.isArray across realms? (they don't, but keep plain)
+  if (Array.isArray(v)) return v.map(normalizeCross);
+  if (v && typeof v === 'object' && !(v instanceof Error)) { const o = {}; for (const k of Object.keys(v)) o[k] = normalizeCross(v[k]); return o; }
+  return v;
+}
+
+function finalize(L, file) {
+  const out = { id: L.id, title: L.title, min: L.min || 60 };
+  if (!L.title) err(`${L.id}: missing title`);
+  if (L.exam) out.exam = L.exam;
+  if (L.intro) out.intro = tidy(L.intro);
+  if (L.sections.length) out.sections = L.sections.map(s => ({ h: s.h, blocks: s.blocks.map(b => ({ t: b.t, s: b.t === 'code' ? tidy(b.s) : tidy(b.s) })).filter(b => b.s) }));
+  // validate playground code
+  L.sections.forEach(s => s.blocks.filter(b => b.t === 'code').forEach(b => {
+    const code = tidy(b.s);
+    try { acorn.parse(code, { ecmaVersion: 'latest', allowReturnOutsideFunction: true }); } catch (e) { if (!b.err) err(`${L.id} [${s.h}] playground syntax: ${e.message}`); return; }
+    const r = runIn(code, 'free');
+    if (r.error && !b.err) err(`${L.id} [${s.h}] playground throws: ${r.error.message}`);
+    if (!r.error && b.err) warn(`${L.id} [${s.h}] playground marked err but runs fine`);
+  }));
+  if (L.terms.length) out.terms = L.terms;
+  if (L.tasks.length) out.tasks = L.tasks.map(tidy);
+  if (L.cmd.length) out.cmd = L.cmd.map(c => {
+    const answers = tidy(c.answersRaw).split('\n').map(s => s.trim()).filter(Boolean);
+    if (!answers.length) err(`${L.id}/${c.id}: no answers`);
+    if (c.regex) { try { const re = new RegExp(c.regex); const nrm = s => s.trim().replace(/^\$\s*/, '').replace(/\s+/g, ' ').replace(/'/g, '"'); if (!answers.every(a => re.test(nrm(a)))) warn(`${L.id}/${c.id}: regex does not match listed answers`); } catch (e) { err(`${L.id}/${c.id}: bad regex ${e.message}`); } }
+    return { id: c.id, title: c.title, prompt: tidy(c.prompt), answers, regex: c.regex, hint: c.hint, explain: tidy(c.explain) || undefined };
+  });
+  if (L.ex.length) out.ex = L.ex.map(e => {
+    const o = { id: e.id, title: e.title, prompt: tidy(e.prompt), starter: tidy(e.starter) + '\n', sol: tidy(e.sol), hints: e.hints.map(tidy).filter(Boolean), note: tidy(e.note) || undefined };
+    if (e.debug) o.debug = true;
+    if (!o.prompt) err(`${L.id}/${e.id}: no prompt`);
+    if (!o.sol) err(`${L.id}/${e.id}: no solution`);
+    if (!L.exam && o.hints.length < 2) warn(`${L.id}/${e.id}: only ${o.hints.length} hints`);
+    if (e.fn) {
+      o.fn = e.fn;
+      const raw = tidy(e.testsRaw).split('\n').filter(s => s.trim());
+      o.tests = raw.map(line => {
+        const i = line.lastIndexOf(' ==> ');
+        if (i < 0) { err(`${L.id}/${e.id}: bad test line ${line}`); return null; }
+        const left = line.slice(0, i).trim(), right = line.slice(i + 5).trim();
+        let args, want;
+        try { args = new Function('return [' + left + ']')(); want = new Function('return (' + right + ')')(); } catch (x) { err(`${L.id}/${e.id}: cannot eval test ${line}: ${x.message}`); return null; }
+        return [args, want, left, right];
+      }).filter(Boolean);
+      if (o.tests.length < 3) warn(`${L.id}/${e.id}: only ${o.tests.length} tests`);
+      const rs = runTests(o.sol, e.fn, o.tests);
+      if (!rs.ok) err(`${L.id}/${e.id}: SOLUTION FAILS: ${rs.why}`);
+      const rt = runTests(o.starter, e.fn, o.tests);
+      if (rt.ok) err(`${L.id}/${e.id}: starter already passes all tests`);
+    } else if (e.outMode) {
+      o.out = tidy(e.out);
+      const r = runIn(o.sol, 'free');
+      const got = r.logs.join('\n').split('\n').map(s => s.trimEnd()).join('\n').trim();
+      if (r.error) err(`${L.id}/${e.id}: solution throws ${r.error.message}`);
+      else if (got !== o.out.split('\n').map(s => s.trimEnd()).join('\n').trim()) err(`${L.id}/${e.id}: OUTPUT MISMATCH\n--- want\n${o.out}\n--- got\n${got}`);
+      const r2 = runIn(o.starter, 'free'); const g2 = r2.logs.join('\n').trim();
+      if (!r2.error && g2 === o.out.trim()) err(`${L.id}/${e.id}: starter already prints expected output`);
+    } else err(`${L.id}/${e.id}: neither ::fn nor ::out`);
+    try { acorn.parse(o.sol, { ecmaVersion: 'latest' }); } catch (x) { err(`${L.id}/${e.id}: solution syntax ${x.message}`); }
+    return o;
+  });
+  if (L.quiz.length) out.quiz = L.quiz.map((q, i) => {
+    if (q.a < 0) err(`${L.id} quiz ${i + 1}: no correct option (+)`);
+    if (q.o.filter((_, j) => j === q.a).length !== 1) err(`${L.id} quiz ${i + 1}: bad answer`);
+    if (q.o.length < 2) err(`${L.id} quiz ${i + 1}: <2 options`);
+    if (!q.why) warn(`${L.id} quiz ${i + 1}: no explanation`);
+    return { q: q.q, code: q.code ? tidy(q.code) : undefined, o: q.o, a: q.a, why: tidy(q.why) };
+  });
+  if (L.iv.length) out.iv = L.iv.map(q => { if (!tidy(q.a)) err(`${L.id} iv: empty answer`); return { q: q.q, a: tidy(q.a) }; });
+  return out;
+}
+
+const files = fs.readdirSync(SRC).filter(f => f.endsWith('.txt')).sort();
+const seen = new Set();
+let total = { lessons: 0, ex: 0, cmd: 0, quiz: 0, iv: 0, terms: 0, cheats: 0 };
+for (const f of files) {
+  console.log('• ' + f);
+  const { lessons, cheats } = parse(fs.readFileSync(path.join(SRC, f), 'utf8'), f);
+  let js = 'window.APP = window.APP || { stages: [], lessons: {}, cheats: [] };\n';
+  for (const L of lessons) {
+    if (seen.has(L.id)) err('duplicate lesson ' + L.id); seen.add(L.id);
+    const o = finalize(L, f);
+    const ids = new Set(); for (const e of [...(o.ex || []), ...(o.cmd || [])]) { if (ids.has(e.id)) err(`${L.id}: duplicate exercise id ${e.id}`); ids.add(e.id); }
+    total.lessons++; total.ex += (o.ex || []).length; total.cmd += (o.cmd || []).length; total.quiz += (o.quiz || []).length; total.iv += (o.iv || []).length; total.terms += (o.terms || []).length;
+    js += 'APP.lessons[' + JSON.stringify(L.id) + '] = ' + lit(o) + ';\n';
+  }
+  for (const c of cheats) { total.cheats++; c.md = tidy(c.md); js += 'APP.cheats.push(' + lit(c) + ');\n'; }
+  fs.writeFileSync(path.join(OUT, f.replace(/\.txt$/, '.js')), js);
+}
+console.log(`\n${JSON.stringify(total)}\nerrors: ${errors}, warnings: ${warns}`);
+process.exit(errors ? 1 : 0);

@@ -1,0 +1,1242 @@
+{
+"en": "Health",
+"vi": "Sức khoẻ",
+"goals": [
+"Nói về triệu chứng bệnh: headache, sore throat, cough, temperature…",
+"Hỏi thăm sức khoẻ và mô tả cảm giác: What's the matter? I feel terrible.",
+"Hiểu hướng dẫn dùng thuốc: take a pill, medicine, rest.",
+"Dùng **câu điều kiện loại 0, loại 1** và **loại 2** (If I were you, I would…).",
+"Phát âm /s/ – /z/ (price – prize) và /ʃ/ – /ʒ/ (she – usually)."
+],
+"vocabIntro": [
+{
+"t": "tip",
+"vi": "Đau ở đâu: **…ache** (headache, backache, toothache), **sore …** (sore throat) hoặc **My … hurts** (My leg hurts)."
+},
+{
+"t": "tip",
+"vi": "Uống thuốc là **take medicine / take a pill**, không dùng drink."
+}
+],
+"vocab": [
+{
+"w": "matter",
+"pos": "n",
+"ipa": "/ˈmætər/",
+"vi": "vấn đề, chuyện",
+"ex": "What's the matter? You look pale.",
+"exVi": "Bạn bị sao vậy? Trông bạn xanh xao quá.",
+"ex2": "Is something the matter with your eye?",
+"ex2Vi": "Mắt bạn có vấn đề gì à?",
+"tip": "What's the matter? = Có chuyện gì vậy? / Bạn bị sao vậy?"
+},
+{
+"w": "headache",
+"pos": "n",
+"ipa": "/ˈhedeɪk/",
+"vi": "đau đầu",
+"ex": "I have a terrible headache.",
+"exVi": "Tôi bị đau đầu khủng khiếp.",
+"ex2": "Too much coffee gives me a headache.",
+"ex2Vi": "Uống nhiều cà phê làm tôi đau đầu.",
+"tip": "head (đầu) + ache (cơn đau). ch đọc /k/: HÉD-ây-k."
+},
+{
+"w": "backache",
+"pos": "n",
+"ipa": "/ˈbækeɪk/",
+"vi": "đau lưng",
+"ex": "My father often has a backache.",
+"exVi": "Bố tôi hay bị đau lưng.",
+"ex2": "Sitting all day can give you a backache.",
+"ex2Vi": "Ngồi cả ngày có thể khiến bạn đau lưng.",
+"tip": "back (lưng) + ache. Tương tự: toothache (đau răng), stomachache (đau bụng)."
+},
+{
+"w": "cold",
+"pos": "n",
+"ipa": "/koʊld/",
+"vi": "cảm lạnh",
+"ex": "I have a cold, so I'm staying home.",
+"exVi": "Tôi bị cảm nên ở nhà.",
+"ex2": "Wear a jacket, or you'll catch a cold.",
+"ex2Vi": "Mặc áo khoác vào, không thì bị cảm đấy.",
+"tip": "have / catch a cold = bị cảm. cold (tính từ) = lạnh."
+},
+{
+"w": "flu",
+"pos": "n",
+"ipa": "/fluː/",
+"vi": "bệnh cúm",
+"ex": "Many students have the flu this week.",
+"exVi": "Tuần này nhiều học sinh bị cúm.",
+"ex2": "If you have the flu, you should rest.",
+"ex2Vi": "Nếu bị cúm, bạn nên nghỉ ngơi.",
+"tip": "have the flu (có the)."
+},
+{
+"w": "break",
+"pos": "v",
+"ipa": "/breɪk/",
+"vi": "làm gãy",
+"ex": "Be careful, or you will break your leg.",
+"exVi": "Cẩn thận, không thì gãy chân đấy.",
+"ex2": "If you fall, you might break your arm.",
+"ex2Vi": "Nếu ngã, bạn có thể bị gãy tay.",
+"tip": "Quá khứ: broke; quá khứ phân từ: broken."
+},
+{
+"w": "sore throat",
+"pos": "n",
+"ipa": "/ˌsɔːr ˈθroʊt/",
+"vi": "đau họng",
+"ex": "I have a sore throat and I can't talk much.",
+"exVi": "Tôi bị đau họng và không nói nhiều được.",
+"ex2": "Warm water with honey helps a sore throat.",
+"ex2Vi": "Nước ấm pha mật ong giúp giảm đau họng.",
+"tip": "sore (đau, rát) + throat (cổ họng)."
+},
+{
+"w": "cough",
+"pos": "v",
+"ipa": "/kɔːf/",
+"vi": "ho",
+"ex": "If you cough a lot, see a doctor.",
+"exVi": "Nếu bạn ho nhiều, hãy đi khám bác sĩ.",
+"ex2": "Please cover your mouth when you cough.",
+"ex2Vi": "Hãy che miệng khi ho.",
+"tip": "gh đọc /f/: KOFF."
+},
+{
+"w": "temperature",
+"pos": "n",
+"ipa": "/ˈtemprətʃər/",
+"vi": "nhiệt độ; cơn sốt",
+"ex": "The nurse took my temperature.",
+"exVi": "Y tá đã đo nhiệt độ cho tôi.",
+"ex2": "He has a high temperature, so he can't go to school.",
+"ex2Vi": "Cậu ấy sốt cao nên không đi học được.",
+"tip": "have a temperature = bị sốt."
+},
+{
+"w": "medicine",
+"pos": "n",
+"ipa": "/ˈmedɪsn/",
+"vi": "thuốc",
+"ex": "Take this medicine three times a day.",
+"exVi": "Uống thuốc này ba lần một ngày.",
+"ex2": "Don't forget to take your medicine after meals.",
+"ex2Vi": "Đừng quên uống thuốc sau bữa ăn.",
+"tip": "take medicine = uống thuốc."
+},
+{
+"w": "X-ray",
+"pos": "n",
+"ipa": "/ˈeks reɪ/",
+"vi": "chụp X-quang, phim X-quang",
+"ex": "The doctor wants an X-ray of my arm.",
+"exVi": "Bác sĩ muốn chụp X-quang tay tôi.",
+"ex2": "If the X-ray is clear, you can go home.",
+"ex2Vi": "Nếu phim X-quang bình thường, bạn có thể về nhà."
+},
+{
+"w": "rest",
+"pos": "n",
+"ipa": "/rest/",
+"vi": "sự nghỉ ngơi",
+"ex": "You need some rest.",
+"exVi": "Bạn cần nghỉ ngơi.",
+"ex2": "Get plenty of rest and drink water.",
+"ex2Vi": "Hãy nghỉ ngơi nhiều và uống nước.",
+"tip": "rest còn là động từ: nghỉ ngơi."
+},
+{
+"w": "pill",
+"pos": "n",
+"ipa": "/pɪl/",
+"vi": "viên thuốc",
+"ex": "Take one pill before bed.",
+"exVi": "Uống một viên trước khi ngủ.",
+"ex2": "This pill helps with headaches.",
+"ex2Vi": "Viên thuốc này giúp giảm đau đầu."
+},
+{
+"w": "hurt",
+"pos": "v",
+"ipa": "/hɜːrt/",
+"vi": "đau, làm đau",
+"ex": "Does it hurt when you walk?",
+"exVi": "Bạn đi lại có đau không?",
+"ex2": "My leg doesn't hurt anymore.",
+"ex2Vi": "Chân tôi không còn đau nữa.",
+"tip": "Quá khứ vẫn là hurt. My back hurts = Lưng tôi đau."
+},
+{
+"w": "worry",
+"pos": "v",
+"ipa": "/ˈwɜːri/",
+"vi": "lo lắng",
+"ex": "Don't worry. It's just a cold.",
+"exVi": "Đừng lo. Chỉ là cảm lạnh thôi.",
+"ex2": "If you rest, you don't need to worry.",
+"ex2Vi": "Nếu bạn nghỉ ngơi thì không cần lo lắng.",
+"tip": "worry about sth = lo lắng về điều gì."
+},
+{
+"w": "sick",
+"pos": "adj",
+"ipa": "/sɪk/",
+"vi": "ốm, mệt",
+"ex": "I feel sick today.",
+"exVi": "Hôm nay tôi thấy mệt.",
+"ex2": "She called in sick this morning.",
+"ex2Vi": "Sáng nay cô ấy gọi báo nghỉ ốm.",
+"tip": "call in sick = gọi điện báo nghỉ ốm."
+},
+{
+"w": "terrible",
+"pos": "adj",
+"ipa": "/ˈterəbl/",
+"vi": "tồi tệ, khủng khiếp",
+"ex": "I feel terrible. I think I have the flu.",
+"exVi": "Tôi thấy rất tệ. Chắc tôi bị cúm rồi.",
+"ex2": "The pain was terrible last night.",
+"ex2Vi": "Tối qua cơn đau thật khủng khiếp.",
+"tip": "terrible = tệ ≠ terrific = tuyệt vời."
+},
+{
+"w": "painful",
+"pos": "adj",
+"ipa": "/ˈpeɪnfl/",
+"vi": "đau đớn",
+"ex": "My knee is very painful.",
+"exVi": "Đầu gối tôi rất đau.",
+"ex2": "Is the injection painful?",
+"ex2Vi": "Tiêm có đau không?",
+"tip": "pain (cơn đau) + -ful."
+}
+],
+"grammar": [
+{
+"id": "g1",
+"en": "Zero and first conditional",
+"vi": "Câu điều kiện loại 0 và loại 1",
+"blocks": [
+{
+"t": "p",
+"vi": "Câu điều kiện dùng **if** (nếu). Hai loại đầu tiên:"
+},
+{
+"t": "table",
+"head": [
+"Loại",
+"Công thức",
+"Dùng khi"
+],
+"rows": [
+[
+"Loại 0",
+"If + hiện tại đơn, hiện tại đơn",
+"Sự thật, điều luôn đúng"
+],
+[
+"Loại 1",
+"If + hiện tại đơn, will + V",
+"Việc có thể xảy ra ở tương lai"
+]
+]
+},
+{
+"t": "ex",
+"en": "If you don't sleep, you feel tired.",
+"vi": "Nếu không ngủ, bạn sẽ thấy mệt."
+},
+{
+"t": "ex",
+"en": "If you heat ice, it melts.",
+"vi": "Nếu đun nóng đá, nó tan chảy."
+},
+{
+"t": "ex",
+"en": "If you take this medicine, you will feel better.",
+"vi": "Nếu uống thuốc này, bạn sẽ thấy khoẻ hơn."
+},
+{
+"t": "ex",
+"en": "If it rains tomorrow, I won't go jogging.",
+"vi": "Nếu mai trời mưa, tôi sẽ không đi chạy bộ."
+},
+{
+"t": "p",
+"vi": "Mệnh đề if đứng trước hoặc sau đều được. Đứng trước thì có **dấu phẩy**: If you rest, you will get better. = You will get better if you rest.",
+"h": "Vị trí mệnh đề if"
+},
+{
+"t": "tip",
+"vi": "Loại 1: vế **if** dùng hiện tại đơn, **không** dùng will."
+},
+{
+"t": "err",
+"wrong": "If you will take this pill, you will feel better.",
+"right": "If you take this pill, you will feel better.",
+"vi": "Vế if không dùng will."
+},
+{
+"t": "err",
+"wrong": "If it rains, I stay home tomorrow.",
+"right": "If it rains, I will stay home tomorrow.",
+"vi": "Việc tương lai → will."
+}
+],
+"quiz": [
+{
+"q": "If you heat water to 100°C, it ___.",
+"o": [
+"boils",
+"will boiling",
+"boiled"
+],
+"a": 0,
+"why": "Sự thật → loại 0: hiện tại đơn."
+},
+{
+"q": "If you ___ this medicine, you will feel better.",
+"o": [
+"take",
+"will take",
+"took"
+],
+"a": 0,
+"why": "Vế if loại 1 → hiện tại đơn."
+},
+{
+"q": "If it rains tomorrow, we ___ at home.",
+"o": [
+"will stay",
+"stay",
+"stayed"
+],
+"a": 0,
+"why": "Tương lai → will."
+},
+{
+"q": "If you don't eat, you ___ hungry.",
+"o": [
+"get",
+"gets",
+"getting"
+],
+"a": 0,
+"why": "Sự thật → hiện tại đơn."
+},
+{
+"q": "I ___ the doctor if the pain doesn't stop.",
+"o": [
+"will call",
+"call",
+"called"
+],
+"a": 0,
+"why": "Loại 1 → will + V."
+},
+{
+"q": "If she ___ enough rest, she will get better soon.",
+"o": [
+"gets",
+"will get",
+"got"
+],
+"a": 0,
+"why": "Vế if → hiện tại đơn."
+},
+{
+"q": "You'll catch a cold ___ you don't wear a jacket.",
+"o": [
+"if",
+"so",
+"but"
+],
+"a": 0,
+"why": "if = nếu."
+},
+{
+"q": "",
+"o": [
+"If you will rest, you will get better.",
+"If you rest, you will get better.",
+"If you rest, you got better."
+],
+"a": 1,
+"why": "If + hiện tại đơn, will + V.",
+"qvi": "Câu nào đúng?"
+},
+{
+"t": "type",
+"q": "If you ___ too much, you will feel sick. (eat)",
+"ans": "eat",
+"why": "Vế if → hiện tại đơn."
+},
+{
+"t": "type",
+"q": "If he takes the pill, he ___ better. (feel)",
+"ans": "will feel|'ll feel",
+"why": "Loại 1 → will feel."
+},
+{
+"t": "type",
+"q": "If you mix red and blue, you ___ purple. (get)",
+"ans": "get",
+"why": "Sự thật → hiện tại đơn."
+}
+],
+"bank": {
+"reuse": false,
+"words": [
+"will",
+"won't",
+"take",
+"rest",
+"feel"
+],
+"items": [
+{
+"s": "If you ___ these pills, your headache will go away.",
+"a": "take",
+"vi": "Nếu uống những viên này, bạn sẽ hết đau đầu."
+},
+{
+"s": "If you don't ___, you won't get better.",
+"a": "rest",
+"vi": "Nếu không nghỉ ngơi, bạn sẽ không khỏi."
+},
+{
+"s": "If it doesn't stop, I ___ see a doctor.",
+"a": "will",
+"vi": "Nếu không đỡ, tôi sẽ đi khám bác sĩ."
+},
+{
+"s": "If she has the flu, she ___ come to work.",
+"a": "won't",
+"vi": "Nếu bị cúm, cô ấy sẽ không đi làm."
+},
+{
+"s": "If you sleep well, you ___ better.",
+"a": "feel",
+"vi": "Nếu ngủ ngon, bạn thấy khoẻ hơn."
+}
+]
+}
+},
+{
+"id": "g2",
+"en": "Second conditional",
+"vi": "Câu điều kiện loại 2",
+"blocks": [
+{
+"t": "p",
+"vi": "Câu điều kiện loại 2 nói về điều **không có thật** ở hiện tại hoặc **khó xảy ra** (tưởng tượng)."
+},
+{
+"t": "table",
+"head": [
+"Vế if",
+"Vế chính"
+],
+"rows": [
+[
+"If + quá khứ đơn",
+"would + V"
+]
+]
+},
+{
+"t": "ex",
+"en": "If I had more time, I would exercise every day.",
+"vi": "Nếu có nhiều thời gian hơn, tôi sẽ tập thể dục mỗi ngày. (thực tế: không có thời gian)"
+},
+{
+"t": "ex",
+"en": "If I were you, I would see a doctor.",
+"vi": "Nếu tôi là bạn, tôi sẽ đi khám bác sĩ."
+},
+{
+"t": "ex",
+"en": "If she didn't smoke, she would be healthier.",
+"vi": "Nếu cô ấy không hút thuốc, cô ấy sẽ khoẻ hơn."
+},
+{
+"t": "p",
+"vi": "Với **be** ở loại 2, dùng **were** cho mọi chủ ngữ. **If I were you, I would…** = lời khuyên rất hay gặp.",
+"h": "If I were you"
+},
+{
+"t": "p",
+"vi": "Loại 1: có thể xảy ra (If it rains tomorrow, I will…). Loại 2: tưởng tượng, không có thật (If I were a doctor, I would…).",
+"h": "So sánh loại 1 và loại 2"
+},
+{
+"t": "tip",
+"vi": "Loại 2 = **lùi 1 thì** so với loại 1: take → took, will → would."
+},
+{
+"t": "err",
+"wrong": "If I was you, I would rest.",
+"right": "If I were you, I would rest.",
+"vi": "Dùng were."
+},
+{
+"t": "err",
+"wrong": "If I had money, I will buy it.",
+"right": "If I had money, I would buy it.",
+"vi": "Loại 2 → would."
+}
+],
+"quiz": [
+{
+"q": "If I ___ you, I would take a day off.",
+"o": [
+"were",
+"am",
+"will be"
+],
+"a": 0,
+"why": "If I were you…"
+},
+{
+"q": "If he exercised more, he ___ healthier.",
+"o": [
+"would be",
+"will be",
+"is"
+],
+"a": 0,
+"why": "Loại 2 → would."
+},
+{
+"q": "If I ___ a doctor, I would help sick people.",
+"o": [
+"were",
+"am",
+"would be"
+],
+"a": 0,
+"why": "Tưởng tượng → were."
+},
+{
+"q": "What would you do if you ___ sick on your birthday?",
+"o": [
+"were",
+"are",
+"will be"
+],
+"a": 0,
+"why": "Loại 2 → were."
+},
+{
+"q": "If she ___ more water, she wouldn't have headaches.",
+"o": [
+"drank",
+"drinks",
+"will drink"
+],
+"a": 0,
+"why": "Vế if loại 2 → quá khứ."
+},
+{
+"q": "I ___ go to the gym if I had more time.",
+"o": [
+"would",
+"will",
+"did"
+],
+"a": 0,
+"why": "Loại 2 → would."
+},
+{
+"q": "If it ___ tomorrow, I will stay home.",
+"o": [
+"rains",
+"rained",
+"would rain"
+],
+"a": 0,
+"why": "Có thể xảy ra (will) → loại 1."
+},
+{
+"q": "",
+"o": [
+"If I had a car, I will drive you.",
+"If I had a car, I would drive you.",
+"If I have a car, I would drive you."
+],
+"a": 1,
+"why": "If + quá khứ, would + V.",
+"qvi": "Câu nào đúng?"
+},
+{
+"t": "type",
+"q": "If I ___ you, I would see a dentist. (be)",
+"ans": "were",
+"why": "If I were you."
+},
+{
+"t": "type",
+"q": "If she had time, she ___ cook healthy food.",
+"ans": "would",
+"why": "Loại 2 → would."
+},
+{
+"t": "type",
+"q": "If they ___ busy, they would visit you. (not / be)",
+"ans": "weren't|were not",
+"why": "Phủ định của were."
+}
+],
+"bank": {
+"reuse": false,
+"words": [
+"were",
+"would",
+"had",
+"didn't",
+"took"
+],
+"items": [
+{
+"s": "If I ___ you, I would stay in bed.",
+"a": "were",
+"vi": "Nếu tôi là bạn, tôi sẽ nằm nghỉ."
+},
+{
+"s": "If he ___ more money, he would buy a new car.",
+"a": "had",
+"vi": "Nếu có nhiều tiền hơn, anh ấy sẽ mua xe mới."
+},
+{
+"s": "She ___ feel better if she slept more.",
+"a": "would",
+"vi": "Cô ấy sẽ thấy khoẻ hơn nếu ngủ nhiều hơn."
+},
+{
+"s": "If they ___ eat so much fast food, they would be healthier.",
+"a": "didn't",
+"vi": "Nếu họ không ăn nhiều đồ ăn nhanh thế, họ sẽ khoẻ hơn."
+},
+{
+"s": "If she ___ the medicine, she would feel better.",
+"a": "took",
+"vi": "Nếu cô ấy uống thuốc, cô ấy sẽ thấy khoẻ hơn."
+}
+]
+}
+}
+],
+"pron": [
+{
+"id": "p1",
+"en": "Consonants /s/ and /z/",
+"vi": "Phụ âm /s/ và /z/",
+"sounds": [
+{
+"ipa": "/s/",
+"name": "s",
+"how": "Đầu lưỡi gần lợi trên, thổi hơi như tiếng rắn “sss”, cổ họng không rung.",
+"words": [
+"see",
+"sick",
+"nurse",
+"rice",
+"bus",
+"place",
+"price",
+"sorry"
+],
+"spell": "s, ss, c (ce, ci)"
+},
+{
+"ipa": "/z/",
+"name": "z",
+"how": "Cùng vị trí như /s/ nhưng cổ họng rung, như tiếng ong “zzz”.",
+"words": [
+"zoo",
+"zero",
+"is",
+"rose",
+"busy",
+"easy",
+"pills",
+"nose"
+],
+"spell": "z, s (giữa nguyên âm, cuối từ)"
+}
+],
+"pairs": [
+[
+"sip",
+"zip"
+],
+[
+"bus",
+"buzz"
+],
+[
+"rice",
+"rise"
+],
+[
+"place",
+"plays"
+],
+[
+"price",
+"prize"
+],
+[
+"Sue",
+"zoo"
+]
+],
+"sent": [
+[
+"It's a big price.",
+"It's a big prize."
+]
+],
+"dict": [
+{
+"s": "She is very busy today.",
+"w": "busy"
+},
+{
+"s": "I'm sorry to hear that.",
+"w": "sorry"
+},
+{
+"s": "Take two pills a day.",
+"w": "pills"
+},
+{
+"s": "Breathe through your nose.",
+"w": "nose"
+},
+{
+"s": "The nurse is very kind.",
+"w": "nurse"
+},
+{
+"s": "It's easy to catch a cold.",
+"w": "easy"
+}
+],
+"note": "Đuôi -s sau âm rung đọc /z/: pills, eggs, dogs. Sau âm không rung đọc /s/: cups, books."
+},
+{
+"id": "p2",
+"en": "Consonants /ʃ/ and /ʒ/",
+"vi": "Phụ âm /ʃ/ và /ʒ/",
+"sounds": [
+{
+"ipa": "/ʃ/",
+"name": "s nặng",
+"how": "Chu môi ra trước, lưỡi lùi lại, thổi hơi “shhh”, cổ họng không rung.",
+"words": [
+"she",
+"shop",
+"sure",
+"wash",
+"shoulder",
+"fish",
+"station",
+"push"
+],
+"spell": "sh, ti (-tion), s (sure)"
+},
+{
+"ipa": "/ʒ/",
+"name": "gi rung",
+"how": "Cùng vị trí như /ʃ/ nhưng cổ họng rung. Ít gặp, thường ở giữa từ.",
+"words": [
+"television",
+"usually",
+"measure",
+"pleasure",
+"decision",
+"Asia",
+"garage",
+"treasure"
+],
+"spell": "s (-sual, -sure, -sion)"
+}
+],
+"pairs": [
+[
+"see",
+"she"
+],
+[
+"sip",
+"ship"
+],
+[
+"sell",
+"shell"
+],
+[
+"save",
+"shave"
+],
+[
+"sort",
+"short"
+]
+],
+"dict": [
+{
+"s": "She usually washes her hands.",
+"w": "usually"
+},
+{
+"s": "I'm sure it's a cold.",
+"w": "sure"
+},
+{
+"s": "Wash your hands before meals.",
+"w": "Wash"
+},
+{
+"s": "My shoulder is painful.",
+"w": "shoulder"
+},
+{
+"s": "We watched television.",
+"w": "television"
+},
+{
+"s": "It's a pleasure to help.",
+"w": "pleasure"
+}
+],
+"note": "Cặp từ ở trên là /s/ – /ʃ/: người Việt hay đọc she thành see. Chu môi khi đọc /ʃ/."
+}
+],
+"dialogues": [
+{
+"id": "d1",
+"after": "vocab",
+"en": "What's the matter?",
+"vi": "Bạn bị sao vậy?",
+"scene": "Hoa thấy không khoẻ và đi khám bác sĩ.",
+"people": {
+"A": {
+"name": "Doctor",
+"voice": "rounded"
+},
+"B": {
+"name": "Hoa",
+"voice": "airy"
+}
+},
+"lines": [
+{
+"s": "A",
+"en": "Good morning. What's the matter?",
+"vi": "Chào cô. Cô bị sao vậy?"
+},
+{
+"s": "B",
+"en": "I feel terrible, doctor. I have a headache and a sore throat.",
+"vi": "Tôi thấy rất mệt, bác sĩ ạ. Tôi bị đau đầu và đau họng."
+},
+{
+"s": "A",
+"en": "When did it start?",
+"vi": "Cô bị từ khi nào?"
+},
+{
+"s": "B",
+"en": "Two days ago. I also cough a lot at night.",
+"vi": "Hai ngày trước. Ban đêm tôi còn ho nhiều."
+},
+{
+"s": "A",
+"en": "Let me take your temperature. Hmm, it's 38.5. You have a fever.",
+"vi": "Để tôi đo nhiệt độ. Hmm, 38,5 độ. Cô bị sốt rồi."
+},
+{
+"s": "B",
+"en": "Is it the flu?",
+"vi": "Có phải bị cúm không ạ?"
+},
+{
+"s": "A",
+"en": "I think so. Does your body hurt?",
+"vi": "Tôi nghĩ vậy. Người cô có đau nhức không?"
+},
+{
+"s": "B",
+"en": "Yes, my back is painful too.",
+"vi": "Có, lưng tôi cũng đau."
+},
+{
+"s": "A",
+"en": "Don't worry. It's not serious. You need some rest.",
+"vi": "Đừng lo. Không nghiêm trọng đâu. Cô cần nghỉ ngơi."
+},
+{
+"s": "B",
+"en": "Do I need any medicine?",
+"vi": "Tôi có cần uống thuốc không ạ?"
+},
+{
+"s": "A",
+"en": "Yes. Take these pills three times a day, after meals.",
+"vi": "Có. Uống những viên này ba lần một ngày, sau bữa ăn."
+},
+{
+"s": "B",
+"en": "Thank you, doctor.",
+"vi": "Cảm ơn bác sĩ."
+}
+],
+"checks": [
+{
+"i": 1,
+"o": [
+"I feel terrible. I have a headache.",
+"Nothing. I'm a doctor.",
+"Yes, it matters."
+],
+"a": 0,
+"why": "What's the matter? → kể triệu chứng."
+},
+{
+"i": 3,
+"o": [
+"Two days ago.",
+"Two pills a day.",
+"At the hospital."
+],
+"a": 0,
+"why": "When did it start? → trả lời thời gian."
+},
+{
+"i": 7,
+"o": [
+"Yes, my back is painful too.",
+"Yes, I am hurt yesterday.",
+"No, it isn't body."
+],
+"a": 0,
+"why": "Does your body hurt? → Yes + chỗ đau."
+},
+{
+"i": 10,
+"o": [
+"Yes. Take these pills three times a day.",
+"Yes, you need a rest.",
+"No, it's an X-ray."
+],
+"a": 0,
+"why": "Do I need any medicine? → hướng dẫn uống thuốc."
+}
+]
+},
+{
+"id": "d2",
+"after": "grammar",
+"en": "Here are your pills.",
+"vi": "Thuốc của anh đây",
+"scene": "Minh mang đơn thuốc đến hiệu thuốc.",
+"people": {
+"A": {
+"name": "Pharmacist",
+"voice": "airy"
+},
+"B": {
+"name": "Minh",
+"voice": "buttery"
+}
+},
+"lines": [
+{
+"s": "A",
+"en": "Hello. Can I help you?",
+"vi": "Xin chào. Tôi giúp gì được cho anh?"
+},
+{
+"s": "B",
+"en": "Yes, here's my prescription from the doctor.",
+"vi": "Vâng, đây là đơn thuốc bác sĩ kê cho tôi."
+},
+{
+"s": "A",
+"en": "Thank you. Here are your pills. Take one pill every eight hours.",
+"vi": "Cảm ơn. Thuốc của anh đây. Uống một viên mỗi tám tiếng."
+},
+{
+"s": "B",
+"en": "What if I forget to take one?",
+"vi": "Nếu tôi quên uống một lần thì sao?"
+},
+{
+"s": "A",
+"en": "If you forget, take it as soon as you remember.",
+"vi": "Nếu quên, hãy uống ngay khi anh nhớ ra."
+},
+{
+"s": "B",
+"en": "OK. Will I feel better soon?",
+"vi": "Vâng. Tôi có sớm khỏi không?"
+},
+{
+"s": "A",
+"en": "If you take the pills and rest, you will feel better in two or three days.",
+"vi": "Nếu anh uống thuốc và nghỉ ngơi, anh sẽ khoẻ hơn sau hai ba ngày."
+},
+{
+"s": "B",
+"en": "I have a big meeting tomorrow. Can I go to work?",
+"vi": "Mai tôi có cuộc họp quan trọng. Tôi đi làm được không?"
+},
+{
+"s": "A",
+"en": "If I were you, I would stay home. You might give the flu to your colleagues.",
+"vi": "Nếu tôi là anh, tôi sẽ ở nhà. Anh có thể lây cúm cho đồng nghiệp."
+},
+{
+"s": "B",
+"en": "You're right. If I stay home, I will get better faster.",
+"vi": "Chị nói đúng. Nếu tôi ở nhà, tôi sẽ khỏi nhanh hơn."
+},
+{
+"s": "A",
+"en": "Exactly. And drink lots of warm water.",
+"vi": "Đúng vậy. Và uống nhiều nước ấm nhé."
+},
+{
+"s": "B",
+"en": "Thank you very much.",
+"vi": "Cảm ơn chị rất nhiều."
+}
+],
+"checks": [
+{
+"i": 4,
+"o": [
+"If you forget, take it as soon as you remember.",
+"If you will forget, you will take it.",
+"If you forgot, you take."
+],
+"a": 0,
+"why": "If + hiện tại đơn, mệnh lệnh."
+},
+{
+"i": 6,
+"o": [
+"If you take the pills and rest, you will feel better.",
+"If you will take the pills, you feel better.",
+"If you took the pills, you will feel."
+],
+"a": 0,
+"why": "Loại 1: If + hiện tại đơn, will + V."
+},
+{
+"i": 8,
+"o": [
+"If I were you, I would stay home.",
+"If I am you, I will stay home.",
+"If I was you, I stay home."
+],
+"a": 0,
+"why": "Lời khuyên: If I were you, I would…"
+},
+{
+"i": 9,
+"o": [
+"You're right. If I stay home, I will get better.",
+"If I will stay home, I get better.",
+"No, I would go."
+],
+"a": 0,
+"why": "Loại 1: If I stay…, I will…"
+}
+]
+}
+],
+"resp": [
+{
+"q": "What's the matter?",
+"o": [
+"I have a terrible headache.",
+"It's a matter.",
+"Yes, it is."
+],
+"a": 0,
+"vi": "Bạn bị sao vậy?"
+},
+{
+"q": "Do you have a temperature?",
+"o": [
+"Yes, I have a thermometer.",
+"Yes, it's 38 degrees.",
+"It's cold today."
+],
+"a": 1,
+"vi": "Bạn có sốt không?"
+},
+{
+"q": "How often should I take this medicine?",
+"o": [
+"At the pharmacy.",
+"For a headache.",
+"Twice a day, after meals."
+],
+"a": 2,
+"vi": "Tôi nên uống thuốc này bao lâu một lần?"
+},
+{
+"q": "Does your leg hurt?",
+"o": [
+"Yes, it's very painful.",
+"Yes, it's a leg.",
+"No, I don't leg."
+],
+"a": 0,
+"vi": "Chân bạn có đau không?"
+},
+{
+"q": "What would you do if you were sick?",
+"o": [
+"I will stay in bed yesterday.",
+"I would stay in bed.",
+"I'm sick."
+],
+"a": 1,
+"vi": "Nếu bị ốm bạn sẽ làm gì?"
+},
+{
+"q": "Should I go to work today?",
+"o": [
+"If I were you, I'd stay home.",
+"Yes, you went.",
+"It's a cough."
+],
+"a": 0,
+"vi": "Hôm nay tôi có nên đi làm không?"
+},
+{
+"q": "Is it serious, doctor?",
+"o": [
+"Yes, I'm a doctor.",
+"It's an X-ray.",
+"Don't worry. It's just a cold."
+],
+"a": 2,
+"vi": "Có nghiêm trọng không, bác sĩ?"
+},
+{
+"q": "Why didn't you come to class?",
+"o": [
+"I had the flu.",
+"I have class tomorrow.",
+"Because I come."
+],
+"a": 0,
+"vi": "Sao bạn không đến lớp?"
+}
+],
+"texts": [
+{
+"id": "t1",
+"kind": "complete",
+"title": "Hướng dẫn trên hộp thuốc",
+"text": "COLD & FLU TABLETS\nFor: headache, {{0}} throat, high {{1}} and other flu symptoms.\nAdults: Take one {{2}} every 6 hours with water. Do not take more than 4 a day.\nIf you still feel {{3}} after 3 days, please see a doctor.\nKeep away from children.",
+"blanks": [
+{
+"o": [
+"sore",
+"painful",
+"sick",
+"terrible"
+],
+"a": 0,
+"why": "sore throat = đau họng."
+},
+{
+"o": [
+"temperature",
+"medicine",
+"rest",
+"matter"
+],
+"a": 0,
+"why": "high temperature = sốt cao."
+},
+{
+"o": [
+"pill",
+"cough",
+"X-ray",
+"cold"
+],
+"a": 0,
+"why": "Take one pill = uống một viên."
+},
+{
+"o": [
+"sick",
+"worry",
+"hurt",
+"rest"
+],
+"a": 0,
+"why": "feel sick = thấy ốm, mệt."
+}
+],
+"vi": "VIÊN CẢM CÚM. Dùng cho: đau đầu, đau họng, sốt cao và các triệu chứng cúm khác. Người lớn: uống 1 viên mỗi 6 tiếng với nước. Không uống quá 4 viên/ngày. Nếu vẫn thấy ốm sau 3 ngày, hãy đi khám bác sĩ. Để xa tầm tay trẻ em."
+},
+{
+"id": "t2",
+"kind": "read",
+"title": "Email xin nghỉ ốm",
+"text": "Dear Ms. Lan,\nI'm sorry, but I can't come to work today. I have a bad cold and a high temperature.\nI went to the doctor this morning, and she told me to rest for two days.\nIf I feel better, I will come back on Thursday. If you need anything, you can email me.\nBest regards,\nTuan",
+"qs": [
+{
+"q": "Why is Tuan writing the email?",
+"qvi": "Tuấn viết email để làm gì?",
+"o": [
+"To ask for a meeting",
+"To say he is sick",
+"To invite Ms. Lan",
+"To order medicine"
+],
+"a": 1
+},
+{
+"q": "What did the doctor tell Tuan?",
+"qvi": "Bác sĩ dặn Tuấn điều gì?",
+"o": [
+"To take an X-ray",
+"To rest for two days",
+"To go to work",
+"To call Ms. Lan"
+],
+"a": 1
+},
+{
+"q": "When will Tuan come back if he feels better?",
+"qvi": "Nếu khoẻ hơn, khi nào Tuấn đi làm lại?",
+"o": [
+"Today",
+"Tomorrow",
+"On Thursday",
+"Next week"
+],
+"a": 2
+}
+],
+"vi": "Kính gửi chị Lan, tôi xin lỗi nhưng hôm nay tôi không đi làm được. Tôi bị cảm nặng và sốt cao. Sáng nay tôi đi khám, bác sĩ dặn tôi nghỉ hai ngày. Nếu khoẻ hơn, tôi sẽ đi làm lại vào thứ Năm. Nếu chị cần gì, chị có thể email cho tôi. Trân trọng, Tuấn."
+}
+],
+"n": 9
+}

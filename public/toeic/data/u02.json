@@ -1,0 +1,1506 @@
+{
+"en": "Relationships",
+"vi": "Gia đình & bạn bè",
+"goals": [
+"Gọi tên các thành viên trong gia đình và họ hàng: aunt, uncle, cousin, nephew, niece…",
+"Nói về bạn bè và việc làm cùng nhau: hang out, meet up, catch a movie.",
+"Dùng **thì hiện tại đơn**: thêm -s/-es cho he/she/it; câu phủ định và câu hỏi với do/does.",
+"Dùng trạng từ tần suất: always, usually, often, sometimes, never.",
+"Phân biệt âm /ɑː/ – /ʌ/ (heart – hut) và /ɒ/ – /ɔː/ (pot – port)."
+],
+"vocabIntro": [
+{
+"t": "tip",
+"vi": "Tiếng Anh **không phân biệt bên nội, bên ngoại**: aunt = cô / dì / bác gái, uncle = chú / bác / cậu, cousin = mọi anh chị em họ."
+},
+{
+"t": "tip",
+"vi": "**'s** chỉ sở hữu: my mother's sister = chị/em gái của mẹ tôi → my aunt."
+}
+],
+"vocab": [
+{
+"w": "aunt",
+"pos": "n",
+"ipa": "/ænt/",
+"vi": "cô, dì, bác gái",
+"ex": "My aunt is a teacher in Hue.",
+"exVi": "Cô tôi là giáo viên ở Huế.",
+"ex2": "I often call my aunt on weekends.",
+"ex2Vi": "Tôi thường gọi điện cho cô vào cuối tuần.",
+"tip": "aunt = chị/em gái của bố hoặc mẹ, hoặc vợ của chú/bác/cậu."
+},
+{
+"w": "catch a movie",
+"pos": "phr v",
+"ipa": "/kætʃ ə ˈmuːvi/",
+"vi": "đi xem phim",
+"ex": "Do you want to catch a movie tonight?",
+"exVi": "Tối nay bạn có muốn đi xem phim không?",
+"ex2": "We usually catch a movie on Saturday.",
+"ex2Vi": "Chúng tôi thường đi xem phim vào thứ Bảy.",
+"tip": "Cách nói thân mật của “go to the cinema”."
+},
+{
+"w": "close friend",
+"pos": "np",
+"ipa": "/kloʊs frend/",
+"vi": "bạn thân",
+"ex": "Lan is my close friend.",
+"exVi": "Lan là bạn thân của tôi.",
+"ex2": "I tell my close friend everything.",
+"ex2Vi": "Tôi kể mọi chuyện với bạn thân.",
+"tip": "close (tính từ) đọc /kloʊs/ = gần, thân. Khác close (động từ) /kloʊz/ = đóng."
+},
+{
+"w": "close-knit family",
+"pos": "np",
+"ipa": "/ˌkloʊs nɪt ˈfæməli/",
+"vi": "gia đình gắn bó, thân thiết",
+"ex": "We are a close-knit family.",
+"exVi": "Chúng tôi là một gia đình gắn bó.",
+"ex2": "She grew up in a close-knit family.",
+"ex2Vi": "Cô ấy lớn lên trong một gia đình gắn bó.",
+"tip": "knit = đan (len) → các thành viên “đan” chặt vào nhau. Chữ k câm: nit."
+},
+{
+"w": "cousin",
+"pos": "n",
+"ipa": "/ˈkʌzn/",
+"vi": "anh/chị/em họ",
+"ex": "My cousin lives in Ho Chi Minh City.",
+"exVi": "Anh họ tôi sống ở TP. Hồ Chí Minh.",
+"ex2": "My cousin and I go to the same school.",
+"ex2Vi": "Em họ tôi và tôi học cùng trường.",
+"tip": "Chữ ou đọc /ʌ/ như “â”: CÂ-zần."
+},
+{
+"w": "extended family",
+"pos": "np",
+"ipa": "/ɪkˈstendɪd ˈfæməli/",
+"vi": "đại gia đình",
+"ex": "My extended family meets every Tet holiday.",
+"exVi": "Đại gia đình tôi họp mặt vào mỗi dịp Tết.",
+"ex2": "In Vietnam, many people live with their extended family.",
+"ex2Vi": "Ở Việt Nam, nhiều người sống cùng đại gia đình.",
+"tip": "extend = mở rộng → gia đình mở rộng: có cả ông bà, cô chú, anh chị em họ."
+},
+{
+"w": "flatmate",
+"pos": "n",
+"ipa": "/ˈflætmeɪt/",
+"vi": "bạn ở cùng nhà/căn hộ",
+"ex": "My flatmate cooks dinner every evening.",
+"exVi": "Bạn cùng nhà của tôi nấu bữa tối mỗi tối.",
+"ex2": "I need a new flatmate.",
+"ex2Vi": "Tôi cần một bạn ở ghép mới.",
+"tip": "flat (căn hộ) + mate (bạn). Người Mỹ hay nói roommate."
+},
+{
+"w": "hang out",
+"pos": "phr v",
+"ipa": "/hæŋ aʊt/",
+"vi": "đi chơi, tụ tập (với bạn bè)",
+"ex": "We hang out at the coffee shop after class.",
+"exVi": "Chúng tôi tụ tập ở quán cà phê sau giờ học.",
+"ex2": "Do you want to hang out this weekend?",
+"ex2Vi": "Cuối tuần này bạn có muốn đi chơi không?"
+},
+{
+"w": "meet up",
+"pos": "phr v",
+"ipa": "/miːt ʌp/",
+"vi": "gặp nhau, tụ họp",
+"ex": "Let's meet up for lunch tomorrow.",
+"exVi": "Mai mình gặp nhau ăn trưa nhé.",
+"ex2": "Old classmates meet up once a year.",
+"ex2Vi": "Bạn học cũ gặp nhau mỗi năm một lần.",
+"tip": "meet up = hẹn gặp nhau (thân mật), thường giữa bạn bè."
+},
+{
+"w": "neighbor",
+"pos": "n",
+"ipa": "/ˈneɪbər/",
+"vi": "hàng xóm",
+"ex": "Our neighbor has a big dog.",
+"exVi": "Hàng xóm của chúng tôi có một con chó to.",
+"ex2": "My neighbor is very friendly.",
+"ex2Vi": "Hàng xóm của tôi rất thân thiện.",
+"tip": "Chữ gh câm: NÂY-bờ. Anh-Anh viết neighbour."
+},
+{
+"w": "nephew",
+"pos": "n",
+"ipa": "/ˈnefjuː/",
+"vi": "cháu trai (con của anh chị em)",
+"ex": "My nephew is five years old.",
+"exVi": "Cháu trai tôi năm tuổi.",
+"ex2": "I bought a toy for my nephew.",
+"ex2Vi": "Tôi mua một món đồ chơi cho cháu trai.",
+"tip": "nephew (cháu trai) – niece (cháu gái). ph đọc /f/."
+},
+{
+"w": "niece",
+"pos": "n",
+"ipa": "/niːs/",
+"vi": "cháu gái (con của anh chị em)",
+"ex": "My niece loves drawing.",
+"exVi": "Cháu gái tôi rất thích vẽ.",
+"ex2": "Her niece is a university student.",
+"ex2Vi": "Cháu gái của cô ấy là sinh viên đại học.",
+"tip": "niece đọc như “nis” kéo dài."
+},
+{
+"w": "nuclear family",
+"pos": "np",
+"ipa": "/ˈnuːkliər ˈfæməli/",
+"vi": "gia đình hạt nhân (chỉ bố mẹ và con)",
+"ex": "A nuclear family has parents and children.",
+"exVi": "Gia đình hạt nhân gồm bố mẹ và con cái.",
+"ex2": "Many young couples live in a nuclear family.",
+"ex2Vi": "Nhiều cặp vợ chồng trẻ sống theo kiểu gia đình hạt nhân."
+},
+{
+"w": "only child",
+"pos": "np",
+"ipa": "/ˈoʊnli tʃaɪld/",
+"vi": "con một",
+"ex": "I'm an only child.",
+"exVi": "Tôi là con một.",
+"ex2": "Is your friend an only child?",
+"ex2Vi": "Bạn của bạn là con một à?",
+"tip": "Dùng **an** only child vì only bắt đầu bằng nguyên âm."
+},
+{
+"w": "relative",
+"pos": "n",
+"ipa": "/ˈrelətɪv/",
+"vi": "họ hàng",
+"ex": "Is he your relative?",
+"exVi": "Anh ấy là họ hàng của bạn à?",
+"ex2": "My closest relative lives in Hanoi.",
+"ex2Vi": "Người họ hàng gần nhất của tôi sống ở Hà Nội.",
+"tip": "Số nhiều relatives = họ hàng nói chung."
+},
+{
+"w": "sibling",
+"pos": "n",
+"ipa": "/ˈsɪblɪŋ/",
+"vi": "anh/chị/em ruột",
+"ex": "My only sibling is my older sister.",
+"exVi": "Anh chị em ruột duy nhất của tôi là chị gái.",
+"ex2": "He is my youngest sibling.",
+"ex2Vi": "Cậu ấy là em út của tôi.",
+"tip": "Câu hay gặp: How many siblings do you have? = Bạn có mấy anh chị em?"
+},
+{
+"w": "twin",
+"pos": "adj",
+"ipa": "/twɪn/",
+"vi": "sinh đôi",
+"ex": "Linh has a twin brother.",
+"exVi": "Linh có một người anh em trai sinh đôi.",
+"ex2": "My twin sister and I look the same.",
+"ex2Vi": "Chị em sinh đôi của tôi và tôi trông giống hệt nhau."
+},
+{
+"w": "uncle",
+"pos": "n",
+"ipa": "/ˈʌŋkl/",
+"vi": "chú, bác trai, cậu",
+"ex": "My uncle works in Japan.",
+"exVi": "Chú tôi làm việc ở Nhật.",
+"ex2": "Uncle Tam always tells funny stories.",
+"ex2Vi": "Chú Tâm lúc nào cũng kể chuyện vui."
+}
+],
+"grammar": [
+{
+"id": "g1",
+"en": "Present Simple Tense (1)",
+"vi": "Thì hiện tại đơn (1): câu khẳng định",
+"blocks": [
+{
+"t": "p",
+"vi": "Dùng thì hiện tại đơn để nói về **thói quen**, việc **lặp đi lặp lại** và **sự thật**."
+},
+{
+"t": "table",
+"head": [
+"Chủ ngữ",
+"Động từ",
+"Ví dụ"
+],
+"rows": [
+[
+"I / You / We / They / số nhiều",
+"V (nguyên mẫu)",
+"I live in Hanoi."
+],
+[
+"He / She / It / số ít",
+"V + s / es",
+"She lives in Hue."
+]
+]
+},
+{
+"t": "ex",
+"en": "My father works in a bank.",
+"vi": "Bố tôi làm việc ở ngân hàng."
+},
+{
+"t": "ex",
+"en": "We visit our grandparents every Sunday.",
+"vi": "Chúng tôi thăm ông bà mỗi Chủ nhật."
+},
+{
+"t": "p",
+"vi": "Thêm **-es** khi động từ tận cùng bằng s, ss, sh, ch, x, o: watch → watches, go → goes, fix → fixes. Phụ âm + y → **-ies**: study → studies (nhưng play → plays). Đặc biệt: have → **has**.",
+"h": "Cách thêm -s / -es"
+},
+{
+"t": "ex",
+"en": "My sister watches TV in the evening.",
+"vi": "Chị tôi xem TV vào buổi tối."
+},
+{
+"t": "ex",
+"en": "Lan studies English every day.",
+"vi": "Lan học tiếng Anh mỗi ngày."
+},
+{
+"t": "ex",
+"en": "He has two cousins.",
+"vi": "Anh ấy có hai người anh em họ."
+},
+{
+"t": "tip",
+"vi": "Thấy chủ ngữ là **một người / một vật** (he, she, it, my mother, Tom) thì nhớ thêm **s** vào động từ."
+},
+{
+"t": "err",
+"wrong": "She work in a bank.",
+"right": "She works in a bank.",
+"vi": "She là số ít → động từ thêm s."
+},
+{
+"t": "err",
+"wrong": "He haves a sister.",
+"right": "He has a sister.",
+"vi": "have → has (không phải haves)."
+}
+],
+"quiz": [
+{
+"q": "My sister ___ in a bank.",
+"o": [
+"work",
+"works",
+"working"
+],
+"a": 1,
+"why": "My sister = she → works."
+},
+{
+"q": "They ___ football every Sunday.",
+"o": [
+"play",
+"plays",
+"playing"
+],
+"a": 0,
+"why": "They → động từ nguyên mẫu."
+},
+{
+"q": "He ___ TV in the evening.",
+"o": [
+"watchs",
+"watches",
+"watch"
+],
+"a": 1,
+"why": "watch tận cùng ch → watches."
+},
+{
+"q": "My father ___ English.",
+"o": [
+"teach",
+"teachs",
+"teaches"
+],
+"a": 2,
+"why": "teach tận cùng ch → teaches."
+},
+{
+"q": "She ___ two brothers.",
+"o": [
+"have",
+"has",
+"haves"
+],
+"a": 1,
+"why": "she → has."
+},
+{
+"q": "Lan ___ hard every day.",
+"o": [
+"studys",
+"studies",
+"study"
+],
+"a": 1,
+"why": "phụ âm + y → ies: studies."
+},
+{
+"q": "The sun ___ in the east.",
+"o": [
+"rise",
+"rises",
+"rising"
+],
+"a": 1,
+"why": "Sự thật, the sun là số ít → rises."
+},
+{
+"q": "My cousins ___ in Da Nang.",
+"o": [
+"lives",
+"live",
+"living"
+],
+"a": 1,
+"why": "My cousins là số nhiều → live."
+},
+{
+"t": "type",
+"q": "My uncle ___ to work by bus. (go)",
+"ans": "goes",
+"why": "go tận cùng o → goes."
+},
+{
+"t": "type",
+"q": "She ___ to Hanoi every month. (fly)",
+"ans": "flies",
+"why": "phụ âm + y → flies."
+},
+{
+"t": "type",
+"q": "We ___ our grandparents on Sundays. (visit)",
+"ans": "visit",
+"why": "We → nguyên mẫu."
+}
+],
+"bank": {
+"reuse": false,
+"words": [
+"lives",
+"live",
+"watches",
+"has",
+"studies",
+"plays"
+],
+"items": [
+{
+"s": "My aunt ___ in Hue.",
+"a": "lives",
+"vi": "Cô tôi sống ở Huế."
+},
+{
+"s": "My twin brothers ___ with our parents.",
+"a": "live",
+"vi": "Hai anh em sinh đôi của tôi sống với bố mẹ."
+},
+{
+"s": "Our neighbor ___ TV all day.",
+"a": "watches",
+"vi": "Hàng xóm của chúng tôi xem TV cả ngày."
+},
+{
+"s": "Linh ___ an older sister.",
+"a": "has",
+"vi": "Linh có một chị gái."
+},
+{
+"s": "My cousin ___ English at university.",
+"a": "studies",
+"vi": "Em họ tôi học tiếng Anh ở đại học."
+}
+]
+}
+},
+{
+"id": "g2",
+"en": "Present Simple Tense (2)",
+"vi": "Thì hiện tại đơn (2): phủ định và câu hỏi",
+"blocks": [
+{
+"t": "p",
+"vi": "Câu phủ định và câu hỏi cần trợ động từ **do / does**. Khi đã có do/does thì động từ chính **trở về nguyên mẫu** (bỏ s/es)."
+},
+{
+"t": "table",
+"head": [
+"",
+"I / You / We / They",
+"He / She / It"
+],
+"rows": [
+[
+"Phủ định",
+"don't + V",
+"doesn't + V"
+],
+[
+"Câu hỏi",
+"Do + S + V?",
+"Does + S + V?"
+],
+[
+"Trả lời ngắn",
+"Yes, I do. / No, I don't.",
+"Yes, she does. / No, she doesn't."
+]
+]
+},
+{
+"t": "ex",
+"en": "I don't like horror movies.",
+"vi": "Tôi không thích phim kinh dị."
+},
+{
+"t": "ex",
+"en": "My brother doesn't eat meat.",
+"vi": "Anh tôi không ăn thịt."
+},
+{
+"t": "ex",
+"en": "Do you have any siblings? – Yes, I do.",
+"vi": "Bạn có anh chị em ruột không? – Có."
+},
+{
+"t": "ex",
+"en": "Does your aunt live near you? – No, she doesn't.",
+"vi": "Cô của bạn sống gần bạn à? – Không."
+},
+{
+"t": "p",
+"vi": "Câu hỏi có từ để hỏi: **Wh- + do/does + S + V?**",
+"h": "Câu hỏi Wh-"
+},
+{
+"t": "ex",
+"en": "Where do your parents live?",
+"vi": "Bố mẹ bạn sống ở đâu?"
+},
+{
+"t": "ex",
+"en": "What does your uncle do?",
+"vi": "Chú của bạn làm nghề gì?"
+},
+{
+"t": "tip",
+"vi": "does đã mang **s** rồi, nên động từ phía sau **không** thêm s nữa: She doesn't work / Does she work?"
+},
+{
+"t": "err",
+"wrong": "She doesn't works here.",
+"right": "She doesn't work here.",
+"vi": "Sau doesn't động từ ở nguyên mẫu."
+},
+{
+"t": "err",
+"wrong": "Do she like coffee?",
+"right": "Does she like coffee?",
+"vi": "she → does."
+}
+],
+"quiz": [
+{
+"q": "I ___ like horror movies.",
+"o": [
+"don't",
+"doesn't",
+"not"
+],
+"a": 0,
+"why": "I → don't."
+},
+{
+"q": "My brother ___ eat meat.",
+"o": [
+"don't",
+"doesn't",
+"isn't"
+],
+"a": 1,
+"why": "My brother = he → doesn't."
+},
+{
+"q": "___ your parents live in Hanoi?",
+"o": [
+"Do",
+"Does",
+"Are"
+],
+"a": 0,
+"why": "your parents số nhiều → Do."
+},
+{
+"q": "___ your sister work here?",
+"o": [
+"Do",
+"Does",
+"Is"
+],
+"a": 1,
+"why": "your sister = she → Does."
+},
+{
+"q": "Does he have a cousin? – Yes, he ___.",
+"o": [
+"does",
+"do",
+"has"
+],
+"a": 0,
+"why": "Hỏi Does → trả lời does."
+},
+{
+"q": "Do you hang out with friends? – No, I ___.",
+"o": [
+"don't",
+"doesn't",
+"am not"
+],
+"a": 0,
+"why": "Hỏi Do you → No, I don't."
+},
+{
+"q": "She doesn't ___ in a big house.",
+"o": [
+"live",
+"lives",
+"living"
+],
+"a": 0,
+"why": "Sau doesn't → nguyên mẫu."
+},
+{
+"q": "Where ___ your uncle work?",
+"o": [
+"do",
+"does",
+"is"
+],
+"a": 1,
+"why": "your uncle = he → does."
+},
+{
+"t": "type",
+"q": "My niece ___ like vegetables. (not)",
+"ans": "doesn't|does not",
+"why": "My niece = she → doesn't."
+},
+{
+"t": "type",
+"q": "___ you have any siblings?",
+"ans": "Do",
+"why": "you → Do."
+},
+{
+"t": "type",
+"q": "What ___ your father do?",
+"ans": "does",
+"why": "your father = he → does."
+}
+],
+"bank": {
+"reuse": true,
+"words": [
+"do",
+"does",
+"don't",
+"doesn't"
+],
+"items": [
+{
+"s": "Where ___ your cousin live?",
+"a": "does",
+"vi": "Em họ bạn sống ở đâu?"
+},
+{
+"s": "I ___ have a twin.",
+"a": "don't",
+"vi": "Tôi không có anh em sinh đôi."
+},
+{
+"s": "My flatmate ___ cook. He buys food.",
+"a": "doesn't",
+"vi": "Bạn cùng nhà tôi không nấu ăn. Cậu ấy mua đồ ăn."
+},
+{
+"s": "What time ___ you meet up with friends?",
+"a": "do",
+"vi": "Mấy giờ bạn gặp bạn bè?"
+},
+{
+"s": "My parents ___ watch TV at night.",
+"a": "don't",
+"vi": "Bố mẹ tôi không xem TV vào buổi tối."
+}
+]
+}
+},
+{
+"id": "g3",
+"en": "Present Simple Tense (3)",
+"vi": "Thì hiện tại đơn (3): trạng từ tần suất",
+"blocks": [
+{
+"t": "p",
+"vi": "Trạng từ tần suất cho biết bạn làm việc gì **thường xuyên đến mức nào**."
+},
+{
+"t": "table",
+"head": [
+"Trạng từ",
+"Mức độ",
+"Nghĩa"
+],
+"rows": [
+[
+"always",
+"100%",
+"luôn luôn"
+],
+[
+"usually",
+"~80%",
+"thường thường"
+],
+[
+"often",
+"~60%",
+"thường, hay"
+],
+[
+"sometimes",
+"~40%",
+"thỉnh thoảng"
+],
+[
+"rarely",
+"~10%",
+"hiếm khi"
+],
+[
+"never",
+"0%",
+"không bao giờ"
+]
+]
+},
+{
+"t": "p",
+"vi": "Vị trí: đứng **trước động từ thường**, nhưng **sau to be**.",
+"h": "Đặt ở đâu?"
+},
+{
+"t": "ex",
+"en": "I usually visit my aunt on Sundays.",
+"vi": "Tôi thường thăm cô vào Chủ nhật."
+},
+{
+"t": "ex",
+"en": "She is always late.",
+"vi": "Cô ấy lúc nào cũng trễ."
+},
+{
+"t": "p",
+"vi": "Cụm chỉ tần suất đứng **cuối câu**: every day, once a week (1 lần/tuần), twice a month (2 lần/tháng), on Mondays.",
+"h": "Cụm từ chỉ tần suất"
+},
+{
+"t": "ex",
+"en": "We meet up twice a month.",
+"vi": "Chúng tôi gặp nhau hai lần một tháng."
+},
+{
+"t": "ex",
+"en": "How often do you call your parents? – Every day.",
+"vi": "Bạn có hay gọi cho bố mẹ không? – Ngày nào cũng gọi."
+},
+{
+"t": "tip",
+"vi": "Hỏi “bao lâu một lần” dùng **How often…?**"
+},
+{
+"t": "err",
+"wrong": "I go always to school by bus.",
+"right": "I always go to school by bus.",
+"vi": "Trạng từ đứng trước động từ thường."
+},
+{
+"t": "err",
+"wrong": "She never is late.",
+"right": "She is never late.",
+"vi": "Với to be, trạng từ đứng sau to be."
+}
+],
+"quiz": [
+{
+"q": "I ___ my aunt on Sundays.",
+"o": [
+"visit usually",
+"usually visit",
+"usually visits"
+],
+"a": 1,
+"why": "Trạng từ trước động từ; I → visit."
+},
+{
+"q": "He is ___ late for class.",
+"o": [
+"never",
+"nevers",
+"not never"
+],
+"a": 0,
+"why": "is never late = không bao giờ trễ."
+},
+{
+"q": "How ___ do you meet up with your friends? – Twice a week.",
+"o": [
+"often",
+"many",
+"much"
+],
+"a": 0,
+"why": "How often = bao lâu một lần."
+},
+{
+"q": "My brother ___ eats breakfast. He is always in a hurry.",
+"o": [
+"never",
+"always",
+"usually"
+],
+"a": 0,
+"why": "Lúc nào cũng vội → không bao giờ ăn sáng."
+},
+{
+"q": "___ do you call your parents? – Every day.",
+"o": [
+"How often",
+"How many",
+"What"
+],
+"a": 0,
+"why": "Hỏi tần suất → How often."
+},
+{
+"q": "",
+"o": [
+"She sometimes plays games.",
+"She plays sometimes games.",
+"Sometimes she play games."
+],
+"a": 0,
+"why": "Trạng từ trước động từ, she → plays.",
+"qvi": "Câu nào đúng?"
+},
+{
+"q": "They hang out together ___ a month.",
+"o": [
+"once",
+"one",
+"first"
+],
+"a": 0,
+"why": "once a month = một lần một tháng."
+},
+{
+"q": "We ___ catch a movie on Friday night. (khoảng 60%)",
+"o": [
+"often",
+"never",
+"always"
+],
+"a": 0,
+"why": "often ≈ 60%."
+},
+{
+"t": "type",
+"q": "I ___ coffee in the morning. (always / drink)",
+"ans": "always drink",
+"why": "Trạng từ trước động từ: always drink."
+},
+{
+"t": "type",
+"q": "She ___ late. (be / never)",
+"ans": "is never",
+"why": "Với to be: is never."
+},
+{
+"t": "type",
+"q": "How ___ do you visit your relatives?",
+"ans": "often",
+"why": "How often = bao lâu một lần."
+}
+],
+"bank": {
+"reuse": false,
+"words": [
+"always",
+"never",
+"often",
+"sometimes",
+"twice"
+],
+"items": [
+{
+"s": "I ___ brush my teeth before bed. (100%)",
+"a": "always",
+"vi": "Tôi luôn đánh răng trước khi ngủ."
+},
+{
+"s": "He ___ eats meat. He's vegetarian.",
+"a": "never",
+"vi": "Anh ấy không bao giờ ăn thịt. Anh ấy ăn chay."
+},
+{
+"s": "My family eats out ___ a week.",
+"a": "twice",
+"vi": "Gia đình tôi ăn ngoài hai lần một tuần."
+},
+{
+"s": "Do you ___ hang out with your cousins?",
+"a": "often",
+"vi": "Bạn có hay đi chơi với anh chị em họ không?"
+},
+{
+"s": "I ___ cook, but usually my flatmate cooks.",
+"a": "sometimes",
+"vi": "Thỉnh thoảng tôi nấu, nhưng thường là bạn cùng nhà nấu."
+}
+]
+}
+}
+],
+"pron": [
+{
+"id": "p1",
+"en": "Vowels /ɑː/ and /ʌ/",
+"vi": "Nguyên âm /ɑː/ và /ʌ/",
+"sounds": [
+{
+"ipa": "/ɑː/",
+"name": "a dài",
+"how": "Mở miệng thật to, lưỡi hạ thấp, kéo dài như khi bác sĩ bảo nói “aaa”.",
+"words": [
+"car",
+"father",
+"start",
+"heart",
+"party",
+"park",
+"star",
+"calm"
+],
+"spell": "ar, a"
+},
+{
+"ipa": "/ʌ/",
+"name": "â ngắn",
+"how": "Miệng mở vừa, đọc ngắn và nhanh, gần giống “â” trong “cân”.",
+"words": [
+"cut",
+"cup",
+"bus",
+"mother",
+"brother",
+"love",
+"uncle",
+"cousin"
+],
+"spell": "u, o, ou"
+}
+],
+"pairs": [
+[
+"cart",
+"cut"
+],
+[
+"heart",
+"hut"
+],
+[
+"march",
+"much"
+],
+[
+"dark",
+"duck"
+],
+[
+"calm",
+"come"
+]
+],
+"sent": [
+[
+"It's a big heart.",
+"It's a big hut."
+],
+[
+"Look at the dark.",
+"Look at the duck."
+]
+],
+"dict": [
+{
+"s": "My uncle loves his son.",
+"w": "uncle"
+},
+{
+"s": "My brother is in the car.",
+"w": "car"
+},
+{
+"s": "We have a party at the park.",
+"w": "park"
+},
+{
+"s": "I want a cup of tea.",
+"w": "cup"
+},
+{
+"s": "Her father is a doctor.",
+"w": "father"
+},
+{
+"s": "My cousin is very funny.",
+"w": "cousin"
+}
+],
+"note": "Người Việt hay đọc /ʌ/ thành “a”. Hãy đọc ngắn, gần “â”: cup ≈ “cấp”, bus ≈ “bấtx”."
+},
+{
+"id": "p2",
+"en": "Vowels /ɒ/ and /ɔː/",
+"vi": "Nguyên âm /ɒ/ và /ɔː/",
+"sounds": [
+{
+"ipa": "/ɒ/",
+"name": "o ngắn",
+"how": "Môi tròn nhẹ, đọc nhanh và ngắn như “o” trong “con” đọc vội (giọng Anh).",
+"words": [
+"hot",
+"dog",
+"stop",
+"job",
+"clock",
+"sock",
+"often",
+"coffee"
+],
+"spell": "o"
+},
+{
+"ipa": "/ɔː/",
+"name": "o dài",
+"how": "Môi tròn hơn, kéo dài “ooo”.",
+"words": [
+"door",
+"four",
+"talk",
+"walk",
+"ball",
+"born",
+"short",
+"daughter"
+],
+"spell": "or, al, aw, our, augh"
+}
+],
+"pairs": [
+[
+"cot",
+"caught"
+],
+[
+"pot",
+"port"
+],
+[
+"shot",
+"short"
+],
+[
+"spot",
+"sport"
+],
+[
+"don",
+"dawn"
+]
+],
+"sent": [
+[
+"It's a small pot.",
+"It's a small port."
+]
+],
+"dict": [
+{
+"s": "My daughter is four.",
+"w": "four"
+},
+{
+"s": "Please close the door.",
+"w": "door"
+},
+{
+"s": "I have a hot coffee.",
+"w": "hot"
+},
+{
+"s": "We often walk to school.",
+"w": "walk"
+},
+{
+"s": "He has a new job.",
+"w": "job"
+},
+{
+"s": "Stop at the corner.",
+"w": "stop"
+}
+],
+"note": "Chữ al trong talk, walk đọc /ɔː/ và chữ l câm: talk ≈ “tooc”, walk ≈ “wooc”."
+}
+],
+"dialogues": [
+{
+"id": "d1",
+"after": "vocab",
+"en": "A close-knit family",
+"vi": "Một gia đình gắn bó",
+"scene": "Jenny thấy Nam đang xem ảnh gia đình. Hai bạn ở chung căn hộ nói chuyện về gia đình mình.",
+"people": {
+"A": {
+"name": "Jenny",
+"voice": "airy"
+},
+"B": {
+"name": "Nam",
+"voice": "buttery"
+}
+},
+"lines": [
+{
+"s": "A",
+"en": "Is that a photo of your family, Nam?",
+"vi": "Đó là ảnh gia đình bạn à, Nam?"
+},
+{
+"s": "B",
+"en": "Yes, it is. This is my extended family at Tet.",
+"vi": "Đúng rồi. Đây là đại gia đình mình vào dịp Tết."
+},
+{
+"s": "A",
+"en": "Wow, it's a big family! Who is this man?",
+"vi": "Ồ, gia đình đông quá! Người đàn ông này là ai?"
+},
+{
+"s": "B",
+"en": "That's my uncle Hai. He's my father's brother.",
+"vi": "Đó là chú Hai. Chú là em trai của bố mình."
+},
+{
+"s": "A",
+"en": "And who are these two girls? They look the same!",
+"vi": "Còn hai cô bé này là ai? Trông giống hệt nhau!"
+},
+{
+"s": "B",
+"en": "They're my twin nieces. They're my sister's daughters.",
+"vi": "Đó là hai đứa cháu gái sinh đôi, con gái của chị mình."
+},
+{
+"s": "A",
+"en": "How many siblings do you have?",
+"vi": "Bạn có mấy anh chị em ruột?"
+},
+{
+"s": "B",
+"en": "Just one, my older sister. What about you?",
+"vi": "Chỉ một thôi, chị gái mình. Còn bạn?"
+},
+{
+"s": "A",
+"en": "I'm an only child. But I have a lot of cousins.",
+"vi": "Mình là con một. Nhưng mình có rất nhiều anh chị em họ."
+},
+{
+"s": "B",
+"en": "Do you see them often?",
+"vi": "Bạn có hay gặp họ không?"
+},
+{
+"s": "A",
+"en": "Not really. We only meet up at Christmas.",
+"vi": "Không hẳn. Bọn mình chỉ gặp nhau vào dịp Giáng sinh."
+},
+{
+"s": "B",
+"en": "My family is very close-knit. We have dinner together every Sunday.",
+"vi": "Gia đình mình rất gắn bó. Chủ nhật nào cả nhà cũng ăn tối cùng nhau."
+}
+],
+"checks": [
+{
+"i": 1,
+"o": [
+"Yes, it is.",
+"Yes, I do.",
+"No, it doesn't."
+],
+"a": 0,
+"why": "Is that…? → Yes, it is."
+},
+{
+"i": 5,
+"o": [
+"They're my twin nieces.",
+"She's my aunt.",
+"They live in Hanoi."
+],
+"a": 0,
+"why": "Who are these two girls? hỏi họ là ai → They're…"
+},
+{
+"i": 7,
+"o": [
+"I have five cousins.",
+"Just one, my older sister.",
+"I'm twenty years old."
+],
+"a": 1,
+"why": "How many siblings = có mấy anh chị em ruột."
+},
+{
+"i": 10,
+"o": [
+"Not really. We only meet up at Christmas.",
+"Yes, I am.",
+"No, they don't see."
+],
+"a": 0,
+"why": "Do you see them often? hỏi về thói quen; “Not really” = không hẳn."
+}
+]
+},
+{
+"id": "d2",
+"after": "grammar",
+"en": "Do you usually play games together?",
+"vi": "Các bạn có hay chơi game cùng nhau không?",
+"scene": "Giờ nghỉ trưa, Tuấn hỏi chuyện đồng nghiệp Emma về gia đình và cuối tuần.",
+"people": {
+"A": {
+"name": "Tuan",
+"voice": "buttery"
+},
+"B": {
+"name": "Emma",
+"voice": "airy"
+}
+},
+"lines": [
+{
+"s": "A",
+"en": "What do you usually do on weekends, Emma?",
+"vi": "Cuối tuần bạn thường làm gì, Emma?"
+},
+{
+"s": "B",
+"en": "I usually visit my parents. They live near the city.",
+"vi": "Mình thường về thăm bố mẹ. Bố mẹ mình sống gần thành phố."
+},
+{
+"s": "A",
+"en": "That's nice. Do you have any brothers or sisters?",
+"vi": "Hay quá. Bạn có anh chị em nào không?"
+},
+{
+"s": "B",
+"en": "Yes, I have a younger brother. He's a student.",
+"vi": "Có, mình có một em trai. Em ấy là sinh viên."
+},
+{
+"s": "A",
+"en": "Do you usually play games together?",
+"vi": "Hai chị em có hay chơi game cùng nhau không?"
+},
+{
+"s": "B",
+"en": "Yes, we do. We play board games every Saturday night.",
+"vi": "Có chứ. Tối thứ Bảy nào bọn mình cũng chơi cờ bàn."
+},
+{
+"s": "A",
+"en": "Who usually wins?",
+"vi": "Thường thì ai thắng?"
+},
+{
+"s": "B",
+"en": "He always wins! He's very smart.",
+"vi": "Em ấy lúc nào cũng thắng! Em ấy thông minh lắm."
+},
+{
+"s": "A",
+"en": "My family doesn't play games. We often catch a movie together.",
+"vi": "Nhà mình không chơi game. Bọn mình hay đi xem phim cùng nhau."
+},
+{
+"s": "B",
+"en": "How often do you go?",
+"vi": "Bạn đi bao lâu một lần?"
+},
+{
+"s": "A",
+"en": "About twice a month.",
+"vi": "Khoảng hai lần một tháng."
+},
+{
+"s": "B",
+"en": "That sounds fun!",
+"vi": "Nghe vui thật!"
+}
+],
+"checks": [
+{
+"i": 1,
+"o": [
+"I usually visit my parents.",
+"Yes, I usually do.",
+"I'm a student."
+],
+"a": 0,
+"why": "What do you usually do…? hỏi việc thường làm."
+},
+{
+"i": 5,
+"o": [
+"Yes, we are.",
+"Yes, we do.",
+"Yes, we plays."
+],
+"a": 1,
+"why": "Do you…? → Yes, we do."
+},
+{
+"i": 7,
+"o": [
+"He always wins!",
+"He wins always!",
+"He always win!"
+],
+"a": 0,
+"why": "Trạng từ đứng trước động từ; he → wins."
+},
+{
+"i": 10,
+"o": [
+"About twice a month.",
+"With my family.",
+"At the cinema."
+],
+"a": 0,
+"why": "How often → trả lời bằng tần suất."
+}
+]
+}
+],
+"resp": [
+{
+"q": "Do you have any siblings?",
+"o": [
+"Yes, I have a younger sister.",
+"Yes, I am.",
+"I'm an only."
+],
+"a": 0,
+"vi": "Bạn có anh chị em ruột không?"
+},
+{
+"q": "How often do you visit your grandparents?",
+"o": [
+"In Hue.",
+"Once a month.",
+"With my parents."
+],
+"a": 1,
+"vi": "Bạn có hay thăm ông bà không?"
+},
+{
+"q": "Does your cousin live near you?",
+"o": [
+"Yes, he does.",
+"Yes, he is.",
+"Yes, he lives."
+],
+"a": 0,
+"vi": "Anh họ bạn sống gần bạn à?"
+},
+{
+"q": "Who is that woman?",
+"o": [
+"She's at home.",
+"She lives in Hanoi.",
+"She's my aunt."
+],
+"a": 2,
+"vi": "Người phụ nữ kia là ai?"
+},
+{
+"q": "Do you want to hang out this weekend?",
+"o": [
+"Sure, that sounds great!",
+"I'm a flatmate.",
+"No, I don't hang."
+],
+"a": 0,
+"vi": "Cuối tuần này đi chơi không?"
+},
+{
+"q": "What does your uncle do?",
+"o": [
+"He's fine.",
+"He's a doctor.",
+"He does every day."
+],
+"a": 1,
+"vi": "Chú của bạn làm nghề gì?"
+},
+{
+"q": "Is your family big or small?",
+"o": [
+"Yes, it is.",
+"It's quite big. I have six cousins.",
+"I don't have."
+],
+"a": 1,
+"vi": "Gia đình bạn đông hay ít người?"
+},
+{
+"q": "Where do your parents live?",
+"o": [
+"They live in Da Nang.",
+"They are teachers.",
+"They live every day."
+],
+"a": 0,
+"vi": "Bố mẹ bạn sống ở đâu?"
+}
+],
+"texts": [
+{
+"id": "t1",
+"kind": "complete",
+"title": "Email cho bạn",
+"text": "Hi Lucy,\nI'm very happy because my {{0}} is coming to visit next week. She is my mother's sister. She lives in Australia, so we don't see her {{1}}.\nMy little {{2}}, Ben, is excited too. He is my brother's son.\nWe are a {{3}} family, so everyone will come to dinner.\nTalk soon,\nMai",
+"blanks": [
+{
+"o": [
+"aunt",
+"uncle",
+"nephew",
+"flatmate"
+],
+"a": 0,
+"why": "mother's sister = aunt (dì)."
+},
+{
+"o": [
+"often",
+"always",
+"every",
+"usually"
+],
+"a": 0,
+"why": "don't see her often = không hay gặp."
+},
+{
+"o": [
+"nephew",
+"niece",
+"uncle",
+"cousin"
+],
+"a": 0,
+"why": "brother's son = nephew (cháu trai)."
+},
+{
+"o": [
+"close-knit",
+"only",
+"nuclear",
+"twin"
+],
+"a": 0,
+"why": "close-knit family = gia đình gắn bó."
+}
+],
+"vi": "Chào Lucy, mình rất vui vì tuần sau dì mình sẽ đến chơi. Dì là em gái của mẹ mình. Dì sống ở Úc nên nhà mình không hay gặp dì. Cháu trai nhỏ của mình, Ben, cũng rất háo hức. Bé là con trai của anh mình. Gia đình mình rất gắn bó nên mọi người sẽ đến ăn tối. Nói chuyện sau nhé, Mai."
+},
+{
+"id": "t2",
+"kind": "read",
+"title": "Thông báo công ty",
+"text": "SUNRISE COMPANY – FAMILY DAY\nThis Saturday, all employees can bring their family members to the office.\nThere are games for children, and lunch is free.\nPlease tell Ms. Tran how many relatives are coming before Thursday.",
+"qs": [
+{
+"q": "What is the notice about?",
+"qvi": "Thông báo nói về điều gì?",
+"o": [
+"A family day at the company",
+"A new employee",
+"A birthday party",
+"A movie night"
+],
+"a": 0
+},
+{
+"q": "What is free?",
+"qvi": "Cái gì được miễn phí?",
+"o": [
+"Games",
+"Lunch",
+"Movie tickets",
+"Parking"
+],
+"a": 1
+},
+{
+"q": "What should employees do before Thursday?",
+"qvi": "Nhân viên cần làm gì trước thứ Năm?",
+"o": [
+"Bring their children",
+"Pay for lunch",
+"Tell Ms. Tran the number of relatives",
+"Buy games"
+],
+"a": 2
+}
+],
+"vi": "CÔNG TY SUNRISE – NGÀY GIA ĐÌNH. Thứ Bảy này, mọi nhân viên có thể đưa người thân đến văn phòng. Có trò chơi cho trẻ em và bữa trưa miễn phí. Vui lòng báo cho chị Trần số người thân sẽ đến trước thứ Năm."
+}
+],
+"n": 2
+}

@@ -1,0 +1,379 @@
+::cheat Terminal | Đi lại giữa các thư mục | cd pwd ls duong dan thu muc
+```
+pwd              # đang ở đâu
+ls               # liệt kê
+ls -la           # chi tiết, kể cả file ẩn
+cd ten-thu-muc   # đi vào
+cd ..            # lên thư mục cha
+cd ~             # về thư mục nhà
+cd -             # quay lại thư mục trước đó
+```
+::cheat Terminal | Tạo, chép, đổi tên, xoá | mkdir touch cp mv rm tao xoa
+```
+mkdir thu-muc          # tạo thư mục
+mkdir -p a/b/c         # tạo lồng nhau
+touch file.js          # tạo file rỗng
+cp a.txt b.txt         # chép file
+cp -r src backup       # chép thư mục
+mv a.txt b.txt         # đổi tên hoặc di chuyển
+rm file.txt            # xoá file (không vào Thùng rác)
+rm -r thu-muc          # xoá thư mục và mọi thứ bên trong
+```
+::cheat Terminal | Xem và ghi file | cat echo ghi file xem noi dung
+```
+cat file.txt               # xem nội dung
+echo "dòng mới" > a.txt    # ghi đè
+echo "thêm" >> a.txt       # ghi thêm vào cuối
+```
+::cheat Terminal | Phím tắt trong terminal | tab mui ten ctrl c clear lich su
+- **Tab:** tự điền tên file, thư mục.
+- **Mũi tên lên:** gọi lại lệnh trước.
+- **Ctrl+C:** dừng chương trình đang chạy.
+- `clear` (hoặc Ctrl+L): xoá màn hình.
+- `lệnh --help`: xem hướng dẫn.
+::cheat Terminal | Node.js và npm | node npm chay file package
+```
+node file.js          # chạy file
+node                  # vào REPL, thoát bằng .exit
+node -v               # xem phiên bản
+npm init -y           # tạo package.json
+npm install ten-goi   # cài thư viện
+npm run ten-script    # chạy script trong package.json
+```
+::cheat Git | Cấu hình lần đầu | config name email cau hinh
+```
+git config --global user.name "Pham Ngoc Thanh"
+git config --global user.email "email@cua-ban.com"
+git config --global init.defaultBranch main
+git config --global core.editor "code --wait"
+git config --global --list
+```
+::cheat Git | Vòng lặp hằng ngày | init status add commit luu
+```
+git init                         # tạo repo
+git status                       # xem trạng thái (gõ thường xuyên!)
+git add file.js                  # đưa một file vào vùng chờ
+git add .                        # đưa mọi thay đổi
+git commit -m "feat: add login"  # lưu thành commit
+```
+::cheat Git | Xem lịch sử và thay đổi | log diff show lich su
+```
+git log --oneline                # lịch sử gọn
+git log --oneline --graph --all  # vẽ cây nhánh
+git diff                         # thay đổi chưa add
+git diff --staged                # thay đổi đã add
+git show a1b2c3d                 # chi tiết một commit
+```
+Thoát màn hình log bằng phím **q**.
+::cheat Git | Nhánh | branch switch merge nhanh gop
+```
+git branch                       # liệt kê nhánh
+git switch -c feature/ten        # tạo và chuyển sang nhánh mới
+git switch main                  # chuyển nhánh
+git merge feature/ten            # gộp nhánh kia VÀO nhánh đang đứng
+git branch -d feature/ten        # xoá nhánh đã gộp
+```
+::cheat Git | Xử lý conflict | conflict xung dot merge abort
+1. `git status` xem file nào bị xung đột.
+2. Mở file, chọn giữ phần nào giữa `<<<<<<<`, `=======`, `>>>>>>>`, xoá dấu.
+3. `git add file` rồi `git commit`.
+
+Huỷ lần merge: `git merge --abort`. Đang rebase thì `git rebase --continue` hoặc `git rebase --abort`.
+::cheat Git | GitHub: remote, push, pull | remote push pull clone fetch github
+```
+git remote add origin https://github.com/pngthanh/ten-repo.git
+git remote -v
+git push -u origin main          # lần đầu
+git push                         # các lần sau
+git pull                         # kéo về và gộp
+git fetch                        # chỉ tải về, chưa gộp
+git clone https://github.com/user/repo.git
+```
+::cheat Git | Quay lại, hoàn tác | restore reset revert amend hoan tac
+```
+git restore file.js              # bỏ sửa đổi chưa add
+git restore --staged file.js     # rút khỏi vùng chờ
+git commit --amend -m "msg mới"  # sửa commit cuối (chưa push)
+git commit --amend --no-edit     # nhét thêm file vào commit cuối
+git revert a1b2c3d               # hoàn tác an toàn (commit đã push)
+git reset --soft HEAD~1          # gỡ commit cuối, giữ thay đổi trong vùng chờ
+git reset --hard HEAD~1          # gỡ và XOÁ HẾT thay đổi: nguy hiểm
+```
+::cheat Git | Cất tạm và rebase | stash rebase cat tam
+```
+git stash          # cất tạm thay đổi chưa commit
+git stash pop      # lấy lại
+git stash list     # xem danh sách
+git rebase main    # đặt commit của nhánh riêng lên đầu main
+git pull --rebase  # kéo về theo kiểu rebase
+```
+Không rebase nhánh dùng chung như `main`.
+::cheat Git | .gitignore và commit message | gitignore message conventional
+```
+node_modules/
+.env
+dist/
+*.log
+```
+Message: `feat: ...`, `fix: ...`, `docs: ...`, `refactor: ...`, `test: ...`, `chore: ...`, tiếng Anh, dạng mệnh lệnh, mỗi commit một việc.
+::cheat JavaScript | Khai báo biến | let const var bien khai bao
+```
+const PI = 3.14;      // không gán lại được (dùng mặc định)
+let count = 0;        // gán lại được
+count = count + 1;
+let empty;            // giá trị là undefined
+```
+::cheat JavaScript | Kiểu dữ liệu và typeof | typeof kieu du lieu null undefined
+```
+typeof 42          // "number"
+typeof "hi"        // "string"
+typeof true        // "boolean"
+typeof undefined   // "undefined"
+typeof null        // "object" (lỗi lịch sử)
+typeof []          // "object"
+Array.isArray([])  // true
+```
+::cheat JavaScript | Chuyển kiểu, làm tròn | number string parseint tofixed chuyen kieu lam tron
+```
+Number("12")          // 12
+Number("12px")        // NaN
+parseInt("12px")      // 12
+parseFloat("3.5kg")   // 3.5
+String(2026)          // "2026"
+Number.isNaN(x)       // kiểm tra NaN
+(3.14159).toFixed(2)  // "3.14" (chuỗi)
+Math.round(x * 100) / 100   // làm tròn 2 chữ số (số)
+```
+::cheat JavaScript | Toán và Math | math phep tinh chia du luy thua ngau nhien
+```
+7 % 3            // 1 (chia lấy dư)
+2 ** 10          // 1024
+Math.floor(4.7)  // 4
+Math.ceil(4.2)   // 5
+Math.round(4.5)  // 5
+Math.abs(-9)     // 9
+Math.max(1, 5, 3), Math.min(1, 5, 3)
+Math.max(...arr)                          // lớn nhất của mảng
+Math.floor(Math.random() * (max - min + 1)) + min  // số nguyên ngẫu nhiên [min, max]
+```
+::cheat JavaScript | So sánh và logic | so sanh logic === && || ?? ?. truthy falsy
+```
+a === b, a !== b     // luôn dùng === thay ==
+a && b               // và
+a || b               // hoặc
+!a                   // phủ định
+x ?? "mặc định"      // thay khi x là null/undefined
+obj?.a?.b            // truy cập an toàn
+```
+Falsy: `false`, `0`, `""`, `null`, `undefined`, `NaN` (và `-0`, `0n`). Còn lại là truthy.
+::cheat JavaScript | if, else, toán tử ba ngôi | if else dieu kien ba ngoi ternary
+```
+if (score >= 8) {
+  // ...
+} else if (score >= 5) {
+  // ...
+} else {
+  // ...
+}
+const label = score >= 5 ? "Đạt" : "Trượt";
+```
+::cheat JavaScript | switch | switch case break default
+```
+switch (role) {
+  case "admin":
+    // ...
+    break;
+  case "editor":
+  case "author":
+    // ...
+    break;
+  default:
+    // ...
+}
+```
+::cheat JavaScript | Vòng lặp for | for vong lap dem
+```
+for (let i = 0; i < 10; i++) { }      // 0 tới 9
+for (let i = 10; i > 0; i--) { }      // đếm ngược
+for (let i = 0; i < arr.length; i++) { arr[i] }
+```
+::cheat JavaScript | while, break, continue | while do break continue vong lap
+```
+while (dieuKien) {
+  // nhớ thay đổi biến để điều kiện có lúc sai
+}
+do { } while (dieuKien);   // chạy ít nhất 1 lần
+break;      // thoát hẳn vòng lặp
+continue;   // sang vòng tiếp theo
+```
+::cheat JavaScript | for...of, for...in | for of for in duyet lap mang chuoi object
+```
+for (const x of arr) { }                     // giá trị của mảng
+for (const ch of "chuỗi") { }                // từng ký tự
+for (const [i, x] of arr.entries()) { }      // cả chỉ số lẫn giá trị
+for (const [k, v] of Object.entries(obj)) { } // cặp khoá, giá trị của object
+```
+::cheat JavaScript | Hàm | function ham arrow mac dinh return
+```
+function add(a, b) {
+  return a + b;
+}
+const add2 = (a, b) => a + b;              // tự return
+const square = x => x * x;
+const greet = (name, msg = "Xin chào") => `${msg}, ${name}`;
+const makeObj = () => ({ a: 1 });          // trả về object: bọc ngoặc tròn
+```
+::cheat JavaScript | Template literal | template literal chuoi dau huyen ${}
+```
+const s = `Tên: ${name}, tuổi: ${age + 1}`;
+const multi = `dòng 1
+dòng 2`;
+```
+::cheat JavaScript | Chuỗi: độ dài, vị trí, cắt | chuoi length slice cat chuoi vi tri at substring
+```
+s.length
+s[0], s.at(-1)          // ký tự đầu, cuối
+s.slice(1, 4)           // từ 1 tới trước 4
+s.slice(-3)             // 3 ký tự cuối
+```
+::cheat JavaScript | Chuỗi: tìm và kiểm tra | includes indexof startswith endswith tim chuoi
+```
+s.includes("abc")
+s.indexOf("abc")        // -1 nếu không có
+s.startsWith("Học"), s.endsWith(".js")
+```
+::cheat JavaScript | Chuỗi: biến đổi | uppercase lowercase trim replace repeat padstart hoa thuong
+```
+s.toUpperCase(), s.toLowerCase()
+s.trim()                       // bỏ khoảng trắng hai đầu
+s.replace("a", "b")            // thay chỗ đầu tiên
+s.replaceAll("a", "b")         // thay tất cả
+s.replace(/\s+/g, " ")         // nhiều khoảng trắng thành một
+"ha".repeat(3)                 // "hahaha"
+"7".padStart(3, "0")           // "007"
+```
+::cheat JavaScript | Chuỗi và mảng: tách, ghép, đảo | split join reverse dao chuoi tach ghep
+```
+"a,b,c".split(",")             // ["a", "b", "c"]
+"chao ban".split(" ")
+s.trim().split(/\s+/)          // tách theo khoảng trắng bất kỳ
+["a", "b"].join("-")           // "a-b"
+s.split("").reverse().join("") // đảo chuỗi
+```
+::cheat JavaScript | Bỏ dấu tiếng Việt | bo dau tieng viet normalize slug
+```
+const plain = s.normalize("NFD")
+  .replace(/[̀-ͯ]/g, "")
+  .replace(/đ/g, "d").replace(/Đ/g, "D");
+```
+::cheat JavaScript | Mảng: tạo, thêm, bớt | mang array push pop shift unshift them xoa
+```
+const arr = [1, 2, 3];
+arr.length
+arr[0], arr.at(-1)
+arr.push(4)      // thêm cuối
+arr.pop()        // lấy ra cuối
+arr.unshift(0)   // thêm đầu
+arr.shift()      // lấy ra đầu
+```
+::cheat JavaScript | Mảng: tìm kiếm | includes indexof find findindex some every tim mang
+```
+arr.includes(3)               // true/false
+arr.indexOf(3)                // vị trí, -1 nếu không có
+arr.find(x => x > 2)          // phần tử đầu tiên thoả, không có: undefined
+arr.findIndex(x => x > 2)     // vị trí, không có: -1
+arr.some(x => x < 0)          // có ít nhất một
+arr.every(x => x >= 0)        // tất cả
+```
+::cheat JavaScript | Mảng: cắt, chèn, sao chép | slice splice spread copy sao chep noi mang
+```
+arr.slice(1, 3)        // bản sao một đoạn, không sửa mảng gốc
+arr.splice(1, 2)       // xoá 2 phần tử từ vị trí 1, SỬA mảng gốc
+arr.splice(1, 0, "x")  // chèn vào vị trí 1
+const copy = [...arr]  // sao chép nông
+const all = [...a, ...b]
+const deep = structuredClone(arr)  // sao chép sâu
+```
+::cheat JavaScript | map, filter, reduce, forEach | map filter reduce foreach bien doi loc tong
+```
+arr.map(x => x * 2)                    // mảng mới cùng độ dài
+arr.filter(x => x > 0)                 // giữ phần tử thoả
+arr.reduce((sum, x) => sum + x, 0)     // gom về một giá trị (nhớ giá trị đầu)
+arr.forEach((x, i) => console.log(i, x))
+orders.filter(o => o.paid).map(o => o.price).reduce((s, p) => s + p, 0)
+```
+::cheat JavaScript | Sắp xếp | sort sap xep tang giam localecompare
+```
+[...nums].sort((a, b) => a - b)        // số tăng dần
+[...nums].sort((a, b) => b - a)        // số giảm dần
+[...names].sort((a, b) => a.localeCompare(b))
+[...list].sort((a, b) => b.score - a.score || a.name.localeCompare(b.name))
+```
+Nhớ: `sort()` không truyền gì thì so như chuỗi; `sort` sửa mảng gốc.
+::cheat JavaScript | Object: tạo, truy cập, sửa | object doi tuong khoa thuoc tinh them xoa
+```
+const sv = { name: "An", age: 20 };
+sv.name, sv["name"], sv[key]   // key trong biến: dùng []
+sv.city = "Cần Thơ"            // thêm, sửa
+delete sv.age                  // xoá
+"name" in sv                   // có khoá không
+Object.hasOwn(sv, "name")
+```
+::cheat JavaScript | Object: duyệt | object keys values entries duyet
+```
+Object.keys(obj)       // mảng khoá
+Object.values(obj)     // mảng giá trị
+Object.entries(obj)    // mảng [khoá, giá trị]
+for (const [k, v] of Object.entries(obj)) { }
+```
+::cheat JavaScript | Bảng đếm (hash map) | dem tan suat hash map count
+```
+const count = {};
+for (const x of arr) {
+  count[x] = (count[x] ?? 0) + 1;
+}
+```
+::cheat JavaScript | Destructuring và spread | destructuring spread rest phan ra
+```
+const { name, age = 18 } = sv;          // lấy ra biến, có mặc định
+const { city: hometown } = sv;          // đổi tên
+const [first, second, ...rest] = arr;
+const merged = { ...base, theme: "dark" };  // gộp, ghi đè
+```
+::cheat JavaScript | JSON | json stringify parse
+```
+JSON.stringify(obj)            // object thành chuỗi
+JSON.stringify(obj, null, 2)   // in đẹp
+JSON.parse(text)               // chuỗi thành object (sai định dạng thì ném lỗi)
+```
+::cheat JavaScript | Xử lý lỗi | try catch finally throw error loi
+```
+try {
+  // code có thể lỗi
+} catch (error) {
+  console.log(error.name, error.message);
+} finally {
+  // luôn chạy
+}
+throw new Error("Thông báo lỗi");
+```
+::cheat JavaScript | In ra để debug | console log table error debug
+```
+console.log("x =", x);
+console.table(arrayOfObjects);
+console.error("có lỗi");
+```
+::cheat JavaScript | Set và Map | set map khong trung tap hop
+```
+const s = new Set([1, 2, 2, 3]);   // {1, 2, 3}
+s.add(4); s.has(2); s.delete(1); s.size
+const unique = [...new Set(arr)];   // bỏ trùng
+const m = new Map();
+m.set("an", 8); m.get("an"); m.has("an"); m.size
+```
+::cheat JavaScript | Đọc file JSON trong Node | doc file fs readfilesync node json
+```
+const fs = require("fs");
+const text = fs.readFileSync("students.json", "utf8");
+const data = JSON.parse(text);
+```

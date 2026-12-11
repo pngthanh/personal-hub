@@ -1,0 +1,482 @@
+{
+ "courses": [
+  {
+   "id": "pre",
+   "en": "Pre TOEIC Online",
+   "short": "Khoá chính",
+   "vi": "Khoá chính · 16 unit",
+   "units": [
+    {
+     "n": 1,
+     "en": "Introductions",
+     "vi": "Giới thiệu bản thân",
+     "ready": true,
+     "iig": {
+      "flash": "Talk about People",
+      "vp": 7,
+      "vv": "What do you do?",
+      "g": [
+       "To Be in Present Tense",
+       "Yes/No questions",
+       "Wh- questions"
+      ],
+      "gp": 6,
+      "gv": "Where are you from?",
+      "p": [
+       "Vowels /iː/ and /ɪ/",
+       "Vowels /uː/ and /ʊ/"
+      ],
+      "pp": 3,
+      "test": "22 câu • 15 phút"
+     },
+     "k": "1"
+    },
+    {
+     "n": 2,
+     "en": "Relationships",
+     "vi": "Gia đình & bạn bè",
+     "ready": true,
+     "iig": {
+      "flash": "Family & Friends",
+      "vp": 7,
+      "vv": "A close-knit family",
+      "g": [
+       "Present Simple Tense (1)",
+       "Present Simple Tense (2)",
+       "Present Simple Tense (3)"
+      ],
+      "gp": 6,
+      "gv": "Do you usually play games together?",
+      "p": [
+       "Vowels /ɑː/ and /ʌ/",
+       "Vowels /ɒ/ and /ɔː/"
+      ],
+      "pp": 3,
+      "test": "Unit Test"
+     },
+     "k": "2"
+    },
+    {
+     "n": 3,
+     "en": "Housing",
+     "vi": "Nhà ở",
+     "ready": true,
+     "iig": {
+      "flash": "Home sweet home",
+      "vp": 7,
+      "vv": "Josh wants to rent an apartment.",
+      "g": [
+       "Present Continuous Tense (1)",
+       "Present Continuous Tense (2)",
+       "Present Continuous Tense (3)"
+      ],
+      "gp": 6,
+      "gv": "Let's take a look!",
+      "p": [
+       "Vowels /e/ and /æ/",
+       "Vowels /ɜː/ and /ə/"
+      ],
+      "pp": 3,
+      "test": "20 câu • 15 phút"
+     },
+     "k": "3"
+    },
+    {
+     "n": 4,
+     "en": "Entertainment",
+     "vi": "Giải trí",
+     "ready": true,
+     "iig": {
+      "flash": "Entertainment",
+      "vp": 7,
+      "vv": "Would you like to come?",
+      "g": [
+       "To be going to (1)",
+       "To be going to (2)",
+       "Verb + V-ing & Verb + to infinitive"
+      ],
+      "gp": 6,
+      "gv": "Movie on Sunday",
+      "p": [
+       "Diphthongs /ɪə/ and /eə/",
+       "Diphthongs /eɪ/, /aɪ/, and /ɔɪ/"
+      ],
+      "pp": 3,
+      "test": "Unit Test"
+     },
+     "k": "4"
+    },
+    {
+     "n": 5,
+     "en": "Travelling",
+     "vi": "Du lịch",
+     "ready": true,
+     "iig": {
+      "flash": "Travelling",
+      "vp": 7,
+      "vv": "Remember our last trip",
+      "g": [
+       "Past Simple Tense (1)",
+       "Past Simple Tense (2)",
+       "Past Simple Tense (3)"
+      ],
+      "gp": 6,
+      "gv": "Did you have a good time?",
+      "p": [
+       "Diphthongs /aʊ/ and /əʊ/",
+       "Consonants /p/ and /b/"
+      ],
+      "pp": 3,
+      "test": "Unit Test"
+     },
+     "k": "5"
+    },
+    {
+     "n": 6,
+     "en": "Buying and Selling",
+     "vi": "Mua bán",
+     "ready": true,
+     "iig": {
+      "flash": "Shopping",
+      "vp": 7,
+      "vv": "The best seller item",
+      "g": [
+       "Comparison (1)",
+       "Comparison (2)",
+       "Questions with How many/ How much"
+      ],
+      "gp": 6,
+      "gv": "How would you like to pay?",
+      "p": [
+       "Consonants /ð/ and /θ/",
+       "Consonants /f/ and /v/"
+      ],
+      "pp": 3,
+      "test": "Unit Test"
+     },
+     "k": "6"
+    },
+    {
+     "n": 7,
+     "en": "Dining out",
+     "vi": "Ăn nhà hàng",
+     "ready": true,
+     "iig": {
+      "flash": "At the restaurant",
+      "vp": 7,
+      "vv": "What are you in mood for?",
+      "g": [
+       "Modal verbs",
+       "Semi-modal verbs"
+      ],
+      "gp": 6,
+      "gv": "You can pay with your card.",
+      "p": [
+       "Consonants /k/ and /g/",
+       "Consonants /t/ and /d/"
+      ],
+      "pp": 3,
+      "test": "Unit Test"
+     },
+     "k": "7"
+    },
+    {
+     "n": 8,
+     "en": "Mid-term Test",
+     "vi": "Kiểm tra giữa khoá",
+     "test": true,
+     "note": "50 câu • 32 phút. Làm trên IIG sau khi xong Unit 1–7 và đã ôn hết từ đến hạn.",
+     "k": "8"
+    },
+    {
+     "n": 9,
+     "en": "Health",
+     "vi": "Sức khoẻ",
+     "ready": true,
+     "iig": {
+      "flash": "Health",
+      "vp": 7,
+      "vv": "What's the matter?",
+      "g": [
+       "Zero and first conditional",
+       "Second conditional"
+      ],
+      "gp": 6,
+      "gv": "Here are your pills.",
+      "p": [
+       "Consonants /s/ and /z/",
+       "Consonants /ʃ/ and /ʒ/"
+      ],
+      "pp": 3,
+      "test": "Unit Test"
+     },
+     "k": "9"
+    },
+    {
+     "n": 10,
+     "en": "Jobs",
+     "vi": "Việc làm",
+     "ready": true,
+     "iig": {
+      "flash": "Jobs",
+      "vp": 7,
+      "vv": "After graduation",
+      "g": [
+       "Present Perfect Tense (1)",
+       "Present Perfect Tense (2)",
+       "\"For\" & \"Since\" in Present Perfect Tense",
+       "\"To have been\" & \"To have gone\" in Present Perfect Tense"
+      ],
+      "gp": 6,
+      "gv": "What do you want to do?",
+      "p": [
+       "Consonants /tʃ/ and /dʒ/",
+       "Consonants /m/, /n/ and /ŋ/"
+      ],
+      "pp": 3,
+      "test": "Unit Test"
+     },
+     "k": "10"
+    },
+    {
+     "n": 11,
+     "en": "Companies",
+     "vi": "Công ty",
+     "ready": true,
+     "iig": {
+      "flash": "My company",
+      "vp": 7,
+      "vv": "The \"easiest\" job ever!",
+      "g": [
+       "Passive voice (1)",
+       "Passive voice (2)",
+       "Passive voice with Modal verbs",
+       "Passive voice with Semi-modal verbs"
+      ],
+      "gp": 6,
+      "gv": "Tell me about your company",
+      "p": [
+       "Consonant /h/",
+       "Consonant /l/"
+      ],
+      "pp": 3,
+      "test": "Unit Test"
+     },
+     "k": "11"
+    },
+    {
+     "n": 12,
+     "en": "Meetings",
+     "vi": "Cuộc họp",
+     "ready": true,
+     "iig": {
+      "flash": "Meeting",
+      "vp": 7,
+      "vv": "My boss would like to schedule a meeting.",
+      "g": [
+       "Future Simple Tense (1)",
+       "Future Simple Tense (2)",
+       "Future Simple Tense (3)"
+      ],
+      "gp": 6,
+      "gv": "Monday works for me.",
+      "p": [
+       "Consonant /r/",
+       "Consonants /w/ and /j/"
+      ],
+      "pp": 3,
+      "test": "Unit Test"
+     },
+     "k": "12"
+    },
+    {
+     "n": 13,
+     "en": "Problems at work",
+     "vi": "Rắc rối nơi làm việc",
+     "ready": true,
+     "iig": {
+      "flash": "Entertainment",
+      "vp": 7,
+      "vv": "A long day at work",
+      "g": [
+       "Past Continuous Tense (1)",
+       "Past Continuous Tense (2)"
+      ],
+      "gp": 6,
+      "gv": "What were you doing at lunch time?",
+      "p": [
+       "Stress in two-syllable words and compound nouns",
+       "Stress in longer words"
+      ],
+      "pp": 3,
+      "test": "Unit Test"
+     },
+     "k": "13"
+    },
+    {
+     "n": 14,
+     "en": "Presentations",
+     "vi": "Thuyết trình",
+     "ready": true,
+     "iig": {
+      "flash": "Presentation",
+      "vp": 7,
+      "vv": "I'm a bit nervous.",
+      "g": [
+       "Relative clause",
+       "Relative pronouns: Who, Which, That",
+       "Relative adverbs: Where & When"
+      ],
+      "gp": 6,
+      "gv": "That's a creative idea!",
+      "p": [
+       "Linking words together"
+      ],
+      "pp": 3,
+      "test": "Unit Test"
+     },
+     "k": "14"
+    },
+    {
+     "n": 15,
+     "en": "Phone calls",
+     "vi": "Gọi điện thoại",
+     "ready": true,
+     "iig": {
+      "flash": "Phone call",
+      "vp": 7,
+      "vv": "Call me back later!",
+      "g": [
+       "Conjunctions (1)",
+       "Conjunctions (2)"
+      ],
+      "gp": 6,
+      "gv": "Thanks for your help.",
+      "p": [
+       "Intonation"
+      ],
+      "pp": 3,
+      "test": "Unit Test"
+     },
+     "k": "15"
+    },
+    {
+     "n": 16,
+     "en": "Final Test",
+     "vi": "Kiểm tra cuối khoá",
+     "test": true,
+     "note": "100 câu • 65 phút. Làm trên IIG khi đã xong cả 14 unit.",
+     "k": "16"
+    }
+   ]
+  },
+  {
+   "id": "voc",
+   "en": "TOEIC Vocabulary Online",
+   "short": "Khoá từ vựng",
+   "vi": "Khoá từ vựng · 10 unit",
+   "units": [
+    {
+     "k": "v1",
+     "n": 1,
+     "en": "Shopping (1)",
+     "vi": "Mua sắm",
+     "ready": true,
+     "iig": {
+      "test": "10 câu • 10 phút"
+     }
+    },
+    {
+     "k": "v2",
+     "n": 2,
+     "en": "Recruitment (1)",
+     "vi": "Tuyển dụng",
+     "ready": true,
+     "iig": {
+      "test": "10 câu • 10 phút"
+     }
+    },
+    {
+     "k": "v3",
+     "n": 3,
+     "en": "Accommodation & Restaurant (1)",
+     "vi": "Khách sạn & nhà hàng",
+     "ready": true,
+     "iig": {
+      "test": "10 câu • 10 phút"
+     }
+    },
+    {
+     "k": "v4",
+     "n": 4,
+     "en": "Leisure & Community (1)",
+     "vi": "Giải trí & cộng đồng",
+     "ready": true,
+     "iig": {
+      "test": "10 câu • 10 phút"
+     }
+    },
+    {
+     "k": "v5",
+     "n": 5,
+     "en": "Travel & Airport (1)",
+     "vi": "Du lịch & sân bay",
+     "ready": true,
+     "iig": {
+      "test": "10 câu • 10 phút"
+     }
+    },
+    {
+     "k": "v6",
+     "n": 6,
+     "en": "Transportation (1)",
+     "vi": "Giao thông",
+     "ready": true,
+     "iig": {
+      "test": "10 câu • 10 phút"
+     }
+    },
+    {
+     "k": "v7",
+     "n": 7,
+     "en": "Office work (1)",
+     "vi": "Công việc văn phòng",
+     "ready": true,
+     "iig": {
+      "test": "10 câu • 10 phút"
+     }
+    },
+    {
+     "k": "v8",
+     "n": 8,
+     "en": "Housing (1)",
+     "vi": "Nhà ở",
+     "ready": true,
+     "iig": {
+      "test": "10 câu • 10 phút"
+     }
+    },
+    {
+     "k": "v9",
+     "n": 9,
+     "en": "Customer service (1)",
+     "vi": "Chăm sóc khách hàng",
+     "ready": true,
+     "iig": {
+      "test": "10 câu • 10 phút"
+     }
+    },
+    {
+     "k": "v10",
+     "n": 10,
+     "en": "Conference & Meeting (1)",
+     "vi": "Hội nghị & cuộc họp",
+     "ready": true,
+     "iig": {
+      "test": "10 câu • 10 phút"
+     }
+    }
+   ]
+  }
+ ]
+}

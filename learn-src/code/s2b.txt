@@ -1,0 +1,1212 @@
+::lesson 2-5
+::title Hàm
+::min 150
+::intro
+Hàm là viên gạch của mọi chương trình: đặt tên cho một đoạn xử lý để dùng lại. Biết chia bài toán thành các hàm nhỏ là kỹ năng phân biệt người code được với người code tốt. Bài này cũng có ba câu phỏng vấn kinh điển: scope, hoisting, closure.
+::section Khai báo và gọi hàm
+::code
+function add(a, b) {
+  return a + b;
+}
+const result = add(2, 3);
+console.log(result);
+console.log(add(10, -4));
+::md
+- `a`, `b` là **tham số (parameter)**: tên đặt khi khai báo.
+- `2`, `3` là **đối số (argument)**: giá trị thật truyền vào khi gọi.
+- `return` trả giá trị về chỗ gọi **và dừng hàm ngay lập tức**. Code sau `return` không chạy.
+- Hàm không có `return` thì trả về `undefined`.
+::code
+function sayHi(name) {
+  console.log("Chào " + name);
+}
+const value = sayHi("An");
+console.log(value);   // undefined: hàm chỉ in, không trả về gì
+::md
+Phân biệt rõ: **in ra** (`console.log`) là để người xem; **trả về** (`return`) là để code khác dùng tiếp. Bài tập trong app chấm giá trị `return`, không chấm thứ bạn in ra.
+::section Tham số mặc định
+::code
+function greet(name, greeting = "Xin chào") {
+  return greeting + ", " + name + "!";
+}
+console.log(greet("An"));
+console.log(greet("Bình", "Chào buổi sáng"));
+::md
+Giá trị mặc định được dùng khi đối số không được truyền, hoặc truyền vào `undefined`.
+::section Biểu thức hàm và arrow function
+Hàm cũng là một giá trị, gán được vào biến:
+::code
+const square = function (x) {
+  return x * x;
+};
+const cube = (x) => {
+  return x * x * x;
+};
+const double = x => x * 2;          // một tham số: bỏ được ngoặc
+const sum = (a, b) => a + b;        // một biểu thức: tự return, bỏ được {}
+console.log(square(4), cube(2), double(7), sum(1, 2));
+::md
+Arrow function (`=>`) ngắn gọn, dùng rất nhiều với mảng (bài 2-9). Lưu ý: nếu có dấu `{ }` thì **phải viết `return`**, không thì kết quả là `undefined`.
+::section Phạm vi (scope)
+Biến chỉ "sống" trong vùng nó được khai báo:
+- **Block scope:** biến `let`, `const` khai báo trong `{ }` (của `if`, `for`…) chỉ dùng được bên trong khối đó.
+- **Function scope:** biến khai báo trong hàm không nhìn thấy được từ ngoài hàm.
+- **Global scope:** khai báo ngoài cùng thì mọi nơi đều thấy. Hạn chế dùng, vì chỗ nào cũng sửa được thì khó tìm lỗi.
+::code
+const appName = "Bơi Không Phao";   // global
+function demo() {
+  const inside = "chỉ trong hàm";
+  if (true) {
+    const block = "chỉ trong khối if";
+    console.log(appName, inside, block);
+  }
+  console.log(typeof block);   // "undefined": block đã hết phạm vi
+}
+demo();
+console.log(typeof inside);    // "undefined"
+::md
+Hàm bên trong nhìn thấy biến của hàm bên ngoài, nhưng ngược lại thì không.
+::section Hoisting
+JavaScript "kéo" (hoist) phần **khai báo** lên đầu phạm vi trước khi chạy:
+- **Khai báo hàm** `function f() {}` được kéo lên nguyên vẹn, nên gọi được **trước** dòng khai báo.
+- **`var`** được kéo lên với giá trị `undefined`.
+- **`let`, `const`** cũng được kéo lên nhưng nằm trong "vùng chết tạm thời" (temporal dead zone): dùng trước khai báo là lỗi.
+::code
+console.log(early(3));   // chạy được: khai báo hàm đã được kéo lên
+function early(n) {
+  return n * 10;
+}
+console.log(oldStyle);   // undefined, không lỗi: var bị kéo lên
+var oldStyle = 5;
+::md
+Với `let` thì báo lỗi ngay:
+::code err
+console.log(modern);
+let modern = 5;
+::section Closure
+Hàm "nhớ" được biến ở nơi nó được tạo ra, kể cả khi nơi đó đã chạy xong:
+::code
+function makeCounter() {
+  let count = 0;
+  return function () {
+    count++;
+    return count;
+  };
+}
+const counter = makeCounter();
+console.log(counter());   // 1
+console.log(counter());   // 2
+console.log(counter());   // 3
+const other = makeCounter();
+console.log(other());     // 1: bộ đếm riêng
+::md
+`makeCounter` đã chạy xong, nhưng hàm con vẫn giữ biến `count` của nó. Đó là **closure**. Dùng để giấu dữ liệu (không ai sửa được `count` từ bên ngoài) và tạo các hàm có "bộ nhớ" riêng.
+::section Chia nhỏ bài toán
+Hàm tốt: **làm một việc**, tên là động từ nói rõ việc đó (`calculateTotal`, `isValidEmail`), ít tham số, không phụ thuộc biến bên ngoài.
+
+**Hàm thuần (pure function):** cùng đầu vào luôn cho cùng đầu ra, và không sửa gì bên ngoài nó. Hàm thuần dễ test, dễ hiểu, dễ dùng lại. Cố gắng viết phần lớn logic dưới dạng hàm thuần.
+::ex a | Lời chào có mặc định
+::fn greet
+::prompt
+Viết hàm `greet(name, greeting)` trả về `"<greeting>, <name>!"`. Nếu không truyền `greeting` thì dùng `"Xin chào"`. Dùng **tham số mặc định**.
+::starter
+function greet(name, greeting) {
+
+}
+::tests
+"An" ==> "Xin chào, An!"
+"Bình", "Chào buổi sáng" ==> "Chào buổi sáng, Bình!"
+"Thanh", undefined ==> "Xin chào, Thanh!"
+::hint
+Gán giá trị mặc định ngay trong phần khai báo tham số: `greeting = "..."`.
+::hint
+Nối chuỗi: `greeting + ", " + name + "!"`.
+::sol
+function greet(name, greeting = "Xin chào") {
+  return greeting + ", " + name + "!";
+}
+::ex b | Chỉ số BMI
+::fn bmi
+::prompt
+Viết hàm `bmi(weight, height)` tính chỉ số BMI = cân nặng (kg) chia bình phương chiều cao (m), **làm tròn 1 chữ số thập phân**.
+::starter
+function bmi(weight, height) {
+
+}
+::tests
+70, 1.75 ==> 22.9
+50, 1.6 ==> 19.5
+90, 1.8 ==> 27.8
+45, 1.7 ==> 15.6
+::hint
+Bình phương chiều cao là `height * height` (hoặc `height ** 2`).
+::hint
+Làm tròn 1 chữ số: nhân 10, `Math.round`, chia 10.
+::sol
+function bmi(weight, height) {
+  const value = weight / (height * height);
+  return Math.round(value * 10) / 10;
+}
+::ex c | Phân loại BMI (dùng lại hàm)
+::fn bmiCategory
+::prompt
+Hàm `bmi` đã có sẵn. Viết hàm `bmiCategory(weight, height)` **gọi lại** `bmi` rồi phân loại: dưới 18.5 là `"Gầy"`, dưới 25 là `"Bình thường"`, dưới 30 là `"Thừa cân"`, còn lại `"Béo phì"`.
+::starter
+function bmi(weight, height) {
+  return Math.round(weight / (height * height) * 10) / 10;
+}
+
+function bmiCategory(weight, height) {
+
+}
+::tests
+45, 1.7 ==> "Gầy"
+70, 1.75 ==> "Bình thường"
+80, 1.7 ==> "Thừa cân"
+100, 1.7 ==> "Béo phì"
+::hint
+Dòng đầu tiên của hàm: `const value = bmi(weight, height);`
+::hint
+Rồi dùng chuỗi `if ... return` từ nhỏ tới lớn: `< 18.5`, `< 25`, `< 30`.
+::sol
+function bmi(weight, height) {
+  return Math.round(weight / (height * height) * 10) / 10;
+}
+
+function bmiCategory(weight, height) {
+  const value = bmi(weight, height);
+  if (value < 18.5) return "Gầy";
+  if (value < 25) return "Bình thường";
+  if (value < 30) return "Thừa cân";
+  return "Béo phì";
+}
+::note
+Hàm gọi hàm là cách chia bài toán lớn: mỗi hàm một việc, ghép lại thành chương trình.
+::ex d | Luỹ thừa bằng vòng lặp
+::fn power
+::prompt
+Viết hàm `power(base, exp)` tính `base` mũ `exp` (`exp` là số nguyên không âm). **Không dùng** `**` hay `Math.pow`.
+::starter
+function power(base, exp) {
+
+}
+::tests
+2, 10 ==> 1024
+5, 0 ==> 1
+3, 3 ==> 27
+10, 2 ==> 100
+-2, 3 ==> -8
+::hint
+Nhân dồn: kết quả bắt đầu bằng 1, nhân với `base` đúng `exp` lần.
+::hint
+`for (let i = 0; i < exp; i++) result *= base;`
+::sol
+function power(base, exp) {
+  let result = 1;
+  for (let i = 0; i < exp; i++) {
+    result *= base;
+  }
+  return result;
+}
+::ex e | Ước chung lớn nhất
+::fn gcd
+::prompt
+Viết hàm `gcd(a, b)` tìm ước chung lớn nhất của hai số nguyên không âm bằng **thuật toán Euclid**: khi `b` khác 0, thay `(a, b)` bằng `(b, a % b)`; khi `b` bằng 0 thì `a` là kết quả.
+::starter
+function gcd(a, b) {
+
+}
+::tests
+12, 18 ==> 6
+7, 13 ==> 1
+100, 75 ==> 25
+0, 5 ==> 5
+9, 0 ==> 9
+::hint
+Dùng `while (b !== 0)`.
+::hint
+Trong vòng lặp cần một biến tạm: `const r = a % b; a = b; b = r;`.
+::sol
+function gcd(a, b) {
+  while (b !== 0) {
+    const r = a % b;
+    a = b;
+    b = r;
+  }
+  return a;
+}
+::ex f | Bội chung nhỏ nhất
+::fn lcm
+::prompt
+Viết hàm `lcm(a, b)` tìm bội chung nhỏ nhất của hai số nguyên dương, dùng công thức `a × b / gcd(a, b)`. Bạn cần viết cả hàm `gcd` (gõ lại từ bài trước, coi như ôn tập).
+::starter
+function gcd(a, b) {
+
+}
+
+function lcm(a, b) {
+
+}
+::tests
+4, 6 ==> 12
+5, 7 ==> 35
+12, 18 ==> 36
+3, 3 ==> 3
+::hint
+Viết lại `gcd` theo thuật toán Euclid ở bài trước.
+::hint
+`lcm` chỉ cần một dòng gọi `gcd`.
+::sol
+function gcd(a, b) {
+  while (b !== 0) {
+    const r = a % b;
+    a = b;
+    b = r;
+  }
+  return a;
+}
+
+function lcm(a, b) {
+  return a * b / gcd(a, b);
+}
+::ex g | Sửa lỗi: giá sau giảm
+::fn discountPrice
+::debug
+::prompt
+Hàm tính giá sau khi giảm `percent` phần trăm, nhưng luôn trả về `undefined`. Tìm và sửa.
+::starter
+function discountPrice(price, percent) {
+  const discount = price * percent / 100;
+  price - discount;
+}
+::tests
+100000, 10 ==> 90000
+50000, 0 ==> 50000
+200000, 25 ==> 150000
+::hint
+Hàm trả về `undefined` khi nào?
+::hint
+Dòng cuối tính ra giá trị nhưng không đưa nó ra khỏi hàm. Thiếu một từ khoá.
+::sol
+function discountPrice(price, percent) {
+  const discount = price * percent / 100;
+  return price - discount;
+}
+::ex h | Sửa lỗi: nhãn hàng hoá
+::fn shippingLabel
+::debug
+::prompt
+Hàm trả về `"Hàng nặng"` nếu cân nặng lớn hơn 5kg, còn lại `"Hàng nhẹ"`. Đang báo lỗi. Đọc lỗi và sửa.
+::starter
+function shippingLabel(weight) {
+  if (weight > 5) {
+    let label = "Hàng nặng";
+  } else {
+    let label = "Hàng nhẹ";
+  }
+  return label;
+}
+::tests
+10 ==> "Hàng nặng"
+2 ==> "Hàng nhẹ"
+5 ==> "Hàng nhẹ"
+::hint
+`label is not defined` tại dòng `return`. Biến `label` khai báo ở đâu, và "sống" tới đâu?
+::hint
+Biến `let` trong khối `{ }` của `if` chết khi ra khỏi khối. Khai báo `let label;` **trước** `if`, bên trong chỉ gán.
+::sol
+function shippingLabel(weight) {
+  let label;
+  if (weight > 5) {
+    label = "Hàng nặng";
+  } else {
+    label = "Hàng nhẹ";
+  }
+  return label;
+}
+::note
+Gọn hơn: `return weight > 5 ? "Hàng nặng" : "Hàng nhẹ";`
+::quiz
+::q Trong `function add(a, b)` rồi gọi `add(2, 3)`, đâu là đối số (argument)?
+- `a` và `b`
++ `2` và `3`
+- `add`
+- `return`
+::why
+Tham số là tên lúc khai báo, đối số là giá trị lúc gọi.
+::q Hàm sau trả về gì?
+::qcode
+function check(n) {
+  if (n > 0) {
+    return "dương";
+  }
+  console.log("đã kiểm tra");
+}
+console.log(check(-1));
+::opts
+- `"dương"`
+- `"đã kiểm tra"`
++ In `đã kiểm tra` rồi in `undefined`
+- Báo lỗi
+::why
+Không vào nhánh `return` nên hàm in một dòng rồi kết thúc mà không trả gì, tức là `undefined`.
+::q `const f = (x) => { x * 2 };` thì `f(5)` bằng gì?
+- 10
++ `undefined`
+- `"x * 2"`
+- Báo lỗi
+::why
+Có dấu `{ }` thì phải viết `return`. Muốn tự trả về thì bỏ ngoặc: `x => x * 2`.
+::q Gọi được một hàm trước dòng khai báo nó khi nào?
++ Khi khai báo bằng `function tenHam() {}`
+- Khi gán vào `const` dạng arrow function
+- Không bao giờ
+- Khi gán vào `let`
+::why
+Khai báo hàm được hoisting nguyên vẹn. Hàm gán vào `const`/`let` thì không dùng được trước khai báo.
+::q Closure là gì?
+- Hàm không có tham số
+- Hàm đóng chương trình
++ Hàm nhớ được biến ở phạm vi nơi nó được tạo, kể cả sau khi phạm vi đó đã kết thúc
+- Hàm gọi lại chính nó
+::why
+Ví dụ `makeCounter` trả về một hàm vẫn giữ biến `count`.
+::q Hàm nào là hàm thuần (pure)?
+::qcode
+let total = 0;
+function a(x) { total += x; return total; }
+function b(x, y) { return x + y; }
+function c() { return Math.random(); }
+::opts
+- `a`
++ `b`
+- `c`
+- Cả ba
+::why
+`a` sửa biến bên ngoài; `c` cho kết quả khác nhau mỗi lần gọi. Chỉ `b` luôn cho cùng kết quả với cùng đầu vào và không sửa gì bên ngoài.
+::q Biến `let` khai báo trong khối `if` dùng được ở đâu?
+- Toàn bộ chương trình
+- Toàn bộ hàm chứa nó
++ Chỉ bên trong khối `if` đó
+- Chỉ ở dòng khai báo
+::why
+`let` và `const` có phạm vi khối.
+::iv
+::q Scope trong JavaScript là gì? Có những loại nào?
+::a
+Scope (phạm vi) quyết định một biến được nhìn thấy và dùng ở đâu.
+- **Global scope:** khai báo ở ngoài cùng, mọi nơi thấy.
+- **Function scope:** khai báo trong hàm, chỉ trong hàm đó thấy (cả `var`, `let`, `const`).
+- **Block scope:** `let` và `const` khai báo trong `{ }` (if, for…) chỉ sống trong khối đó. `var` không có block scope, đây là lý do `var` dễ gây lỗi.
+
+Scope lồng nhau theo chỗ code được viết (lexical scope): bên trong thấy bên ngoài, bên ngoài không thấy bên trong.
+::q Hoisting là gì?
+::a
+Trước khi chạy, JavaScript xử lý các khai báo trong phạm vi như thể chúng được "kéo lên" đầu phạm vi:
+- **Khai báo hàm** (`function f() {}`) được kéo lên nguyên vẹn, gọi được trước dòng khai báo.
+- **`var`** được kéo lên và khởi tạo bằng `undefined`, nên dùng trước khai báo không lỗi mà ra `undefined`.
+- **`let`, `const`, `class`** cũng được kéo lên nhưng chưa khởi tạo; dùng trước dòng khai báo gây `ReferenceError` (vùng temporal dead zone).
+
+Thực tế: khai báo trước khi dùng, dùng `let`/`const` để lỗi lộ ra sớm.
+::q Closure là gì? Cho một ví dụ dùng trong thực tế.
+::a
+Closure là khi một hàm **giữ được tham chiếu tới các biến của phạm vi nơi nó được tạo**, kể cả khi phạm vi đó đã chạy xong.
+
+Ví dụ: hàm `makeCounter()` khai báo `let count = 0` và trả về một hàm tăng `count`. Mỗi lần gọi hàm trả về, `count` vẫn còn và tăng dần; bên ngoài không sửa trực tiếp được `count`.
+
+Ứng dụng: đóng gói dữ liệu riêng tư, tạo hàm có cấu hình sẵn (`const addVat = makeTax(0.1)`), các hàm xử lý sự kiện nhớ trạng thái, kỹ thuật debounce/throttle.
+::q Arrow function khác function thường thế nào?
+::a
+- Cú pháp ngắn, nếu thân hàm là một biểu thức thì tự `return`.
+- **Không có `this` riêng**: dùng `this` của phạm vi bao ngoài. Vì vậy không dùng arrow làm method của object khi cần `this` trỏ tới object, nhưng rất hợp làm callback.
+- Không có object `arguments`, không dùng được với `new`.
+- Arrow gán vào `const` thì không được hoisting như khai báo hàm.
+::terms
+function | hàm |
+parameter | tham số | Tên khai báo ở hàm.
+argument | đối số | Giá trị truyền vào khi gọi.
+return | trả về |
+default parameter | tham số mặc định |
+arrow function | hàm mũi tên | Cú pháp =>
+scope | phạm vi |
+hoisting | kéo lên | Khai báo được xử lý trước khi chạy.
+closure | bao đóng | Hàm nhớ biến nơi nó được tạo.
+pure function | hàm thuần |
+side effect | tác dụng phụ | Hàm sửa thứ bên ngoài nó.
+callback | hàm gọi lại | Hàm truyền vào hàm khác.
+
+::lesson 2-6
+::title Chuỗi (string)
+::min 150
+::intro
+Tên người dùng, email, mật khẩu, nội dung bài viết: dữ liệu chữ có mặt ở khắp nơi. Bài live code về chuỗi (đảo chuỗi, kiểm tra palindrome, đếm ký tự) xuất hiện rất thường xuyên trong phỏng vấn fresher.
+::section Tạo chuỗi và template literal
+::code
+const a = "nháy kép";
+const b = 'nháy đơn';
+const name = "Thanh";
+const age = 21;
+const c = `Mình là ${name}, ${age} tuổi, năm sau ${age + 1} tuổi`;
+console.log(a, b);
+console.log(c);
+::md
+**Template literal** dùng dấu huyền `` ` `` (phím cạnh số 1). Trong đó, `${...}` chèn được biến hay biểu thức bất kỳ, và viết được chuỗi nhiều dòng. Gọn và dễ đọc hơn nhiều so với nối bằng `+`.
+::section Độ dài, vị trí, bất biến
+::code
+const s = "JavaScript";
+console.log(s.length);   // 10
+console.log(s[0]);       // "J": vị trí bắt đầu từ 0
+console.log(s[s.length - 1]); // "t": ký tự cuối
+console.log(s.at(-1));   // "t": cách mới, số âm đếm từ cuối
+console.log(s[100]);     // undefined
+::md
+Chuỗi là **bất biến (immutable)**: không sửa được từng ký tự. `s[0] = "j"` không có tác dụng gì. Mọi phương thức chuỗi đều **trả về chuỗi mới**, chuỗi gốc giữ nguyên.
+::code
+let word = "hello";
+word.toUpperCase();          // tạo chuỗi mới rồi bỏ đi
+console.log(word);           // vẫn "hello"
+word = word.toUpperCase();   // phải gán lại
+console.log(word);
+::section Các phương thức hay dùng
+::code
+const t = "  Học JavaScript ở Cần Thơ  ";
+console.log(t.trim());                    // bỏ khoảng trắng 2 đầu
+console.log(t.toLowerCase(), t.toUpperCase());
+console.log(t.includes("Java"));          // có chứa không
+console.log(t.trim().startsWith("Học"), t.trim().endsWith("Thơ"));
+console.log(t.indexOf("Java"));           // vị trí xuất hiện đầu tiên, không có thì -1
+console.log("abcdef".slice(1, 4));        // từ vị trí 1 tới TRƯỚC vị trí 4: "bcd"
+console.log("abcdef".slice(-2));          // 2 ký tự cuối: "ef"
+console.log("a-b-c".replaceAll("-", "/"));
+console.log("Ha".repeat(3));
+console.log("7".padStart(3, "0"));        // "007"
+console.log("táo,cam,ổi".split(","));     // tách thành mảng
+console.log(["táo", "cam"].join(" và ")); // ghép mảng thành chuỗi
+::md
+`slice(start, end)` lấy từ `start` tới **trước** `end`. Bỏ `end` là lấy tới hết.
+::section Duyệt từng ký tự
+::code
+const word = "banana";
+let countA = 0;
+for (const ch of word) {
+  if (ch === "a") countA++;
+}
+console.log("Số chữ a:", countA);
+
+let reversed = "";
+for (let i = word.length - 1; i >= 0; i--) {
+  reversed += word[i];
+}
+console.log(reversed);
+console.log(word.split("").reverse().join(""));  // cách ngắn
+::section Biểu thức chính quy cơ bản
+`replace` và `split` nhận được **biểu thức chính quy (regex)** để tìm theo mẫu. Hai mẫu đủ dùng cho Ga 2:
+- `/\s+/g`: một hoặc nhiều khoảng trắng liên tiếp (`g` là thay tất cả, không chỉ chỗ đầu).
+- `/[^a-z0-9]/g`: mọi ký tự **không phải** chữ thường a-z hay chữ số.
+::code
+console.log("a   b    c".replace(/\s+/g, " "));
+console.log("Xin chào!!! 2026".replace(/[^a-z0-9]/g, ""));
+::md
+Bỏ dấu tiếng Việt: `normalize("NFD")` tách chữ có dấu thành chữ gốc cộng dấu, rồi xoá phần dấu (dải mã `̀` tới `ͯ`). Riêng chữ `đ` không tách được nên thay riêng:
+::code
+const vn = "Cần Thơ đẹp lắm";
+const plain = vn.normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D");
+console.log(plain);
+::section So sánh chuỗi
+`===` phân biệt hoa thường: `"An" === "an"` là `false`. So sánh không phân biệt hoa thường thì đổi cả hai về chữ thường trước. Sắp xếp chuỗi tiếng Việt đúng thứ tự thì dùng `a.localeCompare(b, "vi")` (bài 2-9).
+::ex a | Viết hoa chữ cái đầu
+::fn capitalize
+::prompt
+Viết hàm `capitalize(word)`: chữ cái đầu viết hoa, phần còn lại viết thường. Chuỗi rỗng trả về chuỗi rỗng.
+::starter
+function capitalize(word) {
+
+}
+::tests
+"hello" ==> "Hello"
+"wORLD" ==> "World"
+"a" ==> "A"
+"" ==> ""
+::hint
+Tách thành hai phần: ký tự đầu `word[0]` và phần còn lại `word.slice(1)`.
+::hint
+Chuỗi rỗng thì `word[0]` là `undefined`, gọi `.toUpperCase()` sẽ lỗi. Xử lý trường hợp này trước, hoặc dùng `word.slice(0, 1)`.
+::sol
+function capitalize(word) {
+  if (word === "") return "";
+  return word[0].toUpperCase() + word.slice(1).toLowerCase();
+}
+::ex b | Đảo ngược chuỗi
+::fn reverseString
+::prompt
+Viết hàm `reverseString(s)` đảo ngược chuỗi. Hãy viết bằng **vòng lặp** (người phỏng vấn hay yêu cầu không dùng `reverse`).
+::starter
+function reverseString(s) {
+
+}
+::tests
+"abc" ==> "cba"
+"" ==> ""
+"racecar" ==> "racecar"
+"Cần Thơ" ==> "ơhT nầC"
+::hint
+Duyệt từ ký tự cuối (`s.length - 1`) về đầu (`0`).
+::hint
+Mỗi vòng nối ký tự vào chuỗi kết quả: `result += s[i];`.
+::sol
+function reverseString(s) {
+  let result = "";
+  for (let i = s.length - 1; i >= 0; i--) {
+    result += s[i];
+  }
+  return result;
+}
+::ex c | Palindrome
+::fn isPalindrome
+::prompt
+Chuỗi **palindrome** đọc xuôi hay ngược đều giống nhau. Viết hàm `isPalindrome(s)`, **không phân biệt hoa thường** và **bỏ qua khoảng trắng**.
+::starter
+function isPalindrome(s) {
+
+}
+::tests
+"Racecar" ==> true
+"nurses run" ==> true
+"hello" ==> false
+"A man a plan a canal Panama" ==> true
+"a" ==> true
+"" ==> true
+::hint
+Làm sạch trước: đổi về chữ thường và xoá hết khoảng trắng (`replace(/\s+/g, "")`).
+::hint
+So sánh chuỗi sạch với chuỗi đảo ngược của nó. Cách hay hơn: hai chỉ số, một từ đầu một từ cuối, tiến vào giữa, gặp cặp khác nhau thì `return false`.
+::sol
+function isPalindrome(s) {
+  const clean = s.toLowerCase().replace(/\s+/g, "");
+  let left = 0;
+  let right = clean.length - 1;
+  while (left < right) {
+    if (clean[left] !== clean[right]) return false;
+    left++;
+    right--;
+  }
+  return true;
+}
+::note
+Cách hai con trỏ (two pointers) không cần tạo chuỗi đảo ngược, và dừng ngay khi phát hiện khác. Bạn sẽ gặp lại kỹ thuật này ở Ga 3.
+::ex d | Đếm ký tự
+::fn countChar
+::prompt
+Viết hàm `countChar(s, ch)` đếm số lần ký tự `ch` xuất hiện trong `s` (phân biệt hoa thường).
+::starter
+function countChar(s, ch) {
+
+}
+::tests
+"banana", "a" ==> 3
+"hello", "z" ==> 0
+"", "a" ==> 0
+"AaA", "a" ==> 1
+::hint
+Mẫu đếm: biến đếm bắt đầu từ 0, duyệt từng ký tự.
+::hint
+`for (const c of s) { if (c === ch) count++; }`
+::sol
+function countChar(s, ch) {
+  let count = 0;
+  for (const c of s) {
+    if (c === ch) count++;
+  }
+  return count;
+}
+::ex e | Chữ cái đầu của họ tên
+::fn initials
+::prompt
+Viết hàm `initials(fullName)` trả về các chữ cái đầu của từng từ, viết hoa. Tên có thể có khoảng trắng thừa ở hai đầu hoặc giữa các từ.
+::starter
+function initials(fullName) {
+
+}
+::tests
+"Pham Ngoc Thanh" ==> "PNT"
+"  le van  an " ==> "LVA"
+"an" ==> "A"
+"Nguyễn Thị Minh Khai" ==> "NTMK"
+::hint
+`trim()` bỏ khoảng trắng hai đầu, rồi `split(/\s+/)` tách theo một hoặc nhiều khoảng trắng.
+::hint
+Duyệt mảng các từ, lấy `word[0]`, nối lại, cuối cùng viết hoa.
+::sol
+function initials(fullName) {
+  const words = fullName.trim().split(/\s+/);
+  let result = "";
+  for (const word of words) {
+    result += word[0];
+  }
+  return result.toUpperCase();
+}
+::ex f | Che số điện thoại
+::fn maskPhone
+::prompt
+Viết hàm `maskPhone(phone)` thay mọi chữ số bằng `*`, chỉ giữ **4 số cuối**. Chuỗi có từ 4 ký tự trở xuống thì giữ nguyên.
+::starter
+function maskPhone(phone) {
+
+}
+::tests
+"0912345678" ==> "******5678"
+"84912345678" ==> "*******5678"
+"1234" ==> "1234"
+"123" ==> "123"
+::hint
+4 số cuối: `phone.slice(-4)`. Số dấu sao cần: `phone.length - 4`.
+::hint
+`"*".repeat(n)` tạo chuỗi n dấu sao.
+::sol
+function maskPhone(phone) {
+  if (phone.length <= 4) return phone;
+  return "*".repeat(phone.length - 4) + phone.slice(-4);
+}
+::ex g | Tạo slug cho đường dẫn
+::fn toSlug
+::prompt
+Slug là phần chữ trên đường dẫn web, ví dụ `/bai-viet/hoc-javascript-co-ban`. Viết hàm `toSlug(title)`:
+1. chữ thường,
+2. bỏ dấu tiếng Việt (cả `đ` thành `d`),
+3. bỏ ký tự không phải chữ, số, khoảng trắng,
+4. bỏ khoảng trắng hai đầu,
+5. một hoặc nhiều khoảng trắng liên tiếp thành một dấu `-`.
+::starter
+function toSlug(title) {
+
+}
+::tests
+"Học JavaScript Cơ Bản" ==> "hoc-javascript-co-ban"
+"  Đồ án   tốt nghiệp " ==> "do-an-tot-nghiep"
+"Xin Chào Việt Nam!" ==> "xin-chao-viet-nam"
+"Ga 2: JavaScript" ==> "ga-2-javascript"
+::hint
+Có thể nối nhiều phương thức liên tiếp: `title.toLowerCase().normalize("NFD")...`
+::hint
+Thứ tự: `toLowerCase`, `normalize("NFD")`, xoá dấu bằng `replace(/[̀-ͯ]/g, "")`, `replace(/đ/g, "d")`, xoá ký tự lạ bằng `replace(/[^a-z0-9\s]/g, "")`, `trim()`, rồi `replace(/\s+/g, "-")`.
+::sol
+function toSlug(title) {
+  return title
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[̀-ͯ]/g, "")
+    .replace(/đ/g, "d")
+    .replace(/[^a-z0-9\s]/g, "")
+    .trim()
+    .replace(/\s+/g, "-");
+}
+::note
+Viết mỗi phương thức một dòng (method chaining) giúp đọc như một danh sách các bước.
+::ex h | Sửa lỗi: đếm nguyên âm
+::fn countVowels
+::debug
+::prompt
+Hàm đếm nguyên âm `a e i o u` trong chuỗi chữ thường, nhưng đếm thiếu. Không có lỗi nào được báo. Tìm và sửa.
+::starter
+function countVowels(s) {
+  let count = 0;
+  for (let i = 1; i <= s.length; i++) {
+    if ("aeiou".includes(s[i])) count++;
+  }
+  return count;
+}
+::tests
+"apple" ==> 2
+"eye" ==> 2
+"banana" ==> 3
+"" ==> 0
+::hint
+Chạy tay với `"apple"`: `i` bắt đầu bằng mấy? Ký tự `a` ở vị trí nào?
+::hint
+Chỉ số chuỗi chạy từ `0` tới `length - 1`. Sửa cả điểm bắt đầu lẫn điều kiện dừng.
+::sol
+function countVowels(s) {
+  let count = 0;
+  for (let i = 0; i < s.length; i++) {
+    if ("aeiou".includes(s[i])) count++;
+  }
+  return count;
+}
+::note
+Lỗi "lệch một" (off-by-one) là loại lỗi phổ biến nhất với vòng lặp. Dùng `for...of` khi không cần chỉ số sẽ tránh được.
+::quiz
+::q `"JavaScript".slice(0, 4)` bằng gì?
++ `"Java"`
+- `"JavaS"`
+- `"ava"`
+- `"Scri"`
+::why
+Lấy từ vị trí 0 tới **trước** vị trí 4.
+::q Đoạn code in ra gì?
+::qcode
+let s = "abc";
+s.toUpperCase();
+console.log(s);
+::opts
++ `abc`
+- `ABC`
+- `undefined`
+- Báo lỗi
+::why
+Chuỗi bất biến: phương thức trả về chuỗi mới, nhưng không ai gán lại nên `s` giữ nguyên.
+::q `"Hello"[1]` là gì?
+- `"H"`
++ `"e"`
+- `"l"`
+- `undefined`
+::why
+Chỉ số bắt đầu từ 0.
+::q Template literal dùng dấu gì?
+- `" "`
+- `' '`
++ Dấu huyền `` ` ` ``
+- `< >`
+::why
+Chỉ trong dấu huyền thì `${...}` mới được thay bằng giá trị.
+::q `"a,b,,c".split(",")` cho ra mảng có bao nhiêu phần tử?
+- 3
++ 4
+- 5
+- 2
+::why
+`["a", "b", "", "c"]`: giữa hai dấu phẩy liền nhau là một chuỗi rỗng.
+::q `"hello".indexOf("z")` trả về gì?
+- `0`
+- `null`
++ `-1`
+- `undefined`
+::why
+Không tìm thấy thì `indexOf` trả về -1.
+::iv
+::q Chuỗi trong JavaScript là mutable hay immutable? Điều đó có hệ quả gì?
+::a
+Chuỗi là **immutable** (bất biến): không thể sửa một ký tự trong chuỗi có sẵn. Mọi phương thức như `toUpperCase`, `replace`, `slice` đều trả về **chuỗi mới**, chuỗi gốc giữ nguyên, nên phải gán kết quả vào biến.
+
+Hệ quả hiệu năng: nối chuỗi trong vòng lặp rất nhiều lần sẽ tạo nhiều chuỗi trung gian. Với khối lượng lớn, gom các mảnh vào một mảng rồi `join("")` một lần thường tốt hơn (dù engine hiện đại đã tối ưu nhiều).
+::q Viết hàm kiểm tra palindrome. Độ phức tạp?
+::a
+Làm sạch chuỗi (chữ thường, bỏ ký tự không phải chữ, số), rồi dùng **hai con trỏ**: `left` từ đầu, `right` từ cuối, so sánh và tiến vào giữa; gặp cặp khác nhau thì trả về false.
+
+Độ phức tạp thời gian O(n), bộ nhớ O(n) cho chuỗi đã làm sạch (có thể làm O(1) nếu bỏ qua ký tự không hợp lệ ngay trong lúc duyệt). Cách `s === s.split("").reverse().join("")` ngắn hơn nhưng luôn tạo thêm mảng và chuỗi mới, và không dừng sớm.
+::q Template literal có ưu điểm gì so với nối chuỗi bằng +?
+::a
+- Chèn biến, biểu thức trực tiếp bằng `${...}`, dễ đọc, ít lỗi thiếu khoảng trắng.
+- Viết chuỗi nhiều dòng mà không cần `\n`.
+- Dùng được với "tagged template" (thư viện CSS-in-JS, câu SQL an toàn tham số hoá).
+::terms
+string | chuỗi |
+immutable | bất biến | Không sửa được sau khi tạo.
+template literal | chuỗi mẫu | Dùng dấu huyền và ${}.
+index | chỉ số, vị trí |
+substring | chuỗi con |
+trim | cắt khoảng trắng hai đầu |
+split | tách |
+join | ghép |
+palindrome | chuỗi đối xứng | Đọc xuôi ngược như nhau.
+regular expression | biểu thức chính quy | Viết tắt regex.
+off-by-one | lệch một | Lỗi chỉ số lệch 1 đơn vị.
+method chaining | gọi nối tiếp phương thức |
+
+::lesson 2-7
+::title Mảng cơ bản
+::min 150
+::intro
+Mảng là cấu trúc dữ liệu dùng nhiều nhất: danh sách sinh viên, giỏ hàng, kết quả truy vấn. Bài này cũng làm rõ một khái niệm hay gây lỗi: **tham chiếu**.
+::section Tạo và truy cập
+::code
+const scores = [8, 6.5, 9, 7];
+console.log(scores.length);   // 4
+console.log(scores[0]);       // 8
+console.log(scores.at(-1));   // 7: phần tử cuối
+scores[1] = 7.5;              // sửa phần tử
+console.log(scores);
+const mixed = ["An", 20, true, null];  // chứa được mọi kiểu
+console.log(mixed);
+console.log(Array.isArray(scores), typeof scores);
+::section Thêm, bớt
+::code
+const queue = ["A", "B"];
+queue.push("C");       // thêm cuối
+queue.unshift("Z");    // thêm đầu
+console.log(queue);
+const last = queue.pop();    // lấy ra phần tử cuối
+const first = queue.shift(); // lấy ra phần tử đầu
+console.log(last, first, queue);
+::md
+`push`/`pop` ở cuối mảng chạy rất nhanh. `unshift`/`shift` ở đầu mảng phải dời mọi phần tử nên chậm hơn với mảng lớn.
+::section Tìm kiếm
+::code
+const fruits = ["táo", "cam", "ổi", "cam"];
+console.log(fruits.includes("ổi"));    // true
+console.log(fruits.indexOf("cam"));    // 1: vị trí đầu tiên
+console.log(fruits.indexOf("xoài"));   // -1
+console.log(fruits.lastIndexOf("cam")); // 3
+::section Duyệt mảng
+::code
+const prices = [30000, 45000, 12000];
+for (let i = 0; i < prices.length; i++) {
+  console.log("Món", i + 1, "giá", prices[i]);
+}
+let total = 0;
+for (const p of prices) {
+  total += p;
+}
+console.log("Tổng:", total);
+::md
+Cần chỉ số thì dùng `for` thường; chỉ cần giá trị thì `for...of` gọn và khó sai hơn.
+::section slice và splice
+::code
+const nums = [10, 20, 30, 40, 50];
+const part = nums.slice(1, 3);   // lấy bản sao từ 1 tới trước 3, KHÔNG sửa mảng gốc
+console.log(part, nums);
+const removed = nums.splice(1, 2);   // xoá 2 phần tử từ vị trí 1, SỬA mảng gốc
+console.log(removed, nums);
+nums.splice(1, 0, 99);               // chèn 99 vào vị trí 1
+console.log(nums);
+::md
+Dễ nhầm, hay bị hỏi: `slice` **không** sửa mảng gốc; `splice` **sửa** mảng gốc.
+::section Tham chiếu: bẫy lớn nhất
+Biến kiểu mảng (và object) không chứa mảng, mà chứa **địa chỉ** trỏ tới mảng trong bộ nhớ:
+::code
+const a = [1, 2, 3];
+const b = a;        // b trỏ vào CÙNG một mảng với a
+b.push(4);
+console.log(a);     // [1, 2, 3, 4]: a cũng đổi!
+const c = [...a];   // spread: tạo mảng MỚI có cùng phần tử
+c.push(5);
+console.log(a, c);
+console.log([1, 2] === [1, 2]);   // false: hai mảng khác nhau dù giống nội dung
+::md
+- `const` với mảng: không gán lại được biến, nhưng **vẫn `push` được** vào mảng.
+- Sao chép nông (shallow copy): `[...a]` hoặc `a.slice()`.
+- Mảng lồng mảng hay object thì sao chép nông vẫn dùng chung phần bên trong; cần bản sao sâu (deep copy) thì dùng `structuredClone(a)`.
+- Ghép mảng: `[...a, ...b]` hoặc `a.concat(b)`.
+
+Hàm nhận mảng mà sửa mảng đó thì người gọi cũng bị ảnh hưởng. Thói quen tốt: hàm **trả về mảng mới**, không sửa mảng được truyền vào.
+::section Mảng hai chiều
+::code
+const board = [
+  [1, 2, 3],
+  [4, 5, 6],
+];
+console.log(board[1][2]);   // hàng 1, cột 2: 6
+for (const row of board) {
+  console.log(row.join(" "));
+}
+::ex a | Đếm số dương
+::fn countPositive
+::prompt
+Viết hàm `countPositive(nums)` đếm số phần tử **lớn hơn 0**.
+::starter
+function countPositive(nums) {
+
+}
+::tests
+[1, -2, 3, 0] ==> 2
+[] ==> 0
+[-1, -2] ==> 0
+[5, 5, 5] ==> 3
+::hint
+Mẫu đếm với `for...of`.
+::hint
+0 không phải số dương: điều kiện là `> 0`.
+::sol
+function countPositive(nums) {
+  let count = 0;
+  for (const n of nums) {
+    if (n > 0) count++;
+  }
+  return count;
+}
+::ex b | Tự viết indexOf
+::fn indexOfValue
+::prompt
+Viết hàm `indexOfValue(arr, target)` trả về vị trí đầu tiên của `target` trong mảng, không có thì `-1`. **Không dùng** `indexOf`, `findIndex`, `includes`.
+::starter
+function indexOfValue(arr, target) {
+
+}
+::tests
+[5, 3, 9], 9 ==> 2
+[5, 3, 9], 4 ==> -1
+[], 1 ==> -1
+[7, 7], 7 ==> 0
+::hint
+Cần chỉ số nên dùng `for (let i = 0; ...)`.
+::hint
+Tìm thấy thì `return i` ngay. Hết vòng lặp mà chưa thấy thì `return -1`.
+::sol
+function indexOfValue(arr, target) {
+  for (let i = 0; i < arr.length; i++) {
+    if (arr[i] === target) return i;
+  }
+  return -1;
+}
+::note
+Đây là thuật toán **tìm kiếm tuyến tính**, độ phức tạp O(n). Ở Ga 3 bạn học tìm kiếm nhị phân O(log n) cho mảng đã sắp xếp.
+::ex c | Bỏ phần tử trùng
+::fn removeDuplicates
+::prompt
+Viết hàm `removeDuplicates(arr)` trả về **mảng mới** không có phần tử trùng, giữ thứ tự xuất hiện đầu tiên.
+::starter
+function removeDuplicates(arr) {
+
+}
+::tests
+[1, 2, 2, 3, 1] ==> [1, 2, 3]
+[] ==> []
+["a", "b", "a"] ==> ["a", "b"]
+[4, 4, 4] ==> [4]
+::hint
+Tạo mảng kết quả rỗng. Duyệt mảng gốc, phần tử nào **chưa có** trong kết quả thì `push` vào.
+::hint
+Kiểm tra "đã có chưa" bằng `result.includes(x)`.
+::sol
+function removeDuplicates(arr) {
+  const result = [];
+  for (const x of arr) {
+    if (!result.includes(x)) result.push(x);
+  }
+  return result;
+}
+::note
+Cách này O(n²) vì `includes` lại duyệt mảng. Cách nhanh: `[...new Set(arr)]`, O(n). `Set` học kỹ ở Ga 3.
+::ex d | Đảo mảng không sửa mảng gốc
+::fn reverseArray
+::prompt
+Viết hàm `reverseArray(arr)` trả về **mảng mới** đảo ngược thứ tự. **Không dùng** `reverse()`.
+::starter
+function reverseArray(arr) {
+
+}
+::tests
+[1, 2, 3] ==> [3, 2, 1]
+[] ==> []
+["x"] ==> ["x"]
+[1, 2, 3, 4] ==> [4, 3, 2, 1]
+::hint
+Duyệt từ cuối về đầu, `push` từng phần tử vào mảng mới.
+::hint
+`for (let i = arr.length - 1; i >= 0; i--) result.push(arr[i]);`
+::sol
+function reverseArray(arr) {
+  const result = [];
+  for (let i = arr.length - 1; i >= 0; i--) {
+    result.push(arr[i]);
+  }
+  return result;
+}
+::ex e | Số lớn thứ hai
+::fn secondLargest
+::prompt
+Viết hàm `secondLargest(nums)` trả về số lớn thứ hai **khác** số lớn nhất. Nếu không có (mảng ít hơn 2 giá trị khác nhau) thì trả về `null`. Thử làm với **một vòng lặp**, không sắp xếp.
+::starter
+function secondLargest(nums) {
+
+}
+::tests
+[3, 9, 7] ==> 7
+[5, 5, 4] ==> 4
+[1, 2] ==> 1
+[8, 8] ==> null
+[5] ==> null
+[-3, -1, -2] ==> -2
+::hint
+Giữ hai biến `first` và `second`, ban đầu là `-Infinity`.
+::hint
+Gặp `x > first`: số lớn nhất cũ lùi xuống thành `second`, `first = x`. Gặp `x < first && x > second`: cập nhật `second`. Cuối cùng `second` vẫn là `-Infinity` thì trả về `null`.
+::sol
+function secondLargest(nums) {
+  let first = -Infinity;
+  let second = -Infinity;
+  for (const x of nums) {
+    if (x > first) {
+      second = first;
+      first = x;
+    } else if (x < first && x > second) {
+      second = x;
+    }
+  }
+  return second === -Infinity ? null : second;
+}
+::ex f | Chia mảng thành nhóm
+::fn chunk
+::prompt
+Viết hàm `chunk(arr, size)` chia mảng thành các mảng con có tối đa `size` phần tử.
+::starter
+function chunk(arr, size) {
+
+}
+::tests
+[1, 2, 3, 4, 5], 2 ==> [[1, 2], [3, 4], [5]]
+[1, 2, 3], 3 ==> [[1, 2, 3]]
+[], 2 ==> []
+[1, 2, 3], 5 ==> [[1, 2, 3]]
+::hint
+Vòng lặp nhảy `size` bước một: `for (let i = 0; i < arr.length; i += size)`.
+::hint
+Mỗi vòng lấy một nhóm bằng `arr.slice(i, i + size)` và `push` vào kết quả.
+::sol
+function chunk(arr, size) {
+  const result = [];
+  for (let i = 0; i < arr.length; i += size) {
+    result.push(arr.slice(i, i + size));
+  }
+  return result;
+}
+::ex g | Xoay trái mảng
+::fn rotateLeft
+::prompt
+Viết hàm `rotateLeft(arr, k)` dời mảng sang trái `k` bước: các phần tử đầu chuyển xuống cuối. `k` có thể lớn hơn độ dài mảng. Trả về mảng mới.
+::starter
+function rotateLeft(arr, k) {
+
+}
+::tests
+[1, 2, 3, 4, 5], 2 ==> [3, 4, 5, 1, 2]
+[1, 2, 3], 3 ==> [1, 2, 3]
+[1, 2, 3], 4 ==> [2, 3, 1]
+[], 3 ==> []
+::hint
+Xoay `n` bước (n là độ dài mảng) thì về như cũ, nên chỉ cần xoay `k % n` bước. Cẩn thận mảng rỗng: `k % 0` là `NaN`.
+::hint
+Kết quả là phần từ vị trí `k` tới cuối, nối với phần từ đầu tới trước `k`: `[...arr.slice(k), ...arr.slice(0, k)]`.
+::sol
+function rotateLeft(arr, k) {
+  if (arr.length === 0) return [];
+  const steps = k % arr.length;
+  return [...arr.slice(steps), ...arr.slice(0, steps)];
+}
+::ex h | Tổng ma trận
+::fn sumMatrix
+::prompt
+Viết hàm `sumMatrix(matrix)` tính tổng mọi phần tử trong mảng hai chiều. Các hàng có thể dài ngắn khác nhau.
+::starter
+function sumMatrix(matrix) {
+
+}
+::tests
+[[1, 2], [3, 4]] ==> 10
+[[5]] ==> 5
+[] ==> 0
+[[1, 2, 3], [], [4]] ==> 10
+::hint
+Hai vòng lặp lồng nhau: vòng ngoài duyệt từng hàng, vòng trong duyệt từng số trong hàng.
+::hint
+`for (const row of matrix) for (const x of row) total += x;`
+::sol
+function sumMatrix(matrix) {
+  let total = 0;
+  for (const row of matrix) {
+    for (const x of row) {
+      total += x;
+    }
+  }
+  return total;
+}
+::ex i | Sửa lỗi: phần tử cuối
+::fn lastElement
+::debug
+::prompt
+Hàm phải trả về phần tử cuối cùng của mảng (mảng rỗng thì `undefined`), nhưng luôn trả về `undefined`.
+::starter
+function lastElement(arr) {
+  return arr[arr.length];
+}
+::tests
+[1, 2, 3] ==> 3
+["a"] ==> "a"
+[] ==> undefined
+::hint
+Mảng 3 phần tử có chỉ số 0, 1, 2. `arr.length` bằng mấy?
+::hint
+Phần tử cuối nằm ở `arr.length - 1`. Hoặc dùng `arr.at(-1)`.
+::sol
+function lastElement(arr) {
+  return arr[arr.length - 1];
+}
+::quiz
+::q `[10, 20, 30].push(40)` trả về gì?
+- `[10, 20, 30, 40]`
++ `4` (độ dài mới)
+- `40`
+- `undefined`
+::why
+`push` sửa mảng và trả về độ dài mới. Đây là chi tiết hay bị nhầm.
+::q Đoạn code in ra gì?
+::qcode
+const a = [1, 2];
+const b = a;
+b.push(3);
+console.log(a.length);
+::opts
+- 2
++ 3
+- Báo lỗi vì a là const
+- `undefined`
+::why
+`a` và `b` trỏ cùng một mảng. `const` chỉ cấm gán lại, không cấm sửa nội dung.
+::q Khác biệt giữa `slice` và `splice`?
++ `slice` trả về bản sao một đoạn, không sửa mảng gốc; `splice` thêm, xoá ngay trên mảng gốc
+- Giống nhau
+- `slice` sửa mảng gốc, `splice` thì không
+- `splice` chỉ dùng cho chuỗi
+::why
+Nhớ mẹo: splice có thêm chữ "p" như "phá" mảng gốc.
+::q `[1, 2] === [1, 2]` cho ra gì?
+- `true`
++ `false`
+- Báo lỗi
+- `undefined`
+::why
+So sánh mảng là so sánh địa chỉ. Hai mảng tạo riêng là hai địa chỉ khác nhau.
+::q Cách nào tạo bản sao **nông** của mảng `a`?
+- `const b = a;`
++ `const b = [...a];`
+- `const b = a.length;`
+- `const b = a.push();`
+::why
+Spread tạo mảng mới với cùng các phần tử.
+::q `["a", "b", "c"].indexOf("d")` trả về gì?
+- `3`
++ `-1`
+- `null`
+- `undefined`
+::why
+Không tìm thấy thì -1.
+::iv
+::q slice và splice khác nhau thế nào?
+::a
+- `slice(start, end)` trả về **mảng mới** chứa đoạn từ `start` tới trước `end`. Mảng gốc **không đổi**. Hay dùng để sao chép (`arr.slice()`) hoặc lấy một phần.
+- `splice(start, deleteCount, ...items)` **sửa trực tiếp** mảng gốc: xoá `deleteCount` phần tử từ `start`, chèn `items` vào đó, trả về mảng các phần tử bị xoá.
+
+Trong code hiện đại (React, Redux) hạn chế sửa trực tiếp, nên ưu tiên `slice`, spread, `filter`, hoặc `toSpliced()`.
+::q Làm sao sao chép một mảng? Shallow copy và deep copy khác gì?
+::a
+- **Shallow copy** (sao chép nông): `[...arr]`, `arr.slice()`, `Array.from(arr)`. Tạo mảng mới, nhưng nếu phần tử là object hay mảng con thì bản sao vẫn **dùng chung** các object đó với bản gốc.
+- **Deep copy** (sao chép sâu): `structuredClone(arr)` sao chép đệ quy mọi tầng. Cách cũ `JSON.parse(JSON.stringify(arr))` làm mất `undefined`, hàm, Date.
+
+`const b = a` không phải sao chép, chỉ là thêm một tên trỏ vào cùng mảng.
+::q Truyền mảng vào hàm rồi sửa trong hàm, mảng bên ngoài có đổi không?
+::a
+Có, nếu hàm **sửa nội dung** (`push`, gán `arr[0] = ...`, `sort`): vì hàm nhận tham chiếu tới cùng một mảng. Nhưng nếu hàm **gán lại** tham số (`arr = [1, 2]`) thì chỉ biến cục bộ trỏ sang mảng mới, mảng bên ngoài không đổi.
+
+Thói quen tốt: hàm không sửa đầu vào mà trả về mảng mới (immutable update), giúp tránh lỗi khó tìm và hợp với React.
+::terms
+array | mảng |
+element | phần tử |
+length | độ dài |
+push / pop | thêm cuối / lấy ra cuối |
+shift / unshift | lấy ra đầu / thêm đầu |
+reference | tham chiếu | Biến chứa địa chỉ trỏ tới dữ liệu.
+shallow copy | sao chép nông |
+deep copy | sao chép sâu |
+spread | toán tử trải | Dấu ...
+mutate | sửa trực tiếp |
+matrix | ma trận | Mảng hai chiều.
+linear search | tìm kiếm tuyến tính |

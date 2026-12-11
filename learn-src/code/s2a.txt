@@ -1,0 +1,1407 @@
+::lesson 2-1
+::title Biến và kiểu dữ liệu
+::min 120
+::intro
+Mọi chương trình đều làm việc với dữ liệu: điểm số, tên, giá tiền. Biến là cách đặt tên cho dữ liệu để dùng lại. Từ bài này, **tên biến và tên hàm viết bằng tiếng Anh** như ở công ty; nghĩa của từng từ có trong tab Thuật ngữ.
+::section Biến là chiếc hộp có tên
+**Biến (variable)** là chiếc hộp có dán nhãn, bên trong chứa một giá trị. Khai báo biến bằng `let` hoặc `const`:
+::code
+let score = 8;
+const name = "Thanh";
+console.log(name, score);
+
+score = 9;          // let: được gán giá trị mới
+console.log(score);
+::md
+- `let`: giá trị **được** thay đổi sau này (gán lại bằng `=`).
+- `const`: **không** gán lại được. Dùng `const` làm mặc định, chỉ đổi sang `let` khi thật sự cần gán lại. Đọc code thấy `const` là biết giá trị này không bị đổi giữa chừng.
+- `var`: cách cũ, có nhiều hành vi khó lường. **Không dùng** trong code mới, nhưng phải hiểu để đọc code cũ và trả lời phỏng vấn (bài 2-5).
+
+Khai báo mà chưa gán thì biến có giá trị `undefined`:
+::code
+let address;
+console.log(address);
+::section Đặt tên biến
+- Kiểu **camelCase**: chữ đầu viết thường, mỗi từ sau viết hoa chữ cái đầu: `totalPrice`, `studentName`, `isActive`.
+- Tên phải **nói lên ý nghĩa**: `averageScore` thay vì `a`, `x1`, `temp2`.
+- Biến kiểu đúng sai nên bắt đầu bằng `is`, `has`, `can`: `isPassed`, `hasDiscount`.
+- Không bắt đầu bằng chữ số, không có dấu cách, không dùng từ khoá như `let`, `if`, `return`.
+- Phân biệt hoa thường: `score` và `Score` là hai biến khác nhau.
+- Hằng số cố định cả chương trình thì viết hoa, nối bằng gạch dưới: `MAX_STUDENTS`, `VAT_RATE`.
+::section Các kiểu dữ liệu
+JavaScript có 7 kiểu **nguyên thuỷ (primitive)**:
+
+| Kiểu | Ví dụ | Ghi chú |
+|---|---|---|
+| `number` | `42`, `3.14`, `-7` | Số nguyên và số thực chung một kiểu |
+| `string` | `"Cần Thơ"`, `'abc'` | Chuỗi chữ, nằm trong dấu nháy |
+| `boolean` | `true`, `false` | Đúng hoặc sai |
+| `undefined` | `undefined` | Chưa có giá trị |
+| `null` | `null` | Cố ý để trống |
+| `bigint` | `123n` | Số nguyên cực lớn |
+| `symbol` | `Symbol("id")` | Định danh duy nhất, ít dùng |
+
+Ngoài ra là **object**: mảng, object, hàm, ngày tháng… (học ở các bài sau).
+
+Toán tử `typeof` cho biết kiểu của một giá trị:
+::code
+console.log(typeof 42);
+console.log(typeof "42");
+console.log(typeof true);
+console.log(typeof undefined);
+console.log(typeof null);       // "object": lỗi lịch sử của JavaScript
+console.log(typeof [1, 2, 3]);  // mảng cũng là object
+console.log(typeof NaN);
+::md
+Hai điều hay bị hỏi:
+- `typeof null` trả về `"object"`. Đây là lỗi từ phiên bản đầu tiên của JavaScript, giữ lại để không làm hỏng web cũ.
+- `NaN` (Not a Number, "không phải số") lại có kiểu `number`. Nó xuất hiện khi phép tính số không có nghĩa, như `"abc" * 2`.
+::section undefined và null
+- `undefined`: "chưa có giá trị". JavaScript tự gán khi bạn khai báo mà chưa gán, hoặc khi hàm không trả về gì.
+- `null`: "trống, cố ý". **Lập trình viên** gán khi muốn nói rõ là không có, ví dụ người dùng chưa chọn ảnh đại diện: `let avatar = null;`.
+::section Chuyển kiểu
+Dữ liệu từ ô nhập, từ URL, từ file luôn là **chuỗi**. Muốn tính toán phải chuyển sang số:
+::code
+console.log(Number("12"));      // 12
+console.log(Number("3.5"));     // 3.5
+console.log(Number("12px"));    // NaN: có chữ là hỏng
+console.log(parseInt("12px"));  // 12: đọc số ở đầu chuỗi
+console.log(String(2026));      // "2026"
+console.log(Number.isNaN(Number("abc"))); // cách đúng để kiểm tra NaN
+::md
+Không kiểm tra NaN bằng `x === NaN`: kết quả luôn là `false`, vì NaN không bằng chính nó.
+
+Nối chuỗi bằng dấu `+`:
+::code
+const city = "Cần Thơ";
+const year = 2026;
+console.log("Tôi ở " + city + " năm " + year);
+::ex a | Đổi phút ra giây
+::fn toSeconds
+::prompt
+Viết hàm `toSeconds(minutes)` nhận số phút, trả về số giây tương ứng.
+::starter
+function toSeconds(minutes) {
+  // trả về số giây
+}
+::tests
+1 ==> 60
+0 ==> 0
+2.5 ==> 150
+90 ==> 5400
+::hint
+1 phút có 60 giây.
+::hint
+Dùng `return` để trả kết quả ra khỏi hàm: `return minutes * ...;`
+::sol
+function toSeconds(minutes) {
+  return minutes * 60;
+}
+::ex b | Kiểu thật sự của giá trị
+::fn describeType
+::prompt
+Viết hàm `describeType(value)` trả về kiểu của `value` dưới dạng chuỗi giống `typeof`, **nhưng** với `null` thì trả về `"null"` (thay vì `"object"`).
+::starter
+function describeType(value) {
+
+}
+::tests
+5 ==> "number"
+"hi" ==> "string"
+true ==> "boolean"
+null ==> "null"
+undefined ==> "undefined"
+[1, 2] ==> "object"
+NaN ==> "number"
+::hint
+Trường hợp đặc biệt cần xử lý trước: kiểm tra `value === null`.
+::hint
+Nếu là null thì `return "null";`. Các trường hợp còn lại `return typeof value;`.
+::hint
+Cần một câu `if`: `if (value === null) { return "null"; }`. Câu `if` học kỹ ở bài 2-3.
+::sol
+function describeType(value) {
+  if (value === null) {
+    return "null";
+  }
+  return typeof value;
+}
+::ex c | Chuyển chuỗi sang số an toàn
+::fn toNumber
+::prompt
+Viết hàm `toNumber(text)` chuyển chuỗi thành số. Nếu chuỗi không phải là số hợp lệ (kết quả là `NaN`) thì trả về `0`.
+::starter
+function toNumber(text) {
+
+}
+::tests
+"42" ==> 42
+"3.5" ==> 3.5
+"abc" ==> 0
+" 7 " ==> 7
+"12px" ==> 0
+::hint
+`Number(text)` chuyển chuỗi thành số, chuỗi sai định dạng sẽ cho `NaN`.
+::hint
+Kiểm tra bằng `Number.isNaN(...)`, đừng dùng `=== NaN`.
+::sol
+function toNumber(text) {
+  const n = Number(text);
+  if (Number.isNaN(n)) {
+    return 0;
+  }
+  return n;
+}
+::ex d | Sửa lỗi: đổi độ C sang độ F
+::fn toFahrenheit
+::debug
+::prompt
+Hàm đổi nhiệt độ từ độ C sang độ F theo công thức `F = C × 9 / 5 + 32` nhưng đang bị lỗi. Chạy, đọc lỗi và sửa.
+::starter
+function toFahrenheit(c) {
+  const f = c * 9 / 5;
+  f = f + 32;
+  return f;
+}
+::tests
+0 ==> 32
+100 ==> 212
+-40 ==> -40
+37 ==> 98.6
+::hint
+Đọc tên lỗi: `TypeError: Assignment to constant variable`.
+::hint
+Biến khai báo bằng `const` không gán lại được. Đổi `const` thành `let`, hoặc gộp phép tính vào một dòng.
+::sol
+function toFahrenheit(c) {
+  const f = c * 9 / 5 + 32;
+  return f;
+}
+::note
+Viết gọn trong một dòng thì giữ được `const`. Đây là thói quen tốt: hạn chế gán lại biến.
+::ex e | Nối chuỗi thông tin
+::fn fullInfo
+::prompt
+Viết hàm `fullInfo(name, age)` trả về chuỗi dạng `"Tên: An, tuổi: 20"`. Chú ý dấu phẩy, dấu hai chấm và khoảng trắng.
+::starter
+function fullInfo(name, age) {
+
+}
+::tests
+"An", 20 ==> "Tên: An, tuổi: 20"
+"Bình", 0 ==> "Tên: Bình, tuổi: 0"
+"Phạm Ngọc Thanh", 21 ==> "Tên: Phạm Ngọc Thanh, tuổi: 21"
+::hint
+Nối các mảnh bằng dấu `+`: `"Tên: " + name + ...`.
+::hint
+Mảnh ở giữa là `", tuổi: "`, có khoảng trắng sau dấu phẩy và sau dấu hai chấm.
+::sol
+function fullInfo(name, age) {
+  return "Tên: " + name + ", tuổi: " + age;
+}
+::quiz
+::q Nên khai báo biến bằng gì làm mặc định?
+- `var`
+- `let`
++ `const`
+- Không cần khai báo
+::why
+Dùng `const` mặc định; cần gán lại mới dùng `let`. `var` là cách cũ, tránh dùng.
+::q `typeof null` trả về gì?
+- `"null"`
++ `"object"`
+- `"undefined"`
+- Báo lỗi
+::why
+Đây là lỗi lịch sử của JavaScript, được giữ lại để tương thích.
+::q `Number("12px")` cho kết quả gì?
+- `12`
++ `NaN`
+- `"12"`
+- Báo lỗi
+::why
+`Number` đòi cả chuỗi phải là số. `parseInt("12px")` thì đọc phần số ở đầu và cho `12`.
+::q Tên biến nào **không** hợp lệ?
+- `totalPrice`
+- `_count`
++ `2ndPlace`
+- `$price`
+::why
+Tên biến không được bắt đầu bằng chữ số.
+::q Khác biệt giữa `undefined` và `null`?
++ `undefined` là chưa có giá trị (JavaScript tự gán); `null` là lập trình viên cố ý để trống
+- Giống hệt nhau
+- `null` là số 0
+- `undefined` là lỗi
+::why
+Cả hai đều là "không có giá trị" nhưng khác ý định. `null == undefined` là true, `null === undefined` là false.
+::q Kiểm tra `x` có phải NaN không, cách nào đúng?
+- `x === NaN`
+- `x == NaN`
++ `Number.isNaN(x)`
+- `typeof x === "NaN"`
+::why
+NaN không bằng bất cứ thứ gì, kể cả chính nó, nên so sánh luôn ra false.
+::q `"Năm " + 2026` cho ra gì?
++ `"Năm 2026"`
+- `2026`
+- `NaN`
+- Báo lỗi
+::why
+Chuỗi cộng số thì số được đổi thành chuỗi rồi nối lại.
+::iv
+::q Phân biệt var, let và const.
+::a
+- **var:** phạm vi hàm (function scope), bị **hoisting** (đưa khai báo lên đầu hàm với giá trị `undefined`), khai báo lại được. Dễ gây lỗi khó thấy, nên không dùng trong code mới.
+- **let:** phạm vi khối `{ }` (block scope), gán lại được, không khai báo lại được trong cùng khối. Dùng trước dòng khai báo sẽ lỗi (vùng "temporal dead zone").
+- **const:** giống `let` nhưng **không gán lại** được. Lưu ý: nếu `const` chứa object hay mảng thì vẫn sửa được **nội dung bên trong**, chỉ không trỏ sang object khác được.
+
+Thói quen: `const` mặc định, `let` khi cần gán lại, không dùng `var`.
+::q undefined và null khác nhau thế nào?
+::a
+Cả hai đều biểu thị "không có giá trị":
+- `undefined`: JavaScript tự gán: biến khai báo chưa gán, thuộc tính không tồn tại, hàm không `return`, tham số không được truyền.
+- `null`: lập trình viên **cố ý** gán để nói "trống", ví dụ chưa có người dùng đăng nhập.
+
+`typeof undefined` là `"undefined"`, còn `typeof null` là `"object"` (lỗi lịch sử). `null == undefined` là `true` nhưng `null === undefined` là `false`.
+::q JavaScript có những kiểu dữ liệu nào?
+::a
+7 kiểu nguyên thuỷ: `number`, `string`, `boolean`, `undefined`, `null`, `bigint`, `symbol`. Còn lại là **object** (gồm object thường, mảng, hàm, Date, Map, Set…).
+
+Khác biệt quan trọng: giá trị nguyên thuỷ được **sao chép theo giá trị** và không sửa được bên trong (immutable); object được truyền theo **tham chiếu**, hai biến có thể cùng trỏ vào một object.
+::terms
+variable | biến |
+value | giá trị |
+declare | khai báo |
+assign | gán |
+constant | hằng | Không gán lại được.
+type | kiểu dữ liệu |
+primitive | nguyên thuỷ | Kiểu dữ liệu cơ bản nhất.
+string | chuỗi |
+number | số |
+boolean | đúng/sai |
+NaN | không phải số | Not a Number.
+camelCase | kiểu lạc đà | totalPrice, isActive.
+
+::lesson 2-2
+::title Toán tử và biểu thức
+::min 120
+::intro
+Toán tử là các phép tính và phép so sánh. Bài này nhìn thì dễ, nhưng chứa nhiều cái bẫy kinh điển của JavaScript mà người phỏng vấn rất thích hỏi: `==` với `===`, truthy với falsy, `"5" + 1`.
+::section Số học
+::code
+console.log(7 + 3, 7 - 3, 7 * 3, 7 / 2);
+console.log(7 % 3);    // chia lấy dư: 1
+console.log(2 ** 10);  // luỹ thừa: 1024
+::md
+Phép **chia lấy dư `%`** dùng rất nhiều:
+- `n % 2 === 0` thì `n` chẵn.
+- `n % 10` là chữ số hàng đơn vị.
+- `n % 7` cho biết thứ trong tuần sau n ngày…
+
+Các hàm có sẵn trong `Math`:
+::code
+console.log(Math.floor(4.7));  // làm tròn xuống: 4
+console.log(Math.ceil(4.2));   // làm tròn lên: 5
+console.log(Math.round(4.5));  // làm tròn gần nhất: 5
+console.log(Math.trunc(-4.7)); // bỏ phần thập phân: -4
+console.log(Math.abs(-9));     // trị tuyệt đối: 9
+console.log(Math.max(3, 8, 1), Math.min(3, 8, 1));
+console.log(Math.floor(Math.random() * 6) + 1); // số ngẫu nhiên 1 đến 6
+::section Gán kết hợp
+::code
+let total = 10;
+total += 5;   // total = total + 5
+total -= 2;   // total = total - 2
+total *= 3;   // total = total * 3
+console.log(total);
+let count = 0;
+count++;      // tăng 1
+count++;
+count--;      // giảm 1
+console.log(count);
+::section So sánh: luôn dùng ===
+::code
+console.log(5 > 3, 5 <= 5);
+console.log(5 === 5);    // true
+console.log(5 === "5");  // false: khác kiểu
+console.log(5 == "5");   // true: == tự ép kiểu trước khi so
+console.log(0 == "");    // true: bẫy
+console.log(null == undefined); // true
+::md
+- `===` và `!==`: so sánh **nghiêm ngặt**, cả giá trị lẫn kiểu.
+- `==` và `!=`: tự ép kiểu trước khi so, cho ra kết quả bất ngờ.
+
+Quy tắc ở hầu hết các công ty: **luôn dùng `===` và `!==`**.
+::section Logic và giá trị truthy, falsy
+- `&&` (và): đúng khi cả hai đúng.
+- `||` (hoặc): đúng khi ít nhất một vế đúng.
+- `!` (phủ định): đảo đúng thành sai.
+
+Mọi giá trị khi đặt vào chỗ cần đúng/sai đều được coi là đúng hoặc sai. Chỉ có **8 giá trị falsy** (bị coi là sai): `false`, `0`, `-0`, `0n`, `""` (chuỗi rỗng), `null`, `undefined`, `NaN`. **Mọi thứ khác đều truthy**, kể cả `"0"`, `"false"`, `[]`, `{}`.
+::code
+console.log(Boolean(""), Boolean("0"), Boolean([]), Boolean(0));
+::md
+`&&` và `||` còn trả về **một trong hai giá trị** chứ không chỉ true/false, và dừng sớm (short-circuit):
+::code
+const input = "";
+console.log(input || "Mặc định");  // "" là falsy nên lấy vế phải
+console.log(input ?? "Mặc định");  // ?? chỉ thay khi là null hoặc undefined
+const quantity = 0;
+console.log(quantity || 1);   // 1: sai, vì 0 là số lượng hợp lệ
+console.log(quantity ?? 1);   // 0: đúng ý
+::md
+Dùng `??` (nullish coalescing) khi muốn giá trị mặc định mà vẫn giữ được `0` và `""`.
+::section Ép kiểu ngầm và thứ tự ưu tiên
+::code
+console.log("5" + 1);   // "51": + gặp chuỗi thì nối chuỗi
+console.log("5" - 1);   // 4: - thì ép sang số
+console.log("5" * "2"); // 10
+console.log(true + 1);  // 2
+console.log(2 + 3 * 4);       // 14: nhân chia trước
+console.log((2 + 3) * 4);     // 20
+::md
+Bài học: đừng để JavaScript tự đoán. Muốn số thì `Number(...)`, muốn chuỗi thì `String(...)`. Phép tính phức tạp thì thêm ngoặc cho rõ, kể cả khi không bắt buộc.
+::ex a | Số chẵn
+::fn isEven
+::prompt
+Viết hàm `isEven(n)` trả về `true` nếu `n` là số chẵn, ngược lại `false`.
+::starter
+function isEven(n) {
+
+}
+::tests
+4 ==> true
+7 ==> false
+0 ==> true
+-2 ==> true
+-3 ==> false
+::hint
+Số chẵn chia 2 dư 0.
+::hint
+Phép so sánh tự nó đã cho ra true hoặc false, nên có thể `return n % 2 === 0;` mà không cần `if`.
+::sol
+function isEven(n) {
+  return n % 2 === 0;
+}
+::note
+Với `-3 % 2`, JavaScript trả về `-1` chứ không phải `1`. Vì vậy so sánh `=== 0` an toàn hơn `=== 1` khi kiểm tra số lẻ.
+::ex b | Chữ số cuối
+::fn lastDigit
+::prompt
+Viết hàm `lastDigit(n)` trả về chữ số hàng đơn vị của số nguyên `n` (luôn trả về số không âm).
+::starter
+function lastDigit(n) {
+
+}
+::tests
+123 ==> 3
+7 ==> 7
+-45 ==> 5
+0 ==> 0
+1000 ==> 0
+::hint
+Chia lấy dư cho 10 cho ra chữ số cuối.
+::hint
+Với số âm, `-45 % 10` là `-5`. Lấy trị tuyệt đối trước: `Math.abs(n)`.
+::sol
+function lastDigit(n) {
+  return Math.abs(n) % 10;
+}
+::ex c | Làm tròn tới n chữ số thập phân
+::fn roundTo
+::prompt
+Viết hàm `roundTo(x, digits)` làm tròn `x` tới `digits` chữ số sau dấu phẩy, kết quả là **số**.
+::starter
+function roundTo(x, digits) {
+
+}
+::tests
+3.14159, 2 ==> 3.14
+2.5, 0 ==> 3
+10, 1 ==> 10
+1.23456, 3 ==> 1.235
+::hint
+`Math.round` chỉ làm tròn tới số nguyên. Mẹo: nhân lên, làm tròn, rồi chia lại.
+::hint
+Muốn 2 chữ số thì nhân với 100 (là `10 ** 2`), làm tròn, chia lại cho 100.
+::sol
+function roundTo(x, digits) {
+  const factor = 10 ** digits;
+  return Math.round(x * factor) / factor;
+}
+::note
+`x.toFixed(2)` cũng làm tròn nhưng trả về **chuỗi**. Cần số để tính tiếp thì dùng cách trên.
+::ex d | Đổi giây sang phút giây
+::fn formatDuration
+::prompt
+Viết hàm `formatDuration(totalSeconds)` trả về chuỗi dạng `"2 phút 5 giây"`.
+::starter
+function formatDuration(totalSeconds) {
+
+}
+::tests
+125 ==> "2 phút 5 giây"
+60 ==> "1 phút 0 giây"
+59 ==> "0 phút 59 giây"
+3600 ==> "60 phút 0 giây"
+::hint
+Số phút là phần nguyên của phép chia cho 60: `Math.floor(...)`.
+::hint
+Số giây còn lại là phần dư khi chia cho 60.
+::sol
+function formatDuration(totalSeconds) {
+  const minutes = Math.floor(totalSeconds / 60);
+  const seconds = totalSeconds % 60;
+  return minutes + " phút " + seconds + " giây";
+}
+::ex e | Năm nhuận
+::fn isLeapYear
+::prompt
+Viết hàm `isLeapYear(year)`. Năm nhuận là năm **chia hết cho 4 nhưng không chia hết cho 100**, hoặc **chia hết cho 400**.
+::starter
+function isLeapYear(year) {
+
+}
+::tests
+2024 ==> true
+2023 ==> false
+1900 ==> false
+2000 ==> true
+2100 ==> false
+::hint
+"Chia hết cho 4" là `year % 4 === 0`. "Không chia hết cho 100" là `year % 100 !== 0`.
+::hint
+Ghép bằng `&&` và `||`, dùng ngoặc cho rõ: `(A && B) || C`.
+::sol
+function isLeapYear(year) {
+  return (year % 4 === 0 && year % 100 !== 0) || year % 400 === 0;
+}
+::ex f | Tên hiển thị mặc định
+::fn displayName
+::prompt
+Viết hàm `displayName(nickname)`: trả về `nickname`, nhưng nếu `nickname` là `null` hoặc `undefined` thì trả về `"Ẩn danh"`. Chuỗi rỗng `""` vẫn giữ nguyên (người dùng cố ý để trống).
+::starter
+function displayName(nickname) {
+
+}
+::tests
+"An" ==> "An"
+null ==> "Ẩn danh"
+undefined ==> "Ẩn danh"
+"" ==> ""
+::hint
+Toán tử nào chỉ thay giá trị khi là `null` hoặc `undefined`?
+::hint
+`||` sẽ thay cả chuỗi rỗng vì `""` là falsy. Dùng `??`.
+::sol
+function displayName(nickname) {
+  return nickname ?? "Ẩn danh";
+}
+::ex g | Sửa lỗi: trung bình ba số
+::fn average3
+::debug
+::prompt
+Hàm tính trung bình cộng của ba số nhưng cho kết quả sai. Không có thông báo lỗi nào, bạn phải tự so kết quả để tìm.
+::starter
+function average3(a, b, c) {
+  return a + b + c / 3;
+}
+::tests
+3, 6, 9 ==> 6
+1, 2, 3 ==> 2
+10, 10, 10 ==> 10
+0, 0, 0 ==> 0
+::hint
+Tính tay `3 + 6 + 9 / 3` theo đúng thứ tự ưu tiên: phép chia làm trước.
+::hint
+Thêm ngoặc để cộng trước rồi mới chia.
+::sol
+function average3(a, b, c) {
+  return (a + b + c) / 3;
+}
+::note
+Đây là loại lỗi nguy hiểm nhất: không có thông báo, chỉ có kết quả sai. Vì vậy phải có test.
+::quiz
+::q `"5" + 1` bằng gì?
++ `"51"`
+- `6`
+- `NaN`
+- Báo lỗi
+::why
+Dấu `+` gặp chuỗi thì nối chuỗi.
+::q `"5" - 1` bằng gì?
+- `"51"`
++ `4`
+- `NaN`
+- `"4"`
+::why
+Dấu `-` chỉ có nghĩa với số nên chuỗi bị ép sang số.
+::q `17 % 5` bằng bao nhiêu?
+- 3
++ 2
+- 3.4
+- 0
+::why
+17 = 5 × 3 + 2, phần dư là 2.
+::q Giá trị nào là **truthy**?
+- `0`
+- `""`
++ `"0"`
+- `null`
+::why
+Chuỗi `"0"` không rỗng nên truthy. Chỉ chuỗi rỗng `""` mới falsy.
+::q `0 ?? 10` và `0 || 10` lần lượt cho ra?
++ `0` và `10`
+- `10` và `10`
+- `0` và `0`
+- `10` và `0`
+::why
+`??` chỉ thay khi gặp `null`/`undefined`. `||` thay khi gặp bất kỳ giá trị falsy nào, kể cả 0.
+::q Vì sao nên dùng `===` thay cho `==`?
+- `===` chạy nhanh gấp đôi
++ `==` tự ép kiểu trước khi so nên dễ cho kết quả bất ngờ
+- `==` đã bị xoá khỏi JavaScript
+- Không có lý do
+::why
+Ví dụ `0 == ""` là true, `"1" == 1` là true. `===` không ép kiểu nên dễ đoán.
+::q Đoạn code in ra gì?
+::qcode
+let x = 5;
+x += 3;
+x *= 2;
+console.log(x);
+::opts
+- 11
++ 16
+- 13
+- 10
+::why
+5 + 3 = 8, rồi 8 × 2 = 16.
+::iv
+::q Khác biệt giữa == và === trong JavaScript?
+::a
+- `===` (strict equality) so sánh cả **kiểu** lẫn **giá trị**, không ép kiểu. `5 === "5"` là `false`.
+- `==` (loose equality) **ép kiểu** hai vế về cùng kiểu rồi mới so. `5 == "5"` là `true`, `0 == ""` là `true`, `null == undefined` là `true`.
+
+Nên dùng `===` gần như mọi lúc để tránh lỗi khó thấy. Ngoại lệ hay gặp: `x == null` để kiểm tra cùng lúc `null` và `undefined`.
+::q Truthy và falsy là gì? Kể các giá trị falsy.
+::a
+Khi một giá trị được đặt ở chỗ cần điều kiện (if, &&, ||, !), JavaScript coi nó là đúng (truthy) hoặc sai (falsy).
+
+Falsy chỉ có 8 giá trị: `false`, `0`, `-0`, `0n`, `""`, `null`, `undefined`, `NaN`. Mọi giá trị khác đều truthy, kể cả `"0"`, `"false"`, mảng rỗng `[]`, object rỗng `{}`.
+
+Bẫy hay gặp: kiểm tra `if (arr)` với mảng rỗng vẫn là true, phải kiểm tra `arr.length`.
+::q Toán tử ?? khác || thế nào?
+::a
+- `a || b` trả về `b` khi `a` là **bất kỳ giá trị falsy** nào (0, "", false, null, undefined, NaN).
+- `a ?? b` (nullish coalescing) chỉ trả về `b` khi `a` là `null` hoặc `undefined`.
+
+Dùng `??` khi `0`, `""`, `false` là giá trị hợp lệ cần giữ, ví dụ số lượng 0, giảm giá 0%, chuỗi rỗng người dùng cố ý nhập.
+::terms
+operator | toán tử |
+expression | biểu thức | Một mẩu code tính ra giá trị.
+remainder / modulo | phép chia lấy dư | Toán tử %.
+strict equality | so sánh nghiêm ngặt | ===
+truthy | coi là đúng |
+falsy | coi là sai |
+short-circuit | đánh giá ngắt mạch | Dừng sớm khi đã biết kết quả.
+nullish coalescing | toán tử ?? |
+precedence | thứ tự ưu tiên |
+type coercion | ép kiểu ngầm |
+round | làm tròn |
+
+::lesson 2-3
+::title Rẽ nhánh: if, else, switch
+::min 120
+::intro
+Chương trình cần ra quyết định: đủ điểm thì qua môn, không đủ thì học lại. Đây là chỗ code bắt đầu có "logic". Bài này cũng dạy cách viết điều kiện gọn, dễ đọc, như người đi làm.
+::section if, else if, else
+::code
+const score = 7.2;
+if (score >= 8) {
+  console.log("Giỏi");
+} else if (score >= 6.5) {
+  console.log("Khá");
+} else if (score >= 5) {
+  console.log("Trung bình");
+} else {
+  console.log("Yếu");
+}
+::md
+JavaScript kiểm tra **từ trên xuống**, gặp điều kiện đúng đầu tiên thì chạy khối đó và **bỏ qua tất cả phía dưới**. Vì vậy thứ tự điều kiện rất quan trọng: đặt điều kiện hẹp, khó thoả nhất lên trước.
+
+Thử đổi thứ tự, đặt `score >= 5` lên đầu xem chuyện gì xảy ra.
+::section Điều kiện kết hợp
+::code
+const age = 20;
+const hasTicket = true;
+if (age >= 18 && hasTicket) {
+  console.log("Được vào");
+}
+if (age < 6 || age >= 60) {
+  console.log("Được giảm giá");
+}
+if (!hasTicket) {
+  console.log("Mua vé đã");
+}
+::section switch
+`switch` hợp khi so **một giá trị** với nhiều giá trị cố định:
+::code
+const role = "admin";
+switch (role) {
+  case "admin":
+    console.log("Toàn quyền");
+    break;
+  case "editor":
+  case "author":
+    console.log("Được viết bài");
+    break;
+  default:
+    console.log("Chỉ được xem");
+}
+::md
+- Mỗi `case` cần `break`, nếu quên thì code **chạy tràn** xuống case bên dưới.
+- Có thể gộp nhiều case chung một xử lý (như `editor` và `author`).
+- `default` chạy khi không case nào khớp.
+- `switch` so sánh bằng `===`.
+::section Toán tử ba ngôi
+Chọn một trong hai giá trị, gọn trong một dòng:
+::code
+const point = 4.5;
+const result = point >= 5 ? "Đạt" : "Học lại";
+console.log(result);
+::md
+Đọc là: điều kiện `?` giá trị khi đúng `:` giá trị khi sai. Chỉ dùng cho trường hợp đơn giản; lồng nhiều ba ngôi vào nhau thì rất khó đọc.
+::section Guard clause: thoát sớm cho gọn
+Code lồng nhiều tầng `if` rất khó đọc:
+```
+function checkout(cart, user) {
+  if (user) {
+    if (cart.length > 0) {
+      if (user.balance >= total(cart)) {
+        // ... xử lý chính
+      }
+    }
+  }
+}
+```
+Viết lại bằng **guard clause**: xử lý các trường hợp không hợp lệ và `return` sớm ở đầu hàm, phần chính nằm thẳng hàng phía dưới:
+```
+function checkout(cart, user) {
+  if (!user) return "Chưa đăng nhập";
+  if (cart.length === 0) return "Giỏ hàng trống";
+  if (user.balance < total(cart)) return "Không đủ tiền";
+  // ... xử lý chính
+}
+```
+Người review code rất thích kiểu viết này.
+::ex a | Xếp loại học lực
+::fn classify
+::prompt
+Viết hàm `classify(score)` (thang 10): từ 8 trở lên là `"Giỏi"`, từ 6.5 là `"Khá"`, từ 5 là `"Trung bình"`, còn lại `"Yếu"`.
+::starter
+function classify(score) {
+
+}
+::tests
+9 ==> "Giỏi"
+8 ==> "Giỏi"
+7 ==> "Khá"
+6.5 ==> "Khá"
+5 ==> "Trung bình"
+4.9 ==> "Yếu"
+0 ==> "Yếu"
+::hint
+Xét từ mức cao xuống thấp bằng `if`, `else if`, `else`.
+::hint
+Chú ý "từ 8 trở lên" là `>=`, không phải `>`. Test 8 và 6.5 kiểm tra đúng chỗ này.
+::sol
+function classify(score) {
+  if (score >= 8) return "Giỏi";
+  if (score >= 6.5) return "Khá";
+  if (score >= 5) return "Trung bình";
+  return "Yếu";
+}
+::note
+Vì mỗi nhánh đều `return`, không cần `else`: hàm dừng ngay khi gặp `return`.
+::ex b | Quy đổi điểm chữ
+::fn letterGrade
+::prompt
+Quy đổi điểm thang 10 sang điểm chữ theo một thang phổ biến ở nhiều trường đại học:
+
+| Điểm | Chữ |
+|---|---|
+| từ 9.5 | A+ |
+| từ 8.5 | A |
+| từ 8.0 | B+ |
+| từ 7.0 | B |
+| từ 6.5 | C+ |
+| từ 5.5 | C |
+| từ 5.0 | D+ |
+| từ 4.0 | D |
+| dưới 4.0 | F |
+
+Viết hàm `letterGrade(score)` trả về chuỗi điểm chữ.
+::starter
+function letterGrade(score) {
+
+}
+::tests
+9.5 ==> "A+"
+9.4 ==> "A"
+8.5 ==> "A"
+8 ==> "B+"
+7.9 ==> "B"
+7 ==> "B"
+6.5 ==> "C+"
+6.4 ==> "C"
+5.5 ==> "C"
+5.4 ==> "D+"
+5 ==> "D+"
+4.9 ==> "D"
+4 ==> "D"
+3.9 ==> "F"
+::hint
+Giống bài trước nhưng nhiều mức hơn. Xét từ trên xuống.
+::hint
+Mỗi mức một dòng `if (score >= ...) return "...";`, dòng cuối `return "F";`.
+::sol
+function letterGrade(score) {
+  if (score >= 9.5) return "A+";
+  if (score >= 8.5) return "A";
+  if (score >= 8) return "B+";
+  if (score >= 7) return "B";
+  if (score >= 6.5) return "C+";
+  if (score >= 5.5) return "C";
+  if (score >= 5) return "D+";
+  if (score >= 4) return "D";
+  return "F";
+}
+::ex c | Thứ trong tuần
+::fn dayName
+::prompt
+Viết hàm `dayName(n)` dùng **switch**: `0` là `"Chủ nhật"`, `1` là `"Thứ hai"`, `2` là `"Thứ ba"`, `3` là `"Thứ tư"`, `4` là `"Thứ năm"`, `5` là `"Thứ sáu"`, `6` là `"Thứ bảy"`. Số khác trả về `"Không hợp lệ"`.
+::starter
+function dayName(n) {
+
+}
+::tests
+0 ==> "Chủ nhật"
+1 ==> "Thứ hai"
+4 ==> "Thứ năm"
+6 ==> "Thứ bảy"
+7 ==> "Không hợp lệ"
+-1 ==> "Không hợp lệ"
+::hint
+Cấu trúc: `switch (n) { case 0: return "Chủ nhật"; ... default: return "Không hợp lệ"; }`
+::hint
+Vì mỗi case đều `return` nên không cần `break`: `return` đã thoát khỏi hàm.
+::sol
+function dayName(n) {
+  switch (n) {
+    case 0: return "Chủ nhật";
+    case 1: return "Thứ hai";
+    case 2: return "Thứ ba";
+    case 3: return "Thứ tư";
+    case 4: return "Thứ năm";
+    case 5: return "Thứ sáu";
+    case 6: return "Thứ bảy";
+    default: return "Không hợp lệ";
+  }
+}
+::ex d | Phí giao hàng
+::fn shippingFee
+::prompt
+Viết hàm `shippingFee(total, isMember)`:
+- Đơn từ 500.000 đồng trở lên: miễn phí (0).
+- Còn lại: thành viên trả 15.000, không phải thành viên trả 30.000.
+::starter
+function shippingFee(total, isMember) {
+
+}
+::tests
+600000, false ==> 0
+500000, false ==> 0
+499999, false ==> 30000
+200000, true ==> 15000
+800000, true ==> 0
+::hint
+Xét điều kiện miễn phí trước, vì nó áp dụng cho cả thành viên và người thường.
+::hint
+Sau đó dùng `isMember` để chọn 15000 hay 30000. Có thể dùng toán tử ba ngôi.
+::sol
+function shippingFee(total, isMember) {
+  if (total >= 500000) return 0;
+  return isMember ? 15000 : 30000;
+}
+::ex e | Lớn nhất trong ba số
+::fn maxOf3
+::prompt
+Viết hàm `maxOf3(a, b, c)` trả về số lớn nhất, **không dùng** `Math.max`.
+::starter
+function maxOf3(a, b, c) {
+
+}
+::tests
+1, 5, 3 ==> 5
+9, 2, 9 ==> 9
+-1, -5, -3 ==> -1
+4, 4, 4 ==> 4
+2, 3, 8 ==> 8
+::hint
+Giả sử `a` lớn nhất, lưu vào một biến `let max = a;`.
+::hint
+So sánh `max` với `b`, rồi với `c`, lớn hơn thì cập nhật `max`.
+::sol
+function maxOf3(a, b, c) {
+  let max = a;
+  if (b > max) max = b;
+  if (c > max) max = c;
+  return max;
+}
+::note
+Cách "giả sử phần tử đầu là lớn nhất rồi cập nhật dần" mở rộng được cho mảng bao nhiêu phần tử cũng được. Bạn sẽ dùng lại nó ở bài vòng lặp.
+::ex f | Sửa lỗi: giá vé
+::fn ticketPrice
+::debug
+::prompt
+Quy định giá vé: **dưới 6 tuổi** miễn phí, **từ 60 tuổi** giá 25.000, còn lại 50.000. Hàm dưới đây cho kết quả sai với người cao tuổi. Tìm và sửa.
+::starter
+function ticketPrice(age) {
+  if (age >= 6) {
+    return 50000;
+  } else if (age >= 60) {
+    return 25000;
+  } else {
+    return 0;
+  }
+}
+::tests
+3 ==> 0
+6 ==> 50000
+30 ==> 50000
+60 ==> 25000
+75 ==> 25000
+::hint
+Thử tính tay với `age = 75`: điều kiện nào đúng **đầu tiên**?
+::hint
+`75 >= 6` đã đúng nên không bao giờ tới được nhánh `>= 60`. Đặt điều kiện hẹp hơn lên trước.
+::sol
+function ticketPrice(age) {
+  if (age < 6) return 0;
+  if (age >= 60) return 25000;
+  return 50000;
+}
+::ex g | Dấu của số
+::fn sign
+::prompt
+Viết hàm `sign(n)` trả về `"dương"`, `"âm"` hoặc `"không"`.
+::starter
+function sign(n) {
+
+}
+::tests
+5 ==> "dương"
+-2 ==> "âm"
+0 ==> "không"
+0.001 ==> "dương"
+::hint
+Ba trường hợp: lớn hơn 0, nhỏ hơn 0, còn lại.
+::hint
+Dùng `if`, `else if`, `else`.
+::sol
+function sign(n) {
+  if (n > 0) return "dương";
+  if (n < 0) return "âm";
+  return "không";
+}
+::quiz
+::q Đoạn code in ra gì?
+::qcode
+const x = 15;
+if (x > 5) {
+  console.log("A");
+} else if (x > 10) {
+  console.log("B");
+} else {
+  console.log("C");
+}
+::opts
++ A
+- B
+- A và B
+- C
+::why
+Điều kiện đầu đã đúng nên các nhánh sau bị bỏ qua, dù `x > 10` cũng đúng.
+::q Quên `break` trong `switch` thì chuyện gì xảy ra?
+- Báo lỗi cú pháp
++ Code chạy tràn xuống case tiếp theo
+- Chỉ chạy `default`
+- Không có gì khác
+::why
+Hiện tượng này gọi là fall-through. Đôi khi dùng cố ý để gộp case, nhưng thường là lỗi.
+::q `const label = n > 0 ? "dương" : "không dương";` với `n = 0` cho ra gì?
+- `"dương"`
++ `"không dương"`
+- `0`
+- Báo lỗi
+::why
+`0 > 0` sai nên lấy giá trị sau dấu hai chấm.
+::q Đoạn nào in ra `"Có"`?
+::qcode
+const items = [];
+if (items) console.log("Có");
+else console.log("Không");
+::opts
++ In ra "Có"
+- In ra "Không"
+- Báo lỗi
+- Không in gì
+::why
+Mảng rỗng là truthy. Muốn kiểm tra mảng có phần tử thì dùng `items.length > 0`.
+::q Guard clause là gì?
+- Một loại lỗi
++ Kiểm tra trường hợp không hợp lệ và return sớm ở đầu hàm để tránh if lồng nhau
+- Câu lệnh `switch` có `default`
+- Từ khoá bảo mật
+::why
+Giúp phần logic chính nằm thẳng hàng, dễ đọc.
+::q `switch` so sánh giá trị bằng gì?
+- `==`
++ `===`
+- `>=`
+- Tuỳ trường hợp
+::why
+`switch ("1")` sẽ không khớp với `case 1`.
+::iv
+::q Khi nào dùng switch thay cho if-else?
+::a
+`switch` hợp khi so **một biểu thức** với nhiều **giá trị cố định** (trạng thái đơn hàng, loại người dùng, mã lệnh): dễ đọc, dễ thêm case. Nhớ `break` (hoặc `return`) để tránh chạy tràn, và `switch` so sánh bằng `===`.
+
+`if-else` hợp với điều kiện **khoảng** (`score >= 8`), điều kiện kết hợp nhiều biến, hoặc logic phức tạp. Khi có quá nhiều case ánh xạ giá trị sang giá trị, có thể dùng object tra cứu thay cho cả hai.
+::q Bạn làm gì để code có nhiều điều kiện dễ đọc hơn?
+::a
+- Dùng **guard clause**: xử lý trường hợp lỗi, không hợp lệ và `return` sớm, tránh lồng nhiều tầng `if`.
+- Đặt tên biến boolean có nghĩa cho điều kiện phức tạp: `const isEligible = age >= 18 && hasId;`.
+- Tách logic thành hàm nhỏ có tên rõ ràng.
+- Ánh xạ giá trị bằng object hoặc `switch` thay cho chuỗi `else if` dài.
+- Không lồng toán tử ba ngôi.
+::terms
+condition | điều kiện |
+branch | nhánh rẽ |
+ternary operator | toán tử ba ngôi | điều kiện ? a : b
+fall-through | chạy tràn | Quên break trong switch.
+guard clause | mệnh đề chặn | Return sớm ở đầu hàm.
+nested | lồng nhau |
+default | mặc định |
+eligible | đủ điều kiện |
+
+::lesson 2-4
+::title Vòng lặp
+::min 150
+::intro
+Máy tính mạnh vì làm một việc hàng triệu lần không biết mệt. Vòng lặp là cách bảo nó làm vậy. Rất nhiều bài live code chỉ là một vòng lặp được nghĩ cho đúng.
+::section Vòng lặp for
+::code
+for (let i = 1; i <= 5; i++) {
+  console.log("Lần thứ", i);
+}
+::md
+Ba phần trong ngoặc, ngăn bằng dấu `;`:
+1. **Khởi tạo:** `let i = 1` chạy một lần lúc đầu.
+2. **Điều kiện:** `i <= 5` được kiểm tra **trước mỗi vòng**; sai thì dừng.
+3. **Bước nhảy:** `i++` chạy **sau mỗi vòng**.
+
+Đếm ngược, nhảy 2:
+::code
+for (let i = 10; i > 0; i -= 2) {
+  console.log(i);
+}
+::section while và do...while
+`while` lặp **khi điều kiện còn đúng**, hợp khi không biết trước số vòng:
+::code
+let money = 100000;
+let days = 0;
+while (money >= 30000) {
+  money -= 30000;   // mỗi ngày tiêu 30.000
+  days++;
+}
+console.log("Đủ tiêu trong", days, "ngày, còn", money);
+::md
+`do...while` chạy khối lệnh **ít nhất một lần** rồi mới kiểm tra điều kiện. Ít dùng, nhưng hợp với kiểu "hỏi người dùng cho tới khi nhập đúng".
+::section break và continue
+::code
+for (let i = 1; i <= 10; i++) {
+  if (i % 2 === 0) continue;  // bỏ qua phần còn lại của vòng này
+  if (i > 7) break;           // thoát hẳn khỏi vòng lặp
+  console.log(i);
+}
+::section Bốn mẫu vòng lặp dùng mãi mãi
+**1. Cộng dồn:**
+::code
+let sum = 0;
+for (let i = 1; i <= 100; i++) sum += i;
+console.log(sum);
+::md
+**2. Đếm:**
+::code
+let count = 0;
+for (let i = 1; i <= 100; i++) {
+  if (i % 7 === 0) count++;
+}
+console.log("Có", count, "số chia hết cho 7");
+::md
+**3. Tìm lớn nhất:** giả sử phần tử đầu lớn nhất, gặp số lớn hơn thì cập nhật (bạn đã làm ở bài trước).
+
+**4. Cờ (flag):** giả sử một điều đúng, gặp phản ví dụ thì lật cờ và dừng sớm:
+::code
+const n = 91;
+let isPrime = n >= 2;
+for (let d = 2; d * d <= n; d++) {
+  if (n % d === 0) {
+    isPrime = false;
+    break;
+  }
+}
+console.log(n, isPrime ? "là số nguyên tố" : "không là số nguyên tố");
+::md
+Vì sao chỉ thử tới căn bậc hai (`d * d <= n`)? Nếu `n = a × b` thì một trong hai số phải nhỏ hơn hoặc bằng căn của n. Nhờ vậy với n = 1.000.000 chỉ cần thử 1.000 số thay vì 1.000.000.
+::section Vòng lặp lồng nhau
+::code
+for (let row = 1; row <= 3; row++) {
+  let line = "";
+  for (let col = 1; col <= 4; col++) {
+    line += row * col + "\t";
+  }
+  console.log(line);
+}
+::md
+Vòng trong chạy **hết** mỗi lần vòng ngoài chạy một lần: tổng cộng 3 × 4 = 12 lần.
+::section Vòng lặp vô hạn
+Nếu điều kiện không bao giờ sai, vòng lặp chạy mãi và treo chương trình. Nguyên nhân hay gặp: quên tăng biến đếm trong `while`, hoặc biến đếm đi sai chiều. Trong app này, code chạy quá 2,5 giây sẽ tự dừng. Trong terminal, bấm **Ctrl+C**.
+::ex a | Tổng từ 1 đến n
+::fn sumTo
+::prompt
+Viết hàm `sumTo(n)` trả về tổng `1 + 2 + ... + n`. Nếu `n < 1` thì trả về `0`. Dùng vòng lặp.
+::starter
+function sumTo(n) {
+
+}
+::tests
+5 ==> 15
+1 ==> 1
+0 ==> 0
+100 ==> 5050
+-3 ==> 0
+::hint
+Mẫu cộng dồn: một biến tổng bắt đầu từ 0, vòng `for` từ 1 tới n.
+::hint
+Khi n nhỏ hơn 1, vòng lặp không chạy lần nào, tổng giữ nguyên 0. Không cần `if` riêng.
+::sol
+function sumTo(n) {
+  let sum = 0;
+  for (let i = 1; i <= n; i++) {
+    sum += i;
+  }
+  return sum;
+}
+::note
+Còn có công thức `n * (n + 1) / 2` chạy tức thì. Nếu người phỏng vấn hỏi "nhanh hơn được không", đây là câu trả lời.
+::ex b | Giai thừa
+::fn factorial
+::prompt
+Viết hàm `factorial(n)` tính `n! = 1 × 2 × ... × n`. Quy ước `0! = 1`.
+::starter
+function factorial(n) {
+
+}
+::tests
+0 ==> 1
+1 ==> 1
+5 ==> 120
+10 ==> 3628800
+::hint
+Giống cộng dồn, nhưng là nhân dồn. Biến kết quả phải bắt đầu bằng 1, không phải 0.
+::hint
+Vòng lặp từ 2 tới n, mỗi vòng `result *= i`.
+::sol
+function factorial(n) {
+  let result = 1;
+  for (let i = 2; i <= n; i++) {
+    result *= i;
+  }
+  return result;
+}
+::ex c | Số nguyên tố
+::fn isPrime
+::prompt
+Viết hàm `isPrime(n)`: số nguyên tố là số lớn hơn 1 và chỉ chia hết cho 1 và chính nó.
+::starter
+function isPrime(n) {
+
+}
+::tests
+0 ==> false
+1 ==> false
+2 ==> true
+9 ==> false
+17 ==> true
+97 ==> true
+100 ==> false
+::hint
+Số nhỏ hơn 2 thì trả về `false` ngay (guard clause).
+::hint
+Thử chia cho các số `d` từ 2 tới khi `d * d <= n`. Chia hết thì `return false` ngay.
+::hint
+Thử hết mà không chia hết số nào thì `return true` ở sau vòng lặp.
+::sol
+function isPrime(n) {
+  if (n < 2) return false;
+  for (let d = 2; d * d <= n; d++) {
+    if (n % d === 0) return false;
+  }
+  return true;
+}
+::ex d | Tổng các chữ số
+::fn sumDigits
+::prompt
+Viết hàm `sumDigits(n)` trả về tổng các chữ số của số nguyên `n`. Với số âm thì bỏ dấu trừ. **Không** chuyển số sang chuỗi, hãy dùng `%` và phép chia.
+::starter
+function sumDigits(n) {
+
+}
+::tests
+123 ==> 6
+9 ==> 9
+0 ==> 0
+9999 ==> 36
+-45 ==> 9
+::hint
+`n % 10` là chữ số cuối. `Math.floor(n / 10)` là số còn lại sau khi bỏ chữ số cuối.
+::hint
+Lặp bằng `while (n > 0)`: lấy chữ số cuối cộng vào tổng, rồi bỏ chữ số cuối. Nhớ `Math.abs` trước.
+::sol
+function sumDigits(n) {
+  n = Math.abs(n);
+  let sum = 0;
+  while (n > 0) {
+    sum += n % 10;
+    n = Math.floor(n / 10);
+  }
+  return sum;
+}
+::ex e | Đảo ngược số
+::fn reverseNumber
+::prompt
+Viết hàm `reverseNumber(n)` đảo ngược các chữ số của số nguyên không âm `n`: `123` thành `321`, `1200` thành `21`. Không dùng chuỗi.
+::starter
+function reverseNumber(n) {
+
+}
+::tests
+123 ==> 321
+1200 ==> 21
+5 ==> 5
+0 ==> 0
+908 ==> 809
+::hint
+Giống bài trước: tách chữ số cuối bằng `% 10`.
+::hint
+Xây số kết quả: mỗi lần lấy được chữ số `d`, cập nhật `result = result * 10 + d`.
+::sol
+function reverseNumber(n) {
+  let result = 0;
+  while (n > 0) {
+    result = result * 10 + (n % 10);
+    n = Math.floor(n / 10);
+  }
+  return result;
+}
+::ex f | FizzBuzz
+::out
+::prompt
+Bài phỏng vấn kinh điển nhất mọi thời. In các số từ 1 đến 15, mỗi số một dòng, nhưng:
+- số chia hết cho 3 thì in `Fizz`,
+- chia hết cho 5 thì in `Buzz`,
+- chia hết cho cả 3 và 5 thì in `FizzBuzz`.
+::expect
+1
+2
+Fizz
+4
+Buzz
+Fizz
+7
+8
+Fizz
+Buzz
+11
+Fizz
+13
+14
+FizzBuzz
+::starter
+for (let i = 1; i <= 15; i++) {
+  // in ra theo luật FizzBuzz
+}
+::hint
+Thứ tự điều kiện là mấu chốt: trường hợp nào phải kiểm tra **đầu tiên**?
+::hint
+Kiểm tra "chia hết cho cả 3 và 5" (tức chia hết cho 15) trước, rồi mới tới 3, tới 5, còn lại in số.
+::sol
+for (let i = 1; i <= 15; i++) {
+  if (i % 15 === 0) console.log("FizzBuzz");
+  else if (i % 3 === 0) console.log("Fizz");
+  else if (i % 5 === 0) console.log("Buzz");
+  else console.log(i);
+}
+::ex g | Tam giác sao
+::out
+::prompt
+Với `n = 5`, in ra tam giác: dòng thứ `i` có `i` dấu sao. Dùng hai vòng lặp lồng nhau.
+::expect
+*
+**
+***
+****
+*****
+::starter
+const n = 5;
+// in tam giác n dòng
+::hint
+Vòng ngoài chạy theo dòng `i` từ 1 tới n. Mỗi dòng bắt đầu bằng một chuỗi rỗng `let line = "";`.
+::hint
+Vòng trong chạy `i` lần, mỗi lần `line += "*";`. Hết vòng trong thì `console.log(line)`.
+::sol
+const n = 5;
+for (let i = 1; i <= n; i++) {
+  let line = "";
+  for (let j = 1; j <= i; j++) {
+    line += "*";
+  }
+  console.log(line);
+}
+::note
+Cách ngắn hơn: `"*".repeat(i)`. Nhưng hai vòng lồng nhau là thứ người phỏng vấn muốn thấy bạn viết được.
+::ex h | Sửa lỗi: vòng lặp không dừng
+::fn sumEven
+::debug
+::prompt
+Hàm tính tổng các số chẵn từ 0 tới `n`, nhưng chạy mãi không dừng. Tìm và sửa.
+::starter
+function sumEven(n) {
+  let total = 0;
+  let i = 0;
+  while (i <= n) {
+    if (i % 2 === 0) total += i;
+  }
+  return total;
+}
+::tests
+4 ==> 6
+0 ==> 0
+10 ==> 30
+5 ==> 6
+::hint
+App báo "chạy quá lâu": dấu hiệu của vòng lặp vô hạn. Điều kiện `i <= n` có bao giờ sai không?
+::hint
+Biến `i` không bao giờ thay đổi. Thêm `i++` ở cuối thân vòng lặp.
+::sol
+function sumEven(n) {
+  let total = 0;
+  let i = 0;
+  while (i <= n) {
+    if (i % 2 === 0) total += i;
+    i++;
+  }
+  return total;
+}
+::note
+Có thể nhảy 2 luôn: `for (let i = 0; i <= n; i += 2) total += i;`: không cần `if`, chạy nhanh gấp đôi.
+::quiz
+::q Vòng lặp chạy bao nhiêu lần?
+::qcode
+for (let i = 0; i < 10; i += 3) {
+  console.log(i);
+}
+::opts
+- 3
++ 4
+- 10
+- 3.33
+::why
+i = 0, 3, 6, 9. Tới 12 thì điều kiện sai.
+::q `continue` làm gì?
+- Thoát hẳn khỏi vòng lặp
++ Bỏ qua phần còn lại của vòng hiện tại, sang vòng tiếp theo
+- Tạm dừng chương trình
+- Chạy lại từ đầu hàm
+::why
+`break` mới là thoát hẳn.
+::q Khi nào nên dùng `while` thay cho `for`?
+- Khi biết chính xác số vòng
++ Khi không biết trước số vòng, chỉ biết điều kiện dừng
+- Không bao giờ
+- Khi lặp qua mảng
+::why
+Ví dụ: chia đôi một số cho tới khi nhỏ hơn 1, đọc dữ liệu cho tới khi hết.
+::q Biến tích (nhân dồn) nên khởi tạo bằng giá trị nào?
+- 0
++ 1
+- `null`
+- `undefined`
+::why
+Bắt đầu bằng 0 thì nhân gì cũng ra 0.
+::q Vòng lặp lồng: ngoài chạy 4 lần, trong chạy 5 lần. Thân vòng trong chạy tổng cộng bao nhiêu lần?
+- 9
++ 20
+- 5
+- 45
+::why
+Mỗi lần vòng ngoài chạy, vòng trong chạy đủ 5 lần: 4 × 5 = 20.
+::q `do...while` khác `while` ở điểm nào?
++ `do...while` chạy thân vòng ít nhất một lần
+- `do...while` nhanh hơn
+- `while` không có điều kiện
+- Không khác
+::why
+`do...while` kiểm tra điều kiện sau khi chạy thân vòng.
+::iv
+::q Viết FizzBuzz và giải thích cách bạn nghĩ.
+::a
+Ý chính người phỏng vấn muốn nghe: **thứ tự điều kiện**. Số chia hết cho 15 cũng chia hết cho 3 và 5, nên phải kiểm tra 15 (hoặc `i % 3 === 0 && i % 5 === 0`) **trước**, nếu không sẽ in Fizz thay vì FizzBuzz.
+
+```
+for (let i = 1; i <= n; i++) {
+  if (i % 15 === 0) console.log("FizzBuzz");
+  else if (i % 3 === 0) console.log("Fizz");
+  else if (i % 5 === 0) console.log("Buzz");
+  else console.log(i);
+}
+```
+Điểm cộng: nói được độ phức tạp O(n), và cách mở rộng khi có thêm luật (ví dụ 7 là "Bazz") bằng cách ghép chuỗi theo từng luật thay vì viết thêm nhiều nhánh.
+::q break và continue khác nhau thế nào?
+::a
+- `break`: thoát **hẳn** khỏi vòng lặp (hoặc khỏi `switch`) gần nhất, code chạy tiếp sau vòng lặp.
+- `continue`: bỏ qua **phần còn lại của vòng hiện tại**, nhảy sang vòng tiếp theo (vẫn kiểm tra điều kiện như thường).
+
+Ví dụ: tìm phần tử đầu tiên thoả điều kiện thì `break` khi tìm thấy để đỡ tốn thời gian; bỏ qua phần tử không hợp lệ thì `continue`.
+::q Làm sao tránh vòng lặp vô hạn?
+::a
+- Đảm bảo điều kiện dừng có thể trở thành sai: biến đếm phải thay đổi đúng chiều sau mỗi vòng.
+- Với `while`, đặt lệnh cập nhật biến đếm ở chỗ chắc chắn chạy (cẩn thận với `continue` nhảy qua lệnh cập nhật).
+- Ưu tiên `for` khi biết số vòng, vì phần cập nhật nằm ngay trên dòng khai báo.
+- Với vòng lặp phụ thuộc dữ liệu bên ngoài (mạng, người dùng), thêm giới hạn số lần thử tối đa.
+::terms
+loop | vòng lặp |
+iteration | một vòng lặp | Mỗi lần chạy thân vòng.
+condition | điều kiện |
+increment | tăng lên | i++
+decrement | giảm xuống | i--
+infinite loop | vòng lặp vô hạn |
+nested loop | vòng lặp lồng nhau |
+accumulator | biến tích luỹ | Biến cộng dồn hoặc nhân dồn.
+flag | cờ | Biến true/false đánh dấu một trạng thái.
+prime number | số nguyên tố |
+factorial | giai thừa |

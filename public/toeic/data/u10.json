@@ -1,0 +1,1674 @@
+{
+"en": "Jobs",
+"vi": "Việc làm",
+"goals": [
+"Nói về công việc mong muốn: salary, flexible hours, job security, benefits…",
+"Hiểu quy trình xin việc: look for, apply, fill in a form, interview.",
+"Dùng **thì hiện tại hoàn thành** (have/has + V3) để nói về kinh nghiệm.",
+"Dùng **just, already, yet, for, since** và phân biệt **been / gone**.",
+"Phát âm /tʃ/ – /dʒ/ (cheap – jeep) và /m/, /n/, /ŋ/."
+],
+"vocabIntro": [
+{
+"t": "tip",
+"vi": "Quy trình xin việc: **look for** a job → **apply** for it → **fill in** the application **form** → have an **interview** → get the job!"
+},
+{
+"t": "tip",
+"vi": "Họ từ: employ (tuyển) → employed (có việc) → **unemployed** (thất nghiệp) → **unemployment** (nạn thất nghiệp)."
+}
+],
+"vocab": [
+{
+"w": "job",
+"pos": "n",
+"ipa": "/dʒɑːb/",
+"vi": "công việc, việc làm",
+"ex": "I have a new job at a bank.",
+"exVi": "Tôi có công việc mới ở một ngân hàng.",
+"ex2": "Is it hard to find a job in this city?",
+"ex2Vi": "Tìm việc ở thành phố này có khó không?",
+"tip": "job đếm được (a job); work không đếm được."
+},
+{
+"w": "salary",
+"pos": "n",
+"ipa": "/ˈsæləri/",
+"vi": "tiền lương (theo tháng/năm)",
+"ex": "The salary is good, but the hours are long.",
+"exVi": "Lương thì tốt nhưng giờ làm dài.",
+"ex2": "She gets her salary at the end of the month.",
+"ex2Vi": "Cô ấy nhận lương vào cuối tháng."
+},
+{
+"w": "friendly",
+"pos": "adj",
+"ipa": "/ˈfrendli/",
+"vi": "thân thiện",
+"ex": "My new boss is very friendly.",
+"exVi": "Sếp mới của tôi rất thân thiện.",
+"ex2": "We want friendly staff who like people.",
+"ex2Vi": "Chúng tôi cần nhân viên thân thiện, thích giao tiếp.",
+"tip": "friend + -ly → thân thiện (là tính từ, không phải trạng từ)."
+},
+{
+"w": "colleague",
+"pos": "n",
+"ipa": "/ˈkɑːliːɡ/",
+"vi": "đồng nghiệp",
+"ex": "My colleague helped me with the report.",
+"exVi": "Đồng nghiệp đã giúp tôi làm báo cáo.",
+"ex2": "I have lunch with a colleague every day.",
+"ex2Vi": "Ngày nào tôi cũng ăn trưa với một đồng nghiệp.",
+"tip": "Đọc KÁ-li-g. Đồng nghĩa: coworker."
+},
+{
+"w": "holiday",
+"pos": "n",
+"ipa": "/ˈhɑːlədeɪ/",
+"vi": "kỳ nghỉ, ngày nghỉ",
+"ex": "Workers get 12 days of paid holiday a year.",
+"exVi": "Người lao động được 12 ngày nghỉ có lương mỗi năm.",
+"ex2": "I'm going on holiday next week.",
+"ex2Vi": "Tuần sau tôi đi nghỉ.",
+"tip": "Anh-Mỹ hay nói vacation."
+},
+{
+"w": "job security",
+"pos": "n",
+"ipa": "/ˈdʒɑːb sɪˌkjʊrəti/",
+"vi": "sự ổn định công việc",
+"ex": "Government jobs offer good job security.",
+"exVi": "Việc làm nhà nước có sự ổn định cao.",
+"ex2": "For me, job security is more important than salary.",
+"ex2Vi": "Với tôi, sự ổn định quan trọng hơn lương.",
+"tip": "security = sự an toàn, an ninh."
+},
+{
+"w": "flexible",
+"pos": "adj",
+"ipa": "/ˈfleksəbl/",
+"vi": "linh hoạt",
+"ex": "I like this job because the hours are flexible.",
+"exVi": "Tôi thích công việc này vì giờ giấc linh hoạt.",
+"ex2": "Do you have flexible working hours?",
+"ex2Vi": "Bạn có giờ làm linh hoạt không?"
+},
+{
+"w": "opportunity",
+"pos": "n",
+"ipa": "/ˌɑːpərˈtuːnəti/",
+"vi": "cơ hội",
+"ex": "This job is a great opportunity for me.",
+"exVi": "Công việc này là một cơ hội lớn với tôi.",
+"ex2": "The company gives young people an opportunity to learn.",
+"ex2Vi": "Công ty cho người trẻ cơ hội học hỏi.",
+"tip": "Nhấn âm “TU”: o-pơ-TU-nơ-ti."
+},
+{
+"w": "promotion",
+"pos": "n",
+"ipa": "/prəˈmoʊʃn/",
+"vi": "sự thăng chức",
+"ex": "She got a promotion last month.",
+"exVi": "Tháng trước cô ấy được thăng chức.",
+"ex2": "If you work hard, you will get a promotion.",
+"ex2Vi": "Nếu chăm chỉ, bạn sẽ được thăng chức.",
+"tip": "get a promotion = được thăng chức. promote (v) = thăng chức."
+},
+{
+"w": "pay",
+"pos": "v",
+"ipa": "/peɪ/",
+"vi": "trả (lương, tiền)",
+"ex": "Do they pay well?",
+"exVi": "Họ trả lương có cao không?",
+"ex2": "They pay extra for weekend work.",
+"ex2Vi": "Họ trả thêm tiền cho việc làm cuối tuần.",
+"tip": "pay (danh từ) = tiền lương nói chung."
+},
+{
+"w": "training",
+"pos": "n",
+"ipa": "/ˈtreɪnɪŋ/",
+"vi": "sự đào tạo",
+"ex": "New staff get two weeks of training.",
+"exVi": "Nhân viên mới được đào tạo hai tuần.",
+"ex2": "The company offers free training courses.",
+"ex2Vi": "Công ty có các khoá đào tạo miễn phí.",
+"tip": "train (đào tạo) + -ing."
+},
+{
+"w": "sick pay",
+"pos": "n",
+"ipa": "/ˈsɪk peɪ/",
+"vi": "lương ngày nghỉ ốm",
+"ex": "Do you get sick pay at your company?",
+"exVi": "Công ty bạn có trả lương ngày nghỉ ốm không?",
+"ex2": "Full-time workers receive sick pay.",
+"ex2Vi": "Nhân viên toàn thời gian được hưởng lương khi nghỉ ốm."
+},
+{
+"w": "look for",
+"pos": "phr v",
+"ipa": "/lʊk fɔːr/",
+"vi": "tìm kiếm",
+"ex": "Where did you look for jobs?",
+"exVi": "Bạn đã tìm việc ở đâu?",
+"ex2": "Many graduates look for jobs online.",
+"ex2Vi": "Nhiều sinh viên mới tốt nghiệp tìm việc trên mạng.",
+"tip": "Đang tìm: I'm looking for a job."
+},
+{
+"w": "interview",
+"pos": "n",
+"ipa": "/ˈɪntərvjuː/",
+"vi": "buổi phỏng vấn",
+"ex": "I have a job interview tomorrow.",
+"exVi": "Mai tôi có buổi phỏng vấn xin việc.",
+"ex2": "The interview lasted one hour.",
+"ex2Vi": "Buổi phỏng vấn kéo dài một tiếng.",
+"tip": "interviewer = người phỏng vấn; interviewee = người được phỏng vấn."
+},
+{
+"w": "apply",
+"pos": "v",
+"ipa": "/əˈplaɪ/",
+"vi": "ứng tuyển, nộp đơn",
+"ex": "I want to apply for this job.",
+"exVi": "Tôi muốn ứng tuyển vị trí này.",
+"ex2": "You can apply online.",
+"ex2Vi": "Bạn có thể nộp đơn trên mạng.",
+"tip": "apply for + vị trí/công việc."
+},
+{
+"w": "application",
+"pos": "n",
+"ipa": "/ˌæplɪˈkeɪʃn/",
+"vi": "đơn ứng tuyển, hồ sơ",
+"ex": "Please send your application by Friday.",
+"exVi": "Vui lòng gửi đơn ứng tuyển trước thứ Sáu.",
+"ex2": "I have sent my application to three companies.",
+"ex2Vi": "Tôi đã gửi đơn ứng tuyển cho ba công ty.",
+"tip": "apply (v) → application (n)."
+},
+{
+"w": "fill in",
+"pos": "phr v",
+"ipa": "/fɪl ɪn/",
+"vi": "điền (vào mẫu đơn)",
+"ex": "Please fill in this form.",
+"exVi": "Vui lòng điền vào mẫu đơn này.",
+"ex2": "You need to fill in your name and address.",
+"ex2Vi": "Bạn cần điền tên và địa chỉ.",
+"tip": "Anh-Mỹ hay nói fill out."
+},
+{
+"w": "form",
+"pos": "n",
+"ipa": "/fɔːrm/",
+"vi": "mẫu đơn, tờ khai",
+"ex": "Write your phone number on the form.",
+"exVi": "Ghi số điện thoại của bạn vào mẫu đơn.",
+"ex2": "This application form is two pages long.",
+"ex2Vi": "Mẫu đơn ứng tuyển này dài hai trang."
+},
+{
+"w": "unemployed",
+"pos": "adj",
+"ipa": "/ˌʌnɪmˈplɔɪd/",
+"vi": "thất nghiệp",
+"ex": "He has been unemployed for six months.",
+"exVi": "Anh ấy đã thất nghiệp sáu tháng.",
+"ex2": "Many young people are unemployed after graduation.",
+"ex2Vi": "Nhiều người trẻ thất nghiệp sau khi tốt nghiệp.",
+"tip": "un- (không) + employed (có việc làm)."
+},
+{
+"w": "unemployment",
+"pos": "n",
+"ipa": "/ˌʌnɪmˈplɔɪmənt/",
+"vi": "tình trạng thất nghiệp",
+"ex": "Unemployment is a big problem for young people.",
+"exVi": "Thất nghiệp là vấn đề lớn với người trẻ.",
+"ex2": "The government wants to reduce unemployment.",
+"ex2Vi": "Chính phủ muốn giảm tỷ lệ thất nghiệp."
+},
+{
+"w": "benefit",
+"pos": "n",
+"ipa": "/ˈbenɪfɪt/",
+"vi": "phúc lợi, lợi ích",
+"ex": "Health insurance is a benefit of this job.",
+"exVi": "Bảo hiểm y tế là một phúc lợi của công việc này.",
+"ex2": "What is the main benefit of working from home?",
+"ex2Vi": "Lợi ích chính của làm việc tại nhà là gì?",
+"tip": "benefits (số nhiều) = phúc lợi: bảo hiểm, nghỉ phép…"
+},
+{
+"w": "earn",
+"pos": "v",
+"ipa": "/ɜːrn/",
+"vi": "kiếm (tiền)",
+"ex": "How much do you earn a month?",
+"exVi": "Bạn kiếm được bao nhiêu một tháng?",
+"ex2": "She works hard to earn money for her family.",
+"ex2Vi": "Cô ấy làm việc chăm chỉ để kiếm tiền cho gia đình.",
+"tip": "earn money = kiếm tiền bằng sức lao động."
+}
+],
+"grammar": [
+{
+"id": "g1",
+"en": "Present Perfect Tense (1)",
+"vi": "Hiện tại hoàn thành (1): công thức & kinh nghiệm",
+"blocks": [
+{
+"t": "p",
+"vi": "Thì hiện tại hoàn thành nối **quá khứ với hiện tại**. Dùng để nói về **kinh nghiệm** (đã từng làm gì) mà **không nói rõ thời điểm**."
+},
+{
+"t": "table",
+"head": [
+"Chủ ngữ",
+"Công thức",
+"Ví dụ"
+],
+"rows": [
+[
+"I / You / We / They",
+"have + V3",
+"I have worked in a bank."
+],
+[
+"He / She / It",
+"has + V3",
+"She has visited Japan."
+]
+]
+},
+{
+"t": "p",
+"vi": "Động từ có quy tắc: V3 = V-ed (work → worked). Bất quy tắc phải học: be → been, do → done, go → gone, see → seen, write → written, eat → eaten, take → taken, have → had, meet → met, find → found.",
+"h": "V3 (quá khứ phân từ)"
+},
+{
+"t": "ex",
+"en": "I have had three jobs.",
+"vi": "Tôi đã làm ba công việc."
+},
+{
+"t": "ex",
+"en": "She has never worked abroad.",
+"vi": "Cô ấy chưa bao giờ làm việc ở nước ngoài."
+},
+{
+"t": "ex",
+"en": "Have you ever been to an interview? – Yes, I have.",
+"vi": "Bạn đã từng đi phỏng vấn chưa? – Rồi."
+},
+{
+"t": "ex",
+"en": "He hasn't applied for the job.",
+"vi": "Anh ấy chưa nộp đơn ứng tuyển."
+},
+{
+"t": "p",
+"vi": "**Have you ever…?** = Bạn đã bao giờ… chưa? **never** = chưa bao giờ.",
+"h": "ever / never"
+},
+{
+"t": "tip",
+"vi": "Viết tắt: I've, you've, she's (= she has). Phủ định: haven't, hasn't."
+},
+{
+"t": "err",
+"wrong": "I have work here for two years.",
+"right": "I have worked here for two years.",
+"vi": "Sau have dùng V3."
+},
+{
+"t": "err",
+"wrong": "She have finished.",
+"right": "She has finished.",
+"vi": "she → has."
+}
+],
+"quiz": [
+{
+"q": "I ___ worked in a hotel.",
+"o": [
+"have",
+"has",
+"am"
+],
+"a": 0,
+"why": "I → have."
+},
+{
+"q": "She has ___ three interviews this week.",
+"o": [
+"had",
+"have",
+"having"
+],
+"a": 0,
+"why": "has + V3 (have → had)."
+},
+{
+"q": "___ you ever applied for a job online?",
+"o": [
+"Have",
+"Has",
+"Did"
+],
+"a": 0,
+"why": "you → Have."
+},
+{
+"q": "He has never ___ abroad.",
+"o": [
+"worked",
+"work",
+"working"
+],
+"a": 0,
+"why": "has + V3."
+},
+{
+"q": "Have you ever been to Japan? – No, I ___.",
+"o": [
+"haven't",
+"didn't",
+"don't"
+],
+"a": 0,
+"why": "Have…? → No, I haven't."
+},
+{
+"q": "They ___ met the new manager.",
+"o": [
+"haven't",
+"hasn't",
+"didn't have"
+],
+"a": 0,
+"why": "they → haven't."
+},
+{
+"q": "",
+"o": [
+"written",
+"wrote",
+"writed"
+],
+"a": 0,
+"why": "write → wrote → written.",
+"qvi": "V3 của “write” là:"
+},
+{
+"q": "",
+"o": [
+"gone",
+"went",
+"goed"
+],
+"a": 0,
+"why": "go → went → gone.",
+"qvi": "V3 của “go” là:"
+},
+{
+"t": "type",
+"q": "I ___ never worked part-time.",
+"ans": "have",
+"why": "I → have."
+},
+{
+"t": "type",
+"q": "She has ___ a new job. (find)",
+"ans": "found",
+"why": "find → found → found."
+},
+{
+"t": "type",
+"q": "___ you ever had a job interview?",
+"ans": "Have",
+"why": "you → Have."
+}
+],
+"bank": {
+"reuse": false,
+"words": [
+"have",
+"has",
+"haven't",
+"hasn't",
+"ever"
+],
+"items": [
+{
+"s": "I ___ worked in three companies.",
+"a": "have",
+"vi": "Tôi đã làm ở ba công ty."
+},
+{
+"s": "My sister ___ never been unemployed.",
+"a": "has",
+"vi": "Chị tôi chưa bao giờ thất nghiệp."
+},
+{
+"s": "We ___ met the new boss. Maybe tomorrow.",
+"a": "haven't",
+"vi": "Chúng tôi chưa gặp sếp mới. Có lẽ ngày mai."
+},
+{
+"s": "He ___ applied for the job. He forgot.",
+"a": "hasn't",
+"vi": "Anh ấy chưa nộp đơn. Anh ấy quên."
+},
+{
+"s": "Have you ___ worked at night?",
+"a": "ever",
+"vi": "Bạn đã từng làm ca đêm chưa?"
+}
+]
+}
+},
+{
+"id": "g2",
+"en": "Present Perfect Tense (2)",
+"vi": "Hiện tại hoàn thành (2): just, already, yet & so với quá khứ đơn",
+"blocks": [
+{
+"t": "p",
+"vi": "**just** = vừa mới, **already** = đã … rồi: đứng **giữa have/has và V3**. **yet** = chưa (phủ định) / chưa? (câu hỏi): đứng **cuối câu**."
+},
+{
+"t": "ex",
+"en": "I have just sent my application.",
+"vi": "Tôi vừa gửi đơn ứng tuyển."
+},
+{
+"t": "ex",
+"en": "She has already finished the training.",
+"vi": "Cô ấy đã hoàn thành khoá đào tạo rồi."
+},
+{
+"t": "ex",
+"en": "Have you had the interview yet?",
+"vi": "Bạn đã phỏng vấn chưa?"
+},
+{
+"t": "ex",
+"en": "They haven't called me yet.",
+"vi": "Họ vẫn chưa gọi cho tôi."
+},
+{
+"t": "p",
+"vi": "Có **thời điểm cụ thể** trong quá khứ (yesterday, last week, in 2020) → **quá khứ đơn**. Không nói thời điểm → **hiện tại hoàn thành**.",
+"h": "Hoàn thành hay quá khứ đơn?"
+},
+{
+"t": "ex",
+"en": "I have worked in a bank.",
+"vi": "Tôi đã từng làm ở ngân hàng. (không nói khi nào)"
+},
+{
+"t": "ex",
+"en": "I worked in a bank in 2022.",
+"vi": "Tôi làm ở ngân hàng năm 2022. (có thời điểm)"
+},
+{
+"t": "tip",
+"vi": "Thấy **yesterday, ago, last…, in + năm** → quá khứ đơn. Thấy **just, already, yet, ever, never** → hiện tại hoàn thành."
+},
+{
+"t": "err",
+"wrong": "I have seen him yesterday.",
+"right": "I saw him yesterday.",
+"vi": "Có yesterday → quá khứ đơn."
+},
+{
+"t": "err",
+"wrong": "Have you finished already yet?",
+"right": "Have you finished yet?",
+"vi": "Câu hỏi dùng yet ở cuối."
+}
+],
+"quiz": [
+{
+"q": "I have ___ finished my report. Here it is.",
+"o": [
+"just",
+"yet",
+"ever"
+],
+"a": 0,
+"why": "Vừa mới xong → just."
+},
+{
+"q": "Have you sent the email ___?",
+"o": [
+"yet",
+"just",
+"already"
+],
+"a": 0,
+"why": "Câu hỏi “chưa?” → yet cuối câu."
+},
+{
+"q": "She has ___ signed the contract.",
+"o": [
+"already",
+"yet",
+"ago"
+],
+"a": 0,
+"why": "Đã… rồi → already."
+},
+{
+"q": "I ___ him at the interview last week.",
+"o": [
+"met",
+"have met",
+"meet"
+],
+"a": 0,
+"why": "last week → quá khứ đơn."
+},
+{
+"q": "They haven't paid me ___.",
+"o": [
+"yet",
+"already",
+"just"
+],
+"a": 0,
+"why": "Phủ định “chưa” → yet."
+},
+{
+"q": "We ___ to Japan in 2019.",
+"o": [
+"went",
+"have gone",
+"go"
+],
+"a": 0,
+"why": "in 2019 → quá khứ đơn."
+},
+{
+"q": "He has ___ got a promotion! Let's celebrate.",
+"o": [
+"just",
+"yet",
+"never"
+],
+"a": 0,
+"why": "Vừa mới → just."
+},
+{
+"q": "___ you ever worked at night?",
+"o": [
+"Have",
+"Did",
+"Do"
+],
+"a": 0,
+"why": "ever → Have you ever…?"
+},
+{
+"t": "type",
+"q": "I ___ my application yesterday. (send)",
+"ans": "sent",
+"why": "yesterday → quá khứ đơn: sent."
+},
+{
+"t": "type",
+"q": "She has ___ left the office. You missed her by one minute.",
+"ans": "just",
+"why": "vừa mới → just."
+},
+{
+"t": "type",
+"q": "Have you filled in the form ___?",
+"ans": "yet",
+"why": "Câu hỏi → yet."
+}
+],
+"bank": {
+"reuse": false,
+"words": [
+"just",
+"already",
+"yet",
+"ago",
+"Have"
+],
+"items": [
+{
+"s": "The new manager has ___ arrived. He is in the meeting room now.",
+"a": "just",
+"vi": "Quản lý mới vừa đến. Anh ấy đang ở phòng họp."
+},
+{
+"s": "I've ___ read this email. I read it this morning.",
+"a": "already",
+"vi": "Tôi đọc email này rồi. Tôi đọc sáng nay."
+},
+{
+"s": "We haven't hired anyone ___.",
+"a": "yet",
+"vi": "Chúng tôi vẫn chưa tuyển được ai."
+},
+{
+"s": "I started this job two years ___.",
+"a": "ago",
+"vi": "Tôi bắt đầu công việc này hai năm trước."
+},
+{
+"s": "___ you ever had a part-time job?",
+"a": "Have",
+"vi": "Bạn đã từng làm bán thời gian chưa?"
+}
+]
+}
+},
+{
+"id": "g3",
+"en": "\"For\" & \"Since\" in Present Perfect Tense",
+"vi": "For và Since với hiện tại hoàn thành",
+"blocks": [
+{
+"t": "p",
+"vi": "Dùng hiện tại hoàn thành với **for / since** để nói việc **bắt đầu trong quá khứ và vẫn còn đến bây giờ**."
+},
+{
+"t": "table",
+"head": [
+"",
+"Dùng với",
+"Ví dụ"
+],
+"rows": [
+[
+"for",
+"một **khoảng** thời gian",
+"for two years, for six months, for a long time"
+],
+[
+"since",
+"một **mốc** thời gian",
+"since 2020, since Monday, since I was 18"
+]
+]
+},
+{
+"t": "ex",
+"en": "I have worked here for five years.",
+"vi": "Tôi đã làm ở đây được năm năm (và vẫn đang làm)."
+},
+{
+"t": "ex",
+"en": "She has been a nurse since 2019.",
+"vi": "Cô ấy làm y tá từ năm 2019."
+},
+{
+"t": "ex",
+"en": "How long have you been unemployed? – For three months.",
+"vi": "Bạn thất nghiệp bao lâu rồi? – Ba tháng."
+},
+{
+"t": "p",
+"vi": "Hỏi bao lâu: **How long have you + V3…?**",
+"h": "How long…?"
+},
+{
+"t": "tip",
+"vi": "Mẹo: đếm được (2 năm, 3 tháng) → **for**. Có mốc (năm 2020, thứ Hai) → **since**."
+},
+{
+"t": "err",
+"wrong": "I have worked here since five years.",
+"right": "I have worked here for five years.",
+"vi": "five years là khoảng → for."
+},
+{
+"t": "err",
+"wrong": "I work here for five years.",
+"right": "I have worked here for five years.",
+"vi": "Vẫn còn đến hiện tại → hiện tại hoàn thành."
+}
+],
+"quiz": [
+{
+"q": "I have lived in Hanoi ___ 2018.",
+"o": [
+"since",
+"for"
+],
+"a": 0,
+"why": "2018 là mốc → since."
+},
+{
+"q": "She has worked at the bank ___ ten years.",
+"o": [
+"for",
+"since"
+],
+"a": 0,
+"why": "ten years là khoảng → for."
+},
+{
+"q": "We have known each other ___ we were children.",
+"o": [
+"since",
+"for"
+],
+"a": 0,
+"why": "Mốc (từ khi còn nhỏ) → since."
+},
+{
+"q": "He has been unemployed ___ six months.",
+"o": [
+"for",
+"since"
+],
+"a": 0,
+"why": "six months → for."
+},
+{
+"q": "___ have you worked here? – For two years.",
+"o": [
+"How long",
+"How many",
+"When"
+],
+"a": 0,
+"why": "Hỏi bao lâu → How long."
+},
+{
+"q": "They have had this office ___ last May.",
+"o": [
+"since",
+"for"
+],
+"a": 0,
+"why": "last May là mốc → since."
+},
+{
+"q": "I ___ English for three years.",
+"o": [
+"have studied",
+"study",
+"studied since"
+],
+"a": 0,
+"why": "Vẫn đang học → have studied."
+},
+{
+"q": "My father has been a driver ___ a long time.",
+"o": [
+"for",
+"since"
+],
+"a": 0,
+"why": "a long time → for."
+},
+{
+"t": "type",
+"q": "I have worked here ___ January.",
+"ans": "since",
+"why": "January là mốc → since."
+},
+{
+"t": "type",
+"q": "She has been a teacher ___ 15 years.",
+"ans": "for",
+"why": "15 years → for."
+},
+{
+"t": "type",
+"q": "How ___ have you known your boss?",
+"ans": "long",
+"why": "How long = bao lâu."
+}
+],
+"bank": {
+"reuse": true,
+"words": [
+"for",
+"since"
+],
+"items": [
+{
+"s": "I have had this job ___ 2021.",
+"a": "since",
+"vi": "Tôi làm công việc này từ năm 2021."
+},
+{
+"s": "He has worked in sales ___ three years.",
+"a": "for",
+"vi": "Anh ấy làm bán hàng được ba năm."
+},
+{
+"s": "We have been colleagues ___ a long time.",
+"a": "for",
+"vi": "Chúng tôi là đồng nghiệp lâu rồi."
+},
+{
+"s": "She hasn't had a holiday ___ Christmas.",
+"a": "since",
+"vi": "Cô ấy chưa được nghỉ từ Giáng sinh."
+},
+{
+"s": "They have lived here ___ they got married.",
+"a": "since",
+"vi": "Họ sống ở đây từ khi cưới nhau."
+}
+]
+}
+},
+{
+"id": "g4",
+"en": "\"To have been\" & \"To have gone\" in Present Perfect Tense",
+"vi": "Have been và have gone",
+"blocks": [
+{
+"t": "p",
+"vi": "Với động từ **go**, hiện tại hoàn thành có 2 dạng với nghĩa khác nhau:"
+},
+{
+"t": "table",
+"head": [
+"Dạng",
+"Nghĩa",
+"Ví dụ"
+],
+"rows": [
+[
+"have/has **been** to",
+"đã đến đó **và đã về**",
+"She has been to Japan. (cô ấy về rồi)"
+],
+[
+"have/has **gone** to",
+"đã đi đến đó và **chưa về**",
+"She has gone to Japan. (giờ đang ở Nhật)"
+]
+]
+},
+{
+"t": "ex",
+"en": "Have you ever been to Singapore?",
+"vi": "Bạn đã từng đến Singapore chưa?"
+},
+{
+"t": "ex",
+"en": "Mr. Nam isn't here. He has gone to a meeting.",
+"vi": "Anh Nam không có ở đây. Anh ấy đi họp rồi."
+},
+{
+"t": "ex",
+"en": "I've been to the bank. Here is your money.",
+"vi": "Tôi vừa ra ngân hàng về. Tiền của bạn đây."
+},
+{
+"t": "tip",
+"vi": "Hỏi kinh nghiệm “đã từng đến… chưa” luôn dùng **been**: Have you ever been to…?"
+},
+{
+"t": "err",
+"wrong": "Have you ever gone to Hanoi?",
+"right": "Have you ever been to Hanoi?",
+"vi": "Hỏi kinh nghiệm → been."
+},
+{
+"t": "err",
+"wrong": "She has been to the office. She'll be back at 5.",
+"right": "She has gone to the office. She'll be back at 5.",
+"vi": "Chưa về → gone."
+}
+],
+"quiz": [
+{
+"q": "Where is Linh? – She has ___ to the post office.",
+"o": [
+"gone",
+"been"
+],
+"a": 0,
+"why": "Linh không có ở đây (chưa về) → gone."
+},
+{
+"q": "Have you ever ___ to Korea?",
+"o": [
+"been",
+"gone"
+],
+"a": 0,
+"why": "Hỏi kinh nghiệm → been."
+},
+{
+"q": "I've ___ to the supermarket. I bought some milk.",
+"o": [
+"been",
+"gone"
+],
+"a": 0,
+"why": "Đã đi và về rồi → been."
+},
+{
+"q": "My boss isn't here. He has ___ to Singapore for a week.",
+"o": [
+"gone",
+"been"
+],
+"a": 0,
+"why": "Đang ở Singapore → gone."
+},
+{
+"q": "We have ___ to that restaurant many times.",
+"o": [
+"been",
+"gone"
+],
+"a": 0,
+"why": "Kinh nghiệm nhiều lần → been."
+},
+{
+"q": "Is Tom at home? – No, he's ___ out.",
+"o": [
+"gone",
+"been"
+],
+"a": 0,
+"why": "Đang ở ngoài → gone out."
+},
+{
+"q": "She has never ___ abroad.",
+"o": [
+"been",
+"gone"
+],
+"a": 0,
+"why": "Kinh nghiệm → been."
+},
+{
+"q": "",
+"o": [
+"Anh ấy đang ở chỗ làm",
+"Anh ấy đã đi làm về rồi",
+"Anh ấy chưa bao giờ đi làm"
+],
+"a": 0,
+"why": "gone = đi và chưa về.",
+"qvi": "“He has gone to work.” nghĩa là:"
+},
+{
+"t": "type",
+"q": "Have you ever ___ to Da Lat?",
+"ans": "been",
+"why": "Kinh nghiệm → been."
+},
+{
+"t": "type",
+"q": "Mai isn't here. She has ___ to lunch.",
+"ans": "gone",
+"why": "Chưa về → gone."
+},
+{
+"t": "type",
+"q": "I have ___ to London twice.",
+"ans": "been",
+"why": "Kinh nghiệm → been."
+}
+],
+"bank": {
+"reuse": true,
+"words": [
+"been",
+"gone"
+],
+"items": [
+{
+"s": "My parents have ___ to Japan. They come back next month.",
+"a": "gone",
+"vi": "Bố mẹ tôi đã đi Nhật. Tháng sau họ về."
+},
+{
+"s": "I've ___ to Japan. It was amazing.",
+"a": "been",
+"vi": "Tôi đã từng đến Nhật. Tuyệt lắm."
+},
+{
+"s": "Has your boss ever ___ to Vietnam?",
+"a": "been",
+"vi": "Sếp bạn đã từng đến Việt Nam chưa?"
+},
+{
+"s": "Where's Ben? He's ___ to the gym.",
+"a": "gone",
+"vi": "Ben đâu? Cậu ấy đi tập gym rồi."
+},
+{
+"s": "We've ___ to the bank, and now we're home.",
+"a": "been",
+"vi": "Chúng tôi đã ra ngân hàng và giờ đã về nhà."
+}
+]
+}
+}
+],
+"pron": [
+{
+"id": "p1",
+"en": "Consonants /tʃ/ and /dʒ/",
+"vi": "Phụ âm /tʃ/ và /dʒ/",
+"sounds": [
+{
+"ipa": "/tʃ/",
+"name": "ch bật hơi",
+"how": "Chu môi, lưỡi chạm lợi trên rồi bật hơi “ch”, cổ họng không rung.",
+"words": [
+"cheap",
+"check",
+"chair",
+"teacher",
+"kitchen",
+"watch",
+"March",
+"much"
+],
+"spell": "ch, tch"
+},
+{
+"ipa": "/dʒ/",
+"name": "gi rung",
+"how": "Cùng vị trí như /tʃ/ nhưng cổ họng rung. Không đọc thành “z”.",
+"words": [
+"job",
+"just",
+"July",
+"June",
+"orange",
+"bridge",
+"college",
+"manager"
+],
+"spell": "j, g (ge, gi), dge"
+}
+],
+"pairs": [
+[
+"chin",
+"gin"
+],
+[
+"cheap",
+"jeep"
+],
+[
+"choke",
+"joke"
+],
+[
+"rich",
+"ridge"
+],
+[
+"chain",
+"Jane"
+]
+],
+"dict": [
+{
+"s": "I have a new job.",
+"w": "job"
+},
+{
+"s": "Please check your email.",
+"w": "check"
+},
+{
+"s": "My colleague is from Japan.",
+"w": "colleague"
+},
+{
+"s": "The manager has just arrived.",
+"w": "manager"
+},
+{
+"s": "This chair is cheap.",
+"w": "cheap"
+},
+{
+"s": "I start work in June.",
+"w": "June"
+}
+],
+"note": "Người Việt hay đọc /dʒ/ (job) thành “z” (zóp). Hãy chu môi và rung cổ họng: “gióp”."
+},
+{
+"id": "p2",
+"en": "Consonants /m/, /n/ and /ŋ/",
+"vi": "Phụ âm mũi /m/, /n/ và /ŋ/",
+"sounds": [
+{
+"ipa": "/m/",
+"name": "m",
+"how": "Mím hai môi, hơi đi qua mũi.",
+"words": [
+"meet",
+"money",
+"name",
+"time",
+"come",
+"form"
+],
+"spell": "m"
+},
+{
+"ipa": "/n/",
+"name": "n",
+"how": "Đầu lưỡi chạm lợi trên, hơi đi qua mũi.",
+"words": [
+"no",
+"new",
+"nine",
+"sun",
+"plan",
+"fine"
+],
+"spell": "n"
+},
+{
+"ipa": "/ŋ/",
+"name": "ng",
+"how": "Cuống lưỡi chạm vòm mềm như “ng” tiếng Việt. Không bật thêm âm “g”.",
+"words": [
+"sing",
+"long",
+"thing",
+"morning",
+"training",
+"young"
+],
+"spell": "ng, n (trước k)"
+}
+],
+"pairs": [
+[
+"sum",
+"sun"
+],
+[
+"ram",
+"ran"
+],
+[
+"sun",
+"sung"
+],
+[
+"ran",
+"rang"
+],
+[
+"thin",
+"thing"
+],
+[
+"win",
+"wing"
+]
+],
+"dict": [
+{
+"s": "I have training in the morning.",
+"w": "training"
+},
+{
+"s": "Fill in your name.",
+"w": "name"
+},
+{
+"s": "He is young and friendly.",
+"w": "young"
+},
+{
+"s": "Can you sing?",
+"w": "sing"
+},
+{
+"s": "We need a plan.",
+"w": "plan"
+},
+{
+"s": "Time is money.",
+"w": "money"
+}
+],
+"note": "Âm cuối /m/, /n/, /ŋ/ đổi nghĩa: sum (tổng) – sun (mặt trời) – sung (đã hát). Đọc rõ âm cuối."
+}
+],
+"dialogues": [
+{
+"id": "d1",
+"after": "vocab",
+"en": "After graduation",
+"vi": "Sau khi tốt nghiệp",
+"scene": "Khoa và Nina vừa tốt nghiệp đại học. Họ nói chuyện về việc tìm việc.",
+"people": {
+"A": {
+"name": "Khoa",
+"voice": "buttery"
+},
+"B": {
+"name": "Nina",
+"voice": "airy"
+}
+},
+"lines": [
+{
+"s": "A",
+"en": "Hi Nina! Congratulations on your graduation!",
+"vi": "Chào Nina! Chúc mừng bạn tốt nghiệp!"
+},
+{
+"s": "B",
+"en": "Thanks, Khoa! Are you looking for a job now?",
+"vi": "Cảm ơn Khoa! Giờ bạn đang tìm việc à?"
+},
+{
+"s": "A",
+"en": "Yes. I've applied to five companies, but I'm still unemployed.",
+"vi": "Ừ. Mình đã nộp đơn vào năm công ty, nhưng vẫn thất nghiệp."
+},
+{
+"s": "B",
+"en": "Don't worry. It takes time. What kind of job do you want?",
+"vi": "Đừng lo. Cần thời gian mà. Bạn muốn làm công việc kiểu gì?"
+},
+{
+"s": "A",
+"en": "I want a job with a good salary and friendly colleagues.",
+"vi": "Mình muốn công việc lương tốt và đồng nghiệp thân thiện."
+},
+{
+"s": "B",
+"en": "What about job security?",
+"vi": "Còn sự ổn định thì sao?"
+},
+{
+"s": "A",
+"en": "That's important too. And I'd like flexible hours.",
+"vi": "Cái đó cũng quan trọng. Và mình muốn giờ làm linh hoạt."
+},
+{
+"s": "B",
+"en": "My company is looking for a sales assistant. There's free training and good benefits.",
+"vi": "Công ty mình đang tìm trợ lý bán hàng. Được đào tạo miễn phí và có phúc lợi tốt."
+},
+{
+"s": "A",
+"en": "Really? Is there a chance of promotion?",
+"vi": "Thật à? Có cơ hội thăng chức không?"
+},
+{
+"s": "B",
+"en": "Yes, it's a great opportunity. You can apply online.",
+"vi": "Có, đó là một cơ hội tuyệt vời. Bạn có thể nộp đơn trên mạng."
+},
+{
+"s": "A",
+"en": "Do I need to fill in an application form?",
+"vi": "Mình có phải điền mẫu đơn ứng tuyển không?"
+},
+{
+"s": "B",
+"en": "Yes, and send your CV. Good luck!",
+"vi": "Có, và gửi CV nữa. Chúc may mắn!"
+}
+],
+"checks": [
+{
+"i": 2,
+"o": [
+"Yes. I've applied to five companies.",
+"Yes, I look a job.",
+"No, I'm a job."
+],
+"a": 0,
+"why": "Are you looking for a job? → Yes + đã làm gì."
+},
+{
+"i": 4,
+"o": [
+"I want a job with a good salary.",
+"I want to be unemployed.",
+"I have a salary job."
+],
+"a": 0,
+"why": "What kind of job do you want? → mô tả công việc mong muốn."
+},
+{
+"i": 9,
+"o": [
+"Yes, it's a great opportunity.",
+"Yes, I got promotion.",
+"No, it's training."
+],
+"a": 0,
+"why": "Is there a chance…? → Yes, it's a great opportunity."
+},
+{
+"i": 11,
+"o": [
+"Yes, and send your CV.",
+"No, you don't fill.",
+"Yes, I filled."
+],
+"a": 0,
+"why": "Do I need to…? → Yes + hướng dẫn thêm."
+}
+]
+},
+{
+"id": "d2",
+"after": "grammar",
+"en": "What do you want to do?",
+"vi": "Bạn muốn làm gì?",
+"scene": "Khoa đến phỏng vấn vị trí trợ lý bán hàng.",
+"people": {
+"A": {
+"name": "Interviewer",
+"voice": "rounded"
+},
+"B": {
+"name": "Khoa",
+"voice": "buttery"
+}
+},
+"lines": [
+{
+"s": "A",
+"en": "Please sit down, Khoa. Tell me about yourself.",
+"vi": "Mời Khoa ngồi. Hãy giới thiệu về bản thân em."
+},
+{
+"s": "B",
+"en": "I've just graduated from Hanoi University. I studied business.",
+"vi": "Em vừa tốt nghiệp Đại học Hà Nội. Em học ngành kinh doanh."
+},
+{
+"s": "A",
+"en": "Have you ever worked in sales?",
+"vi": "Em đã từng làm bán hàng chưa?"
+},
+{
+"s": "B",
+"en": "Yes, I have. I've worked part-time at a phone shop for two years.",
+"vi": "Dạ rồi ạ. Em đã làm bán thời gian ở một cửa hàng điện thoại được hai năm."
+},
+{
+"s": "A",
+"en": "Good. How long have you lived in this city?",
+"vi": "Tốt. Em sống ở thành phố này bao lâu rồi?"
+},
+{
+"s": "B",
+"en": "Since 2019. I came here for university.",
+"vi": "Từ năm 2019 ạ. Em lên đây học đại học."
+},
+{
+"s": "A",
+"en": "What do you want to do in the future?",
+"vi": "Trong tương lai em muốn làm gì?"
+},
+{
+"s": "B",
+"en": "I want to become a sales manager one day.",
+"vi": "Em muốn một ngày nào đó trở thành quản lý bán hàng."
+},
+{
+"s": "A",
+"en": "Have you been to our office before?",
+"vi": "Em đã đến văn phòng của chúng tôi bao giờ chưa?"
+},
+{
+"s": "B",
+"en": "No, I haven't. This is my first time.",
+"vi": "Dạ chưa ạ. Đây là lần đầu."
+},
+{
+"s": "A",
+"en": "Have you got any questions for me?",
+"vi": "Em có câu hỏi gì cho tôi không?"
+},
+{
+"s": "B",
+"en": "Yes. Has the company already chosen anyone for this job?",
+"vi": "Dạ có. Công ty đã chọn được ai cho vị trí này chưa ạ?"
+}
+],
+"checks": [
+{
+"i": 1,
+"o": [
+"I've just graduated from Hanoi University.",
+"I have graduate last year.",
+"I just graduate."
+],
+"a": 0,
+"why": "have + V3: I've just graduated."
+},
+{
+"i": 3,
+"o": [
+"Yes, I have. I've worked part-time for two years.",
+"Yes, I did ever.",
+"Yes, I have work."
+],
+"a": 0,
+"why": "Have you ever…? → Yes, I have."
+},
+{
+"i": 5,
+"o": [
+"Since 2019.",
+"For 2019.",
+"In two years."
+],
+"a": 0,
+"why": "2019 là mốc → since."
+},
+{
+"i": 9,
+"o": [
+"No, I haven't. This is my first time.",
+"No, I didn't been.",
+"No, I haven't gone."
+],
+"a": 0,
+"why": "Have you been…? → No, I haven't."
+}
+]
+}
+],
+"resp": [
+{
+"q": "Have you ever had a job interview?",
+"o": [
+"Yes, I have. Twice.",
+"Yes, I did ever.",
+"It's on Monday."
+],
+"a": 0,
+"vi": "Bạn đã từng đi phỏng vấn chưa?"
+},
+{
+"q": "How long have you worked here?",
+"o": [
+"Since three years.",
+"For three years.",
+"In the office."
+],
+"a": 1,
+"vi": "Bạn làm ở đây bao lâu rồi?"
+},
+{
+"q": "Why do you want this job?",
+"o": [
+"Yes, I want.",
+"On Monday morning.",
+"Because it's a great opportunity."
+],
+"a": 2,
+"vi": "Sao bạn muốn công việc này?"
+},
+{
+"q": "Have you filled in the form yet?",
+"o": [
+"Yes, I've just finished it.",
+"Yes, I fill.",
+"No, it's a form."
+],
+"a": 0,
+"vi": "Bạn điền mẫu đơn chưa?"
+},
+{
+"q": "Where is Ms. Ha?",
+"o": [
+"She's been a manager.",
+"She's gone to a meeting.",
+"For two hours."
+],
+"a": 1,
+"vi": "Chị Hà đâu rồi?"
+},
+{
+"q": "How much do you earn?",
+"o": [
+"About 15 million dong a month.",
+"Every month.",
+"At the bank."
+],
+"a": 0,
+"vi": "Bạn kiếm được bao nhiêu?"
+},
+{
+"q": "Do you get sick pay?",
+"o": [
+"Yes, I'm sick.",
+"No, I pay.",
+"Yes, full-time staff get it."
+],
+"a": 2,
+"vi": "Bạn có được lương ngày nghỉ ốm không?"
+},
+{
+"q": "When did you apply for the job?",
+"o": [
+"Last Friday.",
+"For a week.",
+"Since Friday."
+],
+"a": 0,
+"vi": "Bạn nộp đơn khi nào?"
+}
+],
+"texts": [
+{
+"id": "t1",
+"kind": "complete",
+"title": "Tin tuyển dụng",
+"text": "JOB OPPORTUNITY – Sales Assistant\nABC Electronics is {{0}} for a friendly sales assistant.\nWe offer: a good {{1}}, free {{2}} for new staff, and 15 days of paid holiday.\nTo apply, please {{3}} the application form on our website before June 30.\nWe will invite the best applicants to an interview.",
+"blanks": [
+{
+"o": [
+"looking",
+"applying",
+"earning",
+"paying"
+],
+"a": 0,
+"why": "is looking for = đang tìm (tuyển)."
+},
+{
+"o": [
+"salary",
+"unemployment",
+"form",
+"colleague"
+],
+"a": 0,
+"why": "a good salary = lương tốt."
+},
+{
+"o": [
+"training",
+"interview",
+"promotion",
+"benefit"
+],
+"a": 0,
+"why": "free training for new staff = đào tạo miễn phí cho nhân viên mới."
+},
+{
+"o": [
+"fill in",
+"look for",
+"apply",
+"earn"
+],
+"a": 0,
+"why": "fill in the form = điền mẫu đơn."
+}
+],
+"vi": "CƠ HỘI VIỆC LÀM – Trợ lý bán hàng. Công ty Điện tử ABC đang tuyển một trợ lý bán hàng thân thiện. Chúng tôi có: lương tốt, đào tạo miễn phí cho nhân viên mới và 15 ngày nghỉ có lương. Để ứng tuyển, hãy điền mẫu đơn trên website trước 30/6. Chúng tôi sẽ mời những ứng viên tốt nhất đến phỏng vấn."
+},
+{
+"id": "t2",
+"kind": "read",
+"title": "Email mời phỏng vấn",
+"text": "Dear Ms. Hong,\nThank you for your application for the position of office assistant. We have read your CV, and we would like to invite you to an interview on Monday, July 5, at 10 a.m.\nPlease bring your ID card and a copy of your certificates. The interview will take about 45 minutes.\nIf you have any questions, please call me at 024 3555 1234.\nBest regards,\nDavid Tran, HR Manager",
+"qs": [
+{
+"q": "Why did David Tran write this email?",
+"qvi": "David Trần viết email này để làm gì?",
+"o": [
+"To offer a promotion",
+"To invite Ms. Hong to an interview",
+"To ask for an application",
+"To pay a salary"
+],
+"a": 1
+},
+{
+"q": "What should Ms. Hong bring?",
+"qvi": "Chị Hồng cần mang gì?",
+"o": [
+"Her CV only",
+"Her ID card and certificates",
+"A laptop",
+"A photo"
+],
+"a": 1
+},
+{
+"q": "How long will the interview take?",
+"qvi": "Buổi phỏng vấn kéo dài bao lâu?",
+"o": [
+"10 minutes",
+"30 minutes",
+"About 45 minutes",
+"Two hours"
+],
+"a": 2
+}
+],
+"vi": "Kính gửi chị Hồng, cảm ơn chị đã ứng tuyển vị trí trợ lý văn phòng. Chúng tôi đã đọc CV và muốn mời chị phỏng vấn vào thứ Hai, ngày 5/7, lúc 10 giờ sáng. Vui lòng mang theo căn cước và bản sao các chứng chỉ. Buổi phỏng vấn kéo dài khoảng 45 phút. Nếu có câu hỏi, vui lòng gọi tôi số 024 3555 1234. Trân trọng, David Trần, Trưởng phòng Nhân sự."
+}
+],
+"n": 10
+}
