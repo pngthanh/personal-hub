@@ -1,0 +1,35 @@
+{
+  "appId": "vn.pthanh.hub",
+  "productName": "PThanh Hub",
+  "copyright": "© 2026 Pham Ngoc Thanh",
+  "directories": {
+    "output": "release",
+    "buildResources": "build"
+  },
+  "files": [
+    "dist/**",
+    "electron/**",
+    "package.json",
+    "!electron/**/*.map"
+  ],
+  "asar": true,
+  "win": {
+    "target": [
+      {
+        "target": "dir",
+        "arch": [
+          "x64"
+        ]
+      }
+    ],
+    "icon": "build/icon.ico",
+    "signAndEditExecutable": false
+  },
+  "portable": {
+    "artifactName": "PThanh-Hub-Portable-${version}.exe"
+  },
+  "electronLanguages": [
+    "vi",
+    "en-US"
+  ]
+}

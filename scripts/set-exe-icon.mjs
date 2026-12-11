@@ -1,0 +1,21 @@
+// Gắn icon + thông tin phiên bản cho file .exe (thay cho rcedit, không cần Wine).
+import fs from 'node:fs';
+import * as ResEdit from 'resedit';
+import * as PE from 'pe-library';
+const pkgVersion = JSON.parse(fs.readFileSync(new URL('../package.json', import.meta.url), 'utf8')).version;
+const [exe, ico, version = pkgVersion] = process.argv.slice(2);
+const exeObj = PE.NtExecutable.from(fs.readFileSync(exe), { ignoreCert: true });
+const res = PE.NtExecutableResource.from(exeObj);
+const groups = res.entries.filter((e) => e.type === 14);
+const id = groups[0]?.id ?? 1, lang = groups[0]?.lang ?? 1033;
+const iconFile = ResEdit.Data.IconFile.from(fs.readFileSync(ico));
+ResEdit.Resource.IconGroupEntry.replaceIconsForResource(res.entries, id, lang, iconFile.icons.map((i) => i.data));
+const vi = ResEdit.Resource.VersionInfo.fromEntries(res.entries)[0];
+const [a, b, c] = version.split('.').map(Number);
+const langs = vi.getAllLanguagesForStringValues();
+for (const l of langs.length ? langs : [{ lang: 1033, codepage: 1200 }]) vi.setStringValues(l, { FileDescription: 'PThanh Hub', ProductName: 'PThanh Hub', CompanyName: 'Pham Ngoc Thanh', LegalCopyright: '© 2026 Pham Ngoc Thanh', OriginalFilename: 'PThanh Hub.exe', InternalName: 'PThanh Hub', FileVersion: version, ProductVersion: version });
+vi.setFileVersion(a, b, c, 0); vi.setProductVersion(a, b, c, 0);
+vi.outputToResourceEntries(res.entries);
+res.outputResource(exeObj);
+fs.writeFileSync(exe, Buffer.from(exeObj.generate()));
+console.log('icon set: group', id, 'lang', lang, '→', exe);
