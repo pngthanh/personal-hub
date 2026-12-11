@@ -19,6 +19,8 @@
   const APP_NAME = me.dataset.name || 'App học';
   const BOTTOM_MOBILE = Number(me.dataset.bottomMobile || 0);
   const TABLE = 'pthanh_learn_docs';
+  const PAGES_CONFIG = 'https://pngthanh.github.io/personal-hub/config.json';
+  const DESKTOP = !!(window.pthubDesktop && window.pthubDesktop.isDesktop); // đang chạy trong app Windows
   const CFG_KEY = 'pthanh-hub-cloud-config';
   // Khóa tiến độ trong máy của từng app: xóa khi nhập tiến độ từ file để app lấy bản trên mạng.
   const LOCAL_KEYS = { toeic: ['pretoeic-app-v1'], av2: ['av2-progress-v1'], code: ['bkp.state.v1'] };
@@ -29,10 +31,16 @@
   /* ---------- cấu hình + đăng nhập ---------- */
   async function resolveConfig() {
     try { const c = JSON.parse(localStorage.getItem(CFG_KEY) || 'null'); if (c && c.url && c.key) return c; } catch (e) { /* bỏ qua */ }
-    try {
-      const r = await fetch('../config.json', { cache: 'no-store' });
-      if (r.ok) { const c = await r.json(); if (c && c.url && c.key) return { url: c.url, key: c.key }; }
-    } catch (e) { /* mất mạng */ }
+    // Bản web: config.json nằm cạnh PThanh Hub. App Windows: lấy từ trang GitHub rồi nhớ lại để lần sau mất mạng vẫn dùng được.
+    for (const src of DESKTOP ? [PAGES_CONFIG] : ['../config.json', PAGES_CONFIG]) {
+      try {
+        const r = await fetch(src, { cache: 'no-store' });
+        if (r.ok) {
+          const c = await r.json();
+          if (c && c.url && c.key) { if (DESKTOP) localStorage.setItem(CFG_KEY, JSON.stringify({ url: c.url, key: c.key })); return { url: c.url, key: c.key }; }
+        }
+      } catch (e) { /* mất mạng */ }
+    }
     return null;
   }
   function ready() {
@@ -189,7 +197,7 @@
         <div class="pl-row"><button class="pl-btn" data-a="import">Nhập tiến độ từ file…</button><button class="pl-btn" data-a="logout">Đăng xuất</button></div>
         <div class="pl-row">${close}</div>
         <p class="pl-small">Nhập file tiến độ: dùng file <i>tien-do-hoc.json</i> chuyển từ bản trên Claude. Sẽ thay tiến độ của cả 3 app học.</p>
-        <p class="pl-small"><a class="pl-link" href="../">← Mở PThanh Hub</a> · ${h(APP_NAME)}</p>
+        <p class="pl-small">${DESKTOP ? 'App Windows' : '<a class="pl-link" href="../">← Mở PThanh Hub</a>'} · ${h(APP_NAME)}</p>
         <div class="pl-msg" hidden></div><input type="file" accept=".json,application/json" hidden>`;
     }
     const msg = (t, kind) => { const m = card.querySelector('.pl-msg'); if (!m) return; m.hidden = !t; m.className = 'pl-msg ' + (kind || 'i'); m.textContent = t || ''; };

@@ -42,7 +42,9 @@ Ba app học nằm cùng trang GitHub Pages, dùng chung project Supabase và **
 - Nút ☁ ở góc màn hình: đăng nhập, đăng xuất, nhập tiến độ từ file. Xanh = đã đồng bộ, cam = đang lưu/chờ mạng, xám = chưa đăng nhập.
 - Mất mạng vẫn học được (service worker riêng mỗi app); có mạng lại tự gửi lên. Mở lại app thì lấy tiến độ mới từ máy khác.
 - Giọng đọc dùng giọng có sẵn của máy. Bản này không có huấn luyện viên AI (chỉ có ở bản trên Claude).
-- Cài như app: iPhone → Safari → Chia sẻ → *Thêm vào MH chính*; laptop → Edge/Chrome → biểu tượng *Cài đặt ứng dụng* trên thanh địa chỉ.
+- Cài như app trên iPhone: Safari → Chia sẻ → *Thêm vào MH chính*.
+- **Bản Windows:** mỗi app có bộ cài riêng (`PreTOEIC-Setup`, `AnhVanCanBan2-Setup`, `BoiKhongPhao-Setup`). Bài học đóng gói sẵn trong app (học được khi mất mạng), tiến độ đồng bộ với bản web qua cùng tài khoản. Code ở `learn-desktop/` (Electron, giao thức `pthub://<app>/`), đóng gói bằng `npm run dist:learn` (hoặc `node scripts/build-learn.mjs toeic`), bộ cài ra `release-learn/`.
+- Pre TOEIC có giao diện riêng cho màn hình rộng (từ 1100px): thanh bên, trang chủ dạng thẻ lớn, biểu đồ 7 ngày, hai khoá học xếp cạnh nhau.
 
 SQL: chạy thêm `supabase/pthanh_learn.sql` (bảng + RLS + hàm `pthanh_keepalive`).
 `.github/workflows/keep-alive.yml` gọi `pthanh_keepalive` 3 ngày một lần để project Supabase miễn phí không bị tạm dừng vì ít hoạt động.

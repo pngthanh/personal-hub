@@ -7,3 +7,5 @@ tests/fixtures/portal-raw.mjs
 tests/portal-real.test.mjs
 scripts/make-seed.mjs
 /node_modules
+release-learn/
+build/learn/*.nsh
