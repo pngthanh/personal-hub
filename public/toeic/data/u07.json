@@ -1,0 +1,1250 @@
+{
+"en": "Dining out",
+"vi": "Ăn nhà hàng",
+"goals": [
+"Gọi tên các phần của bữa ăn: appetizer, main course, dessert, beverage.",
+"Xin thực đơn, gọi món và tính tiền ở nhà hàng.",
+"Dùng **can, could, should, must, may** đúng cách.",
+"Dùng **have to, need to, be able to**; phân biệt mustn't và don't have to.",
+"Phát âm /k/ – /ɡ/ (coat – goat) và /t/ – /d/ (ten – den)."
+],
+"vocabIntro": [
+{
+"t": "tip",
+"vi": "Thứ tự bữa ăn: **appetizer** (khai vị) → **main course** (món chính) → **dessert** (tráng miệng). Đồ uống gọi chung là **beverage**."
+},
+{
+"t": "tip",
+"vi": "Câu hay dùng: Can I see the **menu**? I'd like to **order**… Could we have the **check**, please?"
+}
+],
+"vocab": [
+{
+"w": "appetizer",
+"pos": "n",
+"ipa": "/ˈæpɪtaɪzər/",
+"vi": "món khai vị",
+"ex": "We ordered spring rolls as an appetizer.",
+"exVi": "Chúng tôi gọi chả giò làm món khai vị.",
+"ex2": "Would you like an appetizer before your main course?",
+"ex2Vi": "Quý khách có muốn dùng món khai vị trước món chính không?",
+"tip": "Anh-Anh gọi là starter."
+},
+{
+"w": "salad",
+"pos": "n",
+"ipa": "/ˈsæləd/",
+"vi": "món rau trộn, sa lát",
+"ex": "I'd like a green salad, please.",
+"exVi": "Cho tôi một đĩa sa lát rau.",
+"ex2": "This chicken salad is very fresh.",
+"ex2Vi": "Món sa lát gà này rất tươi."
+},
+{
+"w": "main course",
+"pos": "n",
+"ipa": "/ˌmeɪn ˈkɔːrs/",
+"vi": "món chính",
+"ex": "For the main course, I'll have the beef.",
+"exVi": "Món chính, tôi sẽ dùng thịt bò.",
+"ex2": "The main course comes with rice.",
+"ex2Vi": "Món chính được ăn kèm cơm."
+},
+{
+"w": "dessert",
+"pos": "n",
+"ipa": "/dɪˈzɜːrt/",
+"vi": "món tráng miệng",
+"ex": "We had ice cream for dessert.",
+"exVi": "Chúng tôi ăn kem tráng miệng.",
+"ex2": "Do you have room for dessert?",
+"ex2Vi": "Bạn còn bụng ăn tráng miệng không?",
+"tip": "dessert (2 chữ s) = tráng miệng ≠ desert (1 chữ s) = sa mạc."
+},
+{
+"w": "beverage",
+"pos": "n",
+"ipa": "/ˈbevərɪdʒ/",
+"vi": "đồ uống",
+"ex": "Which beverage would you like with your meal?",
+"exVi": "Quý khách muốn dùng đồ uống nào với bữa ăn?",
+"ex2": "Coffee is my favorite beverage.",
+"ex2Vi": "Cà phê là đồ uống tôi thích nhất.",
+"tip": "Từ trang trọng của drink, hay gặp trong đề TOEIC."
+},
+{
+"w": "restaurant",
+"pos": "n",
+"ipa": "/ˈrestrɑːnt/",
+"vi": "nhà hàng",
+"ex": "This restaurant serves Japanese food.",
+"exVi": "Nhà hàng này phục vụ món Nhật.",
+"ex2": "Let's book a table at a restaurant near the river.",
+"ex2Vi": "Mình đặt bàn ở nhà hàng gần sông nhé.",
+"tip": "Đọc gọn 2–3 âm tiết: RÉS-trɑnt."
+},
+{
+"w": "mood",
+"pos": "n",
+"ipa": "/muːd/",
+"vi": "hứng, cảm giác muốn (làm/ăn gì)",
+"ex": "What are you in the mood for tonight?",
+"exVi": "Tối nay bạn thèm ăn gì?",
+"ex2": "I'm in the mood for pizza.",
+"ex2Vi": "Tôi đang thèm pizza.",
+"tip": "in the mood for + món = đang thèm/đang muốn."
+},
+{
+"w": "menu",
+"pos": "n",
+"ipa": "/ˈmenjuː/",
+"vi": "thực đơn",
+"ex": "Can I see the menu, please?",
+"exVi": "Cho tôi xem thực đơn được không?",
+"ex2": "The menu has many vegetarian dishes.",
+"ex2Vi": "Thực đơn có nhiều món chay."
+},
+{
+"w": "delicious",
+"pos": "adj",
+"ipa": "/dɪˈlɪʃəs/",
+"vi": "ngon",
+"ex": "This soup is delicious!",
+"exVi": "Món súp này ngon quá!",
+"ex2": "The cake looks delicious.",
+"ex2Vi": "Chiếc bánh trông ngon quá.",
+"tip": "Không nói “very delicious” — delicious đã là rất ngon."
+},
+{
+"w": "order",
+"pos": "v",
+"ipa": "/ˈɔːrdər/",
+"vi": "gọi món, đặt hàng",
+"ex": "Are you ready to order?",
+"exVi": "Quý khách sẵn sàng gọi món chưa?",
+"ex2": "I'd like to order the fish.",
+"ex2Vi": "Tôi muốn gọi món cá.",
+"tip": "order còn là danh từ: Can I take your order?"
+},
+{
+"w": "check",
+"pos": "n",
+"ipa": "/tʃek/",
+"vi": "hoá đơn (ở nhà hàng)",
+"ex": "Could we have the check, please?",
+"exVi": "Cho chúng tôi xin hoá đơn được không?",
+"ex2": "The waiter brought the check after dessert.",
+"ex2Vi": "Người phục vụ mang hoá đơn ra sau món tráng miệng.",
+"tip": "Anh-Anh: the bill. Gọi tính tiền: Check, please!"
+}
+],
+"grammar": [
+{
+"id": "g1",
+"en": "Modal verbs",
+"vi": "Động từ khuyết thiếu: can, could, should, must, may",
+"blocks": [
+{
+"t": "p",
+"vi": "Động từ khuyết thiếu đứng trước **động từ nguyên mẫu**, **không thêm s**, **không dùng do/does**."
+},
+{
+"t": "table",
+"head": [
+"Modal",
+"Nghĩa / cách dùng",
+"Ví dụ"
+],
+"rows": [
+[
+"can",
+"có thể (khả năng, xin phép, cho phép)",
+"You can pay by card."
+],
+[
+"could",
+"có thể (lịch sự hơn can)",
+"Could I have the menu, please?"
+],
+[
+"should",
+"nên (lời khuyên)",
+"You should try the dessert."
+],
+[
+"must",
+"phải (bắt buộc, quy định)",
+"You must wash your hands."
+],
+[
+"may",
+"được phép (trang trọng); có lẽ",
+"May I take your order?"
+]
+]
+},
+{
+"t": "p",
+"vi": "S + modal + V. Phủ định: can't, couldn't, shouldn't, mustn't. Câu hỏi: Modal + S + V?",
+"h": "Công thức"
+},
+{
+"t": "ex",
+"en": "Can I see the menu?",
+"vi": "Tôi xem thực đơn được không?"
+},
+{
+"t": "ex",
+"en": "You should book a table on Friday night.",
+"vi": "Tối thứ Sáu bạn nên đặt bàn trước."
+},
+{
+"t": "ex",
+"en": "Customers must not smoke here.",
+"vi": "Khách hàng không được hút thuốc ở đây."
+},
+{
+"t": "ex",
+"en": "May I have the check, please?",
+"vi": "Cho tôi xin hoá đơn được không?"
+},
+{
+"t": "tip",
+"vi": "Xin phép lịch sự trong nhà hàng: **Could I / May I…?** Gợi ý món: **You should try…**"
+},
+{
+"t": "err",
+"wrong": "She cans cook very well.",
+"right": "She can cook very well.",
+"vi": "Modal không thêm s."
+},
+{
+"t": "err",
+"wrong": "You should to try the soup.",
+"right": "You should try the soup.",
+"vi": "Sau modal là V nguyên mẫu, không có to."
+},
+{
+"t": "err",
+"wrong": "Do you can help me?",
+"right": "Can you help me?",
+"vi": "Câu hỏi: đưa modal lên đầu, không dùng do."
+}
+],
+"quiz": [
+{
+"q": "___ I see the menu, please?",
+"o": [
+"Could",
+"Should",
+"Must"
+],
+"a": 0,
+"why": "Xin phép lịch sự → Could."
+},
+{
+"q": "You ___ try the dessert. It's delicious.",
+"o": [
+"should",
+"must not",
+"can't"
+],
+"a": 0,
+"why": "Lời khuyên → should."
+},
+{
+"q": "Customers ___ smoke in the restaurant. It's not allowed.",
+"o": [
+"mustn't",
+"should",
+"can"
+],
+"a": 0,
+"why": "Cấm → mustn't."
+},
+{
+"q": "She ___ speak three languages.",
+"o": [
+"can",
+"cans",
+"can to"
+],
+"a": 0,
+"why": "Modal không thêm s, không có to."
+},
+{
+"q": "You should ___ a table for Friday.",
+"o": [
+"book",
+"to book",
+"booking"
+],
+"a": 0,
+"why": "should + V nguyên mẫu."
+},
+{
+"q": "___ I take your order?",
+"o": [
+"May",
+"Must",
+"Should"
+],
+"a": 0,
+"why": "Phục vụ hỏi lịch sự → May I…?"
+},
+{
+"q": "I'm full. I ___ eat any more.",
+"o": [
+"can't",
+"mustn't",
+"shouldn't"
+],
+"a": 0,
+"why": "Không thể ăn thêm → can't."
+},
+{
+"q": "",
+"o": [
+"Can you help me?",
+"Do you can help me?",
+"Can you to help me?"
+],
+"a": 0,
+"why": "Modal + S + V?",
+"qvi": "Câu nào đúng?"
+},
+{
+"t": "type",
+"q": "You ___ eat so much sugar. It's bad for you. (should – phủ định)",
+"ans": "shouldn't|should not",
+"why": "Lời khuyên phủ định → shouldn't."
+},
+{
+"t": "type",
+"q": "___ I pay by credit card? (xin phép)",
+"ans": "Can|Could|May",
+"why": "Xin phép → Can / Could / May."
+},
+{
+"t": "type",
+"q": "She can ___ very well. (cook)",
+"ans": "cook",
+"why": "Sau can → nguyên mẫu."
+}
+],
+"bank": {
+"reuse": false,
+"words": [
+"can",
+"should",
+"mustn't",
+"Could",
+"can't"
+],
+"items": [
+{
+"s": "You ___ pay here or at the table.",
+"a": "can",
+"vi": "Bạn có thể trả ở đây hoặc tại bàn."
+},
+{
+"s": "You ___ try the fish. It's the best dish.",
+"a": "should",
+"vi": "Bạn nên thử món cá. Đó là món ngon nhất."
+},
+{
+"s": "You ___ bring pets into the kitchen.",
+"a": "mustn't",
+"vi": "Bạn không được mang thú cưng vào bếp."
+},
+{
+"s": "___ I have some water, please?",
+"a": "Could",
+"vi": "Cho tôi xin ít nước được không?"
+},
+{
+"s": "I ___ read the menu. It's in French.",
+"a": "can't",
+"vi": "Tôi không đọc được thực đơn. Nó bằng tiếng Pháp."
+}
+]
+}
+},
+{
+"id": "g2",
+"en": "Semi-modal verbs",
+"vi": "Cụm bán khuyết thiếu: have to, need to, be able to",
+"blocks": [
+{
+"t": "p",
+"vi": "Một số cụm **có nghĩa giống modal** nhưng **chia theo chủ ngữ** như động từ thường."
+},
+{
+"t": "table",
+"head": [
+"Cụm",
+"Nghĩa",
+"Ví dụ"
+],
+"rows": [
+[
+"have to / has to",
+"phải (do hoàn cảnh, quy định)",
+"We have to wait for a table."
+],
+[
+"don't / doesn't have to",
+"không cần phải",
+"You don't have to tip here."
+],
+[
+"need to / needs to",
+"cần phải",
+"I need to call the restaurant."
+],
+[
+"be able to",
+"có thể (= can)",
+"She is able to cook Thai food."
+]
+]
+},
+{
+"t": "ex",
+"en": "The chef has to start work at 6 a.m.",
+"vi": "Đầu bếp phải bắt đầu làm việc lúc 6 giờ sáng."
+},
+{
+"t": "ex",
+"en": "You don't have to pay now. You can pay later.",
+"vi": "Bạn không cần trả bây giờ. Có thể trả sau."
+},
+{
+"t": "ex",
+"en": "Do we need to book a table?",
+"vi": "Chúng ta có cần đặt bàn không?"
+},
+{
+"t": "ex",
+"en": "I wasn't able to finish my dessert.",
+"vi": "Tôi không ăn hết được món tráng miệng."
+},
+{
+"t": "p",
+"vi": "**mustn't** = cấm, không được làm. **don't have to** = không cần làm (làm cũng được).",
+"h": "Phân biệt"
+},
+{
+"t": "ex",
+"en": "You mustn't smoke here.",
+"vi": "Bạn không được hút thuốc ở đây."
+},
+{
+"t": "ex",
+"en": "You don't have to order a dessert.",
+"vi": "Bạn không cần phải gọi tráng miệng."
+},
+{
+"t": "tip",
+"vi": "he / she / it → **has to / needs to**. Câu hỏi dùng Do/Does: Do I have to…? Does she need to…?"
+},
+{
+"t": "err",
+"wrong": "She have to work late.",
+"right": "She has to work late.",
+"vi": "she → has to."
+},
+{
+"t": "err",
+"wrong": "You don't must pay now.",
+"right": "You don't have to pay now.",
+"vi": "Không cần → don't have to."
+},
+{
+"t": "err",
+"wrong": "Do I must book?",
+"right": "Do I have to book?",
+"vi": "must không đi với do."
+}
+],
+"quiz": [
+{
+"q": "We ___ wait 20 minutes for a table.",
+"o": [
+"have to",
+"has to",
+"must to"
+],
+"a": 0,
+"why": "we → have to."
+},
+{
+"q": "The waiter ___ clean the tables after work.",
+"o": [
+"has to",
+"have to",
+"having to"
+],
+"a": 0,
+"why": "the waiter = he → has to."
+},
+{
+"q": "You ___ pay now. You can pay later.",
+"o": [
+"don't have to",
+"mustn't",
+"haven't to"
+],
+"a": 0,
+"why": "Không cần → don't have to."
+},
+{
+"q": "___ we need to book a table?",
+"o": [
+"Do",
+"Are",
+"Need"
+],
+"a": 0,
+"why": "Câu hỏi với need to → Do."
+},
+{
+"q": "She ___ able to speak Japanese.",
+"o": [
+"is",
+"has",
+"does"
+],
+"a": 0,
+"why": "be able to → is able to."
+},
+{
+"q": "You ___ smoke here. It's against the rules.",
+"o": [
+"mustn't",
+"don't have to",
+"needn't to"
+],
+"a": 0,
+"why": "Cấm → mustn't."
+},
+{
+"q": "I need ___ the restaurant.",
+"o": [
+"to call",
+"call",
+"calling"
+],
+"a": 0,
+"why": "need + to V."
+},
+{
+"q": "Does he have to ___ on Sunday?",
+"o": [
+"work",
+"works",
+"working"
+],
+"a": 0,
+"why": "Sau does … have to → nguyên mẫu."
+},
+{
+"t": "type",
+"q": "My brother ___ to get up early for work. (have)",
+"ans": "has",
+"why": "he → has to."
+},
+{
+"t": "type",
+"q": "You don't ___ to bring anything. (have)",
+"ans": "have",
+"why": "don't have to."
+},
+{
+"t": "type",
+"q": "Do you ___ to leave now? (need)",
+"ans": "need",
+"why": "Do you need to…?"
+}
+],
+"bank": {
+"reuse": false,
+"words": [
+"have to",
+"has to",
+"don't have to",
+"need to",
+"able"
+],
+"items": [
+{
+"s": "I ___ finish my report tonight.",
+"a": "have to",
+"vi": "Tối nay tôi phải làm xong báo cáo."
+},
+{
+"s": "The chef ___ wear a hat in the kitchen.",
+"a": "has to",
+"vi": "Đầu bếp phải đội mũ trong bếp."
+},
+{
+"s": "It's free. You ___ pay.",
+"a": "don't have to",
+"vi": "Miễn phí. Bạn không cần trả tiền."
+},
+{
+"s": "We ___ buy more rice for the restaurant.",
+"a": "need to",
+"vi": "Chúng tôi cần mua thêm gạo cho nhà hàng."
+},
+{
+"s": "She is ___ to cook for 50 people.",
+"a": "able",
+"vi": "Cô ấy có thể nấu cho 50 người."
+}
+]
+}
+}
+],
+"pron": [
+{
+"id": "p1",
+"en": "Consonants /k/ and /g/",
+"vi": "Phụ âm /k/ và /ɡ/",
+"sounds": [
+{
+"ipa": "/k/",
+"name": "k bật hơi",
+"how": "Cuống lưỡi chạm vòm miệng sau rồi bật hơi ra, cổ họng không rung.",
+"words": [
+"cake",
+"coffee",
+"kitchen",
+"check",
+"cook",
+"back",
+"chicken",
+"cup"
+],
+"spell": "c, k, ck"
+},
+{
+"ipa": "/ɡ/",
+"name": "g",
+"how": "Cùng vị trí như /k/ nhưng cổ họng rung, không bật hơi mạnh.",
+"words": [
+"good",
+"get",
+"give",
+"egg",
+"big",
+"bag",
+"sugar",
+"burger"
+],
+"spell": "g, gg"
+}
+],
+"pairs": [
+[
+"coat",
+"goat"
+],
+[
+"cold",
+"gold"
+],
+[
+"back",
+"bag"
+],
+[
+"card",
+"guard"
+],
+[
+"pick",
+"pig"
+],
+[
+"class",
+"glass"
+]
+],
+"sent": [
+[
+"This is my coat.",
+"This is my goat."
+],
+[
+"Put it in the back.",
+"Put it in the bag."
+]
+],
+"dict": [
+{
+"s": "I'd like a cup of coffee.",
+"w": "coffee"
+},
+{
+"s": "This cake is good.",
+"w": "good"
+},
+{
+"s": "Can I have the check?",
+"w": "check"
+},
+{
+"s": "Two eggs, please.",
+"w": "eggs"
+},
+{
+"s": "My dad can cook well.",
+"w": "cook"
+},
+{
+"s": "Is there sugar in it?",
+"w": "sugar"
+}
+],
+"note": "Âm /k/ và /ɡ/ ở cuối từ (back, bag) phải đọc ra, không nuốt mất."
+},
+{
+"id": "p2",
+"en": "Consonants /t/ and /d/",
+"vi": "Phụ âm /t/ và /d/",
+"sounds": [
+{
+"ipa": "/t/",
+"name": "t bật hơi",
+"how": "Đầu lưỡi chạm lợi trên rồi bật hơi mạnh, cổ họng không rung (mạnh hơn “t” tiếng Việt).",
+"words": [
+"tea",
+"table",
+"time",
+"water",
+"ticket",
+"eat",
+"hot",
+"salt"
+],
+"spell": "t, tt"
+},
+{
+"ipa": "/d/",
+"name": "d",
+"how": "Cùng vị trí như /t/ nhưng cổ họng rung. Không đọc thành “z” hay “d” tiếng Việt.",
+"words": [
+"dinner",
+"dessert",
+"day",
+"food",
+"salad",
+"bread",
+"order",
+"red"
+],
+"spell": "d, dd"
+}
+],
+"pairs": [
+[
+"tie",
+"die"
+],
+[
+"ten",
+"den"
+],
+[
+"write",
+"ride"
+],
+[
+"bat",
+"bad"
+],
+[
+"seat",
+"seed"
+],
+[
+"town",
+"down"
+]
+],
+"dict": [
+{
+"s": "Let's have dinner at eight.",
+"w": "dinner"
+},
+{
+"s": "The soup is too hot.",
+"w": "hot"
+},
+{
+"s": "Can I have a table for two?",
+"w": "table"
+},
+{
+"s": "I'd like a salad.",
+"w": "salad"
+},
+{
+"s": "The water is cold.",
+"w": "water"
+},
+{
+"s": "This dessert is sweet.",
+"w": "dessert"
+}
+],
+"note": "Âm /t/ và /d/ ở cuối từ đổi nghĩa: bat (con dơi) ≠ bad (tệ), seat (chỗ ngồi) ≠ seed (hạt). Đọc rõ âm cuối."
+}
+],
+"dialogues": [
+{
+"id": "d1",
+"after": "vocab",
+"en": "What are you in the mood for?",
+"vi": "Bạn đang thèm ăn gì?",
+"scene": "Phong và Chloe tan làm, đói bụng và bàn nhau đi ăn tối.",
+"people": {
+"A": {
+"name": "Phong",
+"voice": "buttery"
+},
+"B": {
+"name": "Chloe",
+"voice": "airy"
+}
+},
+"lines": [
+{
+"s": "A",
+"en": "I'm so hungry. Let's go out for dinner.",
+"vi": "Mình đói quá. Đi ăn tối ngoài đi."
+},
+{
+"s": "B",
+"en": "Good idea. What are you in the mood for?",
+"vi": "Ý hay đấy. Bạn đang thèm ăn gì?"
+},
+{
+"s": "A",
+"en": "I'm in the mood for something spicy. Maybe Thai food?",
+"vi": "Mình đang thèm món gì đó cay. Đồ Thái nhé?"
+},
+{
+"s": "B",
+"en": "Great! There's a new Thai restaurant on Hai Ba Trung Street.",
+"vi": "Tuyệt! Có một nhà hàng Thái mới trên phố Hai Bà Trưng."
+},
+{
+"s": "A",
+"en": "Is it expensive?",
+"vi": "Có đắt không?"
+},
+{
+"s": "B",
+"en": "Not really. My sister went there last week. She said the food was delicious.",
+"vi": "Không hẳn. Chị mình đến đó tuần trước. Chị bảo đồ ăn rất ngon."
+},
+{
+"s": "A",
+"en": "What did she order?",
+"vi": "Chị ấy đã gọi món gì?"
+},
+{
+"s": "B",
+"en": "She had a papaya salad as an appetizer and green curry for the main course.",
+"vi": "Chị ấy gọi gỏi đu đủ làm món khai vị và cà ri xanh làm món chính."
+},
+{
+"s": "A",
+"en": "Yum! Do they have good desserts too?",
+"vi": "Ngon! Ở đó có món tráng miệng ngon không?"
+},
+{
+"s": "B",
+"en": "Yes, mango sticky rice. It's their most popular dessert.",
+"vi": "Có, xôi xoài. Đó là món tráng miệng được ưa chuộng nhất của họ."
+},
+{
+"s": "A",
+"en": "Perfect. Let's go now!",
+"vi": "Tuyệt. Đi ngay thôi!"
+},
+{
+"s": "B",
+"en": "OK, I'll get my bag.",
+"vi": "OK, để mình lấy túi."
+}
+],
+"checks": [
+{
+"i": 1,
+"o": [
+"Good idea. What are you in the mood for?",
+"Yes, I'm hungry yesterday.",
+"No, I don't go."
+],
+"a": 0,
+"why": "Đồng ý lời rủ rồi hỏi bạn muốn ăn gì."
+},
+{
+"i": 2,
+"o": [
+"I'm in the mood for something spicy.",
+"I'm in a good mood.",
+"I'm in the restaurant."
+],
+"a": 0,
+"why": "in the mood for = đang thèm (món gì)."
+},
+{
+"i": 5,
+"o": [
+"Not really. My sister said the food was delicious.",
+"Yes, it's a menu.",
+"It's on the street."
+],
+"a": 0,
+"why": "Is it expensive? → Not really + lý do."
+},
+{
+"i": 7,
+"o": [
+"She had a salad and green curry.",
+"She orders tomorrow.",
+"She is the check."
+],
+"a": 0,
+"why": "What did she order? → kể món đã gọi."
+},
+{
+"i": 9,
+"o": [
+"Yes, mango sticky rice.",
+"Yes, they do have.",
+"Yes, it's a beverage."
+],
+"a": 0,
+"why": "Do they have…? → Yes + tên món."
+}
+]
+},
+{
+"id": "d2",
+"after": "grammar",
+"en": "You can pay with your card.",
+"vi": "Anh có thể trả bằng thẻ",
+"scene": "Anh Bảo đến một nhà hàng lần đầu và nói chuyện với nhân viên phục vụ.",
+"people": {
+"A": {
+"name": "Waitress",
+"voice": "airy"
+},
+"B": {
+"name": "Mr. Bao",
+"voice": "buttery"
+}
+},
+"lines": [
+{
+"s": "A",
+"en": "Good evening. Do you have a reservation?",
+"vi": "Chào anh. Anh có đặt bàn trước không ạ?"
+},
+{
+"s": "B",
+"en": "No, I don't. Do I have to book a table?",
+"vi": "Không. Tôi có phải đặt bàn trước không?"
+},
+{
+"s": "A",
+"en": "You don't have to, but you need to wait about ten minutes.",
+"vi": "Không bắt buộc ạ, nhưng anh cần đợi khoảng mười phút."
+},
+{
+"s": "B",
+"en": "That's fine. Can I see the menu while I wait?",
+"vi": "Không sao. Tôi xem thực đơn trong lúc đợi được không?"
+},
+{
+"s": "A",
+"en": "Of course. Here you are.",
+"vi": "Tất nhiên rồi. Của anh đây ạ."
+},
+{
+"s": "A",
+"en": "Are you ready to order?",
+"vi": "Anh sẵn sàng gọi món chưa ạ?"
+},
+{
+"s": "B",
+"en": "Yes. What should I try? It's my first time here.",
+"vi": "Rồi. Tôi nên thử món gì? Đây là lần đầu tôi đến."
+},
+{
+"s": "A",
+"en": "You should try the grilled fish. It's our best dish.",
+"vi": "Anh nên thử món cá nướng. Đó là món ngon nhất của chúng tôi."
+},
+{
+"s": "B",
+"en": "OK, I'll have the fish and a lemon juice, please.",
+"vi": "OK, cho tôi món cá và một ly nước chanh."
+},
+{
+"s": "B",
+"en": "Excuse me, could I have the check, please?",
+"vi": "Xin lỗi, cho tôi xin hoá đơn được không?"
+},
+{
+"s": "A",
+"en": "Sure. You can pay here or at the counter.",
+"vi": "Vâng ạ. Anh có thể trả ở đây hoặc ở quầy."
+},
+{
+"s": "B",
+"en": "Can I pay with my card?",
+"vi": "Tôi trả bằng thẻ được không?"
+},
+{
+"s": "A",
+"en": "Yes, you can pay with your card.",
+"vi": "Được ạ, anh có thể trả bằng thẻ."
+}
+],
+"checks": [
+{
+"i": 1,
+"o": [
+"No, I don't. Do I have to book?",
+"No, I'm not.",
+"Yes, I must."
+],
+"a": 0,
+"why": "Do you have…? → No, I don't."
+},
+{
+"i": 2,
+"o": [
+"You don't have to, but you need to wait.",
+"You mustn't book.",
+"You don't must."
+],
+"a": 0,
+"why": "don't have to = không bắt buộc."
+},
+{
+"i": 6,
+"o": [
+"Yes. What should I try?",
+"Yes, I must order.",
+"No, I'm not order."
+],
+"a": 0,
+"why": "Are you ready to order? → Yes + hỏi gợi ý."
+},
+{
+"i": 7,
+"o": [
+"You should try the grilled fish.",
+"You should to try the fish.",
+"You must eat fish."
+],
+"a": 0,
+"why": "Lời khuyên: should + V."
+},
+{
+"i": 12,
+"o": [
+"Yes, you can pay with your card.",
+"Yes, you cans.",
+"Yes, you do."
+],
+"a": 0,
+"why": "Can I…? → Yes, you can."
+}
+]
+}
+],
+"resp": [
+{
+"q": "Are you ready to order?",
+"o": [
+"Yes, I'd like the chicken salad.",
+"Yes, it's delicious.",
+"No, I'm in the restaurant."
+],
+"a": 0,
+"vi": "Quý khách sẵn sàng gọi món chưa?"
+},
+{
+"q": "What would you like to drink?",
+"o": [
+"The main course.",
+"An orange juice, please.",
+"At 7 p.m."
+],
+"a": 1,
+"vi": "Quý khách muốn uống gì?"
+},
+{
+"q": "What should I order here?",
+"o": [
+"You should to pay.",
+"Yes, you should.",
+"You should try the beef."
+],
+"a": 2,
+"vi": "Ở đây tôi nên gọi món gì?"
+},
+{
+"q": "Could I have the check, please?",
+"o": [
+"Sure, here you are.",
+"It's delicious.",
+"For two people."
+],
+"a": 0,
+"vi": "Cho tôi xin hoá đơn."
+},
+{
+"q": "Do I have to book a table?",
+"o": [
+"No, you mustn't.",
+"No, you don't have to.",
+"Yes, you do have."
+],
+"a": 1,
+"vi": "Tôi có phải đặt bàn không?"
+},
+{
+"q": "What are you in the mood for?",
+"o": [
+"Something spicy.",
+"I'm happy.",
+"The check, please."
+],
+"a": 0,
+"vi": "Bạn đang thèm ăn gì?"
+},
+{
+"q": "Would you like some dessert?",
+"o": [
+"Yes, I'm a dessert.",
+"It's on the menu.",
+"No, thanks. I'm full."
+],
+"a": 2,
+"vi": "Bạn có muốn ăn tráng miệng không?"
+},
+{
+"q": "Can I pay by card?",
+"o": [
+"Yes, of course.",
+"Yes, you must.",
+"It's 20 dollars."
+],
+"a": 0,
+"vi": "Tôi trả bằng thẻ được không?"
+}
+],
+"texts": [
+{
+"id": "t1",
+"kind": "complete",
+"title": "Thông báo của nhà hàng",
+"text": "WELCOME TO GREEN LEAF RESTAURANT\nPlease look at our {{0}} on the table.\nWe serve a free {{1}} – a small salad – before every main course.\nAll {{2}}, like juice and tea, are on page 4.\nPlease note: Customers {{3}} smoke inside the restaurant.\nEnjoy your meal!",
+"blanks": [
+{
+"o": [
+"menu",
+"check",
+"mood",
+"dessert"
+],
+"a": 0,
+"why": "Xem trên bàn → menu (thực đơn)."
+},
+{
+"o": [
+"appetizer",
+"dessert",
+"beverage",
+"check"
+],
+"a": 0,
+"why": "Món nhỏ trước món chính → appetizer."
+},
+{
+"o": [
+"beverages",
+"desserts",
+"appetizers",
+"menus"
+],
+"a": 0,
+"why": "juice and tea → beverages (đồ uống)."
+},
+{
+"o": [
+"mustn't",
+"don't have to",
+"should",
+"can"
+],
+"a": 0,
+"why": "Quy định cấm → mustn't."
+}
+],
+"vi": "CHÀO MỪNG ĐẾN NHÀ HÀNG GREEN LEAF. Mời quý khách xem thực đơn trên bàn. Chúng tôi tặng món khai vị – một đĩa sa lát nhỏ – trước mỗi món chính. Tất cả đồ uống như nước ép và trà ở trang 4. Lưu ý: Khách hàng không được hút thuốc trong nhà hàng. Chúc quý khách ngon miệng!"
+},
+{
+"id": "t2",
+"kind": "read",
+"title": "Đánh giá nhà hàng",
+"text": "Review: Mama's Kitchen – 4 stars\nI went to Mama's Kitchen with my family last Saturday. We didn't have to wait for a table.\nThe appetizers were delicious, especially the spring rolls. The main course was a bit slow, but the waiter was very friendly.\nThe chocolate cake is the best dessert in town!\nYou should go there on weekdays because it is very busy on weekends.\n– Thu Ha",
+"qs": [
+{
+"q": "Did Thu Ha's family wait for a table?",
+"qvi": "Gia đình Thu Hà có phải đợi bàn không?",
+"o": [
+"Yes, for an hour",
+"No, they didn't",
+"Yes, for 10 minutes",
+"The review doesn't say"
+],
+"a": 1
+},
+{
+"q": "What was the problem?",
+"qvi": "Điều gì chưa tốt?",
+"o": [
+"The appetizers",
+"The waiter",
+"The main course was slow",
+"The dessert"
+],
+"a": 2
+},
+{
+"q": "When should people go there?",
+"qvi": "Nên đến đó vào lúc nào?",
+"o": [
+"On weekends",
+"On weekdays",
+"At night",
+"In the morning"
+],
+"a": 1
+}
+],
+"vi": "Đánh giá: Mama's Kitchen – 4 sao. Thứ Bảy tuần trước tôi đến Mama's Kitchen với gia đình. Chúng tôi không phải đợi bàn. Món khai vị rất ngon, nhất là chả giò. Món chính ra hơi chậm nhưng người phục vụ rất thân thiện. Bánh sô-cô-la là món tráng miệng ngon nhất thành phố! Bạn nên đến vào ngày thường vì cuối tuần rất đông. – Thu Hà"
+}
+],
+"n": 7
+}

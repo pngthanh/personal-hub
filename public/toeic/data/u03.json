@@ -1,0 +1,1518 @@
+{
+"en": "Housing",
+"vi": "Nhà ở",
+"goals": [
+"Gọi tên các phòng và đồ đạc trong nhà: living room, wardrobe, armchair, shelf…",
+"Mô tả nhà ở: cozy, spacious, comfortable, furnished.",
+"Hỏi thuê nhà, nói chuyện với chủ nhà: rent, landlord, tenant.",
+"Dùng **thì hiện tại tiếp diễn** (am/is/are + V-ing) và phân biệt với hiện tại đơn.",
+"Phân biệt âm /e/ – /æ/ (bed – bad) và /ɜː/ – /ə/."
+],
+"vocabIntro": [
+{
+"t": "tip",
+"vi": "Tên phòng thường là từ ghép với **room**: living room, bedroom, bathroom, dining room."
+},
+{
+"t": "tip",
+"vi": "**furniture** (đồ nội thất) là danh từ không đếm được: some furniture, a piece of furniture. Không nói “furnitures”."
+}
+],
+"vocab": [
+{
+"w": "apartment",
+"pos": "n",
+"ipa": "/əˈpɑːrtmənt/",
+"vi": "căn hộ",
+"ex": "I live in a small apartment in Hanoi.",
+"exVi": "Tôi sống trong một căn hộ nhỏ ở Hà Nội.",
+"ex2": "This apartment has two bedrooms.",
+"ex2Vi": "Căn hộ này có hai phòng ngủ.",
+"tip": "Anh-Anh hay gọi là flat."
+},
+{
+"w": "cozy",
+"pos": "adj",
+"ipa": "/ˈkoʊzi/",
+"vi": "ấm cúng",
+"ex": "Their living room is small but cozy.",
+"exVi": "Phòng khách của họ nhỏ nhưng ấm cúng.",
+"ex2": "I love this cozy coffee shop.",
+"ex2Vi": "Tôi rất thích quán cà phê ấm cúng này.",
+"tip": "Anh-Anh viết cosy."
+},
+{
+"w": "spacious",
+"pos": "adj",
+"ipa": "/ˈspeɪʃəs/",
+"vi": "rộng rãi",
+"ex": "The new apartment is very spacious.",
+"exVi": "Căn hộ mới rất rộng rãi.",
+"ex2": "We need a spacious kitchen for our big family.",
+"ex2Vi": "Chúng tôi cần một căn bếp rộng cho gia đình đông người.",
+"tip": "space (không gian) → spacious (nhiều không gian)."
+},
+{
+"w": "comfortable",
+"pos": "adj",
+"ipa": "/ˈkʌmftəbl/",
+"vi": "thoải mái, êm ái",
+"ex": "This sofa is very comfortable.",
+"exVi": "Chiếc sô pha này rất êm.",
+"ex2": "Are you comfortable in your new room?",
+"ex2Vi": "Bạn có thấy thoải mái trong phòng mới không?",
+"tip": "Đọc gọn 3 âm tiết: KẮM-ftơ-bồ."
+},
+{
+"w": "furnished",
+"pos": "adj",
+"ipa": "/ˈfɜːrnɪʃt/",
+"vi": "có sẵn nội thất",
+"ex": "The apartment is fully furnished.",
+"exVi": "Căn hộ có đầy đủ nội thất.",
+"ex2": "I want a furnished room near my office.",
+"ex2Vi": "Tôi muốn một phòng có sẵn đồ gần văn phòng.",
+"tip": "Ngược lại: unfurnished = phòng trống, không có đồ."
+},
+{
+"w": "living room",
+"pos": "n",
+"ipa": "/ˈlɪvɪŋ ruːm/",
+"vi": "phòng khách",
+"ex": "We watch TV in the living room.",
+"exVi": "Chúng tôi xem TV ở phòng khách.",
+"ex2": "The living room is next to the kitchen.",
+"ex2Vi": "Phòng khách ở cạnh bếp."
+},
+{
+"w": "bedroom",
+"pos": "n",
+"ipa": "/ˈbedruːm/",
+"vi": "phòng ngủ",
+"ex": "My bedroom is on the second floor.",
+"exVi": "Phòng ngủ của tôi ở tầng hai.",
+"ex2": "Is there a bedroom for guests?",
+"ex2Vi": "Có phòng ngủ cho khách không?"
+},
+{
+"w": "bathroom",
+"pos": "n",
+"ipa": "/ˈbæθruːm/",
+"vi": "phòng tắm, nhà vệ sinh",
+"ex": "The bathroom is at the end of the hall.",
+"exVi": "Phòng tắm ở cuối hành lang.",
+"ex2": "Our apartment has one bathroom.",
+"ex2Vi": "Căn hộ của chúng tôi có một phòng tắm."
+},
+{
+"w": "kitchen",
+"pos": "n",
+"ipa": "/ˈkɪtʃɪn/",
+"vi": "nhà bếp",
+"ex": "My mother is cooking in the kitchen.",
+"exVi": "Mẹ tôi đang nấu ăn trong bếp.",
+"ex2": "The kitchen is small but clean.",
+"ex2Vi": "Căn bếp nhỏ nhưng sạch sẽ.",
+"tip": "Chữ t câm: KÍT-chần."
+},
+{
+"w": "balcony",
+"pos": "n",
+"ipa": "/ˈbælkəni/",
+"vi": "ban công",
+"ex": "We drink coffee on the balcony every morning.",
+"exVi": "Chúng tôi uống cà phê ngoài ban công mỗi sáng.",
+"ex2": "Does the room have a balcony?",
+"ex2Vi": "Phòng có ban công không?"
+},
+{
+"w": "furniture",
+"pos": "n",
+"ipa": "/ˈfɜːrnɪtʃər/",
+"vi": "đồ nội thất",
+"ex": "We need some new furniture for the living room.",
+"exVi": "Chúng tôi cần ít đồ nội thất mới cho phòng khách.",
+"ex2": "The furniture in this room is old.",
+"ex2Vi": "Đồ nội thất trong phòng này đã cũ.",
+"tip": "Danh từ không đếm được: không thêm s."
+},
+{
+"w": "cupboard",
+"pos": "n",
+"ipa": "/ˈkʌbərd/",
+"vi": "tủ chén, tủ bếp",
+"ex": "The cups are in the cupboard.",
+"exVi": "Những cái cốc ở trong tủ chén.",
+"ex2": "Please put the plates in the cupboard.",
+"ex2Vi": "Làm ơn cất đĩa vào tủ chén.",
+"tip": "Chữ p câm: KÂ-bợt."
+},
+{
+"w": "armchair",
+"pos": "n",
+"ipa": "/ˈɑːrmtʃer/",
+"vi": "ghế bành (có tay vịn)",
+"ex": "Grandpa is sleeping in the armchair.",
+"exVi": "Ông đang ngủ trên ghế bành.",
+"ex2": "There is a big armchair next to the window.",
+"ex2Vi": "Có một cái ghế bành lớn cạnh cửa sổ.",
+"tip": "arm (cánh tay) + chair (ghế) → ghế có tay vịn."
+},
+{
+"w": "lamp",
+"pos": "n",
+"ipa": "/læmp/",
+"vi": "đèn (bàn, ngủ)",
+"ex": "Please turn on the lamp.",
+"exVi": "Làm ơn bật đèn lên.",
+"ex2": "I read books under a small lamp.",
+"ex2Vi": "Tôi đọc sách dưới một chiếc đèn nhỏ."
+},
+{
+"w": "sofa",
+"pos": "n",
+"ipa": "/ˈsoʊfə/",
+"vi": "ghế sô pha",
+"ex": "The cat is sleeping on the sofa.",
+"exVi": "Con mèo đang ngủ trên ghế sô pha.",
+"ex2": "We need a new sofa for the living room.",
+"ex2Vi": "Chúng tôi cần một chiếc sô pha mới cho phòng khách."
+},
+{
+"w": "wardrobe",
+"pos": "n",
+"ipa": "/ˈwɔːrdroʊb/",
+"vi": "tủ quần áo",
+"ex": "My clothes are in the wardrobe.",
+"exVi": "Quần áo của tôi ở trong tủ.",
+"ex2": "This wardrobe is too big for my room.",
+"ex2Vi": "Cái tủ quần áo này quá to so với phòng tôi.",
+"tip": "Người Mỹ hay nói closet."
+},
+{
+"w": "shelf",
+"pos": "n",
+"ipa": "/ʃelf/",
+"vi": "kệ, giá",
+"ex": "Put the books on the shelf.",
+"exVi": "Đặt sách lên kệ.",
+"ex2": "There is a shelf above my desk.",
+"ex2Vi": "Có một cái kệ phía trên bàn học của tôi.",
+"tip": "Số nhiều: shelves (f → ves)."
+},
+{
+"w": "desk",
+"pos": "n",
+"ipa": "/desk/",
+"vi": "bàn học, bàn làm việc",
+"ex": "My laptop is on the desk.",
+"exVi": "Máy tính xách tay của tôi ở trên bàn.",
+"ex2": "I need a desk for studying.",
+"ex2Vi": "Tôi cần một cái bàn để học."
+},
+{
+"w": "flatmate",
+"pos": "n",
+"ipa": "/ˈflætmeɪt/",
+"vi": "bạn ở cùng nhà",
+"ex": "My flatmate is cleaning the kitchen.",
+"exVi": "Bạn cùng nhà của tôi đang dọn bếp.",
+"ex2": "I'm looking for a quiet flatmate.",
+"ex2Vi": "Tôi đang tìm một bạn ở ghép yên tĩnh."
+},
+{
+"w": "landlord",
+"pos": "n",
+"ipa": "/ˈlændlɔːrd/",
+"vi": "chủ nhà (cho thuê)",
+"ex": "The landlord lives on the first floor.",
+"exVi": "Chủ nhà sống ở tầng một.",
+"ex2": "I'm calling the landlord about the broken lamp.",
+"ex2Vi": "Tôi đang gọi cho chủ nhà về cái đèn bị hỏng.",
+"tip": "land (đất) + lord (ông chủ). Nữ: landlady."
+},
+{
+"w": "tenant",
+"pos": "n",
+"ipa": "/ˈtenənt/",
+"vi": "người thuê nhà",
+"ex": "The new tenant is moving in today.",
+"exVi": "Người thuê nhà mới chuyển đến hôm nay.",
+"ex2": "Every tenant pays on the first day of the month.",
+"ex2Vi": "Mỗi người thuê nhà trả tiền vào ngày đầu tháng.",
+"tip": "landlord (chủ nhà) ↔ tenant (người thuê)."
+},
+{
+"w": "rent",
+"pos": "v",
+"ipa": "/rent/",
+"vi": "thuê (nhà, đất)",
+"ex": "I rent a small room near my school.",
+"exVi": "Tôi thuê một phòng nhỏ gần trường.",
+"ex2": "How much does it cost to rent this apartment?",
+"ex2Vi": "Thuê căn hộ này giá bao nhiêu?",
+"tip": "rent còn là danh từ: tiền thuê nhà (pay the rent)."
+},
+{
+"w": "search",
+"pos": "v",
+"ipa": "/sɜːrtʃ/",
+"vi": "tìm kiếm",
+"ex": "I search online for apartments every day.",
+"exVi": "Ngày nào tôi cũng tìm căn hộ trên mạng.",
+"ex2": "Let's search for a room near the university.",
+"ex2Vi": "Mình tìm một phòng gần trường đại học nhé.",
+"tip": "search for + thứ cần tìm."
+}
+],
+"grammar": [
+{
+"id": "g1",
+"en": "Present Continuous Tense (1)",
+"vi": "Thì hiện tại tiếp diễn (1): việc đang xảy ra",
+"blocks": [
+{
+"t": "p",
+"vi": "Dùng thì hiện tại tiếp diễn để nói về việc **đang xảy ra ngay lúc nói**."
+},
+{
+"t": "table",
+"head": [
+"Chủ ngữ",
+"Công thức",
+"Ví dụ"
+],
+"rows": [
+[
+"I",
+"am + V-ing",
+"I am cooking."
+],
+[
+"He / She / It",
+"is + V-ing",
+"She is reading."
+],
+[
+"You / We / They",
+"are + V-ing",
+"They are watching TV."
+]
+]
+},
+{
+"t": "ex",
+"en": "My mother is cooking in the kitchen.",
+"vi": "Mẹ tôi đang nấu ăn trong bếp."
+},
+{
+"t": "ex",
+"en": "The children are playing on the balcony.",
+"vi": "Bọn trẻ đang chơi ngoài ban công."
+},
+{
+"t": "p",
+"vi": "Thường chỉ thêm -ing: read → reading. Tận cùng **e** → bỏ e: make → making, live → living. Từ ngắn kết thúc bằng 1 nguyên âm + 1 phụ âm → **gấp đôi** phụ âm: sit → sitting, run → running, shop → shopping. **ie → ying**: lie → lying.",
+"h": "Cách thêm -ing"
+},
+{
+"t": "ex",
+"en": "He is sitting in the armchair.",
+"vi": "Anh ấy đang ngồi trên ghế bành."
+},
+{
+"t": "p",
+"vi": "now, right now, at the moment (lúc này), Look! (Nhìn kìa!), Listen! (Nghe kìa!)",
+"h": "Dấu hiệu nhận biết"
+},
+{
+"t": "ex",
+"en": "Look! The cat is sleeping on the sofa.",
+"vi": "Nhìn kìa! Con mèo đang ngủ trên sô pha."
+},
+{
+"t": "tip",
+"vi": "Công thức có **2 phần**: to be + V-ing. Thiếu một trong hai là sai."
+},
+{
+"t": "err",
+"wrong": "She cooking now.",
+"right": "She is cooking now.",
+"vi": "Thiếu to be (is)."
+},
+{
+"t": "err",
+"wrong": "They are siting on the sofa.",
+"right": "They are sitting on the sofa.",
+"vi": "sit → sitting (gấp đôi t)."
+}
+],
+"quiz": [
+{
+"q": "Listen! The baby ___.",
+"o": [
+"cries",
+"is crying",
+"crying"
+],
+"a": 1,
+"why": "Listen! → đang xảy ra: is crying."
+},
+{
+"q": "We ___ dinner at the moment.",
+"o": [
+"are having",
+"have",
+"is having"
+],
+"a": 0,
+"why": "at the moment + we → are having."
+},
+{
+"q": "Look! Our landlord ___ the stairs.",
+"o": [
+"cleans",
+"is cleaning",
+"are cleaning"
+],
+"a": 1,
+"why": "Look! + he → is cleaning."
+},
+{
+"q": "I ___ for a new apartment right now.",
+"o": [
+"am searching",
+"search",
+"is searching"
+],
+"a": 0,
+"why": "I → am + V-ing."
+},
+{
+"q": "",
+"o": [
+"writeing",
+"writing",
+"writting"
+],
+"a": 1,
+"why": "write tận cùng e → bỏ e: writing.",
+"qvi": "Chọn cách viết đúng:"
+},
+{
+"q": "",
+"o": [
+"runing",
+"running",
+"runnning"
+],
+"a": 1,
+"why": "run → running (gấp đôi n).",
+"qvi": "Chọn cách viết đúng:"
+},
+{
+"q": "My flatmates ___ a movie in the living room now.",
+"o": [
+"is watching",
+"are watching",
+"watch"
+],
+"a": 1,
+"why": "My flatmates số nhiều → are watching."
+},
+{
+"q": "She ___ on the balcony.",
+"o": [
+"is sitting",
+"is siting",
+"sits now"
+],
+"a": 0,
+"why": "sit → sitting."
+},
+{
+"t": "type",
+"q": "My father ___ the newspaper now. (read)",
+"ans": "is reading|'s reading",
+"why": "he → is reading."
+},
+{
+"t": "type",
+"q": "The kids ___ in the garden at the moment. (play)",
+"ans": "are playing|'re playing",
+"why": "the kids → are playing."
+},
+{
+"t": "type",
+"q": "I ___ my room right now. (clean)",
+"ans": "am cleaning|'m cleaning",
+"why": "I → am cleaning."
+}
+],
+"bank": {
+"reuse": true,
+"words": [
+"am",
+"is",
+"are"
+],
+"items": [
+{
+"s": "I ___ cleaning the kitchen now.",
+"a": "am",
+"vi": "Tôi đang dọn bếp."
+},
+{
+"s": "My sister ___ reading in her bedroom.",
+"a": "is",
+"vi": "Chị tôi đang đọc sách trong phòng ngủ."
+},
+{
+"s": "The tenants ___ painting the walls.",
+"a": "are",
+"vi": "Những người thuê nhà đang sơn tường."
+},
+{
+"s": "Look! It ___ raining.",
+"a": "is",
+"vi": "Nhìn kìa! Trời đang mưa."
+},
+{
+"s": "We ___ waiting for the landlord.",
+"a": "are",
+"vi": "Chúng tôi đang đợi chủ nhà."
+}
+]
+}
+},
+{
+"id": "g2",
+"en": "Present Continuous Tense (2)",
+"vi": "Thì hiện tại tiếp diễn (2): phủ định và câu hỏi",
+"blocks": [
+{
+"t": "table",
+"head": [
+"",
+"Công thức",
+"Ví dụ"
+],
+"rows": [
+[
+"Phủ định",
+"am not / isn't / aren't + V-ing",
+"He isn't sleeping."
+],
+[
+"Câu hỏi",
+"Am / Is / Are + S + V-ing?",
+"Are you working?"
+],
+[
+"Trả lời ngắn",
+"Yes, I am. / No, I'm not.",
+"Is she cooking? – Yes, she is."
+]
+]
+},
+{
+"t": "ex",
+"en": "I'm not watching TV. I'm studying.",
+"vi": "Tôi không xem TV. Tôi đang học."
+},
+{
+"t": "ex",
+"en": "Is your flatmate cooking? – No, she isn't.",
+"vi": "Bạn cùng nhà của bạn đang nấu ăn à? – Không."
+},
+{
+"t": "p",
+"vi": "Câu hỏi Wh-: **Wh- + am/is/are + S + V-ing?**",
+"h": "Câu hỏi có từ để hỏi"
+},
+{
+"t": "ex",
+"en": "What are you doing? – I'm searching for an apartment.",
+"vi": "Bạn đang làm gì vậy? – Tôi đang tìm căn hộ."
+},
+{
+"t": "ex",
+"en": "Where are they going?",
+"vi": "Họ đang đi đâu vậy?"
+},
+{
+"t": "tip",
+"vi": "Câu hỏi chỉ cần **đảo am / is / are** lên trước chủ ngữ — giống câu hỏi với to be ở Unit 1. Không dùng do/does."
+},
+{
+"t": "err",
+"wrong": "Do you watching TV?",
+"right": "Are you watching TV?",
+"vi": "Thì tiếp diễn dùng am/is/are, không dùng do."
+},
+{
+"t": "err",
+"wrong": "He not is working.",
+"right": "He isn't working.",
+"vi": "not đứng sau to be."
+}
+],
+"quiz": [
+{
+"q": "___ you working now?",
+"o": [
+"Do",
+"Are",
+"Is"
+],
+"a": 1,
+"why": "you → Are."
+},
+{
+"q": "She ___ sleeping. She's reading.",
+"o": [
+"isn't",
+"aren't",
+"doesn't"
+],
+"a": 0,
+"why": "she → isn't."
+},
+{
+"q": "Is it raining? – No, it ___.",
+"o": [
+"isn't",
+"doesn't",
+"aren't"
+],
+"a": 0,
+"why": "Is…? → No, it isn't."
+},
+{
+"q": "What ___ your brother doing?",
+"o": [
+"is",
+"are",
+"does"
+],
+"a": 0,
+"why": "your brother = he → is."
+},
+{
+"q": "They ___ living here now. They moved.",
+"o": [
+"aren't",
+"isn't",
+"don't"
+],
+"a": 0,
+"why": "they → aren't."
+},
+{
+"q": "Are the kids playing outside? – Yes, they ___.",
+"o": [
+"are",
+"do",
+"is"
+],
+"a": 0,
+"why": "Are…? → Yes, they are."
+},
+{
+"q": "Where ___ you going?",
+"o": [
+"are",
+"do",
+"is"
+],
+"a": 0,
+"why": "you → are."
+},
+{
+"q": "",
+"o": [
+"Do you cooking dinner?",
+"Are you cooking dinner?",
+"You are cooking dinner?"
+],
+"a": 1,
+"why": "Đảo Are lên đầu câu.",
+"qvi": "Câu hỏi nào đúng?"
+},
+{
+"t": "type",
+"q": "___ your landlord fixing the lamp?",
+"ans": "Is",
+"why": "your landlord = he → Is."
+},
+{
+"t": "type",
+"q": "I ___ using the desk now. You can use it. (not)",
+"ans": "am not|'m not",
+"why": "I → am not."
+},
+{
+"t": "type",
+"q": "What ___ you doing?",
+"ans": "are",
+"why": "you → are."
+}
+],
+"bank": {
+"reuse": false,
+"words": [
+"Are",
+"Is",
+"isn't",
+"aren't",
+"doing"
+],
+"items": [
+{
+"s": "___ they painting the bedroom?",
+"a": "Are",
+"vi": "Họ đang sơn phòng ngủ à?"
+},
+{
+"s": "___ she talking to the landlord?",
+"a": "Is",
+"vi": "Cô ấy đang nói chuyện với chủ nhà à?"
+},
+{
+"s": "He ___ working today. He's at home.",
+"a": "isn't",
+"vi": "Hôm nay anh ấy không làm việc. Anh ấy ở nhà."
+},
+{
+"s": "We ___ watching TV. We're cooking.",
+"a": "aren't",
+"vi": "Chúng tôi không xem TV. Chúng tôi đang nấu ăn."
+},
+{
+"s": "What are you ___?",
+"a": "doing",
+"vi": "Bạn đang làm gì vậy?"
+}
+]
+}
+},
+{
+"id": "g3",
+"en": "Present Continuous Tense (3)",
+"vi": "Thì hiện tại tiếp diễn (3): cách dùng khác & so sánh với hiện tại đơn",
+"blocks": [
+{
+"t": "p",
+"vi": "Ngoài việc đang xảy ra lúc nói, thì hiện tại tiếp diễn còn dùng cho:"
+},
+{
+"t": "table",
+"head": [
+"Cách dùng",
+"Ví dụ"
+],
+"rows": [
+[
+"Việc tạm thời trong khoảng thời gian này",
+"I'm living with my aunt this month."
+],
+[
+"Kế hoạch đã hẹn trong tương lai gần",
+"I'm meeting the landlord tomorrow."
+]
+]
+},
+{
+"t": "p",
+"vi": "**Hiện tại đơn**: thói quen, việc thường xuyên (every day, usually). **Hiện tại tiếp diễn**: việc đang diễn ra bây giờ (now, at the moment).",
+"h": "Hiện tại đơn hay tiếp diễn?"
+},
+{
+"t": "ex",
+"en": "I usually study in my bedroom, but today I'm studying in the kitchen.",
+"vi": "Tôi thường học trong phòng ngủ, nhưng hôm nay tôi đang học trong bếp."
+},
+{
+"t": "p",
+"vi": "Động từ chỉ cảm xúc, suy nghĩ, sở hữu **không** dùng dạng -ing: like, love, hate, want, need, know, understand, have (có).",
+"h": "Động từ không dùng tiếp diễn"
+},
+{
+"t": "ex",
+"en": "I want a furnished apartment.",
+"vi": "Tôi muốn một căn hộ có sẵn nội thất."
+},
+{
+"t": "tip",
+"vi": "Thấy **now / at the moment / Look!** → tiếp diễn. Thấy **every day / usually / often** → hiện tại đơn."
+},
+{
+"t": "err",
+"wrong": "I am knowing the answer.",
+"right": "I know the answer.",
+"vi": "know không dùng dạng -ing."
+},
+{
+"t": "err",
+"wrong": "She is liking her new room.",
+"right": "She likes her new room.",
+"vi": "like không dùng dạng -ing."
+}
+],
+"quiz": [
+{
+"q": "I usually ___ to work, but today I'm taking a taxi.",
+"o": [
+"walk",
+"am walking",
+"walks"
+],
+"a": 0,
+"why": "usually → hiện tại đơn."
+},
+{
+"q": "Look! The landlord ___ to our door.",
+"o": [
+"comes",
+"is coming",
+"come"
+],
+"a": 1,
+"why": "Look! → tiếp diễn."
+},
+{
+"q": "She ___ a big wardrobe.",
+"o": [
+"has",
+"is having",
+"have"
+],
+"a": 0,
+"why": "have = sở hữu → không dùng -ing."
+},
+{
+"q": "We ___ this apartment. It's cozy.",
+"o": [
+"like",
+"are liking",
+"likes"
+],
+"a": 0,
+"why": "like không dùng -ing."
+},
+{
+"q": "I ___ my new flatmate tomorrow at 6 p.m.",
+"o": [
+"meet",
+"am meeting",
+"meets"
+],
+"a": 1,
+"why": "Kế hoạch đã hẹn → am meeting."
+},
+{
+"q": "My brother ___ in Da Nang this month for work.",
+"o": [
+"stays",
+"is staying",
+"stay"
+],
+"a": 1,
+"why": "Tạm thời (this month) → is staying."
+},
+{
+"q": "He ___ TV every evening.",
+"o": [
+"watches",
+"is watching",
+"watch"
+],
+"a": 0,
+"why": "every evening → thói quen."
+},
+{
+"q": "___ you need a desk?",
+"o": [
+"Do",
+"Are",
+"Is"
+],
+"a": 0,
+"why": "need không dùng -ing → Do you need…?"
+},
+{
+"t": "type",
+"q": "Right now, I ___ for a new sofa. (look)",
+"ans": "am looking|'m looking",
+"why": "Right now → am looking."
+},
+{
+"t": "type",
+"q": "She ___ coffee every morning. (drink)",
+"ans": "drinks",
+"why": "every morning → drinks."
+},
+{
+"t": "type",
+"q": "I ___ the answer. (know)",
+"ans": "know",
+"why": "know không dùng -ing."
+}
+],
+"bank": {
+"reuse": false,
+"words": [
+"cooks",
+"is cooking",
+"want",
+"am meeting",
+"are painting"
+],
+"items": [
+{
+"s": "My mother usually ___ dinner at 7 p.m.",
+"a": "cooks",
+"vi": "Mẹ tôi thường nấu bữa tối lúc 7 giờ."
+},
+{
+"s": "Shh! Dad ___ in the kitchen right now.",
+"a": "is cooking",
+"vi": "Suỵt! Bố đang nấu ăn trong bếp."
+},
+{
+"s": "I ___ a room with a balcony.",
+"a": "want",
+"vi": "Tôi muốn một phòng có ban công."
+},
+{
+"s": "I ___ the landlord tomorrow morning.",
+"a": "am meeting",
+"vi": "Sáng mai tôi gặp chủ nhà."
+},
+{
+"s": "The workers ___ the living room this week.",
+"a": "are painting",
+"vi": "Tuần này thợ đang sơn phòng khách."
+}
+]
+}
+}
+],
+"pron": [
+{
+"id": "p1",
+"en": "Vowels /e/ and /æ/",
+"vi": "Nguyên âm /e/ và /æ/",
+"sounds": [
+{
+"ipa": "/e/",
+"name": "e",
+"how": "Giống “e” trong “em”, miệng mở vừa, môi hơi kéo ngang.",
+"words": [
+"bed",
+"pen",
+"ten",
+"red",
+"desk",
+"rent",
+"tenant",
+"shelf"
+],
+"spell": "e, ea"
+},
+{
+"ipa": "/æ/",
+"name": "a bẹt",
+"how": "Mở miệng rộng sang hai bên và xuống dưới, âm nằm giữa “a” và “e”.",
+"words": [
+"bad",
+"man",
+"cat",
+"lamp",
+"balcony",
+"landlord",
+"black",
+"happy"
+],
+"spell": "a"
+}
+],
+"pairs": [
+[
+"bed",
+"bad"
+],
+[
+"men",
+"man"
+],
+[
+"pen",
+"pan"
+],
+[
+"said",
+"sad"
+],
+[
+"set",
+"sat"
+]
+],
+"sent": [
+[
+"Where is the pen?",
+"Where is the pan?"
+],
+[
+"Did you see the men?",
+"Did you see the man?"
+]
+],
+"dict": [
+{
+"s": "There is a lamp on the desk.",
+"w": "lamp"
+},
+{
+"s": "My bed is very comfortable.",
+"w": "bed"
+},
+{
+"s": "The landlord is a happy man.",
+"w": "happy"
+},
+{
+"s": "I pay the rent every month.",
+"w": "rent"
+},
+{
+"s": "There is a black cat on the balcony.",
+"w": "black"
+},
+{
+"s": "Put the book on the shelf.",
+"w": "shelf"
+}
+],
+"note": "Nếu đọc /æ/ thành /e/ thì man (một người đàn ông) nghe thành men (nhiều người)!"
+},
+{
+"id": "p2",
+"en": "Vowels /ɜː/ and /ə/",
+"vi": "Nguyên âm /ɜː/ và /ə/",
+"sounds": [
+{
+"ipa": "/ɜː/",
+"name": "ơ dài",
+"how": "Như “ơ” tiếng Việt kéo dài, môi thả lỏng. Hay gặp ở er, ir, ur, ear, (w)or.",
+"words": [
+"bird",
+"work",
+"nurse",
+"first",
+"girl",
+"learn",
+"search",
+"furniture"
+],
+"spell": "er, ir, ur, ear, or"
+},
+{
+"ipa": "/ə/",
+"name": "ơ ngắn, nhẹ",
+"how": "Âm yếu nhất, đọc rất nhẹ và nhanh, nằm ở âm tiết **không nhấn**: a-BOUT, TEACH-er, SO-fa.",
+"words": [
+"about",
+"teacher",
+"sofa",
+"banana",
+"doctor",
+"today",
+"ago",
+"Saturday"
+]
+}
+],
+"dict": [
+{
+"s": "The nurse works at night.",
+"w": "nurse"
+},
+{
+"s": "Who is the first girl?",
+"w": "first"
+},
+{
+"s": "I learn English every day.",
+"w": "learn"
+},
+{
+"s": "The sofa is about two meters long.",
+"w": "about"
+},
+{
+"s": "My sister is a doctor.",
+"w": "doctor"
+},
+{
+"s": "We buy new furniture on Saturday.",
+"w": "furniture"
+}
+],
+"note": "/ə/ là âm phổ biến nhất trong tiếng Anh. Âm tiết không nhấn thường đọc nhẹ thành /ə/ — đừng đọc rõ từng chữ như tiếng Việt.",
+"quiz": [
+{
+"q": "Âm /ə/ (ơ nhẹ) nằm ở phần nào của từ “sofa”?",
+"o": [
+"so",
+"fa"
+],
+"a": 1,
+"why": "SO-fa: âm “fa” đọc nhẹ thành /fə/.",
+"say": "sofa"
+},
+{
+"q": "Âm /ə/ nằm ở phần nào của từ “about”?",
+"o": [
+"a",
+"bout"
+],
+"a": 0,
+"why": "a-BOUT: chữ a đầu đọc nhẹ /ə/.",
+"say": "about"
+},
+{
+"q": "Âm /ə/ nằm ở phần nào của từ “teacher”?",
+"o": [
+"tea",
+"cher"
+],
+"a": 1,
+"why": "TEA-cher: phần “cher” đọc nhẹ /tʃər/.",
+"say": "teacher"
+}
+]
+}
+],
+"dialogues": [
+{
+"id": "d1",
+"after": "vocab",
+"en": "Josh wants to rent an apartment.",
+"vi": "Josh muốn thuê một căn hộ",
+"scene": "Josh gọi điện cho bà Lee, chủ một căn hộ đang cho thuê.",
+"people": {
+"A": {
+"name": "Josh",
+"voice": "buttery"
+},
+"B": {
+"name": "Mrs. Lee",
+"voice": "airy"
+}
+},
+"lines": [
+{
+"s": "A",
+"en": "Hello, Mrs. Lee. I'm calling about the apartment for rent.",
+"vi": "Chào bà Lee. Cháu gọi về căn hộ cho thuê ạ."
+},
+{
+"s": "B",
+"en": "Hello! Yes, it's still available. Are you searching for a room for yourself?",
+"vi": "Chào cháu! Căn hộ vẫn còn trống. Cháu tìm phòng cho mình à?"
+},
+{
+"s": "A",
+"en": "Yes, for me and my flatmate. How many bedrooms does it have?",
+"vi": "Vâng, cho cháu và bạn ở cùng. Căn hộ có mấy phòng ngủ ạ?"
+},
+{
+"s": "B",
+"en": "It has two bedrooms, a living room, a kitchen and one bathroom.",
+"vi": "Có hai phòng ngủ, một phòng khách, một bếp và một phòng tắm."
+},
+{
+"s": "A",
+"en": "Is it furnished?",
+"vi": "Căn hộ có sẵn nội thất không ạ?"
+},
+{
+"s": "B",
+"en": "Yes, it is. There's a sofa, two desks and a big wardrobe in each bedroom.",
+"vi": "Có. Có một ghế sô pha, hai bàn làm việc và mỗi phòng ngủ có một tủ quần áo lớn."
+},
+{
+"s": "A",
+"en": "Great. Is it spacious?",
+"vi": "Tuyệt quá. Căn hộ có rộng không ạ?"
+},
+{
+"s": "B",
+"en": "It's not very big, but it's cozy. And there's a lovely balcony.",
+"vi": "Không to lắm, nhưng ấm cúng. Và có một ban công rất xinh."
+},
+{
+"s": "A",
+"en": "How much is the rent?",
+"vi": "Tiền thuê bao nhiêu ạ?"
+},
+{
+"s": "B",
+"en": "It's 500 dollars a month.",
+"vi": "500 đô la một tháng."
+},
+{
+"s": "A",
+"en": "Can I come and see it tomorrow?",
+"vi": "Mai cháu đến xem được không ạ?"
+},
+{
+"s": "B",
+"en": "Of course. See you at 10 a.m.",
+"vi": "Tất nhiên rồi. Hẹn cháu lúc 10 giờ sáng."
+}
+],
+"checks": [
+{
+"i": 1,
+"o": [
+"Yes, it's still available.",
+"Yes, I am.",
+"No, I don't rent."
+],
+"a": 0,
+"why": "Josh hỏi về căn hộ → chủ nhà xác nhận còn trống (available)."
+},
+{
+"i": 3,
+"o": [
+"It has two bedrooms.",
+"It's very cozy.",
+"Yes, it does."
+],
+"a": 0,
+"why": "How many bedrooms → trả lời số phòng ngủ."
+},
+{
+"i": 5,
+"o": [
+"Yes, it is. There's a sofa and two desks.",
+"Yes, it does.",
+"It's 500 dollars."
+],
+"a": 0,
+"why": "Is it furnished? → Yes, it is + kể đồ đạc."
+},
+{
+"i": 9,
+"o": [
+"It's 500 dollars a month.",
+"It's on the second floor.",
+"It's cozy."
+],
+"a": 0,
+"why": "How much is the rent? → hỏi giá thuê."
+}
+]
+},
+{
+"id": "d2",
+"after": "grammar",
+"en": "Let's take a look!",
+"vi": "Mình cùng xem nhé!",
+"scene": "Sáng hôm sau, bà Lee dẫn Josh đi xem căn hộ.",
+"people": {
+"A": {
+"name": "Mrs. Lee",
+"voice": "airy"
+},
+"B": {
+"name": "Josh",
+"voice": "buttery"
+}
+},
+"lines": [
+{
+"s": "A",
+"en": "Good morning, Josh. Come in! Let's take a look.",
+"vi": "Chào Josh. Vào đi cháu! Mình cùng xem nhé."
+},
+{
+"s": "B",
+"en": "Thank you. Oh, someone is playing music upstairs.",
+"vi": "Cảm ơn bà. Ồ, có ai đang chơi nhạc ở tầng trên."
+},
+{
+"s": "A",
+"en": "Yes, that's the tenant on the third floor. He's a music student.",
+"vi": "Đúng rồi, đó là người thuê ở tầng ba. Cậu ấy là sinh viên âm nhạc."
+},
+{
+"s": "B",
+"en": "Does he play every day?",
+"vi": "Ngày nào cậu ấy cũng chơi à?"
+},
+{
+"s": "A",
+"en": "No, he usually plays only in the morning.",
+"vi": "Không, cậu ấy thường chỉ chơi buổi sáng thôi."
+},
+{
+"s": "B",
+"en": "OK. Wow, the living room is very bright.",
+"vi": "Vâng. Ồ, phòng khách sáng quá."
+},
+{
+"s": "A",
+"en": "Yes, the sun is shining through the balcony door now.",
+"vi": "Đúng vậy, nắng đang chiếu qua cửa ban công."
+},
+{
+"s": "B",
+"en": "What are those men doing in the kitchen?",
+"vi": "Mấy người đàn ông trong bếp đang làm gì vậy ạ?"
+},
+{
+"s": "A",
+"en": "They're fixing the cupboard. They're finishing today.",
+"vi": "Họ đang sửa tủ chén. Hôm nay họ làm xong."
+},
+{
+"s": "B",
+"en": "I like this apartment. Is anyone else looking at it?",
+"vi": "Cháu thích căn hộ này. Có ai khác đang xem căn hộ không ạ?"
+},
+{
+"s": "A",
+"en": "Yes, a couple is coming at 3 p.m.",
+"vi": "Có, một cặp vợ chồng sẽ đến lúc 3 giờ chiều."
+},
+{
+"s": "B",
+"en": "Then I'll take it now!",
+"vi": "Vậy cháu thuê luôn bây giờ!"
+}
+],
+"checks": [
+{
+"i": 4,
+"o": [
+"No, he usually plays in the morning.",
+"No, he isn't.",
+"Yes, he is playing."
+],
+"a": 0,
+"why": "Does he…? hỏi thói quen → trả lời bằng hiện tại đơn."
+},
+{
+"i": 6,
+"o": [
+"Yes, the sun is shining now.",
+"Yes, the sun shine now.",
+"Yes, the sun shines now."
+],
+"a": 0,
+"why": "now → hiện tại tiếp diễn: is shining."
+},
+{
+"i": 8,
+"o": [
+"They're fixing the cupboard.",
+"They fix the cupboard.",
+"They are fix the cupboard."
+],
+"a": 0,
+"why": "What are they doing? → They're + V-ing."
+},
+{
+"i": 10,
+"o": [
+"Yes, a couple is coming at 3 p.m.",
+"Yes, they do.",
+"No, it isn't."
+],
+"a": 0,
+"why": "Kế hoạch đã hẹn → is coming."
+}
+]
+}
+],
+"resp": [
+{
+"q": "What are you doing?",
+"o": [
+"I'm cleaning my room.",
+"I clean every day.",
+"Yes, I am."
+],
+"a": 0,
+"vi": "Bạn đang làm gì vậy?"
+},
+{
+"q": "Is the apartment furnished?",
+"o": [
+"It's on Main Street.",
+"Yes, it has a sofa and a bed.",
+"Yes, I rent."
+],
+"a": 1,
+"vi": "Căn hộ có sẵn nội thất không?"
+},
+{
+"q": "How much is the rent?",
+"o": [
+"Two bedrooms.",
+"Next to the park.",
+"Four hundred dollars a month."
+],
+"a": 2,
+"vi": "Tiền thuê bao nhiêu?"
+},
+{
+"q": "Where is the bathroom?",
+"o": [
+"It's next to the kitchen.",
+"It's very cozy.",
+"Yes, there is."
+],
+"a": 0,
+"vi": "Phòng tắm ở đâu?"
+},
+{
+"q": "Are you looking for a flatmate?",
+"o": [
+"Yes, I do.",
+"Yes, I am. Are you interested?",
+"No, I don't look."
+],
+"a": 1,
+"vi": "Bạn đang tìm bạn ở ghép à?"
+},
+{
+"q": "Does the room have a balcony?",
+"o": [
+"Yes, it does.",
+"Yes, it is.",
+"Yes, it has."
+],
+"a": 0,
+"vi": "Phòng có ban công không?"
+},
+{
+"q": "Is your landlord friendly?",
+"o": [
+"She lives upstairs.",
+"Every month.",
+"Yes, she's very nice."
+],
+"a": 2,
+"vi": "Chủ nhà của bạn có thân thiện không?"
+},
+{
+"q": "Can I see the apartment tomorrow?",
+"o": [
+"Sure. What time?",
+"It's spacious.",
+"I'm a tenant."
+],
+"a": 0,
+"vi": "Mai tôi đến xem căn hộ được không?"
+}
+],
+"texts": [
+{
+"id": "t1",
+"kind": "complete",
+"title": "Quảng cáo cho thuê nhà",
+"text": "APARTMENT FOR RENT\nA {{0}} two-bedroom apartment near City Park.\nIt is fully {{1}}: there is a sofa, a dining table and a {{2}} for clothes in each bedroom.\nThe apartment also has a large {{3}} with a beautiful view.\nRent: $450 a month. Call the landlord, Mr. Brown, at 0901 234 567.",
+"blanks": [
+{
+"o": [
+"spacious",
+"tenant",
+"furniture",
+"search"
+],
+"a": 0,
+"why": "Cần tính từ mô tả căn hộ: spacious (rộng rãi)."
+},
+{
+"o": [
+"furnished",
+"furniture",
+"comfortable",
+"cozy"
+],
+"a": 0,
+"why": "fully furnished = có đầy đủ nội thất."
+},
+{
+"o": [
+"wardrobe",
+"balcony",
+"landlord",
+"kitchen"
+],
+"a": 0,
+"why": "for clothes (để quần áo) → wardrobe."
+},
+{
+"o": [
+"balcony",
+"lamp",
+"shelf",
+"desk"
+],
+"a": 0,
+"why": "with a beautiful view (có view đẹp) → balcony."
+}
+],
+"vi": "CĂN HỘ CHO THUÊ. Căn hộ 2 phòng ngủ rộng rãi gần Công viên Thành phố. Có đầy đủ nội thất: sô pha, bàn ăn và tủ quần áo trong mỗi phòng ngủ. Căn hộ còn có ban công lớn view đẹp. Giá thuê: 450 đô/tháng. Gọi chủ nhà, ông Brown, số 0901 234 567."
+},
+{
+"id": "t2",
+"kind": "read",
+"title": "Tin nhắn từ nhà mới",
+"text": "Hi Mai,\nI'm writing to you from my new apartment! I'm sitting on the balcony now.\nThe apartment is small but cozy. My flatmate, Hana, is from Japan. She is cooking dinner in the kitchen at the moment.\nThe landlord is very kind. He is fixing the lamp in my bedroom today.\nCome and visit soon!\nLinh",
+"qs": [
+{
+"q": "Where is Linh now?",
+"qvi": "Linh đang ở đâu?",
+"o": [
+"In the kitchen",
+"On the balcony",
+"In the bedroom",
+"At the park"
+],
+"a": 1
+},
+{
+"q": "What is Hana doing?",
+"qvi": "Hana đang làm gì?",
+"o": [
+"Fixing a lamp",
+"Cooking dinner",
+"Writing a message",
+"Visiting Mai"
+],
+"a": 1
+},
+{
+"q": "Who is fixing the lamp?",
+"qvi": "Ai đang sửa đèn?",
+"o": [
+"Linh",
+"Hana",
+"The landlord",
+"Mai"
+],
+"a": 2
+}
+],
+"vi": "Chào Mai, mình đang viết cho bạn từ căn hộ mới! Mình đang ngồi ngoài ban công. Căn hộ nhỏ nhưng ấm cúng. Bạn cùng nhà của mình, Hana, đến từ Nhật. Lúc này cô ấy đang nấu bữa tối trong bếp. Chủ nhà rất tốt bụng. Hôm nay ông ấy đang sửa đèn trong phòng ngủ của mình. Sớm đến chơi nhé! Linh"
+}
+],
+"n": 3
+}

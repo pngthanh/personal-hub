@@ -1,0 +1,1505 @@
+{
+"en": "Buying and Selling",
+"vi": "Mua bán",
+"goals": [
+"Gọi tên quần áo và nói chuyện khi đi mua sắm: try on, fitting room, size…",
+"Hỏi giá và thanh toán: How much…?, pay in cash / by credit card, receipt.",
+"Dùng **so sánh hơn** (cheaper, more expensive) và **so sánh nhất** (the cheapest, the most popular).",
+"Phân biệt **How many** và **How much**.",
+"Phát âm /θ/ – /ð/ (think – this) và /f/ – /v/ (fan – van)."
+],
+"vocabIntro": [
+{
+"t": "tip",
+"vi": "Trình tự khi mua đồ: **try on** (mặc thử) → **fitting room** (phòng thử đồ) → **size** (cỡ) → **pay** (thanh toán) → **receipt** (hoá đơn)."
+},
+{
+"t": "tip",
+"vi": "**go well with** = hợp với. Với he/she/it: This tie **goes** well with your shirt."
+}
+],
+"vocab": [
+{
+"w": "shirt",
+"pos": "n",
+"ipa": "/ʃɜːrt/",
+"vi": "áo sơ mi",
+"ex": "He is wearing a white shirt.",
+"exVi": "Anh ấy đang mặc áo sơ mi trắng.",
+"ex2": "This shirt is too small for me.",
+"ex2Vi": "Chiếc áo sơ mi này quá nhỏ với tôi."
+},
+{
+"w": "tie",
+"pos": "n",
+"ipa": "/taɪ/",
+"vi": "cà vạt",
+"ex": "He wears a tie to work every day.",
+"exVi": "Ngày nào anh ấy cũng đeo cà vạt đi làm.",
+"ex2": "I want to buy a tie for my father.",
+"ex2Vi": "Tôi muốn mua một chiếc cà vạt cho bố."
+},
+{
+"w": "dress",
+"pos": "n",
+"ipa": "/dres/",
+"vi": "váy liền, váy đầm",
+"ex": "She looks beautiful in that red dress.",
+"exVi": "Cô ấy trông thật đẹp trong chiếc váy đỏ đó.",
+"ex2": "How much is this dress?",
+"ex2Vi": "Chiếc váy này giá bao nhiêu?",
+"tip": "dress = váy liền thân; dress (động từ) = mặc đồ."
+},
+{
+"w": "skirt",
+"pos": "n",
+"ipa": "/skɜːrt/",
+"vi": "chân váy",
+"ex": "This skirt is shorter than that one.",
+"exVi": "Chiếc chân váy này ngắn hơn chiếc kia.",
+"ex2": "She bought a black skirt for work.",
+"ex2Vi": "Cô ấy mua một chiếc chân váy đen để đi làm.",
+"tip": "skirt chỉ là phần dưới (chân váy); dress là váy liền."
+},
+{
+"w": "blazer",
+"pos": "n",
+"ipa": "/ˈbleɪzər/",
+"vi": "áo blazer (áo khoác kiểu vest)",
+"ex": "A blazer looks smart for interviews.",
+"exVi": "Áo blazer trông lịch sự khi đi phỏng vấn.",
+"ex2": "This blue blazer is on sale.",
+"ex2Vi": "Chiếc blazer xanh này đang giảm giá."
+},
+{
+"w": "match",
+"pos": "n",
+"ipa": "/mætʃ/",
+"vi": "sự hợp nhau (đồ đi cùng nhau đẹp)",
+"ex": "These shoes are a perfect match for your dress.",
+"exVi": "Đôi giày này rất hợp với váy của bạn.",
+"ex2": "The blue tie is a good match with this shirt.",
+"ex2Vi": "Cà vạt xanh rất hợp với áo sơ mi này.",
+"tip": "match (động từ) = hợp nhau: The colors match."
+},
+{
+"w": "price tag",
+"pos": "n",
+"ipa": "/ˈpraɪs tæɡ/",
+"vi": "nhãn ghi giá",
+"ex": "Look at the price tag before you buy.",
+"exVi": "Hãy xem nhãn giá trước khi mua.",
+"ex2": "There is no price tag on this shirt.",
+"ex2Vi": "Chiếc áo này không có nhãn giá.",
+"tip": "price (giá) + tag (nhãn)."
+},
+{
+"w": "cheap",
+"pos": "adj",
+"ipa": "/tʃiːp/",
+"vi": "rẻ",
+"ex": "These shoes are cheap but good.",
+"exVi": "Đôi giày này rẻ mà tốt.",
+"ex2": "Is there a cheap shop near here?",
+"ex2Vi": "Gần đây có cửa hàng nào rẻ không?",
+"tip": "cheap → cheaper → the cheapest."
+},
+{
+"w": "expensive",
+"pos": "adj",
+"ipa": "/ɪkˈspensɪv/",
+"vi": "đắt",
+"ex": "This watch is too expensive for me.",
+"exVi": "Chiếc đồng hồ này quá đắt với tôi.",
+"ex2": "Clothes in this mall are expensive.",
+"ex2Vi": "Quần áo ở trung tâm thương mại này đắt.",
+"tip": "expensive → more expensive → the most expensive."
+},
+{
+"w": "receipt",
+"pos": "n",
+"ipa": "/rɪˈsiːt/",
+"vi": "hoá đơn, biên lai",
+"ex": "Please keep your receipt.",
+"exVi": "Vui lòng giữ lại hoá đơn.",
+"ex2": "Can I have a receipt, please?",
+"ex2Vi": "Cho tôi xin hoá đơn được không?",
+"tip": "Chữ p câm: ri-SÍT."
+},
+{
+"w": "sense of style",
+"pos": "np",
+"ipa": "/sens əv staɪl/",
+"vi": "gu thời trang, khiếu thẩm mỹ",
+"ex": "She has a great sense of style.",
+"exVi": "Cô ấy có gu thời trang rất tốt.",
+"ex2": "My sister helps me because I have no sense of style.",
+"ex2Vi": "Chị tôi giúp tôi vì tôi chẳng có gu thời trang."
+},
+{
+"w": "try on",
+"pos": "phr v",
+"ipa": "/traɪ ɑːn/",
+"vi": "mặc thử",
+"ex": "Can I try on this dress?",
+"exVi": "Tôi mặc thử chiếc váy này được không?",
+"ex2": "You should try on the blazer first.",
+"ex2Vi": "Bạn nên mặc thử áo blazer trước.",
+"tip": "Có thể nói: try it on (mặc thử nó)."
+},
+{
+"w": "go well with",
+"pos": "phr v",
+"ipa": "/ɡoʊ wel wɪð/",
+"vi": "hợp với",
+"ex": "These shoes go well with your dress.",
+"exVi": "Đôi giày này rất hợp với váy của bạn.",
+"ex2": "Does this tie go well with my shirt?",
+"ex2Vi": "Chiếc cà vạt này có hợp với áo sơ mi của tôi không?"
+},
+{
+"w": "bestseller",
+"pos": "n",
+"ipa": "/ˌbestˈselər/",
+"vi": "mặt hàng bán chạy nhất",
+"ex": "This bag is our bestseller.",
+"exVi": "Chiếc túi này là mặt hàng bán chạy nhất của chúng tôi.",
+"ex2": "That book is a bestseller this year.",
+"ex2Vi": "Cuốn sách đó là sách bán chạy nhất năm nay.",
+"tip": "best (nhất) + seller (thứ bán được)."
+},
+{
+"w": "fitting room",
+"pos": "np",
+"ipa": "/ˈfɪtɪŋ ruːm/",
+"vi": "phòng thử đồ",
+"ex": "The fitting room is on the left.",
+"exVi": "Phòng thử đồ ở bên trái.",
+"ex2": "Can I take this skirt to the fitting room?",
+"ex2Vi": "Tôi mang chân váy này vào phòng thử được không?",
+"tip": "fit = vừa → phòng thử xem có vừa không."
+},
+{
+"w": "pay",
+"pos": "v",
+"ipa": "/peɪ/",
+"vi": "trả tiền, thanh toán",
+"ex": "Can I pay by credit card?",
+"exVi": "Tôi trả bằng thẻ tín dụng được không?",
+"ex2": "How would you like to pay?",
+"ex2Vi": "Quý khách muốn thanh toán bằng hình thức nào?",
+"tip": "pay in cash (tiền mặt), pay by card (thẻ). Quá khứ: paid."
+},
+{
+"w": "cash",
+"pos": "n",
+"ipa": "/kæʃ/",
+"vi": "tiền mặt",
+"ex": "I usually pay in cash.",
+"exVi": "Tôi thường trả bằng tiền mặt.",
+"ex2": "Sorry, we only accept cash.",
+"ex2Vi": "Xin lỗi, chúng tôi chỉ nhận tiền mặt.",
+"tip": "cash là danh từ không đếm được."
+},
+{
+"w": "credit card",
+"pos": "n",
+"ipa": "/ˈkredɪt kɑːrd/",
+"vi": "thẻ tín dụng",
+"ex": "Can I use my credit card here?",
+"exVi": "Tôi dùng thẻ tín dụng ở đây được không?",
+"ex2": "She paid with her credit card.",
+"ex2Vi": "Cô ấy đã trả bằng thẻ tín dụng."
+},
+{
+"w": "size",
+"pos": "n",
+"ipa": "/saɪz/",
+"vi": "kích cỡ",
+"ex": "What size do you wear?",
+"exVi": "Bạn mặc cỡ nào?",
+"ex2": "Do you have this shirt in a smaller size?",
+"ex2Vi": "Bạn có chiếc áo này cỡ nhỏ hơn không?",
+"tip": "S = small (nhỏ), M = medium (vừa), L = large (lớn)."
+}
+],
+"grammar": [
+{
+"id": "g1",
+"en": "Comparison (1)",
+"vi": "So sánh hơn",
+"blocks": [
+{
+"t": "p",
+"vi": "So sánh hơn dùng để so sánh **2** người hoặc vật."
+},
+{
+"t": "table",
+"head": [
+"Loại tính từ",
+"Cách tạo",
+"Ví dụ"
+],
+"rows": [
+[
+"Ngắn (1 âm tiết)",
+"adj + er + than",
+"cheap → cheaper than"
+],
+[
+"Tận cùng y",
+"y → ier + than",
+"pretty → prettier, easy → easier"
+],
+[
+"Dài (2 âm tiết trở lên)",
+"more + adj + than",
+"more expensive than"
+],
+[
+"Bất quy tắc",
+"good → better, bad → worse",
+"This shirt is better."
+]
+]
+},
+{
+"t": "p",
+"vi": "Tận cùng e → chỉ thêm r: large → larger. Một nguyên âm + một phụ âm → gấp đôi: big → bigger, hot → hotter.",
+"h": "Lưu ý chính tả"
+},
+{
+"t": "ex",
+"en": "This skirt is cheaper than that dress.",
+"vi": "Chiếc chân váy này rẻ hơn chiếc váy kia."
+},
+{
+"t": "ex",
+"en": "The blazer is more expensive than the shirt.",
+"vi": "Áo blazer đắt hơn áo sơ mi."
+},
+{
+"t": "ex",
+"en": "Online shopping is easier than going to the mall.",
+"vi": "Mua sắm online dễ hơn đi trung tâm thương mại."
+},
+{
+"t": "p",
+"vi": "**as + adj + as** = bằng: This shirt is as cheap as that one. Phủ định: not as … as.",
+"h": "So sánh bằng"
+},
+{
+"t": "ex",
+"en": "This tie is as expensive as that one.",
+"vi": "Chiếc cà vạt này đắt bằng chiếc kia."
+},
+{
+"t": "tip",
+"vi": "Thấy **than** phía sau → so sánh hơn. Tính từ ngắn → -er; tính từ dài → more."
+},
+{
+"t": "err",
+"wrong": "This dress is more cheap than that one.",
+"right": "This dress is cheaper than that one.",
+"vi": "cheap là tính từ ngắn → cheaper."
+},
+{
+"t": "err",
+"wrong": "It is more better.",
+"right": "It is better.",
+"vi": "better đã là so sánh hơn, không thêm more."
+}
+],
+"quiz": [
+{
+"q": "This shirt is ___ than that one.",
+"o": [
+"cheaper",
+"cheap",
+"more cheap"
+],
+"a": 0,
+"why": "Tính từ ngắn + er."
+},
+{
+"q": "The red dress is ___ than the blue one.",
+"o": [
+"more expensive",
+"expensiver",
+"expensive"
+],
+"a": 0,
+"why": "Tính từ dài → more."
+},
+{
+"q": "My new phone is ___ than my old phone.",
+"o": [
+"better",
+"gooder",
+"more good"
+],
+"a": 0,
+"why": "good → better."
+},
+{
+"q": "This size is ___ than that size.",
+"o": [
+"bigger",
+"biger",
+"more big"
+],
+"a": 0,
+"why": "big → bigger (gấp đôi g)."
+},
+{
+"q": "Shopping online is ___ than shopping in a store.",
+"o": [
+"easier",
+"easyer",
+"more easy"
+],
+"a": 0,
+"why": "easy → easier."
+},
+{
+"q": "This skirt is as ___ as that dress.",
+"o": [
+"cheap",
+"cheaper",
+"cheapest"
+],
+"a": 0,
+"why": "as + adj nguyên mẫu + as."
+},
+{
+"q": "The weather today is ___ than yesterday.",
+"o": [
+"worse",
+"badder",
+"more bad"
+],
+"a": 0,
+"why": "bad → worse."
+},
+{
+"q": "This blazer is more ___ than that one.",
+"o": [
+"comfortable",
+"comfortabler",
+"comfort"
+],
+"a": 0,
+"why": "more + tính từ dài nguyên mẫu."
+},
+{
+"t": "type",
+"q": "This tie is ___ than that tie. (long)",
+"ans": "longer",
+"why": "long → longer."
+},
+{
+"t": "type",
+"q": "The mall is ___ than the market. (expensive)",
+"ans": "more expensive",
+"why": "Tính từ dài → more expensive."
+},
+{
+"t": "type",
+"q": "Your English is ___ than mine. (good)",
+"ans": "better",
+"why": "good → better."
+}
+],
+"bank": {
+"reuse": false,
+"words": [
+"cheaper",
+"bigger",
+"more beautiful",
+"better",
+"than"
+],
+"items": [
+{
+"s": "Market prices are ___ than mall prices.",
+"a": "cheaper",
+"vi": "Giá ở chợ rẻ hơn giá ở trung tâm thương mại."
+},
+{
+"s": "I need a ___ size. This is too small.",
+"a": "bigger",
+"vi": "Tôi cần cỡ lớn hơn. Cái này nhỏ quá."
+},
+{
+"s": "The red dress is ___ than the black one.",
+"a": "more beautiful",
+"vi": "Chiếc váy đỏ đẹp hơn chiếc váy đen."
+},
+{
+"s": "This shop's service is ___ than that shop's.",
+"a": "better",
+"vi": "Dịch vụ của cửa hàng này tốt hơn cửa hàng kia."
+},
+{
+"s": "This shirt is more expensive ___ that one.",
+"a": "than",
+"vi": "Chiếc áo này đắt hơn chiếc kia."
+}
+]
+}
+},
+{
+"id": "g2",
+"en": "Comparison (2)",
+"vi": "So sánh nhất",
+"blocks": [
+{
+"t": "p",
+"vi": "So sánh nhất dùng khi so sánh **từ 3 trở lên**: nhất trong cả nhóm."
+},
+{
+"t": "table",
+"head": [
+"Loại tính từ",
+"Cách tạo",
+"Ví dụ"
+],
+"rows": [
+[
+"Ngắn",
+"the + adj + est",
+"the cheapest"
+],
+[
+"Tận cùng y",
+"the + …iest",
+"the prettiest, the busiest"
+],
+[
+"Dài",
+"the most + adj",
+"the most expensive"
+],
+[
+"Bất quy tắc",
+"good → the best, bad → the worst",
+"This is the best shop."
+]
+]
+},
+{
+"t": "ex",
+"en": "This is the cheapest dress in the store.",
+"vi": "Đây là chiếc váy rẻ nhất trong cửa hàng."
+},
+{
+"t": "ex",
+"en": "This bag is the most popular item.",
+"vi": "Chiếc túi này là món được ưa chuộng nhất."
+},
+{
+"t": "ex",
+"en": "It's the biggest mall in the city.",
+"vi": "Đó là trung tâm thương mại lớn nhất thành phố."
+},
+{
+"t": "ex",
+"en": "That was the worst shopping trip ever!",
+"vi": "Đó là chuyến mua sắm tệ nhất từ trước tới giờ!"
+},
+{
+"t": "tip",
+"vi": "So sánh nhất luôn có **the** phía trước. Hay đi kèm: in the store, in the city, of all."
+},
+{
+"t": "err",
+"wrong": "This is the most cheap shirt.",
+"right": "This is the cheapest shirt.",
+"vi": "cheap là tính từ ngắn → the cheapest."
+},
+{
+"t": "err",
+"wrong": "She is best student.",
+"right": "She is the best student.",
+"vi": "Thiếu the."
+}
+],
+"quiz": [
+{
+"q": "This is the ___ shirt in the shop.",
+"o": [
+"cheapest",
+"cheaper",
+"most cheap"
+],
+"a": 0,
+"why": "So sánh nhất tính từ ngắn: the + est."
+},
+{
+"q": "It's the ___ dress I have.",
+"o": [
+"most beautiful",
+"beautifulest",
+"more beautiful"
+],
+"a": 0,
+"why": "Tính từ dài → the most."
+},
+{
+"q": "This is ___ best price.",
+"o": [
+"the",
+"a",
+"more"
+],
+"a": 0,
+"why": "So sánh nhất có the."
+},
+{
+"q": "Which is the ___ size?",
+"o": [
+"biggest",
+"bigest",
+"most big"
+],
+"a": 0,
+"why": "big → biggest."
+},
+{
+"q": "This bag is the most ___ item in our store.",
+"o": [
+"popular",
+"popularest",
+"more popular"
+],
+"a": 0,
+"why": "the most + tính từ nguyên mẫu."
+},
+{
+"q": "That was the ___ movie ever. I hated it.",
+"o": [
+"worst",
+"baddest",
+"most bad"
+],
+"a": 0,
+"why": "bad → the worst."
+},
+{
+"q": "Of the three blazers, the gray one is the ___.",
+"o": [
+"cheapest",
+"cheaper",
+"cheap"
+],
+"a": 0,
+"why": "3 thứ → so sánh nhất."
+},
+{
+"q": "Tet is the ___ time for shopping in Vietnam.",
+"o": [
+"busiest",
+"busyest",
+"most busy"
+],
+"a": 0,
+"why": "busy → busiest."
+},
+{
+"t": "type",
+"q": "This is the ___ mall in town. (big)",
+"ans": "biggest",
+"why": "big → the biggest."
+},
+{
+"t": "type",
+"q": "It's the ___ watch in the store. (expensive)",
+"ans": "most expensive",
+"why": "Tính từ dài → the most expensive."
+},
+{
+"t": "type",
+"q": "She is the ___ shop assistant here. (good)",
+"ans": "best",
+"why": "good → the best."
+}
+],
+"bank": {
+"reuse": false,
+"words": [
+"the cheapest",
+"the most popular",
+"the best",
+"the biggest",
+"the worst"
+],
+"items": [
+{
+"s": "This T-shirt is only $2. It's ___ item.",
+"a": "the cheapest",
+"vi": "Áo phông này chỉ 2 đô. Đó là món rẻ nhất."
+},
+{
+"s": "Everyone buys this bag. It's ___ item.",
+"a": "the most popular",
+"vi": "Ai cũng mua chiếc túi này. Nó được ưa chuộng nhất."
+},
+{
+"s": "This store has ___ service in town.",
+"a": "the best",
+"vi": "Cửa hàng này có dịch vụ tốt nhất thị trấn."
+},
+{
+"s": "Size XL is ___ size we have.",
+"a": "the biggest",
+"vi": "XL là cỡ lớn nhất chúng tôi có."
+},
+{
+"s": "That shop has ___ prices. Everything is too expensive.",
+"a": "the worst",
+"vi": "Cửa hàng đó có giá tệ nhất. Cái gì cũng quá đắt."
+}
+]
+}
+},
+{
+"id": "g3",
+"en": "Questions with How many / How much",
+"vi": "Câu hỏi với How many / How much",
+"blocks": [
+{
+"t": "p",
+"vi": "**How many** + danh từ đếm được số nhiều: hỏi số lượng. **How much** + danh từ không đếm được: hỏi lượng. **How much** còn dùng để **hỏi giá**."
+},
+{
+"t": "table",
+"head": [
+"Câu hỏi",
+"Dùng với",
+"Ví dụ"
+],
+"rows": [
+[
+"How many …?",
+"danh từ đếm được (số nhiều)",
+"How many shirts do you want?"
+],
+[
+"How much …?",
+"danh từ không đếm được",
+"How much money do you have?"
+],
+[
+"How much is / are …?",
+"hỏi giá",
+"How much is this dress?"
+]
+]
+},
+{
+"t": "ex",
+"en": "How many ties did you buy? – Two.",
+"vi": "Bạn mua mấy chiếc cà vạt? – Hai chiếc."
+},
+{
+"t": "ex",
+"en": "How much cash do you have?",
+"vi": "Bạn có bao nhiêu tiền mặt?"
+},
+{
+"t": "ex",
+"en": "How much is this skirt? – It's 20 dollars.",
+"vi": "Chân váy này bao nhiêu tiền? – 20 đô."
+},
+{
+"t": "ex",
+"en": "How much are these shoes? – They're 50 dollars.",
+"vi": "Đôi giày này bao nhiêu? – 50 đô."
+},
+{
+"t": "p",
+"vi": "money, cash, water, time, information, furniture, rice.",
+"h": "Danh từ không đếm được hay gặp"
+},
+{
+"t": "tip",
+"vi": "Hỏi giá: How much **is** + 1 món / How much **are** + nhiều món. Hoặc: How much does it cost?"
+},
+{
+"t": "err",
+"wrong": "How many money do you have?",
+"right": "How much money do you have?",
+"vi": "money không đếm được → much."
+},
+{
+"t": "err",
+"wrong": "How much is these shoes?",
+"right": "How much are these shoes?",
+"vi": "these shoes số nhiều → are."
+}
+],
+"quiz": [
+{
+"q": "How ___ shirts do you need?",
+"o": [
+"many",
+"much"
+],
+"a": 0,
+"why": "shirts đếm được → many."
+},
+{
+"q": "How ___ cash do you have?",
+"o": [
+"much",
+"many"
+],
+"a": 0,
+"why": "cash không đếm được → much."
+},
+{
+"q": "How much ___ this tie?",
+"o": [
+"is",
+"are"
+],
+"a": 0,
+"why": "this tie số ít → is."
+},
+{
+"q": "How much ___ these socks?",
+"o": [
+"are",
+"is"
+],
+"a": 0,
+"why": "these socks số nhiều → are."
+},
+{
+"q": "How ___ time do we have?",
+"o": [
+"much",
+"many"
+],
+"a": 0,
+"why": "time không đếm được → much."
+},
+{
+"q": "How ___ people are in the fitting room?",
+"o": [
+"many",
+"much"
+],
+"a": 0,
+"why": "people đếm được → many."
+},
+{
+"q": "___ does this dress cost?",
+"o": [
+"How much",
+"How many",
+"What"
+],
+"a": 0,
+"why": "Hỏi giá → How much does it cost?"
+},
+{
+"q": "How much is the blazer? – ___",
+"o": [
+"It's 80 dollars.",
+"There are two.",
+"Yes, it is."
+],
+"a": 0,
+"why": "Hỏi giá → trả lời giá."
+},
+{
+"t": "type",
+"q": "How ___ dresses did you try on?",
+"ans": "many",
+"why": "dresses đếm được → many."
+},
+{
+"t": "type",
+"q": "How ___ money did you spend?",
+"ans": "much",
+"why": "money không đếm được → much."
+},
+{
+"t": "type",
+"q": "How much ___ these jeans?",
+"ans": "are",
+"why": "these jeans số nhiều → are."
+}
+],
+"bank": {
+"reuse": true,
+"words": [
+"many",
+"much",
+"is",
+"are"
+],
+"items": [
+{
+"s": "How ___ items are in your bag?",
+"a": "many",
+"vi": "Có bao nhiêu món trong túi của bạn?"
+},
+{
+"s": "How ___ does it cost?",
+"a": "much",
+"vi": "Nó giá bao nhiêu?"
+},
+{
+"s": "How much ___ the red skirt?",
+"a": "is",
+"vi": "Chân váy đỏ giá bao nhiêu?"
+},
+{
+"s": "How much ___ the shoes?",
+"a": "are",
+"vi": "Đôi giày giá bao nhiêu?"
+},
+{
+"s": "How ___ water do you drink a day?",
+"a": "much",
+"vi": "Bạn uống bao nhiêu nước mỗi ngày?"
+}
+]
+}
+}
+],
+"pron": [
+{
+"id": "p1",
+"en": "Consonants /ð/ and /θ/",
+"vi": "Phụ âm /θ/ và /ð/",
+"sounds": [
+{
+"ipa": "/θ/",
+"name": "th không rung",
+"how": "Đưa đầu lưỡi ra **giữa hai hàm răng**, thổi hơi nhẹ, cổ họng **không rung**. Không đọc thành “t” hay “th” tiếng Việt.",
+"words": [
+"think",
+"thank",
+"three",
+"thing",
+"birthday",
+"mouth",
+"Thursday",
+"thousand"
+],
+"spell": "th"
+},
+{
+"ipa": "/ð/",
+"name": "th có rung",
+"how": "Cùng vị trí lưỡi như /θ/ nhưng cổ họng **rung**. Không đọc thành “d”.",
+"words": [
+"this",
+"that",
+"they",
+"the",
+"there",
+"mother",
+"clothes",
+"with"
+],
+"spell": "th"
+}
+],
+"pairs": [
+[
+"three",
+"tree"
+],
+[
+"thank",
+"tank"
+],
+[
+"think",
+"sink"
+],
+[
+"they",
+"day"
+],
+[
+"then",
+"den"
+],
+[
+"those",
+"doze"
+]
+],
+"dict": [
+{
+"s": "Thank you very much.",
+"w": "Thank"
+},
+{
+"s": "These clothes are expensive.",
+"w": "clothes"
+},
+{
+"s": "I have three shirts.",
+"w": "three"
+},
+{
+"s": "My mother likes this dress.",
+"w": "mother"
+},
+{
+"s": "Is there a fitting room?",
+"w": "there"
+},
+{
+"s": "My birthday is on Thursday.",
+"w": "Thursday"
+}
+],
+"note": "Cặp từ dễ nhầm ở trên là /θ/ – /t/ và /ð/ – /d/: đây chính là lỗi người Việt hay mắc. Nhớ đưa đầu lưỡi ra giữa hai hàm răng."
+},
+{
+"id": "p2",
+"en": "Consonants /f/ and /v/",
+"vi": "Phụ âm /f/ và /v/",
+"sounds": [
+{
+"ipa": "/f/",
+"name": "f",
+"how": "Răng trên chạm nhẹ môi dưới, thổi hơi ra, cổ họng không rung.",
+"words": [
+"fine",
+"fan",
+"five",
+"coffee",
+"phone",
+"half",
+"off",
+"laugh"
+],
+"spell": "f, ph, gh"
+},
+{
+"ipa": "/v/",
+"name": "v",
+"how": "Cùng vị trí như /f/ nhưng cổ họng rung.",
+"words": [
+"very",
+"van",
+"love",
+"have",
+"every",
+"view",
+"leave",
+"save"
+],
+"spell": "v"
+}
+],
+"pairs": [
+[
+"fan",
+"van"
+],
+[
+"fine",
+"vine"
+],
+[
+"few",
+"view"
+],
+[
+"leaf",
+"leave"
+],
+[
+"safe",
+"save"
+],
+[
+"ferry",
+"very"
+]
+],
+"sent": [
+[
+"I want a fan.",
+"I want a van."
+]
+],
+"dict": [
+{
+"s": "I love this dress.",
+"w": "love"
+},
+{
+"s": "It's five dollars.",
+"w": "five"
+},
+{
+"s": "We have a very nice view.",
+"w": "view"
+},
+{
+"s": "Can I pay half now?",
+"w": "half"
+},
+{
+"s": "Save your receipt.",
+"w": "Save"
+},
+{
+"s": "Turn off the phone.",
+"w": "off"
+}
+],
+"note": "Âm /v/ cuối từ (love, five, have) người Việt hay bỏ mất. Giữ răng chạm môi dưới cho đến hết từ."
+}
+],
+"dialogues": [
+{
+"id": "d1",
+"after": "vocab",
+"en": "The best seller item",
+"vi": "Mặt hàng bán chạy nhất",
+"scene": "Ryan vào một cửa hàng thời trang để mua áo blazer đi làm.",
+"people": {
+"A": {
+"name": "Shop assistant",
+"voice": "airy"
+},
+"B": {
+"name": "Ryan",
+"voice": "buttery"
+}
+},
+"lines": [
+{
+"s": "A",
+"en": "Good afternoon. Can I help you?",
+"vi": "Chào anh. Tôi giúp gì được cho anh ạ?"
+},
+{
+"s": "B",
+"en": "Yes, I'm looking for a blazer for work.",
+"vi": "Vâng, tôi đang tìm một chiếc áo blazer để đi làm."
+},
+{
+"s": "A",
+"en": "This navy blazer is our bestseller. Everyone loves it.",
+"vi": "Chiếc blazer xanh đậm này là mặt hàng bán chạy nhất của chúng tôi. Ai cũng thích nó."
+},
+{
+"s": "B",
+"en": "It looks nice. What sizes do you have?",
+"vi": "Trông đẹp đấy. Cửa hàng có những cỡ nào?"
+},
+{
+"s": "A",
+"en": "We have small, medium and large. What size do you wear?",
+"vi": "Có cỡ nhỏ, vừa và lớn. Anh mặc cỡ nào ạ?"
+},
+{
+"s": "B",
+"en": "Medium, I think. Can I try it on?",
+"vi": "Chắc là cỡ vừa. Tôi mặc thử được không?"
+},
+{
+"s": "A",
+"en": "Of course. The fitting room is over there.",
+"vi": "Tất nhiên rồi. Phòng thử đồ ở đằng kia ạ."
+},
+{
+"s": "B",
+"en": "Thanks. Oh, there's no price tag. How much is it?",
+"vi": "Cảm ơn. Ồ, không có nhãn giá. Nó giá bao nhiêu?"
+},
+{
+"s": "A",
+"en": "It's 90 dollars. It goes well with a white shirt and a blue tie.",
+"vi": "90 đô ạ. Nó rất hợp với áo sơ mi trắng và cà vạt xanh."
+},
+{
+"s": "B",
+"en": "Hmm, it's a bit expensive.",
+"vi": "Hmm, hơi đắt nhỉ."
+},
+{
+"s": "A",
+"en": "We have a cheaper one in gray. It's 60 dollars.",
+"vi": "Chúng tôi có một chiếc màu xám rẻ hơn. Giá 60 đô."
+},
+{
+"s": "B",
+"en": "Great, I'll try both!",
+"vi": "Tuyệt, tôi sẽ thử cả hai!"
+}
+],
+"checks": [
+{
+"i": 1,
+"o": [
+"Yes, I'm looking for a blazer.",
+"Yes, I can.",
+"No, I'm fine buying."
+],
+"a": 0,
+"why": "Can I help you? → nói thứ mình đang tìm: I'm looking for…"
+},
+{
+"i": 5,
+"o": [
+"Medium, I think.",
+"It's 90 dollars.",
+"Yes, I wear."
+],
+"a": 0,
+"why": "What size do you wear? → trả lời cỡ."
+},
+{
+"i": 6,
+"o": [
+"Of course. The fitting room is over there.",
+"Yes, it's a bestseller.",
+"It's 90 dollars."
+],
+"a": 0,
+"why": "Can I try it on? → chỉ phòng thử đồ."
+},
+{
+"i": 8,
+"o": [
+"It's 90 dollars.",
+"It's medium.",
+"It's a blazer."
+],
+"a": 0,
+"why": "How much is it? → nói giá."
+},
+{
+"i": 10,
+"o": [
+"We have a cheaper one in gray.",
+"We have a more cheap one.",
+"It's the cheaper."
+],
+"a": 0,
+"why": "cheap → cheaper."
+}
+]
+},
+{
+"id": "d2",
+"after": "grammar",
+"en": "How would you like to pay?",
+"vi": "Quý khách muốn thanh toán thế nào?",
+"scene": "Mai mang đồ ra quầy thu ngân để thanh toán.",
+"people": {
+"A": {
+"name": "Cashier",
+"voice": "airy"
+},
+"B": {
+"name": "Mai",
+"voice": "rounded"
+}
+},
+"lines": [
+{
+"s": "A",
+"en": "Hello. Did you find everything?",
+"vi": "Xin chào. Chị đã tìm được đủ đồ chưa ạ?"
+},
+{
+"s": "B",
+"en": "Yes, thanks. I'd like these two skirts and this dress.",
+"vi": "Rồi, cảm ơn. Tôi lấy hai chiếc chân váy này và chiếc váy này."
+},
+{
+"s": "A",
+"en": "Great choice. This dress is the most popular item this month.",
+"vi": "Chị chọn đẹp quá. Chiếc váy này là món được ưa chuộng nhất tháng này."
+},
+{
+"s": "B",
+"en": "Really? How much is it all together?",
+"vi": "Thật à? Tổng cộng bao nhiêu vậy?"
+},
+{
+"s": "A",
+"en": "That's 75 dollars, please.",
+"vi": "Tổng là 75 đô ạ."
+},
+{
+"s": "B",
+"en": "Is the black skirt cheaper than the white one?",
+"vi": "Chân váy đen có rẻ hơn chân váy trắng không?"
+},
+{
+"s": "A",
+"en": "Yes, it is. It's on sale. How would you like to pay?",
+"vi": "Có ạ. Nó đang giảm giá. Chị muốn thanh toán bằng gì ạ?"
+},
+{
+"s": "B",
+"en": "Can I pay by credit card?",
+"vi": "Tôi trả bằng thẻ tín dụng được không?"
+},
+{
+"s": "A",
+"en": "Sure. Or you can pay in cash. It's faster.",
+"vi": "Được ạ. Hoặc chị trả tiền mặt cũng được, nhanh hơn."
+},
+{
+"s": "B",
+"en": "I'll use my card, please.",
+"vi": "Tôi dùng thẻ nhé."
+},
+{
+"s": "A",
+"en": "Here's your receipt. Do you need a bag?",
+"vi": "Đây là hoá đơn của chị. Chị có cần túi không ạ?"
+},
+{
+"s": "B",
+"en": "No, thanks. I have one.",
+"vi": "Không cần, cảm ơn. Tôi có túi rồi."
+}
+],
+"checks": [
+{
+"i": 1,
+"o": [
+"Yes, thanks. I'd like these two skirts.",
+"Yes, I did find.",
+"No, I'm not."
+],
+"a": 0,
+"why": "Did you find everything? → Yes, thanks + món muốn mua."
+},
+{
+"i": 4,
+"o": [
+"That's 75 dollars, please.",
+"There are three items.",
+"It's the cheapest."
+],
+"a": 0,
+"why": "How much is it all together? → nói tổng tiền."
+},
+{
+"i": 6,
+"o": [
+"Yes, it is. It's on sale.",
+"Yes, it's more cheap.",
+"Yes, it does."
+],
+"a": 0,
+"why": "Is…? → Yes, it is."
+},
+{
+"i": 7,
+"o": [
+"Can I pay by credit card?",
+"I'd like a dress.",
+"It's 75 dollars."
+],
+"a": 0,
+"why": "How would you like to pay? hỏi cách thanh toán."
+},
+{
+"i": 11,
+"o": [
+"No, thanks. I have one.",
+"No, I don't need receipt.",
+"Yes, I am."
+],
+"a": 0,
+"why": "Do you need a bag? → No, thanks."
+}
+]
+}
+],
+"resp": [
+{
+"q": "How much is this shirt?",
+"o": [
+"It's 15 dollars.",
+"It's size M.",
+"It's blue."
+],
+"a": 0,
+"vi": "Chiếc áo này giá bao nhiêu?"
+},
+{
+"q": "Can I try on these shoes?",
+"o": [
+"Yes, they're cheap.",
+"Sure. What size do you wear?",
+"No, it's a dress."
+],
+"a": 1,
+"vi": "Tôi thử đôi giày này được không?"
+},
+{
+"q": "How would you like to pay?",
+"o": [
+"Two shirts, please.",
+"Yes, I would.",
+"By credit card, please."
+],
+"a": 2,
+"vi": "Bạn muốn thanh toán thế nào?"
+},
+{
+"q": "Do you have this dress in a smaller size?",
+"o": [
+"Let me check for you.",
+"It's in the fitting room.",
+"Yes, it's expensive."
+],
+"a": 0,
+"vi": "Bạn có váy này cỡ nhỏ hơn không?"
+},
+{
+"q": "Which one is cheaper?",
+"o": [
+"Yes, it is.",
+"The red one.",
+"In cash."
+],
+"a": 1,
+"vi": "Cái nào rẻ hơn?"
+},
+{
+"q": "Where is the fitting room?",
+"o": [
+"Next to the cashier.",
+"It's very small.",
+"At 9 a.m."
+],
+"a": 0,
+"vi": "Phòng thử đồ ở đâu?"
+},
+{
+"q": "Does this tie go well with my shirt?",
+"o": [
+"Yes, it goes to the store.",
+"It's 10 dollars.",
+"Yes, it looks great."
+],
+"a": 2,
+"vi": "Cà vạt này có hợp với áo sơ mi của tôi không?"
+},
+{
+"q": "How many shirts would you like?",
+"o": [
+"Two, please.",
+"Twenty dollars.",
+"Size L."
+],
+"a": 0,
+"vi": "Bạn muốn mấy chiếc áo?"
+}
+],
+"texts": [
+{
+"id": "t1",
+"kind": "complete",
+"title": "Thông báo giảm giá",
+"text": "FASHION HOUSE – BIG SALE THIS WEEKEND!\nAll dresses and skirts are 30% off.\nOur {{0}}, the navy blazer, is now only $60 – that is $30 {{1}} than last week!\nPlease check the {{2}} on each item for the new price. You can {{3}} in cash or by credit card.\nKeep your receipt if you want to change an item.",
+"blanks": [
+{
+"o": [
+"bestseller",
+"receipt",
+"fitting room",
+"size"
+],
+"a": 0,
+"why": "Món nổi bật được giới thiệu → bestseller (bán chạy nhất)."
+},
+{
+"o": [
+"cheaper",
+"cheapest",
+"expensive",
+"more cheap"
+],
+"a": 0,
+"why": "$30 cheaper than = rẻ hơn 30 đô so với."
+},
+{
+"o": [
+"price tag",
+"credit card",
+"cash",
+"tie"
+],
+"a": 0,
+"why": "Xem giá mới trên price tag (nhãn giá)."
+},
+{
+"o": [
+"pay",
+"try on",
+"match",
+"go well with"
+],
+"a": 0,
+"why": "pay in cash or by credit card."
+}
+],
+"vi": "FASHION HOUSE – GIẢM GIÁ LỚN CUỐI TUẦN! Tất cả váy và chân váy giảm 30%. Mặt hàng bán chạy nhất của chúng tôi, áo blazer xanh đậm, giờ chỉ còn 60 đô – rẻ hơn tuần trước 30 đô! Vui lòng xem nhãn giá trên từng món để biết giá mới. Bạn có thể trả tiền mặt hoặc thẻ tín dụng. Hãy giữ hoá đơn nếu muốn đổi hàng."
+},
+{
+"id": "t2",
+"kind": "read",
+"title": "Tin nhắn sau khi đi mua sắm",
+"text": "Hi Linh,\nI went shopping at Green Mall today. I tried on three dresses.\nThe blue one was the most beautiful, but it was also the most expensive: $80!\nThe white one was cheaper, only $45, but it was too big.\nIn the end, I bought a black skirt. It goes well with my new shirt.\nMai",
+"qs": [
+{
+"q": "How many dresses did Mai try on?",
+"qvi": "Mai đã mặc thử mấy chiếc váy?",
+"o": [
+"One",
+"Two",
+"Three",
+"Four"
+],
+"a": 2
+},
+{
+"q": "Why didn't Mai buy the white dress?",
+"qvi": "Tại sao Mai không mua chiếc váy trắng?",
+"o": [
+"It was expensive",
+"It was too big",
+"It was ugly",
+"It was sold out"
+],
+"a": 1
+},
+{
+"q": "What did Mai buy?",
+"qvi": "Mai đã mua gì?",
+"o": [
+"A blue dress",
+"A white dress",
+"A black skirt",
+"A new shirt"
+],
+"a": 2
+}
+],
+"vi": "Chào Linh, hôm nay mình đi mua sắm ở Green Mall. Mình thử ba chiếc váy. Chiếc xanh đẹp nhất nhưng cũng đắt nhất: 80 đô! Chiếc trắng rẻ hơn, chỉ 45 đô, nhưng rộng quá. Cuối cùng mình mua một chiếc chân váy đen. Nó hợp với chiếc áo sơ mi mới của mình. Mai"
+}
+],
+"n": 6
+}

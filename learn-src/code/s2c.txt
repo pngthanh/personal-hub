@@ -1,0 +1,1543 @@
+::lesson 2-8
+::title Object và JSON
+::min 150
+::intro
+Thế giới thật được mô tả bằng object: một sinh viên có tên, mã số, lớp, điểm. Dữ liệu API trả về, bản ghi trong cơ sở dữ liệu, cấu hình dự án đều là object. JSON là cách object đi lại giữa các máy.
+::section Tạo và truy cập
+::code
+const student = {
+  id: 2311070,
+  name: "Thanh",
+  major: "Kỹ thuật phần mềm",
+  isActive: true,
+};
+console.log(student.name);       // dấu chấm
+console.log(student["major"]);   // dấu ngoặc vuông, tên khoá là chuỗi
+const key = "id";
+console.log(student[key]);       // khoá nằm trong biến: BẮT BUỘC dùng []
+console.log(student.age);        // khoá không có: undefined
+::md
+Một object là tập các cặp **khoá: giá trị** (key: value). Khoá là chuỗi, giá trị là bất cứ thứ gì, kể cả object hay mảng khác.
+
+Quy tắc chọn: tên khoá cố định thì dùng **dấu chấm**; tên khoá nằm trong biến, hoặc có dấu cách, dấu gạch ngang thì dùng **ngoặc vuông**.
+::section Thêm, sửa, xoá, kiểm tra
+::code
+const cart = { apple: 2 };
+cart.orange = 3;        // thêm
+cart.apple = 5;         // sửa
+cart["banana"] = 1;     // thêm bằng ngoặc vuông
+delete cart.orange;     // xoá
+console.log(cart);
+console.log("apple" in cart, Object.hasOwn(cart, "grape"));
+::section Optional chaining và ??
+Lấy thuộc tính sâu bên trong khi không chắc các tầng giữa có tồn tại:
+::code
+const user = { profile: { address: null } };
+// console.log(user.profile.address.city);  // TypeError: address là null
+console.log(user.profile?.address?.city);           // undefined, không lỗi
+console.log(user.profile?.address?.city ?? "Chưa có"); // giá trị mặc định
+::md
+`?.` dừng lại và trả về `undefined` ngay khi gặp `null` hoặc `undefined`, thay vì báo lỗi. Cặp `?.` cùng `??` dùng cực nhiều khi xử lý dữ liệu từ API.
+::section Duyệt object
+::code
+const scores = { math: 8, it: 9.5, english: 6 };
+console.log(Object.keys(scores));     // các khoá
+console.log(Object.values(scores));   // các giá trị
+console.log(Object.entries(scores));  // các cặp [khoá, giá trị]
+for (const [subject, score] of Object.entries(scores)) {
+  console.log(subject, "->", score);
+}
+::md
+Có cả `for...in` để duyệt khoá, nhưng nó duyệt cả thuộc tính kế thừa nên dễ bất ngờ. Dùng `Object.keys` hoặc `Object.entries` với `for...of` cho chắc.
+::section Object làm "bảng đếm"
+Một mẫu cực kỳ hay dùng: object có khoá là thứ cần đếm, giá trị là số lần.
+::code
+const words = ["cam", "táo", "cam", "ổi", "cam"];
+const count = {};
+for (const w of words) {
+  count[w] = (count[w] ?? 0) + 1;
+}
+console.log(count);
+::md
+Đây là cấu trúc **hash map** (bảng băm): tra cứu, thêm, sửa theo khoá gần như tức thì. Rất nhiều bài phỏng vấn được giải bằng đúng mẫu này (Ga 3).
+::section Method và this
+Giá trị trong object có thể là hàm, gọi là **method**. Bên trong method, `this` là object đang gọi nó:
+::code
+const account = {
+  owner: "Thanh",
+  balance: 100000,
+  deposit(amount) {
+    this.balance += amount;
+    return this.balance;
+  },
+};
+console.log(account.deposit(50000));
+::section Destructuring và spread
+Lấy nhiều giá trị ra biến trong một dòng:
+::code
+const sv = { name: "An", age: 20, city: "Cần Thơ" };
+const { name, age, country = "Việt Nam" } = sv;   // có giá trị mặc định
+console.log(name, age, country);
+const { city: hometown } = sv;                     // đổi tên biến
+console.log(hometown);
+const [first, second, ...rest] = [10, 20, 30, 40]; // destructuring mảng
+console.log(first, second, rest);
+::md
+Spread `...` với object: sao chép nông, gộp object, ghi đè một vài khoá mà **không sửa object gốc**:
+::code
+const base = { theme: "light", lang: "vi" };
+const settings = { ...base, theme: "dark" };
+console.log(base, settings);
+::md
+Object cũng là **tham chiếu** giống mảng: `const b = a` không tạo bản sao; hai object có nội dung giống nhau vẫn `!==`.
+::section JSON
+**JSON** (JavaScript Object Notation) là định dạng văn bản để lưu và gửi dữ liệu: API trả về JSON, file `package.json` là JSON.
+::code
+const data = { name: "An", scores: [8, 9], active: true, note: undefined };
+const text = JSON.stringify(data);          // object thành chuỗi JSON
+console.log(text);
+const back = JSON.parse(text);              // chuỗi JSON thành object
+console.log(back.scores[1]);
+console.log(JSON.stringify(data, null, 2)); // in đẹp, thụt lề 2
+::md
+Luật của JSON: khoá **phải** trong nháy kép, chuỗi dùng nháy kép, không có hàm, không có `undefined` (bị bỏ qua khi stringify), không có dấu phẩy thừa ở cuối, không có chú thích. `JSON.parse` một chuỗi sai định dạng sẽ ném lỗi `SyntaxError` (bài 2-10 học cách bắt lỗi này).
+::ex a | Họ tên đầy đủ
+::fn fullName
+::prompt
+Viết hàm `fullName(person)` nhận object có `familyName` và `givenName`, trả về `"<familyName> <givenName>"`.
+::starter
+function fullName(person) {
+
+}
+::tests
+{ familyName: "Phạm", givenName: "Thanh" } ==> "Phạm Thanh"
+{ familyName: "Lê", givenName: "Văn An" } ==> "Lê Văn An"
+{ familyName: "Nguyễn", givenName: "Thị Bích" } ==> "Nguyễn Thị Bích"
+::hint
+Lấy giá trị bằng `person.familyName`.
+::hint
+Dùng template literal: `` `${...} ${...}` ``.
+::sol
+function fullName(person) {
+  return `${person.familyName} ${person.givenName}`;
+}
+::ex b | Đếm từ
+::fn countWords
+::prompt
+Viết hàm `countWords(text)` trả về object đếm số lần mỗi từ xuất hiện. Không phân biệt hoa thường (khoá viết thường), bỏ qua khoảng trắng thừa.
+::starter
+function countWords(text) {
+
+}
+::tests
+"a b a" ==> { a: 2, b: 1 }
+"" ==> {}
+"Học học HỌC" ==> { "học": 3 }
+"  x  y " ==> { x: 1, y: 1 }
+::hint
+`text.toLowerCase().trim().split(/\s+/)` cho mảng các từ. Cẩn thận: chuỗi rỗng tách ra thành `[""]`.
+::hint
+Mẫu bảng đếm: `count[w] = (count[w] ?? 0) + 1;`, bỏ qua `w` là chuỗi rỗng.
+::sol
+function countWords(text) {
+  const count = {};
+  for (const w of text.toLowerCase().trim().split(/\s+/)) {
+    if (w === "") continue;
+    count[w] = (count[w] ?? 0) + 1;
+  }
+  return count;
+}
+::ex c | Cộng điểm hai đợt
+::fn mergeScores
+::prompt
+Viết hàm `mergeScores(a, b)` trả về object **mới**: với mỗi môn, điểm bằng tổng điểm ở `a` và `b`. Môn chỉ có ở một bên thì giữ nguyên điểm bên đó. Không sửa `a`, `b`.
+::starter
+function mergeScores(a, b) {
+
+}
+::tests
+{ math: 8 }, { math: 2, it: 9 } ==> { math: 10, it: 9 }
+{}, { x: 1 } ==> { x: 1 }
+{ a: 1, b: 2 }, {} ==> { a: 1, b: 2 }
+{}, {} ==> {}
+::hint
+Bắt đầu bằng bản sao của `a`: `const result = { ...a };`
+::hint
+Duyệt các cặp của `b` bằng `Object.entries(b)`, cộng dồn vào `result[key]` (chưa có thì coi là 0).
+::sol
+function mergeScores(a, b) {
+  const result = { ...a };
+  for (const [key, value] of Object.entries(b)) {
+    result[key] = (result[key] ?? 0) + value;
+  }
+  return result;
+}
+::ex d | Đảo khoá và giá trị
+::fn invert
+::prompt
+Viết hàm `invert(obj)` đổi chỗ khoá và giá trị: `{ a: "x" }` thành `{ x: "a" }`.
+::starter
+function invert(obj) {
+
+}
+::tests
+{ a: "x", b: "y" } ==> { x: "a", y: "b" }
+{} ==> {}
+{ vi: "Tiếng Việt" } ==> { "Tiếng Việt": "vi" }
+::hint
+Tạo object rỗng, duyệt `Object.entries(obj)`.
+::hint
+Với mỗi cặp `[key, value]`: `result[value] = key;`.
+::sol
+function invert(obj) {
+  const result = {};
+  for (const [key, value] of Object.entries(obj)) {
+    result[value] = key;
+  }
+  return result;
+}
+::ex e | Chọn một số khoá
+::fn pick
+::prompt
+Viết hàm `pick(obj, keys)` trả về object mới chỉ gồm các khoá trong mảng `keys`. Khoá không có trong `obj` thì bỏ qua.
+::starter
+function pick(obj, keys) {
+
+}
+::tests
+{ a: 1, b: 2, c: 3 }, ["a", "c"] ==> { a: 1, c: 3 }
+{ a: 1 }, ["z"] ==> {}
+{ name: "An", password: "123" }, ["name"] ==> { name: "An" }
+{}, [] ==> {}
+::hint
+Duyệt mảng `keys`, kiểm tra khoá có trong `obj` không bằng `key in obj` hoặc `Object.hasOwn(obj, key)`.
+::hint
+Có thì `result[key] = obj[key];`. Phải dùng ngoặc vuông vì tên khoá nằm trong biến.
+::sol
+function pick(obj, keys) {
+  const result = {};
+  for (const key of keys) {
+    if (Object.hasOwn(obj, key)) result[key] = obj[key];
+  }
+  return result;
+}
+::note
+Ví dụ thật: trước khi trả thông tin người dùng ra API, chỉ `pick` các khoá an toàn, không bao giờ trả `password`.
+::ex f | Thành phố an toàn
+::fn getCity
+::prompt
+Viết hàm `getCity(user)` trả về `user.address.city`. Nếu bất kỳ tầng nào không có (kể cả `user` là `null`) thì trả về `"Không rõ"`. Thành phố là chuỗi rỗng thì vẫn giữ chuỗi rỗng.
+::starter
+function getCity(user) {
+
+}
+::tests
+{ address: { city: "Cần Thơ" } } ==> "Cần Thơ"
+{} ==> "Không rõ"
+{ address: {} } ==> "Không rõ"
+null ==> "Không rõ"
+{ address: { city: "" } } ==> ""
+::hint
+Dùng optional chaining `?.` ở mỗi tầng có thể thiếu.
+::hint
+Giá trị mặc định bằng `??` (không dùng `||` vì phải giữ chuỗi rỗng).
+::sol
+function getCity(user) {
+  return user?.address?.city ?? "Không rõ";
+}
+::ex g | Tạo query string
+::fn toQueryString
+::prompt
+Viết hàm `toQueryString(params)` biến object thành chuỗi tham số URL: `{ page: 2, q: "js" }` thành `"page=2&q=js"`. Object rỗng thì trả về chuỗi rỗng.
+::starter
+function toQueryString(params) {
+
+}
+::tests
+{ page: 2, q: "js" } ==> "page=2&q=js"
+{} ==> ""
+{ sort: "name" } ==> "sort=name"
+{ a: 1, b: 2, c: 3 } ==> "a=1&b=2&c=3"
+::hint
+Tạo một mảng rỗng, với mỗi cặp khoá, giá trị thì `push` chuỗi `` `${key}=${value}` ``.
+::hint
+Cuối cùng `join("&")` mảng đó.
+::sol
+function toQueryString(params) {
+  const parts = [];
+  for (const [key, value] of Object.entries(params)) {
+    parts.push(`${key}=${value}`);
+  }
+  return parts.join("&");
+}
+::note
+Thực tế còn phải mã hoá ký tự đặc biệt bằng `encodeURIComponent`, hoặc dùng sẵn `new URLSearchParams(params).toString()`.
+::ex h | Sửa lỗi: lấy giá trị theo khoá
+::fn getValue
+::debug
+::prompt
+Hàm trả về giá trị của khoá có tên nằm trong tham số `key`. Đang trả về sai.
+::starter
+function getValue(obj, key) {
+  return obj.key;
+}
+::tests
+{ a: 1 }, "a" ==> 1
+{ name: "An" }, "name" ==> "An"
+{ key: 5, x: 2 }, "x" ==> 2
+::hint
+`obj.key` tìm khoá có tên đúng là chữ "key", không phải giá trị của biến `key`.
+::hint
+Khi tên khoá nằm trong biến thì phải dùng ngoặc vuông.
+::sol
+function getValue(obj, key) {
+  return obj[key];
+}
+::quiz
+::q Tên khoá nằm trong biến `field`. Lấy giá trị thế nào?
+- `obj.field`
++ `obj[field]`
+- `obj["field"]`
+- `obj->field`
+::why
+`obj.field` và `obj["field"]` đều tìm khoá có tên đúng là "field".
+::q `JSON.stringify({ a: 1, b: undefined })` cho ra gì?
++ `'{"a":1}'`
+- `'{"a":1,"b":undefined}'`
+- `'{"a":1,"b":null}'`
+- Báo lỗi
+::why
+JSON không có `undefined` nên khoá đó bị bỏ qua.
+::q Đoạn code in ra gì?
+::qcode
+const a = { x: 1 };
+const b = { ...a };
+b.x = 2;
+console.log(a.x);
+::opts
++ 1
+- 2
+- `undefined`
+- Báo lỗi
+::why
+Spread tạo object mới. Sửa `b` không ảnh hưởng `a`.
+::q `user?.profile?.name` khi `user` là `null` cho ra gì?
+- Báo lỗi TypeError
++ `undefined`
+- `null`
+- `""`
+::why
+`?.` gặp `null` hoặc `undefined` thì dừng và trả về `undefined`.
+::q Chuỗi nào là JSON hợp lệ?
+- `{name: "An"}`
+- `{'name': 'An'}`
++ `{"name": "An"}`
+- `{"name": "An",}`
+::why
+Khoá và chuỗi phải trong nháy kép, không có dấu phẩy cuối.
+::q `const { a, b = 5 } = { a: 1 };` thì `b` bằng gì?
+- `undefined`
++ `5`
+- `1`
+- Báo lỗi
+::why
+Khoá `b` không có nên dùng giá trị mặc định.
+::iv
+::q Shallow copy và deep copy object khác gì nhau?
+::a
+- **Shallow copy** (`{ ...obj }`, `Object.assign({}, obj)`): tạo object mới, sao chép các thuộc tính tầng đầu. Thuộc tính là object hay mảng thì bản sao và bản gốc **vẫn dùng chung**: sửa `copy.address.city` là sửa luôn bản gốc.
+- **Deep copy** (`structuredClone(obj)`): sao chép đệ quy mọi tầng, hai object độc lập hoàn toàn. `JSON.parse(JSON.stringify(obj))` cũng được nhưng mất `undefined`, hàm, Date thành chuỗi, Map/Set thành object rỗng.
+::q JSON là gì? JSON.stringify và JSON.parse dùng để làm gì?
+::a
+JSON là định dạng văn bản trao đổi dữ liệu, cú pháp gần giống object JavaScript nhưng chặt hơn: khoá và chuỗi trong nháy kép, chỉ có kiểu chuỗi, số, boolean, null, mảng, object; không có hàm, `undefined`, chú thích.
+
+`JSON.stringify(value)` chuyển giá trị thành chuỗi JSON để gửi qua mạng, lưu file, lưu localStorage. `JSON.parse(text)` làm ngược lại; chuỗi sai định dạng sẽ ném `SyntaxError` nên dữ liệu bên ngoài cần bọc trong `try...catch`.
+::q Optional chaining (?.) dùng khi nào? Có nhược điểm gì?
+::a
+Dùng khi truy cập thuộc tính lồng sâu mà một tầng có thể là `null`/`undefined` (dữ liệu API, dữ liệu tuỳ chọn): `order?.customer?.address?.city`. Gặp null hoặc undefined thì trả về `undefined` thay vì ném TypeError. Thường đi kèm `??` để có giá trị mặc định.
+
+Nhược điểm: dùng tràn lan có thể **che giấu lỗi dữ liệu** đáng ra phải phát hiện. Chỗ nào dữ liệu bắt buộc phải có thì nên kiểm tra rõ ràng và báo lỗi, không im lặng cho qua.
+::terms
+object | đối tượng |
+key | khoá |
+property | thuộc tính |
+method | phương thức | Hàm nằm trong object.
+optional chaining | truy cập an toàn | Toán tử ?.
+destructuring | phân rã | Lấy giá trị ra biến.
+spread | trải ra | ...
+JSON | định dạng dữ liệu văn bản |
+serialize | tuần tự hoá | Biến dữ liệu thành chuỗi.
+parse | phân tích, đọc |
+hash map | bảng băm | Tra cứu theo khoá.
+nested | lồng nhau |
+
+::lesson 2-9
+::title Mảng nâng cao: map, filter, reduce, sort
+::min 180
+::intro
+Đây là bài quan trọng nhất của Ga 2. Code JavaScript ở công ty (React, NestJS) dùng `map`, `filter`, `reduce` ở khắp nơi. Viết thạo chúng, code của bạn ngắn gấp ba và đọc như tiếng Anh.
+::section Callback: hàm truyền vào hàm
+Các phương thức trong bài này nhận một **hàm** làm tham số (callback), rồi tự gọi hàm đó với từng phần tử:
+::code
+const nums = [1, 2, 3];
+nums.forEach((n, index) => {
+  console.log("Vị trí", index, "giá trị", n);
+});
+::md
+Callback nhận `(phầnTử, chỉSố, cảMảng)`. Thường chỉ cần tham số đầu.
+::section map: biến đổi từng phần tử
+`map` tạo **mảng mới cùng độ dài**, mỗi phần tử là kết quả callback trả về:
+::code
+const prices = [100, 250, 80];
+const withVat = prices.map(p => p * 1.1);
+console.log(withVat);
+const students = [{ name: "An", score: 8 }, { name: "Bình", score: 4 }];
+console.log(students.map(s => s.name));
+::section filter: lọc
+`filter` giữ lại phần tử mà callback trả về **truthy**:
+::code
+const scores = [8, 4, 6.5, 3, 9];
+console.log(scores.filter(s => s >= 5));
+const students = [{ name: "An", score: 8 }, { name: "Bình", score: 4 }];
+console.log(students.filter(s => s.score < 5));
+::section reduce: gom về một giá trị
+`reduce` đi qua từng phần tử, mang theo một **biến tích luỹ** (accumulator):
+::code
+const cart = [30000, 45000, 12000];
+const total = cart.reduce((sum, price) => sum + price, 0);
+console.log(total);
+::md
+Đọc: bắt đầu `sum = 0`; mỗi phần tử, `sum` mới là `sum + price`. **Luôn truyền giá trị khởi đầu** (số `0` ở cuối); thiếu nó, mảng rỗng sẽ gây lỗi.
+
+`reduce` làm được nhiều thứ, ví dụ gom thành object:
+::code
+const words = ["cam", "táo", "cam"];
+const count = words.reduce((acc, w) => {
+  acc[w] = (acc[w] ?? 0) + 1;
+  return acc;
+}, {});
+console.log(count);
+::md
+Nhưng đừng lạm dụng: nếu `reduce` khó đọc hơn một vòng `for...of`, hãy dùng `for...of`.
+::section find, some, every
+::code
+const users = [{ id: 1, name: "An" }, { id: 2, name: "Bình" }];
+console.log(users.find(u => u.id === 2));      // phần tử ĐẦU TIÊN thoả, không có thì undefined
+console.log(users.findIndex(u => u.id === 9)); // -1
+const scores = [7, 8, 4];
+console.log(scores.some(s => s < 5));          // có ÍT NHẤT MỘT phần tử thoả
+console.log(scores.every(s => s >= 5));        // TẤT CẢ đều thoả
+::section sort: cái bẫy kinh điển
+::code
+const nums = [10, 2, 1, 25];
+console.log([...nums].sort());                 // [1, 10, 2, 25]: SAI!
+console.log([...nums].sort((a, b) => a - b));  // tăng dần
+console.log([...nums].sort((a, b) => b - a));  // giảm dần
+::md
+Hai điều phải nhớ:
+1. `sort()` không truyền gì thì **so sánh như chuỗi**, nên `"10" < "2"`. Với số luôn truyền hàm so sánh `(a, b) => a - b`.
+2. `sort` **sửa mảng gốc**. Muốn giữ mảng gốc thì sao chép trước: `[...arr].sort(...)` (hoặc dùng `toSorted` ở trình duyệt mới).
+
+Hàm so sánh trả về số **âm** nếu `a` đứng trước `b`, **dương** nếu `b` đứng trước, `0` nếu ngang nhau. Sắp xếp object theo nhiều tiêu chí:
+::code
+const list = [{ name: "Chi", score: 8 }, { name: "An", score: 9 }, { name: "Bảo", score: 8 }];
+const sorted = [...list].sort((a, b) => b.score - a.score || a.name.localeCompare(b.name));
+console.log(sorted.map(s => `${s.name} ${s.score}`));
+::md
+`a.name.localeCompare(b.name)` so sánh chuỗi theo thứ tự chữ cái. Dấu `||` nghĩa là: nếu điểm bằng nhau (hiệu là 0, falsy) thì xét tiếp tên.
+::section Nối chuỗi xử lý
+::code
+const orders = [
+  { item: "Áo", price: 200000, paid: true },
+  { item: "Quần", price: 350000, paid: false },
+  { item: "Giày", price: 800000, paid: true },
+];
+const paidTotal = orders
+  .filter(o => o.paid)
+  .map(o => o.price)
+  .reduce((s, p) => s + p, 0);
+console.log(paidTotal);
+::md
+Đọc từ trên xuống như một câu: lọc đơn đã trả, lấy giá, cộng lại. Đây là kiểu code người phỏng vấn muốn thấy.
+
+Khi nào vẫn dùng vòng `for` thường? Khi cần **dừng sớm** (`break`) với dữ liệu rất lớn, hoặc khi logic phức tạp mà viết bằng chuỗi phương thức khó đọc.
+::ex a | Nhân đôi
+::fn doubleAll
+::prompt
+Viết hàm `doubleAll(nums)` trả về mảng mới, mỗi số được nhân đôi. Dùng `map`.
+::starter
+function doubleAll(nums) {
+
+}
+::tests
+[1, 2, 3] ==> [2, 4, 6]
+[] ==> []
+[-5, 0.5] ==> [-10, 1]
+::hint
+`return nums.map(...)`.
+::hint
+Callback nhận một số và trả về số đó nhân 2: `n => n * 2`.
+::sol
+function doubleAll(nums) {
+  return nums.map(n => n * 2);
+}
+::ex b | Lọc điểm đạt
+::fn onlyPassed
+::prompt
+Viết hàm `onlyPassed(scores)` trả về các điểm từ 5 trở lên. Dùng `filter`.
+::starter
+function onlyPassed(scores) {
+
+}
+::tests
+[8, 4, 6.5, 3, 9] ==> [8, 6.5, 9]
+[] ==> []
+[1, 2] ==> []
+[5] ==> [5]
+::hint
+Callback của `filter` trả về điều kiện giữ lại.
+::hint
+`scores.filter(s => s >= 5)`
+::sol
+function onlyPassed(scores) {
+  return scores.filter(s => s >= 5);
+}
+::ex c | Tổng tiền
+::fn total
+::prompt
+Viết hàm `total(prices)` tính tổng các giá. Dùng `reduce`. Mảng rỗng trả về 0.
+::starter
+function total(prices) {
+
+}
+::tests
+[30000, 45000, 12000] ==> 87000
+[] ==> 0
+[5] ==> 5
+::hint
+`reduce((sum, p) => sum + p, giáTrịKhởiĐầu)`.
+::hint
+Đừng quên giá trị khởi đầu `0`, không có nó mảng rỗng sẽ lỗi.
+::sol
+function total(prices) {
+  return prices.reduce((sum, p) => sum + p, 0);
+}
+::ex d | Tên người đủ 18 tuổi
+::fn namesOfAdults
+::prompt
+Viết hàm `namesOfAdults(people)` trả về mảng **tên** những người từ 18 tuổi trở lên, giữ thứ tự. Dùng `filter` rồi `map`.
+::starter
+function namesOfAdults(people) {
+
+}
+::tests
+[{ name: "An", age: 20 }, { name: "Bi", age: 12 }, { name: "Chi", age: 18 }] ==> ["An", "Chi"]
+[] ==> []
+[{ name: "Dũng", age: 17 }] ==> []
+::hint
+Lọc trước: `people.filter(p => p.age >= 18)`.
+::hint
+Rồi nối tiếp `.map(p => p.name)`.
+::sol
+function namesOfAdults(people) {
+  return people.filter(p => p.age >= 18).map(p => p.name);
+}
+::ex e | Xếp hạng theo điểm
+::fn sortByScoreDesc
+::prompt
+Viết hàm `sortByScoreDesc(students)` trả về **mảng mới** sắp xếp theo `score` giảm dần; cùng điểm thì theo `name` tăng dần (A tới Z). Không sửa mảng gốc.
+::starter
+function sortByScoreDesc(students) {
+
+}
+::tests
+[{ name: "Chi", score: 8 }, { name: "An", score: 9 }, { name: "Binh", score: 8 }] ==> [{ name: "An", score: 9 }, { name: "Binh", score: 8 }, { name: "Chi", score: 8 }]
+[] ==> []
+[{ name: "Z", score: 1 }, { name: "A", score: 1 }] ==> [{ name: "A", score: 1 }, { name: "Z", score: 1 }]
+::hint
+Sao chép trước khi sort: `[...students].sort(...)`.
+::hint
+Hàm so sánh: `(a, b) => b.score - a.score || a.name.localeCompare(b.name)`.
+::sol
+function sortByScoreDesc(students) {
+  return [...students].sort((a, b) => b.score - a.score || a.name.localeCompare(b.name));
+}
+::ex f | Trung bình theo trường
+::fn averageBy
+::prompt
+Viết hàm `averageBy(items, key)` tính trung bình cộng của trường số `key` trong mảng object. Mảng rỗng trả về 0.
+::starter
+function averageBy(items, key) {
+
+}
+::tests
+[{ p: 2 }, { p: 4 }], "p" ==> 3
+[], "p" ==> 0
+[{ score: 8, n: 1 }, { score: 7, n: 2 }, { score: 9, n: 3 }], "score" ==> 8
+::hint
+Tổng: `items.reduce((s, it) => s + it[key], 0)`. Dùng ngoặc vuông vì tên trường nằm trong biến.
+::hint
+Kiểm tra mảng rỗng trước để không chia cho 0.
+::sol
+function averageBy(items, key) {
+  if (items.length === 0) return 0;
+  const sum = items.reduce((s, it) => s + it[key], 0);
+  return sum / items.length;
+}
+::ex g | Nhóm theo trường
+::fn groupBy
+::prompt
+Viết hàm `groupBy(items, key)` trả về object: khoá là giá trị của trường `key`, giá trị là mảng các phần tử có giá trị đó (giữ thứ tự).
+::starter
+function groupBy(items, key) {
+
+}
+::tests
+[{ type: "a", v: 1 }, { type: "b", v: 2 }, { type: "a", v: 3 }], "type" ==> { a: [{ type: "a", v: 1 }, { type: "a", v: 3 }], b: [{ type: "b", v: 2 }] }
+[], "type" ==> {}
+[{ c: "x" }], "c" ==> { x: [{ c: "x" }] }
+::hint
+Tạo object rỗng, duyệt từng phần tử, lấy `const k = item[key];`.
+::hint
+Nếu `result[k]` chưa có thì tạo mảng rỗng, rồi `push` phần tử vào.
+::sol
+function groupBy(items, key) {
+  const result = {};
+  for (const item of items) {
+    const k = item[key];
+    if (!result[k]) result[k] = [];
+    result[k].push(item);
+  }
+  return result;
+}
+::note
+Trình duyệt mới đã có sẵn `Object.groupBy(items, it => it[key])`. Nhưng tự viết được thì bạn hiểu nó làm gì.
+::ex h | Sinh viên đầu tiên bị trượt
+::fn firstFailing
+::prompt
+Viết hàm `firstFailing(students)` trả về **tên** của sinh viên đầu tiên có `score` dưới 5. Không có thì trả về `null`. Dùng `find`.
+::starter
+function firstFailing(students) {
+
+}
+::tests
+[{ name: "An", score: 7 }, { name: "Bi", score: 4 }, { name: "Chi", score: 3 }] ==> "Bi"
+[{ name: "An", score: 7 }] ==> null
+[] ==> null
+::hint
+`students.find(s => s.score < 5)` trả về object hoặc `undefined`.
+::hint
+Có object thì lấy `.name`, không có thì `null`: `found ? found.name : null`, hoặc `found?.name ?? null`.
+::sol
+function firstFailing(students) {
+  const found = students.find(s => s.score < 5);
+  return found?.name ?? null;
+}
+::ex i | Kiểm tra cả lớp
+::fn checkClass
+::prompt
+Viết hàm `checkClass(scores)` trả về object `{ allPassed, anyPerfect }`: `allPassed` đúng khi mọi điểm từ 5 trở lên, `anyPerfect` đúng khi có ít nhất một điểm 10. Dùng `every` và `some`.
+::starter
+function checkClass(scores) {
+
+}
+::tests
+[7, 8, 10] ==> { allPassed: true, anyPerfect: true }
+[4, 10] ==> { allPassed: false, anyPerfect: true }
+[6, 9] ==> { allPassed: true, anyPerfect: false }
+[] ==> { allPassed: true, anyPerfect: false }
+::hint
+`scores.every(s => s >= 5)` và `scores.some(s => s === 10)`.
+::hint
+Trả về object viết gọn: `return { allPassed, anyPerfect };` nếu tên biến trùng tên khoá.
+::sol
+function checkClass(scores) {
+  const allPassed = scores.every(s => s >= 5);
+  const anyPerfect = scores.some(s => s === 10);
+  return { allPassed, anyPerfect };
+}
+::note
+Với mảng rỗng, `every` trả về `true` (không có phần tử nào vi phạm), `some` trả về `false`. Đây là câu hỏi mẹo hay gặp.
+::ex j | Sửa lỗi: sắp xếp số
+::fn sortNumbers
+::debug
+::prompt
+Hàm sắp xếp số tăng dần nhưng có lúc sai.
+::starter
+function sortNumbers(nums) {
+  return nums.sort();
+}
+::tests
+[10, 2, 1] ==> [1, 2, 10]
+[3, 1, 2] ==> [1, 2, 3]
+[100, 25, 3] ==> [3, 25, 100]
+::hint
+Test thứ hai đúng, test một và ba sai. Ba test đó khác nhau ở điểm gì?
+::hint
+Không có hàm so sánh thì `sort` coi phần tử là chuỗi: `"10" < "2"`. Thêm `(a, b) => a - b`, và sao chép mảng trước khi sort.
+::sol
+function sortNumbers(nums) {
+  return [...nums].sort((a, b) => a - b);
+}
+::ex k | Sửa lỗi: tổng bình phương
+::fn sumOfSquares
+::debug
+::prompt
+Hàm tính tổng bình phương các số. Với mảng rỗng phải trả về 0, nhưng đang báo lỗi.
+::starter
+function sumOfSquares(nums) {
+  return nums.map(x => x * x).reduce((s, x) => s + x);
+}
+::tests
+[1, 2, 3] ==> 14
+[] ==> 0
+[5] ==> 25
+::hint
+Đọc lỗi: `Reduce of empty array with no initial value`.
+::hint
+Truyền giá trị khởi đầu `0` làm tham số thứ hai của `reduce`.
+::sol
+function sumOfSquares(nums) {
+  return nums.map(x => x * x).reduce((s, x) => s + x, 0);
+}
+::quiz
+::q `[1, 2, 3].map(x => x > 1)` trả về gì?
+- `[2, 3]`
++ `[false, true, true]`
+- `true`
+- `[1, 2, 3]`
+::why
+`map` luôn giữ nguyên độ dài, mỗi phần tử là kết quả callback. Muốn lọc thì dùng `filter`.
+::q `[10, 9, 100].sort()` cho ra gì?
+- `[9, 10, 100]`
++ `[10, 100, 9]`
+- `[100, 10, 9]`
+- Báo lỗi
+::why
+So sánh như chuỗi: "10" < "100" < "9".
+::q `[].every(x => x > 100)` trả về gì?
++ `true`
+- `false`
+- `undefined`
+- Báo lỗi
+::why
+Không có phần tử nào vi phạm, nên "tất cả đều thoả" là đúng.
+::q `find` trả về gì khi không có phần tử nào thoả?
+- `-1`
+- `null`
++ `undefined`
+- `[]`
+::why
+`findIndex` mới trả về -1. `filter` trả về mảng rỗng.
+::q Đoạn code in ra gì?
+::qcode
+const r = [1, 2, 3, 4]
+  .filter(n => n % 2 === 0)
+  .map(n => n * 10)
+  .reduce((s, n) => s + n, 0);
+console.log(r);
+::opts
+- 100
++ 60
+- 20
+- `[20, 40]`
+::why
+Lọc ra [2, 4], nhân 10 thành [20, 40], cộng lại 60.
+::q `forEach` trả về gì?
+- Mảng mới
++ `undefined`
+- Số phần tử
+- Phần tử cuối
+::why
+`forEach` chỉ để chạy việc gì đó cho từng phần tử. Cần mảng mới thì dùng `map`.
+::q `sort` có sửa mảng gốc không?
++ Có
+- Không
+- Chỉ khi có hàm so sánh
+- Tuỳ trình duyệt
+::why
+Muốn giữ mảng gốc thì sao chép trước: `[...arr].sort(...)`.
+::iv
+::q map, filter, reduce khác nhau thế nào? Cho ví dụ.
+::a
+Cả ba nhận callback và không sửa mảng gốc:
+- **map:** biến đổi từng phần tử, trả về mảng mới **cùng độ dài**. Ví dụ lấy tên: `users.map(u => u.name)`.
+- **filter:** giữ phần tử thoả điều kiện, mảng mới **ngắn hơn hoặc bằng**. Ví dụ đơn đã thanh toán: `orders.filter(o => o.paid)`.
+- **reduce:** gom cả mảng về **một giá trị** (số, object, mảng) bằng biến tích luỹ. Ví dụ tổng tiền: `prices.reduce((s, p) => s + p, 0)`. Nên luôn truyền giá trị khởi đầu.
+
+Hay nối với nhau: lọc, biến đổi, rồi gom.
+::q Vì sao [10, 9, 1].sort() cho kết quả lạ? Sắp xếp object theo nhiều trường thế nào?
+::a
+Không có hàm so sánh thì `sort` đổi phần tử sang chuỗi và so theo thứ tự ký tự, nên `"10"` đứng trước `"9"`. Với số phải truyền `(a, b) => a - b` (tăng) hoặc `b - a` (giảm).
+
+Nhiều trường: hàm so sánh xét lần lượt, trường trước bằng nhau (hiệu 0) thì xét trường sau: `(a, b) => b.score - a.score || a.name.localeCompare(b.name)`.
+
+Nhớ thêm: `sort` sửa mảng gốc; muốn giữ thì `[...arr].sort(...)` hoặc `arr.toSorted(...)`. Sort trong V8 là ổn định (stable): phần tử bằng nhau giữ thứ tự cũ.
+::q forEach và map khác nhau thế nào?
+::a
+- `map` trả về **mảng mới** gồm kết quả của callback, dùng khi cần biến đổi dữ liệu.
+- `forEach` trả về `undefined`, chỉ dùng để thực hiện tác dụng phụ (in ra, gọi hàm, cập nhật thứ khác).
+
+Dùng `map` mà bỏ qua kết quả là dấu hiệu dùng sai. Cả hai đều không dừng sớm được bằng `break`; cần dừng sớm thì dùng `for...of`, `some`, `find`.
+::terms
+callback | hàm gọi lại |
+higher-order function | hàm bậc cao | Hàm nhận hoặc trả về hàm.
+map | ánh xạ, biến đổi |
+filter | lọc |
+reduce | thu gọn, gom |
+accumulator | biến tích luỹ |
+predicate | hàm điều kiện | Callback trả về true/false.
+comparator | hàm so sánh | Dùng cho sort.
+ascending / descending | tăng dần / giảm dần |
+stable sort | sắp xếp ổn định |
+chaining | nối chuỗi phương thức |
+
+::lesson 2-10
+::title Debug và xử lý lỗi
+::min 150
+::intro
+Đi làm, bạn dành nhiều thời gian sửa lỗi hơn viết code mới. Người debug giỏi không đoán mò mà đi theo một quy trình, và dùng công cụ debugger thay vì rải `console.log` khắp nơi.
+::section Quy trình debug 5 bước
+1. **Tái hiện:** làm lỗi xảy ra lại được, với đầu vào cụ thể.
+2. **Đọc lỗi:** tên lỗi, thông điệp, file và dòng (bài 0-6).
+3. **Khoanh vùng:** lỗi nằm ở hàm nào, vòng lặp nào. Kiểm tra giá trị biến ở từng bước.
+4. **Đặt giả thuyết và thử:** "mình nghĩ biến `i` vượt quá độ dài mảng", rồi kiểm chứng.
+5. **Sửa và kiểm tra lại**, kể cả những trường hợp trước đó đang đúng.
+
+Mẹo "con vịt cao su" (rubber duck debugging): giải thích code thành tiếng, từng dòng, cho một người (hay con vịt đồ chơi) nghe. Rất nhiều lỗi lộ ra ngay lúc bạn nói.
+::section console.log có chiến lược
+::code
+const items = [{ name: "Áo", qty: 2 }, { name: "Quần", qty: 1 }];
+console.log("items =", items);          // luôn kèm nhãn
+console.table(items);                    // in mảng object dạng bảng (đẹp nhất trong terminal)
+console.error("Lỗi giả lập");            // in kiểu lỗi
+::md
+In **kèm nhãn**, in **ở ranh giới** (đầu vào và đầu ra của hàm) trước, rồi thu hẹp dần. Xong việc thì xoá các dòng log debug trước khi commit.
+::section Debugger của VS Code
+Debugger cho bạn **dừng chương trình ở một dòng** và nhìn mọi biến lúc đó:
+- **Breakpoint:** bấm vào lề trái cạnh số dòng, hiện chấm đỏ. Chương trình dừng khi chạy tới đó.
+- **F5:** chạy chế độ debug. **F10 (Step Over):** chạy dòng hiện tại, sang dòng sau. **F11 (Step Into):** đi vào bên trong hàm được gọi ở dòng đó. **Shift+F11 (Step Out):** chạy hết hàm hiện tại rồi dừng.
+- Bảng **Variables** hiện giá trị biến; **Watch** để theo dõi biểu thức tuỳ ý; **Call Stack** cho biết đang ở hàm nào, được gọi từ đâu.
+- Di chuột lên tên biến trong code là thấy giá trị.
+
+Làm phần "Trên máy bạn" của bài này để quen tay.
+::section try...catch...finally
+Một số lỗi không do code sai mà do **dữ liệu bên ngoài**: người dùng nhập sai, file hỏng, mạng rớt. Với những chỗ đó, bắt lỗi để chương trình không sập:
+::code
+function parseUser(text) {
+  try {
+    const data = JSON.parse(text);
+    return data.name;
+  } catch (error) {
+    console.log("Dữ liệu hỏng:", error.message);
+    return null;
+  } finally {
+    console.log("finally luôn chạy, dù lỗi hay không");
+  }
+}
+console.log(parseUser('{"name":"An"}'));
+console.log(parseUser("không phải JSON"));
+::md
+- `try`: đoạn có thể lỗi.
+- `catch (error)`: chạy khi có lỗi; `error.name`, `error.message` cho biết lỗi gì.
+- `finally`: luôn chạy, dùng để dọn dẹp (đóng file, tắt loading).
+::section Tự ném lỗi bằng throw
+Hàm phát hiện đầu vào sai thì **ném lỗi** để người gọi biết, thay vì lặng lẽ trả về kết quả sai:
+::code
+function divide(a, b) {
+  if (b === 0) {
+    throw new Error("Không chia được cho 0");
+  }
+  return a / b;
+}
+try {
+  console.log(divide(10, 2));
+  console.log(divide(1, 0));
+  console.log("dòng này không chạy");
+} catch (e) {
+  console.log("Bắt được:", e.message);
+}
+::md
+Khi `throw` chạy, hàm dừng ngay và lỗi "nổi lên" qua các hàm gọi nó, cho tới khi gặp một `catch`. Không có `catch` nào thì chương trình sập và in stack trace.
+::section Khi nào nên bắt lỗi?
+- **Nên** bắt ở ranh giới với thế giới bên ngoài: đọc file, gọi API, parse dữ liệu người dùng; và ở tầng cao nhất để báo lỗi thân thiện.
+- **Không** bọc `try...catch` quanh mọi thứ "cho chắc". Bắt lỗi rồi **nuốt** (catch rỗng, không log, không xử lý) là thói quen tệ nhất: lỗi biến mất không dấu vết, sau này cực khó tìm.
+- Kiểm tra đầu vào sớm (validation) ở đầu hàm, giống guard clause.
+::task
+Trong `~/code/hoc-js`, tạo nhánh `feature/debug-practice`, tạo file `debug-me.js` với nội dung:
+```
+function averageScore(students) {
+  let total = 0;
+  for (let i = 0; i <= students.length; i++) {
+    total += students[i].score;
+  }
+  return total / students.length;
+}
+console.log(averageScore([{ score: 8 }, { score: 6 }]));
+```
+::task
+Chạy `node debug-me.js`, đọc lỗi trong terminal: tên lỗi, dòng mấy.
+::task
+Đặt **breakpoint** ở dòng `total += students[i].score;`. Bấm **Ctrl+Shift+D**, chọn **Run and Debug**, chọn **Node.js**. Mỗi lần dừng, xem `i` và `students[i]` trong bảng Variables, bấm **F5** để chạy tới lần dừng sau. Tìm ra vòng nào gây lỗi.
+::task
+Sửa lỗi, chạy lại thấy kết quả `7`. Thêm biểu thức `students.length` vào bảng **Watch** và luyện F10, F11 thêm một lần.
+::task
+Commit với message `fix: off-by-one in averageScore`, push nhánh và mở Pull Request rồi merge, như bài 1-7.
+::ex a | Đọc JSON an toàn
+::fn tryParseJSON
+::prompt
+Viết hàm `tryParseJSON(text)` trả về giá trị đọc được từ chuỗi JSON. Chuỗi không hợp lệ thì trả về `null`, **không** để lỗi thoát ra ngoài.
+::starter
+function tryParseJSON(text) {
+
+}
+::tests
+'{"a":1}' ==> { a: 1 }
+"abc" ==> null
+"[1,2]" ==> [1, 2]
+"" ==> null
+'"hi"' ==> "hi"
+::hint
+Đặt `JSON.parse(text)` trong khối `try` và `return` kết quả.
+::hint
+Trong `catch` thì `return null;`.
+::sol
+function tryParseJSON(text) {
+  try {
+    return JSON.parse(text);
+  } catch (error) {
+    return null;
+  }
+}
+::ex b | Kiểm tra tuổi hợp lệ
+::fn validateAge
+::prompt
+Viết hàm `validateAge(age)` trả về:
+- `"Tuổi phải là số"` nếu `age` không có kiểu number, hoặc là `NaN`,
+- `"Tuổi không được âm"` nếu nhỏ hơn 0,
+- `"Tuổi không hợp lệ"` nếu lớn hơn 150,
+- `"OK"` nếu hợp lệ.
+::starter
+function validateAge(age) {
+
+}
+::tests
+"20" ==> "Tuổi phải là số"
+NaN ==> "Tuổi phải là số"
+-1 ==> "Tuổi không được âm"
+200 ==> "Tuổi không hợp lệ"
+25 ==> "OK"
+0 ==> "OK"
+150 ==> "OK"
+::hint
+Kiểu: `typeof age !== "number"`. Nhưng `typeof NaN` là `"number"`, nên kiểm tra thêm `Number.isNaN(age)`.
+::hint
+Viết theo kiểu guard clause: mỗi điều kiện sai một dòng `return`, dòng cuối `return "OK";`.
+::sol
+function validateAge(age) {
+  if (typeof age !== "number" || Number.isNaN(age)) return "Tuổi phải là số";
+  if (age < 0) return "Tuổi không được âm";
+  if (age > 150) return "Tuổi không hợp lệ";
+  return "OK";
+}
+::ex c | Rút tiền: ném và bắt lỗi
+::fn withdraw
+::prompt
+Viết hai hàm:
+- `checkAmount(balance, amount)`: **ném lỗi** `new Error("Số tiền phải lớn hơn 0")` nếu `amount <= 0`; ném `new Error("Không đủ số dư")` nếu `amount > balance`.
+- `withdraw(balance, amount)`: gọi `checkAmount` trong `try...catch`. Hợp lệ thì trả về số dư mới; có lỗi thì trả về chuỗi `"Lỗi: "` cộng thông điệp lỗi.
+::starter
+function checkAmount(balance, amount) {
+
+}
+
+function withdraw(balance, amount) {
+
+}
+::tests
+100, 30 ==> 70
+100, 0 ==> "Lỗi: Số tiền phải lớn hơn 0"
+100, 150 ==> "Lỗi: Không đủ số dư"
+50, -5 ==> "Lỗi: Số tiền phải lớn hơn 0"
+100, 100 ==> 0
+::hint
+`throw new Error("...")` dừng `checkAmount` ngay. Kiểm tra `amount <= 0` trước.
+::hint
+Trong `withdraw`: `try { checkAmount(balance, amount); return balance - amount; } catch (e) { return "Lỗi: " + e.message; }`.
+::sol
+function checkAmount(balance, amount) {
+  if (amount <= 0) throw new Error("Số tiền phải lớn hơn 0");
+  if (amount > balance) throw new Error("Không đủ số dư");
+}
+
+function withdraw(balance, amount) {
+  try {
+    checkAmount(balance, amount);
+    return balance - amount;
+  } catch (e) {
+    return "Lỗi: " + e.message;
+  }
+}
+::ex d | Sửa lỗi: điểm trung bình (3 lỗi)
+::fn averageScore
+::debug
+::prompt
+Hàm tính điểm trung bình của danh sách sinh viên. Danh sách rỗng phải trả về 0. Code có **ba** lỗi. Sửa từng lỗi một: sửa, chạy lại, đọc lỗi tiếp theo.
+::starter
+function averageScore(students) {
+  let total = 0;
+  for (let i = 0; i <= students.length; i++) {
+    total += students[i].score;
+  }
+  return total / students.lenght;
+}
+::tests
+[{ name: "A", score: 8 }, { name: "B", score: 6 }] ==> 7
+[] ==> 0
+[{ name: "C", score: 9 }] ==> 9
+::hint
+Lỗi 1: `Cannot read properties of undefined (reading 'score')`. Vòng lặp chạy tới chỉ số nào?
+::hint
+Lỗi 2: sau khi sửa vòng lặp, kết quả là `NaN`. Đọc thật kỹ tên thuộc tính ở dòng `return`.
+::hint
+Lỗi 3: mảng rỗng chia 0 cho 0 ra `NaN`. Thêm guard clause ở đầu hàm.
+::sol
+function averageScore(students) {
+  if (students.length === 0) return 0;
+  let total = 0;
+  for (let i = 0; i < students.length; i++) {
+    total += students[i].score;
+  }
+  return total / students.length;
+}
+::ex e | Sửa lỗi: tìm sinh viên (3 lỗi)
+::fn findStudentName
+::debug
+::prompt
+Hàm trả về tên sinh viên có `id` cần tìm, không có thì `"Không tìm thấy"`. Code chạy không báo lỗi nhưng kết quả sai. Có **ba** lỗi logic.
+::starter
+function findStudentName(students, id) {
+  for (const s of students) {
+    if (s.id = id) {
+      return s.name;
+    } else {
+      return "Không tìm thấy";
+    }
+  }
+}
+::tests
+[{ id: 1, name: "An" }, { id: 2, name: "Bình" }], 2 ==> "Bình"
+[{ id: 1, name: "An" }, { id: 2, name: "Bình" }], 3 ==> "Không tìm thấy"
+[], 1 ==> "Không tìm thấy"
+[{ id: 1, name: "An" }, { id: 2, name: "Bình" }], 1 ==> "An"
+::hint
+Lỗi 1 nằm trong điều kiện `if`: một dấu `=` là gán, không phải so sánh.
+::hint
+Lỗi 2: `else return` khiến hàm dừng ngay sau khi xét phần tử **đầu tiên**. Chỉ được kết luận "không tìm thấy" khi đã xét hết.
+::hint
+Lỗi 3: với mảng rỗng, vòng lặp không chạy, hàm kết thúc không có `return`. Đặt `return "Không tìm thấy"` **sau** vòng lặp.
+::sol
+function findStudentName(students, id) {
+  for (const s of students) {
+    if (s.id === id) {
+      return s.name;
+    }
+  }
+  return "Không tìm thấy";
+}
+::note
+Cách ngắn: `return students.find(s => s.id === id)?.name ?? "Không tìm thấy";`
+::quiz
+::q Khối nào **luôn** chạy dù có lỗi hay không?
+- `try`
+- `catch`
++ `finally`
+- `throw`
+::why
+`finally` dùng để dọn dẹp: đóng kết nối, tắt trạng thái đang tải.
+::q Sau khi `throw new Error("x")` chạy trong một hàm, chuyện gì xảy ra?
++ Hàm dừng ngay, lỗi được chuyển lên hàm gọi nó cho tới khi gặp catch
+- Hàm chạy tiếp dòng sau
+- Chương trình luôn tắt ngay lập tức
+- Lỗi bị bỏ qua
+::why
+Không có `catch` nào trên đường đi thì chương trình mới sập.
+::q Phím nào trong debugger VS Code chạy dòng hiện tại rồi dừng ở dòng tiếp theo, **không** đi vào bên trong hàm?
+- F5
++ F10
+- F11
+- F9
+::why
+F10 là Step Over. F11 (Step Into) mới đi vào bên trong hàm.
+::q Đoạn code sau có vấn đề gì?
+::qcode
+try {
+  saveOrder(order);
+} catch (e) {
+}
+::opts
+- Thiếu `finally`
++ Bắt lỗi rồi bỏ qua hoàn toàn, lỗi biến mất không dấu vết
+- `try` không dùng được với hàm
+- Không có vấn đề gì
+::why
+Đây gọi là "nuốt lỗi" (swallow error). Ít nhất phải log lại, thường là báo cho người dùng hoặc ném tiếp.
+::q `typeof NaN` là gì?
++ `"number"`
+- `"NaN"`
+- `"undefined"`
+- `"object"`
+::why
+Vì vậy kiểm tra số hợp lệ phải thêm `Number.isNaN`.
+::q Bước **đầu tiên** của quy trình debug là gì?
+- Sửa thử vài chỗ nghi ngờ
+- Hỏi AI
++ Tái hiện được lỗi
+- Viết lại cả hàm
+::why
+Không tái hiện được thì không biết mình sửa đúng chưa.
+::iv
+::q Bạn debug một lỗi như thế nào?
+::a
+1. **Tái hiện** lỗi với đầu vào cụ thể.
+2. **Đọc thông báo lỗi và stack trace:** loại lỗi, file, dòng, hàm nào gọi.
+3. **Khoanh vùng:** dùng debugger (breakpoint, step, watch) hoặc log có nhãn ở ranh giới các hàm để tìm chỗ giá trị bắt đầu sai.
+4. **Giả thuyết, kiểm chứng**, sửa nguyên nhân gốc chứ không chỉ triệu chứng.
+5. **Kiểm tra lại** và thêm test cho trường hợp đó để lỗi không quay lại.
+
+Kể thêm một lỗi cụ thể bạn từng sửa (như lỗi off-by-one, lỗi so sánh `=` với `===`) sẽ rất thuyết phục.
+::q Khi nào nên dùng try...catch? Thế nào là nuốt lỗi?
+::a
+Dùng `try...catch` ở **ranh giới** với những thứ có thể hỏng ngoài tầm kiểm soát: parse dữ liệu (JSON, input người dùng), đọc ghi file, gọi API, truy vấn cơ sở dữ liệu; và ở tầng cao nhất (middleware xử lý lỗi) để trả thông báo thân thiện và log chi tiết.
+
+**Nuốt lỗi** là `catch` mà không làm gì (không log, không báo, không ném tiếp): chương trình chạy tiếp với trạng thái sai, lỗi biến mất không dấu vết. Nếu bắt được mà không xử lý được thì nên log và `throw` tiếp.
+::q throw lỗi và return giá trị báo lỗi khác nhau thế nào?
+::a
+- `throw` dừng luồng chạy ngay, lỗi đi ngược lên chuỗi lời gọi tới `catch` gần nhất. Người gọi **không thể vô tình bỏ qua**. Hợp với tình huống bất thường thật sự.
+- Trả về giá trị đặc biệt (`null`, `-1`, `{ ok: false, error }`) giữ luồng chạy bình thường, người gọi phải tự kiểm tra; dễ quên kiểm tra. Hợp với kết quả "không có" là chuyện bình thường (tìm không thấy).
+
+Nhiều team quy ước: lỗi nghiệp vụ dự đoán được trả về rõ ràng, lỗi hệ thống thì throw.
+::terms
+debug | gỡ lỗi |
+breakpoint | điểm dừng |
+step over / step into | chạy qua / đi vào trong |
+watch | theo dõi |
+call stack | ngăn xếp lời gọi |
+reproduce | tái hiện |
+exception | ngoại lệ | Lỗi được ném ra.
+throw | ném lỗi |
+catch | bắt lỗi |
+validation | kiểm tra hợp lệ |
+swallow an error | nuốt lỗi |
+rubber duck debugging | debug kiểu con vịt cao su | Giải thích code thành tiếng.
+
+::lesson 2-11
+::title Mini project: quản lý điểm sinh viên
+::min 240
+::intro
+Bài tổng hợp, giống một task thật: xây các hàm xử lý điểm cho một hệ thống quản lý sinh viên. Mỗi bài tập là một hàm, bài sau dùng lại bài trước. Cuối cùng bạn ráp tất cả thành chương trình chạy trên máy, đọc dữ liệu từ file JSON, và đưa lên GitHub qua Pull Request.
+
+Dữ liệu một sinh viên có dạng:
+```
+{ id: 1, name: "An", classId: "KTPM1", scores: [8, 9, 7] }
+```
+Quy tắc chung: hàm không sửa dữ liệu đầu vào, luôn trả về dữ liệu mới.
+::section Cách làm một task như ở công ty
+Trước khi gõ code, dành 5 phút:
+1. **Đọc yêu cầu và ví dụ**, tự viết ra giấy đầu vào, đầu ra.
+2. **Nghĩ trường hợp biên:** mảng rỗng? hai người bằng điểm? điểm là số thập phân?
+3. **Chia nhỏ:** mỗi hàm một việc, hàm lớn gọi hàm nhỏ.
+4. Code, **chạy test**, rồi **đọc lại code** như người review: tên biến rõ chưa, có chỗ nào lặp lại không.
+::ex a | Điểm trung bình
+::fn average
+::prompt
+Viết hàm `average(scores)` tính trung bình cộng mảng điểm, **làm tròn 2 chữ số thập phân**. Mảng rỗng trả về 0.
+::starter
+function average(scores) {
+
+}
+::tests
+[8, 9, 7] ==> 8
+[7.5, 8] ==> 7.75
+[] ==> 0
+[10] ==> 10
+[6, 7, 7] ==> 6.67
+::hint
+Tổng bằng `reduce`, chia cho độ dài. Kiểm tra mảng rỗng trước.
+::hint
+Làm tròn 2 chữ số: `Math.round(x * 100) / 100`.
+::sol
+function average(scores) {
+  if (scores.length === 0) return 0;
+  const sum = scores.reduce((s, x) => s + x, 0);
+  return Math.round(sum / scores.length * 100) / 100;
+}
+::ex b | Xếp loại
+::fn rank
+::prompt
+Viết hàm `rank(avg)`: từ 9 là `"Xuất sắc"`, từ 8 là `"Giỏi"`, từ 6.5 là `"Khá"`, từ 5 là `"Trung bình"`, còn lại `"Yếu"`.
+::starter
+function rank(avg) {
+
+}
+::tests
+9.5 ==> "Xuất sắc"
+9 ==> "Xuất sắc"
+8 ==> "Giỏi"
+7 ==> "Khá"
+6.5 ==> "Khá"
+5 ==> "Trung bình"
+4.99 ==> "Yếu"
+::hint
+Giống bài xếp loại ở 2-3: xét từ mức cao xuống.
+::hint
+Mỗi mức một dòng `if (...) return ...;`.
+::sol
+function rank(avg) {
+  if (avg >= 9) return "Xuất sắc";
+  if (avg >= 8) return "Giỏi";
+  if (avg >= 6.5) return "Khá";
+  if (avg >= 5) return "Trung bình";
+  return "Yếu";
+}
+::ex c | Thêm điểm trung bình
+::fn addAverages
+::prompt
+Hàm `average` đã có sẵn. Viết `addAverages(students)` trả về mảng mới, mỗi phần tử dạng `{ id, name, avg }`.
+::starter
+function average(scores) {
+  if (scores.length === 0) return 0;
+  return Math.round(scores.reduce((s, x) => s + x, 0) / scores.length * 100) / 100;
+}
+
+function addAverages(students) {
+
+}
+::tests
+[{ id: 1, name: "An", classId: "KTPM1", scores: [8, 9, 7] }, { id: 2, name: "Binh", classId: "KTPM2", scores: [6, 7, 8] }] ==> [{ id: 1, name: "An", avg: 8 }, { id: 2, name: "Binh", avg: 7 }]
+[] ==> []
+[{ id: 9, name: "Em", classId: "KTPM1", scores: [] }] ==> [{ id: 9, name: "Em", avg: 0 }]
+::hint
+Dùng `map`, mỗi sinh viên biến thành một object mới.
+::hint
+`students.map(s => ({ id: s.id, name: s.name, avg: average(s.scores) }))`: chú ý dấu ngoặc tròn bọc object khi arrow function trả về object.
+::sol
+function average(scores) {
+  if (scores.length === 0) return 0;
+  return Math.round(scores.reduce((s, x) => s + x, 0) / scores.length * 100) / 100;
+}
+
+function addAverages(students) {
+  return students.map(s => ({ id: s.id, name: s.name, avg: average(s.scores) }));
+}
+::note
+Arrow function trả về object phải bọc trong `( )`. Nếu không, `{` bị hiểu là mở thân hàm.
+::ex d | Top sinh viên
+::fn topStudents
+::prompt
+Viết `topStudents(students, n)` trả về mảng **tên** của `n` sinh viên có điểm trung bình cao nhất, giảm dần; bằng điểm thì xếp theo tên A tới Z. Hàm `average` có sẵn.
+::starter
+function average(scores) {
+  if (scores.length === 0) return 0;
+  return Math.round(scores.reduce((s, x) => s + x, 0) / scores.length * 100) / 100;
+}
+
+function topStudents(students, n) {
+
+}
+::tests
+[{ id: 1, name: "An", classId: "KTPM1", scores: [8, 9, 7] }, { id: 2, name: "Binh", classId: "KTPM2", scores: [6, 7, 8] }, { id: 3, name: "Chi", classId: "KTPM1", scores: [9, 9.5, 10] }, { id: 4, name: "Dung", classId: "KTPM2", scores: [4, 5, 6] }, { id: 5, name: "Em", classId: "KTPM1", scores: [8, 8, 8] }], 3 ==> ["Chi", "An", "Em"]
+[{ id: 1, name: "An", classId: "KTPM1", scores: [8, 9, 7] }, { id: 3, name: "Chi", classId: "KTPM1", scores: [9, 9.5, 10] }], 1 ==> ["Chi"]
+[], 2 ==> []
+::hint
+Ba bước: tính `avg` cho từng người (`map`), sắp xếp (`sort` với hai tiêu chí), lấy `n` người đầu (`slice`), rồi lấy tên (`map`).
+::hint
+Hàm so sánh: `(a, b) => b.avg - a.avg || a.name.localeCompare(b.name)`.
+::sol
+function average(scores) {
+  if (scores.length === 0) return 0;
+  return Math.round(scores.reduce((s, x) => s + x, 0) / scores.length * 100) / 100;
+}
+
+function topStudents(students, n) {
+  return students
+    .map(s => ({ name: s.name, avg: average(s.scores) }))
+    .sort((a, b) => b.avg - a.avg || a.name.localeCompare(b.name))
+    .slice(0, n)
+    .map(s => s.name);
+}
+::ex e | Nhóm theo lớp
+::fn groupByClass
+::prompt
+Viết `groupByClass(students)` trả về object: khoá là `classId`, giá trị là mảng tên sinh viên của lớp đó, giữ thứ tự xuất hiện.
+::starter
+function groupByClass(students) {
+
+}
+::tests
+[{ id: 1, name: "An", classId: "KTPM1", scores: [8] }, { id: 2, name: "Binh", classId: "KTPM2", scores: [7] }, { id: 3, name: "Chi", classId: "KTPM1", scores: [9] }] ==> { KTPM1: ["An", "Chi"], KTPM2: ["Binh"] }
+[] ==> {}
+::hint
+Mẫu nhóm ở bài 2-9: object rỗng, chưa có khoá thì tạo mảng rỗng.
+::hint
+`(result[s.classId] ??= []).push(s.name);` là cách viết ngắn. Viết dài bằng `if` cũng được.
+::sol
+function groupByClass(students) {
+  const result = {};
+  for (const s of students) {
+    if (!result[s.classId]) result[s.classId] = [];
+    result[s.classId].push(s.name);
+  }
+  return result;
+}
+::ex f | Báo cáo theo lớp
+::fn classReport
+::prompt
+Viết `classReport(students)` trả về mảng `{ classId, count, avg }` cho từng lớp, **sắp theo `classId` tăng dần**. `avg` là trung bình cộng các điểm trung bình của sinh viên trong lớp, làm tròn 2 chữ số. Hàm `average` có sẵn, và dùng lại được cho bước làm tròn.
+::starter
+function average(scores) {
+  if (scores.length === 0) return 0;
+  return Math.round(scores.reduce((s, x) => s + x, 0) / scores.length * 100) / 100;
+}
+
+function classReport(students) {
+
+}
+::tests
+[{ id: 1, name: "An", classId: "KTPM1", scores: [8, 9, 7] }, { id: 2, name: "Binh", classId: "KTPM2", scores: [6, 7, 8] }, { id: 3, name: "Chi", classId: "KTPM1", scores: [9, 9.5, 10] }, { id: 4, name: "Dung", classId: "KTPM2", scores: [4, 5, 6] }, { id: 5, name: "Em", classId: "KTPM1", scores: [8, 8, 8] }] ==> [{ classId: "KTPM1", count: 3, avg: 8.5 }, { classId: "KTPM2", count: 2, avg: 6 }]
+[] ==> []
+::hint
+Bước 1: gom điểm trung bình theo lớp vào object `{ KTPM1: [8, 9.5, 8], KTPM2: [7, 5] }`.
+::hint
+Bước 2: `Object.entries(...)` rồi `map` thành `{ classId, count: list.length, avg: average(list) }`, cuối cùng `sort` theo `classId` bằng `localeCompare`.
+::sol
+function average(scores) {
+  if (scores.length === 0) return 0;
+  return Math.round(scores.reduce((s, x) => s + x, 0) / scores.length * 100) / 100;
+}
+
+function classReport(students) {
+  const byClass = {};
+  for (const s of students) {
+    if (!byClass[s.classId]) byClass[s.classId] = [];
+    byClass[s.classId].push(average(s.scores));
+  }
+  return Object.entries(byClass)
+    .map(([classId, avgs]) => ({ classId, count: avgs.length, avg: average(avgs) }))
+    .sort((a, b) => a.classId.localeCompare(b.classId));
+}
+::ex g | Bảng xếp hạng dạng chữ
+::fn reportText
+::prompt
+Viết `reportText(students)` trả về **một chuỗi nhiều dòng** (nối bằng `"\n"`), mỗi dòng dạng `"1. Chi - 9.50 - Xuất sắc"`: số thứ tự, tên, điểm trung bình **luôn hiện 2 chữ số thập phân**, xếp loại. Sắp xếp như bài Top sinh viên. Mảng rỗng trả về chuỗi rỗng. Hàm `average` và `rank` có sẵn.
+::starter
+function average(scores) {
+  if (scores.length === 0) return 0;
+  return Math.round(scores.reduce((s, x) => s + x, 0) / scores.length * 100) / 100;
+}
+
+function rank(avg) {
+  if (avg >= 9) return "Xuất sắc";
+  if (avg >= 8) return "Giỏi";
+  if (avg >= 6.5) return "Khá";
+  if (avg >= 5) return "Trung bình";
+  return "Yếu";
+}
+
+function reportText(students) {
+
+}
+::tests
+[{ id: 1, name: "An", classId: "KTPM1", scores: [8, 9, 7] }, { id: 2, name: "Binh", classId: "KTPM2", scores: [6, 7, 8] }, { id: 3, name: "Chi", classId: "KTPM1", scores: [9, 9.5, 10] }, { id: 4, name: "Dung", classId: "KTPM2", scores: [4, 5, 6] }, { id: 5, name: "Em", classId: "KTPM1", scores: [8, 8, 8] }] ==> "1. Chi - 9.50 - Xuất sắc\n2. An - 8.00 - Giỏi\n3. Em - 8.00 - Giỏi\n4. Binh - 7.00 - Khá\n5. Dung - 5.00 - Trung bình"
+[] ==> ""
+::hint
+Tính avg, sắp xếp như bài Top. Rồi `map((s, i) => ...)`: tham số thứ hai của callback là chỉ số, số thứ tự là `i + 1`.
+::hint
+`avg.toFixed(2)` cho chuỗi luôn có 2 chữ số thập phân. Cuối cùng `join("\n")`.
+::sol
+function average(scores) {
+  if (scores.length === 0) return 0;
+  return Math.round(scores.reduce((s, x) => s + x, 0) / scores.length * 100) / 100;
+}
+
+function rank(avg) {
+  if (avg >= 9) return "Xuất sắc";
+  if (avg >= 8) return "Giỏi";
+  if (avg >= 6.5) return "Khá";
+  if (avg >= 5) return "Trung bình";
+  return "Yếu";
+}
+
+function reportText(students) {
+  return students
+    .map(s => ({ name: s.name, avg: average(s.scores) }))
+    .sort((a, b) => b.avg - a.avg || a.name.localeCompare(b.name))
+    .map((s, i) => `${i + 1}. ${s.name} - ${s.avg.toFixed(2)} - ${rank(s.avg)}`)
+    .join("\n");
+}
+::task
+Trong `~/code/hoc-js`: `git switch main`, `git pull`, rồi `git switch -c feature/student-report`.
+::task
+Tạo file `students.json` chứa mảng 5 sinh viên giống dữ liệu test ở bài Top sinh viên (khoá và chuỗi trong nháy kép, đúng luật JSON). Thêm vài người của bạn bè cho vui.
+::task
+Tạo `report.js`: **gõ lại** các hàm `average`, `rank`, `topStudents`, `classReport`, `reportText`. Đọc dữ liệu bằng `const students = JSON.parse(require("fs").readFileSync("students.json", "utf8"));`, in `reportText(students)` và `console.table(classReport(students))`.
+::task
+Chạy `node report.js` và kiểm tra kết quả. Sửa `students.json` cho sai cú pháp (xoá một dấu ngoặc) để xem lỗi, rồi bọc phần đọc file trong `try...catch` và in thông báo dễ hiểu.
+::task
+Commit từng bước nhỏ với message theo chuẩn (`feat: add average and rank`, `feat: add class report`…), push, mở Pull Request có mô tả và cách chạy, merge.
+::quiz
+::q Arrow function sau trả về gì? `const f = () => { name: "An" };`
+- Object `{ name: "An" }`
++ `undefined`
+- `"An"`
+- Báo lỗi
+::why
+`{` bị hiểu là mở thân hàm. Muốn trả về object phải viết `() => ({ name: "An" })`.
+::q `(8).toFixed(2)` cho ra gì?
+- `8`
++ `"8.00"`
+- `8.00`
+- `"8"`
+::why
+`toFixed` trả về **chuỗi**, luôn đủ số chữ số thập phân. Dùng để hiển thị, không dùng để tính tiếp.
+::q Vì sao nên viết hàm không sửa dữ liệu đầu vào?
++ Để tránh lỗi khó tìm khi nhiều chỗ dùng chung dữ liệu, và dễ test
+- Vì JavaScript cấm sửa
+- Để chạy nhanh hơn
+- Không có lý do
+::why
+Hàm thuần, không tác dụng phụ, dễ hiểu và dễ dùng lại.
+::iv
+::q Kể về một chương trình nhỏ bạn tự viết: bạn chia nó thành những phần nào?
+::a
+Ví dụ với bài này: chương trình đọc danh sách sinh viên từ file JSON và in bảng xếp hạng. Chia thành các hàm thuần, mỗi hàm một việc: `average` (tính và làm tròn), `rank` (xếp loại), `topStudents` (sắp xếp nhiều tiêu chí), `classReport` (gom theo lớp), `reportText` (định dạng đầu ra). Phần đọc file nằm riêng và được bọc `try...catch` vì dữ liệu bên ngoài có thể hỏng.
+
+Điểm cộng khi kể: nói được trường hợp biên đã xử lý (danh sách rỗng, bằng điểm), cách kiểm tra (test từng hàm), và quy trình Git (nhánh, commit nhỏ, Pull Request).
+::terms
+requirement | yêu cầu |
+edge case | trường hợp biên |
+report | báo cáo |
+format | định dạng |
+read file | đọc file |
+round | làm tròn |
+refactor | sửa cấu trúc code | Không đổi hành vi.
+
+::lesson 2-12
+::title Bài thi cuối chặng JavaScript
+::min 60
+::exam 45
+::intro
+Mô phỏng một vòng live code: **4 bài, 45 phút**, không gợi ý, không AI, không lời giải, không Sổ tay. Đạt từ 60% (3 trên 4 bài) là qua Ga 2.
+
+Lời khuyên như khi phỏng vấn thật:
+- Đọc hết 4 đề trước, làm bài dễ nhất trước.
+- Mỗi bài: nghĩ ví dụ và trường hợp biên trước khi gõ.
+- Kẹt một bài quá 15 phút thì chuyển bài.
+- Nói thầm cách nghĩ của mình, như đang giải thích cho người phỏng vấn.
+
+Không đạt cũng không sao: luyện tự do (có gợi ý của huấn luyện viên AI) rồi thi lại.
+::ex a | Số bị thiếu
+::fn missingNumber
+::prompt
+Mảng `nums` chứa các số **khác nhau** từ `0` tới `n`, bị thiếu đúng **một** số (`n` là độ dài mảng). Viết `missingNumber(nums)` trả về số bị thiếu.
+::starter
+function missingNumber(nums) {
+
+}
+::tests
+[3, 0, 1] ==> 2
+[0, 1] ==> 2
+[1] ==> 0
+[9, 6, 4, 2, 3, 5, 7, 0, 1] ==> 8
+[0] ==> 1
+::sol
+function missingNumber(nums) {
+  const n = nums.length;
+  const expected = n * (n + 1) / 2;
+  const actual = nums.reduce((s, x) => s + x, 0);
+  return expected - actual;
+}
+::note
+Tổng từ 0 tới n là `n(n+1)/2`; trừ tổng thực tế ra số thiếu. O(n) thời gian, O(1) bộ nhớ. Cách khác: đánh dấu bằng `Set`.
+::ex b | Từ xuất hiện nhiều nhất
+::fn mostFrequentWord
+::prompt
+Viết `mostFrequentWord(text)` trả về từ xuất hiện nhiều nhất (so sánh không phân biệt hoa thường, trả về dạng chữ thường). Nếu nhiều từ bằng số lần, trả về từ **xuất hiện trước** trong văn bản. Văn bản luôn có ít nhất một từ.
+::starter
+function mostFrequentWord(text) {
+
+}
+::tests
+"the cat and the hat" ==> "the"
+"a b b a" ==> "a"
+"Hoc hoc code" ==> "hoc"
+"one" ==> "one"
+"x y z y z" ==> "y"
+::sol
+function mostFrequentWord(text) {
+  const words = text.toLowerCase().trim().split(/\s+/);
+  const count = {};
+  for (const w of words) count[w] = (count[w] ?? 0) + 1;
+  let best = words[0];
+  for (const w of words) {
+    if (count[w] > count[best]) best = w;
+  }
+  return best;
+}
+::note
+Duyệt lại các từ theo thứ tự xuất hiện và chỉ thay khi **lớn hơn hẳn**, nhờ vậy khi bằng nhau vẫn giữ từ xuất hiện trước.
+::ex c | Nén chuỗi
+::fn compress
+::prompt
+Viết `compress(s)` nén các ký tự **liên tiếp giống nhau** thành ký tự kèm số lần: `"aaabcc"` thành `"a3b1c2"`. Chuỗi rỗng trả về chuỗi rỗng.
+::starter
+function compress(s) {
+
+}
+::tests
+"aaabcc" ==> "a3b1c2"
+"" ==> ""
+"abc" ==> "a1b1c1"
+"zzzz" ==> "z4"
+"aabaa" ==> "a2b1a2"
+::sol
+function compress(s) {
+  let result = "";
+  let i = 0;
+  while (i < s.length) {
+    let j = i;
+    while (j < s.length && s[j] === s[i]) j++;
+    result += s[i] + (j - i);
+    i = j;
+  }
+  return result;
+}
+::ex d | Trộn hai mảng đã sắp xếp
+::fn mergeSorted
+::prompt
+Cho hai mảng số **đã sắp xếp tăng dần**. Viết `mergeSorted(a, b)` trả về một mảng sắp xếp tăng dần gồm mọi phần tử của cả hai. **Không dùng** `sort`.
+::starter
+function mergeSorted(a, b) {
+
+}
+::tests
+[1, 4, 7], [2, 3, 9] ==> [1, 2, 3, 4, 7, 9]
+[], [1, 2] ==> [1, 2]
+[5], [] ==> [5]
+[1, 1], [1] ==> [1, 1, 1]
+[1, 2, 3], [4, 5] ==> [1, 2, 3, 4, 5]
+::sol
+function mergeSorted(a, b) {
+  const result = [];
+  let i = 0;
+  let j = 0;
+  while (i < a.length && j < b.length) {
+    if (a[i] <= b[j]) result.push(a[i++]);
+    else result.push(b[j++]);
+  }
+  while (i < a.length) result.push(a[i++]);
+  while (j < b.length) result.push(b[j++]);
+  return result;
+}
+::note
+Kỹ thuật hai con trỏ, O(n + m). Đây cũng là bước "trộn" của thuật toán Merge Sort ở Ga 3.

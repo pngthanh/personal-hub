@@ -1,0 +1,1719 @@
+{
+"en": "Companies",
+"vi": "Công ty",
+"goals": [
+"Nói về các ngành, lĩnh vực: banking, construction, tourism, electronics…",
+"Giới thiệu công ty: found, employ, export, supply, launch, revenue.",
+"Hiểu giá trị doanh nghiệp: environment, equality, ethical, legal.",
+"Dùng **câu bị động**: hiện tại, quá khứ, với modal và với have to / need to / be going to.",
+"Phát âm /h/ và /l/."
+],
+"vocabIntro": [
+{
+"t": "tip",
+"vi": "Tên ngành thường có đuôi **-ing** hoặc **-ism**: banking, engineering, manufacturing, retailing, tourism."
+},
+{
+"t": "tip",
+"vi": "Động từ hay dùng khi nói về công ty: **found** (thành lập), **employ** (tuyển dụng), **export** (xuất khẩu), **supply** (cung cấp), **launch** (ra mắt)."
+}
+],
+"vocab": [
+{
+"w": "company",
+"pos": "n",
+"ipa": "/ˈkʌmpəni/",
+"vi": "công ty",
+"ex": "She works for a big company.",
+"exVi": "Cô ấy làm cho một công ty lớn.",
+"ex2": "Our company has offices in three countries.",
+"ex2Vi": "Công ty chúng tôi có văn phòng ở ba nước."
+},
+{
+"w": "multinational",
+"pos": "adj",
+"ipa": "/ˌmʌltiˈnæʃnəl/",
+"vi": "đa quốc gia",
+"ex": "Samsung is a multinational company.",
+"exVi": "Samsung là một công ty đa quốc gia.",
+"ex2": "He works for a multinational bank.",
+"ex2Vi": "Anh ấy làm cho một ngân hàng đa quốc gia.",
+"tip": "multi (nhiều) + national (quốc gia)."
+},
+{
+"w": "media",
+"pos": "n",
+"ipa": "/ˈmiːdiə/",
+"vi": "truyền thông",
+"ex": "She wants to work in the media.",
+"exVi": "Cô ấy muốn làm trong ngành truyền thông.",
+"ex2": "Social media is very popular with young people.",
+"ex2Vi": "Mạng xã hội rất phổ biến với người trẻ.",
+"tip": "social media = mạng xã hội."
+},
+{
+"w": "engineering",
+"pos": "n",
+"ipa": "/ˌendʒɪˈnɪrɪŋ/",
+"vi": "ngành kỹ thuật",
+"ex": "My brother studies engineering.",
+"exVi": "Anh tôi học ngành kỹ thuật.",
+"ex2": "This engineering company builds bridges.",
+"ex2Vi": "Công ty kỹ thuật này xây cầu.",
+"tip": "engineer (kỹ sư) → engineering (ngành kỹ thuật)."
+},
+{
+"w": "construction",
+"pos": "n",
+"ipa": "/kənˈstrʌkʃn/",
+"vi": "xây dựng",
+"ex": "The construction of the new building takes two years.",
+"exVi": "Việc xây tòa nhà mới mất hai năm.",
+"ex2": "He has a job in construction.",
+"ex2Vi": "Anh ấy làm trong ngành xây dựng.",
+"tip": "construct (xây) → construction."
+},
+{
+"w": "banking",
+"pos": "n",
+"ipa": "/ˈbæŋkɪŋ/",
+"vi": "ngành ngân hàng",
+"ex": "Banking is a good career for people who like numbers.",
+"exVi": "Ngân hàng là nghề tốt cho người thích con số.",
+"ex2": "She has worked in banking for ten years.",
+"ex2Vi": "Cô ấy làm trong ngành ngân hàng mười năm."
+},
+{
+"w": "finance",
+"pos": "n",
+"ipa": "/ˈfaɪnæns/",
+"vi": "tài chính",
+"ex": "He is the finance manager.",
+"exVi": "Anh ấy là trưởng phòng tài chính.",
+"ex2": "She studied finance at university.",
+"ex2Vi": "Cô ấy học tài chính ở đại học."
+},
+{
+"w": "transport",
+"pos": "n",
+"ipa": "/ˈtrænspɔːrt/",
+"vi": "vận tải, giao thông",
+"ex": "Public transport in Hanoi is cheap.",
+"exVi": "Phương tiện công cộng ở Hà Nội rẻ.",
+"ex2": "This company works in transport and delivery.",
+"ex2Vi": "Công ty này hoạt động trong lĩnh vực vận tải và giao hàng."
+},
+{
+"w": "manufacturing",
+"pos": "n",
+"ipa": "/ˌmænjuˈfæktʃərɪŋ/",
+"vi": "sản xuất, chế tạo",
+"ex": "Manufacturing is important for Vietnam's economy.",
+"exVi": "Sản xuất rất quan trọng với nền kinh tế Việt Nam.",
+"ex2": "The company moved its manufacturing to Vietnam.",
+"ex2Vi": "Công ty chuyển hoạt động sản xuất sang Việt Nam."
+},
+{
+"w": "electronics",
+"pos": "n",
+"ipa": "/ɪˌlekˈtrɑːnɪks/",
+"vi": "điện tử, đồ điện tử",
+"ex": "Vietnam produces a lot of electronics.",
+"exVi": "Việt Nam sản xuất rất nhiều đồ điện tử.",
+"ex2": "He works for an electronics company.",
+"ex2Vi": "Anh ấy làm cho một công ty điện tử."
+},
+{
+"w": "retailing",
+"pos": "n",
+"ipa": "/ˈriːteɪlɪŋ/",
+"vi": "bán lẻ",
+"ex": "Retailing means selling products to customers in shops.",
+"exVi": "Bán lẻ là bán sản phẩm cho khách hàng tại cửa hàng.",
+"ex2": "Online retailing is growing fast.",
+"ex2Vi": "Bán lẻ trực tuyến đang phát triển nhanh.",
+"tip": "retail (bán lẻ) → retailer (nhà bán lẻ)."
+},
+{
+"w": "tourism",
+"pos": "n",
+"ipa": "/ˈtʊrɪzəm/",
+"vi": "ngành du lịch",
+"ex": "Tourism is a big industry in Da Nang.",
+"exVi": "Du lịch là một ngành lớn ở Đà Nẵng.",
+"ex2": "She has a job in tourism.",
+"ex2Vi": "Cô ấy làm trong ngành du lịch.",
+"tip": "tour → tourist (khách du lịch) → tourism (ngành du lịch)."
+},
+{
+"w": "found",
+"pos": "v",
+"ipa": "/faʊnd/",
+"vi": "thành lập",
+"ex": "Mr. Lee wants to found his own company.",
+"exVi": "Ông Lee muốn thành lập công ty riêng.",
+"ex2": "It takes a lot of money to found a business.",
+"ex2Vi": "Cần rất nhiều tiền để thành lập một doanh nghiệp.",
+"tip": "Quá khứ: founded (The company was founded in 1995). Đừng nhầm với found = quá khứ của find."
+},
+{
+"w": "workforce",
+"pos": "n",
+"ipa": "/ˈwɜːrkfɔːrs/",
+"vi": "lực lượng lao động",
+"ex": "The company has a workforce of 2,000 people.",
+"exVi": "Công ty có lực lượng lao động 2.000 người.",
+"ex2": "Women make up half of our workforce.",
+"ex2Vi": "Phụ nữ chiếm một nửa lực lượng lao động của chúng tôi.",
+"tip": "work (làm việc) + force (lực lượng)."
+},
+{
+"w": "employ",
+"pos": "v",
+"ipa": "/ɪmˈplɔɪ/",
+"vi": "tuyển dụng, thuê (người)",
+"ex": "How many people does the company employ?",
+"exVi": "Công ty tuyển dụng bao nhiêu người?",
+"ex2": "We plan to employ ten new engineers.",
+"ex2Vi": "Chúng tôi dự định tuyển thêm mười kỹ sư.",
+"tip": "employer (chủ) – employee (nhân viên)."
+},
+{
+"w": "export",
+"pos": "v",
+"ipa": "/ɪkˈspɔːrt/",
+"vi": "xuất khẩu",
+"ex": "Our company plans to export rice to Japan.",
+"exVi": "Công ty chúng tôi dự định xuất khẩu gạo sang Nhật.",
+"ex2": "Many factories here export their products.",
+"ex2Vi": "Nhiều nhà máy ở đây xuất khẩu sản phẩm của họ.",
+"tip": "export (xuất khẩu) ↔ import (nhập khẩu)."
+},
+{
+"w": "supply",
+"pos": "v",
+"ipa": "/səˈplaɪ/",
+"vi": "cung cấp",
+"ex": "We supply fresh vegetables to restaurants.",
+"exVi": "Chúng tôi cung cấp rau tươi cho các nhà hàng.",
+"ex2": "Who will supply the materials?",
+"ex2Vi": "Ai sẽ cung cấp nguyên vật liệu?",
+"tip": "supplier = nhà cung cấp."
+},
+{
+"w": "launch",
+"pos": "v",
+"ipa": "/lɔːntʃ/",
+"vi": "ra mắt, tung ra",
+"ex": "The company will launch a new phone next month.",
+"exVi": "Tháng sau công ty sẽ ra mắt điện thoại mới.",
+"ex2": "When did they launch the new product?",
+"ex2Vi": "Họ ra mắt sản phẩm mới khi nào?"
+},
+{
+"w": "customer",
+"pos": "n",
+"ipa": "/ˈkʌstəmər/",
+"vi": "khách hàng",
+"ex": "The customer is always right.",
+"exVi": "Khách hàng luôn đúng.",
+"ex2": "Every customer gets a free gift.",
+"ex2Vi": "Mỗi khách hàng đều nhận một món quà miễn phí."
+},
+{
+"w": "environment",
+"pos": "n",
+"ipa": "/ɪnˈvaɪrənmənt/",
+"vi": "môi trường",
+"ex": "We must protect the environment.",
+"exVi": "Chúng ta phải bảo vệ môi trường.",
+"ex2": "It is a friendly work environment.",
+"ex2Vi": "Đó là một môi trường làm việc thân thiện.",
+"tip": "Đọc in-VAI-rần-mần. Chữ n giữa câm khi nói nhanh."
+},
+{
+"w": "promote",
+"pos": "v",
+"ipa": "/prəˈmoʊt/",
+"vi": "thúc đẩy, quảng bá",
+"ex": "The company wants to promote gender equality.",
+"exVi": "Công ty muốn thúc đẩy bình đẳng giới.",
+"ex2": "We need to promote our new product online.",
+"ex2Vi": "Chúng tôi cần quảng bá sản phẩm mới trên mạng.",
+"tip": "promote còn có nghĩa thăng chức (Unit 10)."
+},
+{
+"w": "equality",
+"pos": "n",
+"ipa": "/iˈkwɑːləti/",
+"vi": "sự bình đẳng",
+"ex": "The company believes in equality between men and women.",
+"exVi": "Công ty tin vào sự bình đẳng giữa nam và nữ.",
+"ex2": "Gender equality is important at work.",
+"ex2Vi": "Bình đẳng giới rất quan trọng ở nơi làm việc.",
+"tip": "equal (bằng nhau) → equality."
+},
+{
+"w": "ethical",
+"pos": "adj",
+"ipa": "/ˈeθɪkl/",
+"vi": "có đạo đức",
+"ex": "We only buy from ethical suppliers.",
+"exVi": "Chúng tôi chỉ mua từ những nhà cung cấp có đạo đức.",
+"ex2": "Is it ethical to test products on animals?",
+"ex2Vi": "Thử nghiệm sản phẩm trên động vật có đạo đức không?"
+},
+{
+"w": "legal",
+"pos": "adj",
+"ipa": "/ˈliːɡl/",
+"vi": "hợp pháp, (thuộc) pháp luật",
+"ex": "Is it legal to sell this product here?",
+"exVi": "Bán sản phẩm này ở đây có hợp pháp không?",
+"ex2": "Our legal team checks every contract.",
+"ex2Vi": "Nhóm pháp lý của chúng tôi kiểm tra mọi hợp đồng.",
+"tip": "legal ↔ illegal (bất hợp pháp)."
+},
+{
+"w": "revenue",
+"pos": "n",
+"ipa": "/ˈrevənuː/",
+"vi": "doanh thu",
+"ex": "The company's revenue grew by 20% last year.",
+"exVi": "Doanh thu của công ty tăng 20% năm ngoái.",
+"ex2": "Most of our revenue comes from online sales.",
+"ex2Vi": "Phần lớn doanh thu của chúng tôi đến từ bán hàng online."
+}
+],
+"grammar": [
+{
+"id": "g1",
+"en": "Passive voice (1)",
+"vi": "Câu bị động (1): thì hiện tại đơn",
+"blocks": [
+{
+"t": "p",
+"vi": "Câu bị động dùng khi muốn **nhấn mạnh vật/người chịu tác động**, hoặc khi không biết, không cần nói ai làm."
+},
+{
+"t": "table",
+"head": [
+"Chủ động",
+"Bị động"
+],
+"rows": [
+[
+"They make phones here.",
+"Phones are made here."
+],
+[
+"The company employs 500 people.",
+"500 people are employed by the company."
+]
+]
+},
+{
+"t": "p",
+"vi": "S + **am / is / are + V3** (+ by + người làm)",
+"h": "Công thức"
+},
+{
+"t": "ex",
+"en": "English is spoken in many countries.",
+"vi": "Tiếng Anh được nói ở nhiều nước."
+},
+{
+"t": "ex",
+"en": "These phones are made in Vietnam.",
+"vi": "Những chiếc điện thoại này được sản xuất ở Việt Nam."
+},
+{
+"t": "ex",
+"en": "The office is cleaned every evening.",
+"vi": "Văn phòng được dọn dẹp mỗi tối."
+},
+{
+"t": "ex",
+"en": "Coffee is exported to Europe.",
+"vi": "Cà phê được xuất khẩu sang châu Âu."
+},
+{
+"t": "p",
+"vi": "Chỉ thêm **by…** khi người làm quan trọng: This company is owned by a Korean family.",
+"h": "by + người làm"
+},
+{
+"t": "tip",
+"vi": "Bị động luôn có **2 phần**: to be + V3. To be chia theo chủ ngữ mới."
+},
+{
+"t": "err",
+"wrong": "The phones is made in China.",
+"right": "The phones are made in China.",
+"vi": "the phones số nhiều → are."
+},
+{
+"t": "err",
+"wrong": "Rice is export to Japan.",
+"right": "Rice is exported to Japan.",
+"vi": "Thiếu V3."
+}
+],
+"quiz": [
+{
+"q": "These cars ___ in Japan.",
+"o": [
+"are made",
+"make",
+"is made"
+],
+"a": 0,
+"why": "cars số nhiều, bị động → are made."
+},
+{
+"q": "English ___ in many countries.",
+"o": [
+"is spoken",
+"speaks",
+"are spoken"
+],
+"a": 0,
+"why": "English số ít → is spoken."
+},
+{
+"q": "The office ___ every day.",
+"o": [
+"is cleaned",
+"cleans",
+"are cleaned"
+],
+"a": 0,
+"why": "Văn phòng không tự dọn → bị động."
+},
+{
+"q": "Our products ___ to 20 countries.",
+"o": [
+"are exported",
+"export",
+"exported"
+],
+"a": 0,
+"why": "products được xuất khẩu → are exported."
+},
+{
+"q": "This company ___ by a Korean family.",
+"o": [
+"is owned",
+"owns",
+"are owned"
+],
+"a": 0,
+"why": "is owned by = thuộc sở hữu của."
+},
+{
+"q": "Many workers ___ by the factory.",
+"o": [
+"are employed",
+"employ",
+"is employed"
+],
+"a": 0,
+"why": "workers số nhiều → are employed."
+},
+{
+"q": "",
+"o": [
+"Coffee is sold here.",
+"Coffee sells here.",
+"Coffee is sell here."
+],
+"a": 0,
+"why": "is + V3 (sell → sold).",
+"qvi": "Câu bị động của “They sell coffee here.”"
+},
+{
+"q": "Rice ___ in the Mekong Delta.",
+"o": [
+"is grown",
+"grows by",
+"are grown"
+],
+"a": 0,
+"why": "Rice không đếm được → is grown."
+},
+{
+"t": "type",
+"q": "Electronics ___ in this factory. (make)",
+"ans": "are made",
+"why": "electronics số nhiều → are made."
+},
+{
+"t": "type",
+"q": "The company ___ by two brothers. (own)",
+"ans": "is owned",
+"why": "is + owned."
+},
+{
+"t": "type",
+"q": "Tea ___ in many parts of Vietnam. (grow)",
+"ans": "is grown",
+"why": "is + grown."
+}
+],
+"bank": {
+"reuse": false,
+"words": [
+"is",
+"are",
+"made",
+"spoken",
+"exported"
+],
+"items": [
+{
+"s": "These shirts are ___ in Vietnam.",
+"a": "made",
+"vi": "Những chiếc áo này được may ở Việt Nam."
+},
+{
+"s": "Japanese is ___ in Japan.",
+"a": "spoken",
+"vi": "Tiếng Nhật được nói ở Nhật."
+},
+{
+"s": "Our coffee is ___ to Europe.",
+"a": "exported",
+"vi": "Cà phê của chúng tôi được xuất khẩu sang châu Âu."
+},
+{
+"s": "The reports ___ checked every week.",
+"a": "are",
+"vi": "Các báo cáo được kiểm tra hằng tuần."
+},
+{
+"s": "The building ___ cleaned at night.",
+"a": "is",
+"vi": "Tòa nhà được dọn vào ban đêm."
+}
+]
+}
+},
+{
+"id": "g2",
+"en": "Passive voice (2)",
+"vi": "Câu bị động (2): thì quá khứ đơn, phủ định và câu hỏi",
+"blocks": [
+{
+"t": "table",
+"head": [
+"Thì",
+"Bị động",
+"Ví dụ"
+],
+"rows": [
+[
+"Hiện tại đơn",
+"am / is / are + V3",
+"It is made in Vietnam."
+],
+[
+"Quá khứ đơn",
+"was / were + V3",
+"It was founded in 1995."
+]
+]
+},
+{
+"t": "ex",
+"en": "The company was founded in 1995.",
+"vi": "Công ty được thành lập năm 1995."
+},
+{
+"t": "ex",
+"en": "The new phone was launched last month.",
+"vi": "Điện thoại mới được ra mắt tháng trước."
+},
+{
+"t": "ex",
+"en": "These buildings were built by a Japanese company.",
+"vi": "Những tòa nhà này được một công ty Nhật xây."
+},
+{
+"t": "ex",
+"en": "Was the report finished on time? – Yes, it was.",
+"vi": "Báo cáo có xong đúng hạn không? – Có."
+},
+{
+"t": "ex",
+"en": "The workers weren't paid last month.",
+"vi": "Tháng trước công nhân không được trả lương."
+},
+{
+"t": "p",
+"vi": "Phủ định: isn't / aren't / wasn't / weren't + V3. Câu hỏi: đảo to be lên đầu: Is it made…? Was it built…? Where was it made?",
+"h": "Phủ định và câu hỏi"
+},
+{
+"t": "tip",
+"vi": "Hỏi năm thành lập: **When was the company founded?** — câu rất hay gặp."
+},
+{
+"t": "err",
+"wrong": "The company founded in 2005.",
+"right": "The company was founded in 2005.",
+"vi": "Công ty được thành lập → bị động."
+},
+{
+"t": "err",
+"wrong": "When did the bridge built?",
+"right": "When was the bridge built?",
+"vi": "Câu hỏi bị động dùng was/were, không dùng did."
+}
+],
+"quiz": [
+{
+"q": "The company ___ in 2005.",
+"o": [
+"was founded",
+"founded",
+"is founded"
+],
+"a": 0,
+"why": "Quá khứ bị động → was founded."
+},
+{
+"q": "This bridge ___ in 1990.",
+"o": [
+"was built",
+"built",
+"is built"
+],
+"a": 0,
+"why": "in 1990 → was built."
+},
+{
+"q": "The new products ___ last week.",
+"o": [
+"were launched",
+"was launched",
+"launched"
+],
+"a": 0,
+"why": "products số nhiều → were."
+},
+{
+"q": "When ___ the company founded?",
+"o": [
+"was",
+"did",
+"is"
+],
+"a": 0,
+"why": "Câu hỏi bị động quá khứ → was."
+},
+{
+"q": "The workers ___ paid on time. They are angry.",
+"o": [
+"weren't",
+"didn't",
+"wasn't"
+],
+"a": 0,
+"why": "workers số nhiều → weren't."
+},
+{
+"q": "___ the email sent yesterday? – Yes, it was.",
+"o": [
+"Was",
+"Did",
+"Is"
+],
+"a": 0,
+"why": "Bị động quá khứ → Was."
+},
+{
+"q": "Where ___ these phones made? – In Vietnam.",
+"o": [
+"are",
+"do",
+"is"
+],
+"a": 0,
+"why": "phones số nhiều, hiện tại → are."
+},
+{
+"q": "The contract ___ by the manager last Friday.",
+"o": [
+"was signed",
+"signed",
+"is sign"
+],
+"a": 0,
+"why": "Hợp đồng được ký → was signed."
+},
+{
+"t": "type",
+"q": "The factory ___ in 2010. (open)",
+"ans": "was opened",
+"why": "Quá khứ bị động: was + opened."
+},
+{
+"t": "type",
+"q": "When ___ the new model launched?",
+"ans": "was",
+"why": "was + V3."
+},
+{
+"t": "type",
+"q": "These houses ___ by my grandfather. (build)",
+"ans": "were built",
+"why": "houses số nhiều → were built."
+}
+],
+"bank": {
+"reuse": false,
+"words": [
+"was",
+"were",
+"founded",
+"built",
+"wasn't"
+],
+"items": [
+{
+"s": "Apple was ___ in 1976.",
+"a": "founded",
+"vi": "Apple được thành lập năm 1976."
+},
+{
+"s": "The first cars ___ made by hand.",
+"a": "were",
+"vi": "Những chiếc ô tô đầu tiên được làm bằng tay."
+},
+{
+"s": "This hotel was ___ 100 years ago.",
+"a": "built",
+"vi": "Khách sạn này được xây 100 năm trước."
+},
+{
+"s": "The meeting ___ cancelled. It's still at 3 p.m.",
+"a": "wasn't",
+"vi": "Cuộc họp không bị huỷ. Vẫn lúc 3 giờ chiều."
+},
+{
+"s": "The product ___ launched in May.",
+"a": "was",
+"vi": "Sản phẩm được ra mắt vào tháng Năm."
+}
+]
+}
+},
+{
+"id": "g3",
+"en": "Passive voice with Modal verbs",
+"vi": "Bị động với động từ khuyết thiếu",
+"blocks": [
+{
+"t": "p",
+"vi": "Bị động với modal: **modal + be + V3**."
+},
+{
+"t": "table",
+"head": [
+"Chủ động",
+"Bị động"
+],
+"rows": [
+[
+"We can finish the work today.",
+"The work can be finished today."
+],
+[
+"You must sign the form.",
+"The form must be signed."
+],
+[
+"They will launch it next year.",
+"It will be launched next year."
+],
+[
+"We should protect the environment.",
+"The environment should be protected."
+]
+]
+},
+{
+"t": "ex",
+"en": "This product can be bought online.",
+"vi": "Sản phẩm này có thể mua trên mạng."
+},
+{
+"t": "ex",
+"en": "All forms must be signed by the manager.",
+"vi": "Mọi mẫu đơn phải được quản lý ký."
+},
+{
+"t": "ex",
+"en": "The new office will be opened in May.",
+"vi": "Văn phòng mới sẽ được khai trương vào tháng Năm."
+},
+{
+"t": "ex",
+"en": "Plastic bags shouldn't be used.",
+"vi": "Không nên dùng túi ni lông."
+},
+{
+"t": "tip",
+"vi": "Sau modal luôn là **be** (nguyên mẫu) — không dùng is / are / was."
+},
+{
+"t": "err",
+"wrong": "The report must is finished today.",
+"right": "The report must be finished today.",
+"vi": "Sau modal → be."
+},
+{
+"t": "err",
+"wrong": "It can be buy online.",
+"right": "It can be bought online.",
+"vi": "Sau be → V3."
+}
+],
+"quiz": [
+{
+"q": "The work can ___ finished today.",
+"o": [
+"be",
+"is",
+"been"
+],
+"a": 0,
+"why": "modal + be + V3."
+},
+{
+"q": "All workers must ___ trained.",
+"o": [
+"be",
+"are",
+"being"
+],
+"a": 0,
+"why": "must + be + V3."
+},
+{
+"q": "The new model will be ___ next month.",
+"o": [
+"launched",
+"launch",
+"launching"
+],
+"a": 0,
+"why": "be + V3."
+},
+{
+"q": "Plastic ___ be used in our shop.",
+"o": [
+"shouldn't",
+"isn't",
+"doesn't"
+],
+"a": 0,
+"why": "Không nên → shouldn't."
+},
+{
+"q": "This form must be ___ in English.",
+"o": [
+"written",
+"wrote",
+"write"
+],
+"a": 0,
+"why": "write → written (V3)."
+},
+{
+"q": "Tickets can be ___ online.",
+"o": [
+"bought",
+"buy",
+"buyed"
+],
+"a": 0,
+"why": "buy → bought."
+},
+{
+"q": "___ the meeting be moved to Friday?",
+"o": [
+"Can",
+"Is",
+"Does"
+],
+"a": 0,
+"why": "Câu hỏi: modal lên đầu."
+},
+{
+"q": "The results will ___ sent by email.",
+"o": [
+"be",
+"are",
+"been"
+],
+"a": 0,
+"why": "will + be + V3."
+},
+{
+"t": "type",
+"q": "The documents must ___ signed today.",
+"ans": "be",
+"why": "must + be + V3."
+},
+{
+"t": "type",
+"q": "This machine can be ___ easily. (repair)",
+"ans": "repaired",
+"why": "be + V3."
+},
+{
+"t": "type",
+"q": "The office will ___ cleaned tomorrow.",
+"ans": "be",
+"why": "will + be + V3."
+}
+],
+"bank": {
+"reuse": false,
+"words": [
+"be",
+"can",
+"must",
+"will",
+"should"
+],
+"items": [
+{
+"s": "Customers' data ___ be kept safe. (bắt buộc)",
+"a": "must",
+"vi": "Dữ liệu khách hàng phải được giữ an toàn."
+},
+{
+"s": "The meeting ___ be held next Monday. (tương lai)",
+"a": "will",
+"vi": "Cuộc họp sẽ được tổ chức thứ Hai tới."
+},
+{
+"s": "Your order ___ be paid by card or in cash. (có thể)",
+"a": "can",
+"vi": "Đơn hàng có thể thanh toán bằng thẻ hoặc tiền mặt."
+},
+{
+"s": "Waste ___ be recycled. (nên)",
+"a": "should",
+"vi": "Rác thải nên được tái chế."
+},
+{
+"s": "All products must ___ checked.",
+"a": "be",
+"vi": "Mọi sản phẩm phải được kiểm tra."
+}
+]
+}
+},
+{
+"id": "g4",
+"en": "Passive voice with Semi-modal verbs",
+"vi": "Bị động với have to, need to, be going to",
+"blocks": [
+{
+"t": "p",
+"vi": "Bị động với cụm bán khuyết thiếu: **have to / need to / be going to + be + V3**."
+},
+{
+"t": "table",
+"head": [
+"Chủ động",
+"Bị động"
+],
+"rows": [
+[
+"We have to finish the report.",
+"The report has to be finished."
+],
+[
+"They need to repair the printer.",
+"The printer needs to be repaired."
+],
+[
+"They are going to build a new factory.",
+"A new factory is going to be built."
+]
+]
+},
+{
+"t": "ex",
+"en": "The contract has to be signed by Friday.",
+"vi": "Hợp đồng phải được ký trước thứ Sáu."
+},
+{
+"t": "ex",
+"en": "These machines need to be checked every month.",
+"vi": "Những máy này cần được kiểm tra hằng tháng."
+},
+{
+"t": "ex",
+"en": "A new branch is going to be opened in Da Nang.",
+"vi": "Một chi nhánh mới sắp được mở ở Đà Nẵng."
+},
+{
+"t": "ex",
+"en": "The workers don't have to be paid in cash.",
+"vi": "Công nhân không nhất thiết phải được trả bằng tiền mặt."
+},
+{
+"t": "tip",
+"vi": "has to / needs to / is going to chia theo **chủ ngữ mới**: The report **has** to be finished. The reports **have** to be finished."
+},
+{
+"t": "err",
+"wrong": "The printer needs repaired.",
+"right": "The printer needs to be repaired.",
+"vi": "Thiếu to be."
+},
+{
+"t": "err",
+"wrong": "The rooms has to be cleaned.",
+"right": "The rooms have to be cleaned.",
+"vi": "the rooms số nhiều → have to."
+}
+],
+"quiz": [
+{
+"q": "The report has to ___ finished by 5 p.m.",
+"o": [
+"be",
+"is",
+"been"
+],
+"a": 0,
+"why": "has to + be + V3."
+},
+{
+"q": "The printer needs to be ___.",
+"o": [
+"repaired",
+"repair",
+"repairing"
+],
+"a": 0,
+"why": "be + V3."
+},
+{
+"q": "A new factory is going to ___ built.",
+"o": [
+"be",
+"being",
+"been"
+],
+"a": 0,
+"why": "is going to + be + V3."
+},
+{
+"q": "These forms ___ to be signed.",
+"o": [
+"have",
+"has",
+"are"
+],
+"a": 0,
+"why": "forms số nhiều → have to."
+},
+{
+"q": "The office ___ to be cleaned every day.",
+"o": [
+"has",
+"have",
+"is"
+],
+"a": 0,
+"why": "the office số ít → has to."
+},
+{
+"q": "Does the payment have to be ___ today?",
+"o": [
+"made",
+"make",
+"making"
+],
+"a": 0,
+"why": "be + V3 (make → made)."
+},
+{
+"q": "Our products need to ___ tested before export.",
+"o": [
+"be",
+"are",
+"being"
+],
+"a": 0,
+"why": "need to + be + V3."
+},
+{
+"q": "The plan ___ going to be changed.",
+"o": [
+"is",
+"has",
+"does"
+],
+"a": 0,
+"why": "the plan → is going to."
+},
+{
+"t": "type",
+"q": "The contract has to ___ checked by the legal team.",
+"ans": "be",
+"why": "has to + be + V3."
+},
+{
+"t": "type",
+"q": "The computers need to be ___. (update)",
+"ans": "updated",
+"why": "be + V3."
+},
+{
+"t": "type",
+"q": "A new phone ___ going to be launched next month.",
+"ans": "is",
+"why": "a new phone → is going to."
+}
+],
+"bank": {
+"reuse": false,
+"words": [
+"has to",
+"have to",
+"needs to",
+"is going to",
+"be"
+],
+"items": [
+{
+"s": "The report ___ be sent today.",
+"a": "has to",
+"vi": "Báo cáo phải được gửi hôm nay."
+},
+{
+"s": "All windows ___ be closed at night.",
+"a": "have to",
+"vi": "Mọi cửa sổ phải được đóng vào ban đêm."
+},
+{
+"s": "The air conditioner ___ be repaired.",
+"a": "needs to",
+"vi": "Máy điều hoà cần được sửa."
+},
+{
+"s": "A new office ___ be opened next year.",
+"a": "is going to",
+"vi": "Một văn phòng mới sẽ được mở vào năm sau."
+},
+{
+"s": "Customers' questions need to ___ answered quickly.",
+"a": "be",
+"vi": "Câu hỏi của khách hàng cần được trả lời nhanh."
+}
+]
+}
+}
+],
+"pron": [
+{
+"id": "p1",
+"en": "Consonant /h/",
+"vi": "Phụ âm /h/",
+"sounds": [
+{
+"ipa": "/h/",
+"name": "h",
+"how": "Thở nhẹ hơi ra từ cổ họng, như khi hà hơi lên mặt kính. Không đọc thành “kh”.",
+"words": [
+"hat",
+"home",
+"help",
+"hotel",
+"happy",
+"hello",
+"behind",
+"who"
+],
+"spell": "h, wh (who)"
+}
+],
+"pairs": [
+[
+"hat",
+"at"
+],
+[
+"heat",
+"eat"
+],
+[
+"hill",
+"ill"
+],
+[
+"hand",
+"and"
+],
+[
+"hair",
+"air"
+],
+[
+"hold",
+"old"
+]
+],
+"dict": [
+{
+"s": "How can I help you?",
+"w": "help"
+},
+{
+"s": "Our hotel is near the beach.",
+"w": "hotel"
+},
+{
+"s": "He is very happy.",
+"w": "happy"
+},
+{
+"s": "Who is your manager?",
+"w": "Who"
+},
+{
+"s": "We have a new home.",
+"w": "home"
+},
+{
+"s": "Please hold the door.",
+"w": "hold"
+}
+],
+"note": "Có hay không có /h/ là hai từ khác nhau: hat (cái mũ) ≠ at (ở), heat (hơi nóng) ≠ eat (ăn).",
+"quiz": [
+{
+"q": "Từ nào có chữ h câm (không đọc)?",
+"o": [
+"hour",
+"house",
+"hotel"
+],
+"a": 0,
+"why": "hour đọc /ˈaʊər/ — h câm. Tương tự: honest, honor.",
+"say": "hour"
+},
+{
+"q": "Nghe và chọn từ đúng.",
+"o": [
+"hand",
+"and"
+],
+"a": 0,
+"why": "/h/ ở đầu: hand = bàn tay.",
+"say": "hand"
+}
+]
+},
+{
+"id": "p2",
+"en": "Consonant /l/",
+"vi": "Phụ âm /l/",
+"sounds": [
+{
+"ipa": "/l/",
+"name": "l",
+"how": "Đầu lưỡi chạm lợi trên, hơi thoát ra hai bên lưỡi. Ở cuối từ (sell, tell, school) vẫn phải giữ lưỡi chạm lợi.",
+"words": [
+"light",
+"legal",
+"launch",
+"like",
+"look",
+"sell",
+"school",
+"tell"
+],
+"spell": "l, ll"
+}
+],
+"pairs": [
+[
+"light",
+"night"
+],
+[
+"low",
+"no"
+],
+[
+"line",
+"nine"
+],
+[
+"lock",
+"knock"
+],
+[
+"lot",
+"not"
+]
+],
+"dict": [
+{
+"s": "We launch a new product today.",
+"w": "launch"
+},
+{
+"s": "Is it legal?",
+"w": "legal"
+},
+{
+"s": "Please tell me your name.",
+"w": "tell"
+},
+{
+"s": "Our school is big.",
+"w": "school"
+},
+{
+"s": "Many people like it.",
+"w": "people"
+},
+{
+"s": "The light is on.",
+"w": "light"
+}
+],
+"note": "Cặp từ ở trên là /l/ – /n/: một số người Việt hay nhầm (light – night). Âm /l/ cuối từ (sell, tell, people) phải đọc ra, đừng bỏ."
+}
+],
+"dialogues": [
+{
+"id": "d1",
+"after": "vocab",
+"en": "The \"easiest\" job ever!",
+"vi": "Công việc “dễ nhất” trên đời!",
+"scene": "Thu gặp lại Ben và hỏi về công việc mới của anh ấy.",
+"people": {
+"A": {
+"name": "Thu",
+"voice": "airy"
+},
+"B": {
+"name": "Ben",
+"voice": "buttery"
+}
+},
+"lines": [
+{
+"s": "A",
+"en": "Hey Ben! I heard you have a new job.",
+"vi": "Này Ben! Nghe nói bạn có việc mới."
+},
+{
+"s": "B",
+"en": "Yes! I work for a multinational electronics company.",
+"vi": "Ừ! Mình làm cho một công ty điện tử đa quốc gia."
+},
+{
+"s": "A",
+"en": "Wow. What does the company do?",
+"vi": "Ồ. Công ty làm gì vậy?"
+},
+{
+"s": "B",
+"en": "We make phones and laptops, and we export them to 30 countries.",
+"vi": "Bọn mình sản xuất điện thoại và laptop, và xuất khẩu sang 30 nước."
+},
+{
+"s": "A",
+"en": "Is it a big company?",
+"vi": "Công ty có lớn không?"
+},
+{
+"s": "B",
+"en": "Very big. It has a workforce of 10,000 people.",
+"vi": "Rất lớn. Có lực lượng lao động 10.000 người."
+},
+{
+"s": "A",
+"en": "What's your job there?",
+"vi": "Bạn làm gì ở đó?"
+},
+{
+"s": "B",
+"en": "I'm in the media team. I write posts about new products. It's the easiest job ever!",
+"vi": "Mình ở nhóm truyền thông. Mình viết bài về sản phẩm mới. Công việc dễ nhất trên đời!"
+},
+{
+"s": "A",
+"en": "Really? Why is it so easy?",
+"vi": "Thật à? Sao dễ thế?"
+},
+{
+"s": "B",
+"en": "Because I love phones! And the company launches a new model every month.",
+"vi": "Vì mình mê điện thoại! Và tháng nào công ty cũng ra mẫu mới."
+},
+{
+"s": "A",
+"en": "Is it a good company to work for?",
+"vi": "Đó có phải công ty tốt để làm việc không?"
+},
+{
+"s": "B",
+"en": "Yes. They care about the environment and equality. I'm very happy there.",
+"vi": "Có. Họ quan tâm đến môi trường và bình đẳng. Mình rất vui ở đó."
+}
+],
+"checks": [
+{
+"i": 1,
+"o": [
+"Yes! I work for a multinational company.",
+"Yes, I job.",
+"No, I'm unemployed."
+],
+"a": 0,
+"why": "Xác nhận và nói mình làm ở đâu."
+},
+{
+"i": 3,
+"o": [
+"We make phones and laptops.",
+"It's in the city center.",
+"Yes, it does."
+],
+"a": 0,
+"why": "What does the company do? → nói sản phẩm, lĩnh vực."
+},
+{
+"i": 5,
+"o": [
+"Very big. It has a workforce of 10,000 people.",
+"Yes, it is customer.",
+"It was founded."
+],
+"a": 0,
+"why": "Is it big? → mô tả quy mô."
+},
+{
+"i": 7,
+"o": [
+"I'm in the media team.",
+"I'm a company.",
+"It's the easiest."
+],
+"a": 0,
+"why": "What's your job? → nói vị trí/bộ phận."
+}
+]
+},
+{
+"id": "d2",
+"after": "grammar",
+"en": "Tell me about your company",
+"vi": "Hãy kể về công ty của anh",
+"scene": "Tại một sự kiện kinh doanh, chị Linh nói chuyện với ông Carter.",
+"people": {
+"A": {
+"name": "Ms. Linh",
+"voice": "airy"
+},
+"B": {
+"name": "Mr. Carter",
+"voice": "buttery"
+}
+},
+"lines": [
+{
+"s": "A",
+"en": "Nice to meet you, Mr. Carter. Tell me about your company.",
+"vi": "Rất vui được gặp ông Carter. Hãy kể cho tôi về công ty ông."
+},
+{
+"s": "B",
+"en": "Of course. Green Box was founded in 2008 in Australia.",
+"vi": "Tất nhiên. Green Box được thành lập năm 2008 ở Úc."
+},
+{
+"s": "A",
+"en": "What do you make?",
+"vi": "Công ty ông sản xuất gì?"
+},
+{
+"s": "B",
+"en": "We make boxes for food. All our boxes are made from recycled paper.",
+"vi": "Chúng tôi làm hộp đựng thức ăn. Tất cả hộp được làm từ giấy tái chế."
+},
+{
+"s": "A",
+"en": "That's great for the environment. Where are they made?",
+"vi": "Thật tốt cho môi trường. Chúng được sản xuất ở đâu?"
+},
+{
+"s": "B",
+"en": "They're made in Vietnam and exported to Australia and Japan.",
+"vi": "Chúng được sản xuất ở Việt Nam và xuất khẩu sang Úc và Nhật."
+},
+{
+"s": "A",
+"en": "How many people are employed in your Vietnam factory?",
+"vi": "Nhà máy ở Việt Nam có bao nhiêu nhân viên?"
+},
+{
+"s": "B",
+"en": "About 300. And a new factory is going to be built next year.",
+"vi": "Khoảng 300. Và một nhà máy mới sẽ được xây vào năm sau."
+},
+{
+"s": "A",
+"en": "Can your boxes be used for hot food?",
+"vi": "Hộp của ông có dùng được cho đồ ăn nóng không?"
+},
+{
+"s": "B",
+"en": "Yes, they can. They can be used in the microwave too.",
+"vi": "Có. Chúng còn dùng được trong lò vi sóng."
+},
+{
+"s": "A",
+"en": "Wonderful. Can a sample be sent to my office?",
+"vi": "Tuyệt vời. Có thể gửi mẫu đến văn phòng tôi không?"
+},
+{
+"s": "B",
+"en": "Sure. It will be sent tomorrow.",
+"vi": "Chắc chắn rồi. Mẫu sẽ được gửi vào ngày mai."
+}
+],
+"checks": [
+{
+"i": 1,
+"o": [
+"Green Box was founded in 2008.",
+"Green Box founded in 2008.",
+"Green Box is found 2008."
+],
+"a": 0,
+"why": "Công ty được thành lập → was founded."
+},
+{
+"i": 5,
+"o": [
+"They're made in Vietnam.",
+"They make Vietnam.",
+"They're make in Vietnam."
+],
+"a": 0,
+"why": "Bị động: are made."
+},
+{
+"i": 9,
+"o": [
+"Yes, they can.",
+"Yes, they can be.",
+"Yes, they are can."
+],
+"a": 0,
+"why": "Can…? → Yes, they can."
+},
+{
+"i": 11,
+"o": [
+"Sure. It will be sent tomorrow.",
+"Sure. It will send tomorrow.",
+"Sure. It sent tomorrow."
+],
+"a": 0,
+"why": "Bị động tương lai: will be + V3."
+}
+]
+}
+],
+"resp": [
+{
+"q": "When was your company founded?",
+"o": [
+"In 2012.",
+"For ten years.",
+"Yes, it was."
+],
+"a": 0,
+"vi": "Công ty bạn được thành lập khi nào?"
+},
+{
+"q": "What does your company do?",
+"o": [
+"It's on Main Street.",
+"We make electronics.",
+"Yes, it does."
+],
+"a": 1,
+"vi": "Công ty bạn làm gì?"
+},
+{
+"q": "How many people does the company employ?",
+"o": [
+"Since 2010.",
+"In Hanoi.",
+"About 500."
+],
+"a": 2,
+"vi": "Công ty tuyển dụng bao nhiêu người?"
+},
+{
+"q": "Where are your products made?",
+"o": [
+"In our factory in Binh Duong.",
+"They are made yesterday.",
+"By customers."
+],
+"a": 0,
+"vi": "Sản phẩm của bạn được sản xuất ở đâu?"
+},
+{
+"q": "When will the new phone be launched?",
+"o": [
+"Last month.",
+"Next month.",
+"It's a phone."
+],
+"a": 1,
+"vi": "Khi nào điện thoại mới ra mắt?"
+},
+{
+"q": "Is your company multinational?",
+"o": [
+"Yes, it's national.",
+"No, it's legal.",
+"Yes, we have offices in five countries."
+],
+"a": 2,
+"vi": "Công ty bạn là công ty đa quốc gia à?"
+},
+{
+"q": "Can this form be sent by email?",
+"o": [
+"Yes, it can.",
+"Yes, it does.",
+"It's a form."
+],
+"a": 0,
+"vi": "Mẫu đơn này gửi qua email được không?"
+},
+{
+"q": "Who is the company owned by?",
+"o": [
+"In Japan.",
+"A Japanese family.",
+"Since 1990."
+],
+"a": 1,
+"vi": "Công ty thuộc sở hữu của ai?"
+}
+],
+"texts": [
+{
+"id": "t1",
+"kind": "complete",
+"title": "Giới thiệu công ty",
+"text": "ABOUT US\nSun Foods was {{0}} in 1998 by two brothers in Ho Chi Minh City.\nToday, we {{1}} more than 1,200 people, and our products {{2}} to 15 countries.\nWe care about the {{3}}, so all our packaging is recycled.\nLast year, our revenue grew by 12%.",
+"blanks": [
+{
+"o": [
+"founded",
+"found",
+"launched",
+"exported"
+],
+"a": 0,
+"why": "was founded = được thành lập."
+},
+{
+"o": [
+"employ",
+"supply",
+"promote",
+"export"
+],
+"a": 0,
+"why": "employ 1,200 people = tuyển dụng 1.200 người."
+},
+{
+"o": [
+"are exported",
+"export",
+"exporting",
+"is exported"
+],
+"a": 0,
+"why": "Sản phẩm được xuất khẩu → bị động số nhiều: are exported."
+},
+{
+"o": [
+"environment",
+"equality",
+"revenue",
+"workforce"
+],
+"a": 0,
+"why": "Bao bì tái chế → quan tâm môi trường."
+}
+],
+"vi": "VỀ CHÚNG TÔI. Sun Foods được hai anh em thành lập năm 1998 tại TP. Hồ Chí Minh. Ngày nay chúng tôi có hơn 1.200 nhân viên và sản phẩm được xuất khẩu sang 15 nước. Chúng tôi quan tâm đến môi trường nên toàn bộ bao bì đều được tái chế. Năm ngoái doanh thu tăng 12%."
+},
+{
+"id": "t2",
+"kind": "read",
+"title": "Thông báo nội bộ",
+"text": "To: All staff\nFrom: Human Resources\nSubject: New office\nOur new office on Le Loi Street is going to be opened on March 1.\nAll desks and computers will be moved by a transport company on February 27 and 28.\nPlease put your personal things in a box. Boxes can be picked up from Room 201.\nThe old office has to be cleaned before we leave.\nThank you.",
+"qs": [
+{
+"q": "When will the new office be opened?",
+"qvi": "Văn phòng mới sẽ mở khi nào?",
+"o": [
+"February 27",
+"February 28",
+"March 1",
+"Next year"
+],
+"a": 2
+},
+{
+"q": "Who will move the desks and computers?",
+"qvi": "Ai sẽ chuyển bàn và máy tính?",
+"o": [
+"All staff",
+"Human Resources",
+"A transport company",
+"The manager"
+],
+"a": 2
+},
+{
+"q": "Where can staff get boxes?",
+"qvi": "Nhân viên lấy thùng ở đâu?",
+"o": [
+"On Le Loi Street",
+"In Room 201",
+"At the new office",
+"From a shop"
+],
+"a": 1
+}
+],
+"vi": "Gửi: Toàn thể nhân viên. Từ: Phòng Nhân sự. Về việc: Văn phòng mới. Văn phòng mới trên đường Lê Lợi sẽ khai trương ngày 1/3. Toàn bộ bàn và máy tính sẽ được một công ty vận tải chuyển vào ngày 27 và 28/2. Vui lòng cho đồ cá nhân vào thùng. Có thể lấy thùng ở phòng 201. Văn phòng cũ phải được dọn sạch trước khi chuyển đi. Cảm ơn."
+}
+],
+"n": 11
+}

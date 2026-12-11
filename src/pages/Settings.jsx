@@ -17,7 +17,7 @@ export function LoginForm({ compact }) {
   const go = async (e) => { e.preventDefault(); setBusy(true); setErr(''); const r = await cloud.signIn(email, pw); setBusy(false); if (r.error) setErr(r.error); };
   return (
     <form onSubmit={go} className="col" style={{ gap: 12 }}>
-      <TextField label="Email" type="email" autoComplete="username" value={email} onChange={setEmail} placeholder="Email tài khoản app cũ" />
+      <TextField label="Email" type="email" autoComplete="username" value={email} onChange={setEmail} placeholder="Email đăng nhập" />
       <TextField label="Mật khẩu" type="password" autoComplete="current-password" value={pw} onChange={setPw} />
       {err && <div className="callout wa">{err}</div>}
       <button className="btn primary" type="submit" disabled={busy || !email || !pw}>{busy ? 'Đang đăng nhập…' : 'Đăng nhập'}</button>
