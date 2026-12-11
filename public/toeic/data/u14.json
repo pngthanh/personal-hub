@@ -1,0 +1,1412 @@
+{
+"en": "Presentations",
+"vi": "Thuyết trình",
+"goals": [
+"Nói về bài thuyết trình: subject, goal, content, section, feedback, audience…",
+"Biết các kỹ năng thuyết trình: body language, eye contact, engage, highlight.",
+"Dùng **mệnh đề quan hệ** để nối câu: who, which, that, whose.",
+"Dùng **where / when** sau danh từ chỉ nơi chốn và thời gian.",
+"Nghe hiểu và nói theo kiểu **nối âm** giữa các từ."
+],
+"vocabIntro": [
+{
+"t": "tip",
+"vi": "Câu mở đầu và kết thúc thuyết trình: **The subject of my presentation is…** / **Thank you for your attention.**"
+},
+{
+"t": "tip",
+"vi": "Kỹ năng hay được nhắc: **body language** (ngôn ngữ cơ thể), **eye contact** (giao tiếp bằng mắt), **engage the audience** (thu hút khán giả)."
+}
+],
+"vocab": [
+{
+"w": "presentation",
+"pos": "n",
+"ipa": "/ˌpreznˈteɪʃn/",
+"vi": "bài thuyết trình",
+"ex": "I have to give a presentation tomorrow.",
+"exVi": "Mai tôi phải thuyết trình.",
+"ex2": "Her presentation was clear and interesting.",
+"ex2Vi": "Bài thuyết trình của cô ấy rõ ràng và thú vị.",
+"tip": "give a presentation = thuyết trình. present (động từ) /prɪˈzent/ = trình bày."
+},
+{
+"w": "feedback",
+"pos": "n",
+"ipa": "/ˈfiːdbæk/",
+"vi": "ý kiến phản hồi, góp ý",
+"ex": "Thank you for your feedback.",
+"exVi": "Cảm ơn góp ý của bạn.",
+"ex2": "The manager gave me some useful feedback.",
+"ex2Vi": "Quản lý cho tôi vài góp ý hữu ích.",
+"tip": "feedback không đếm được: some feedback (không nói a feedback)."
+},
+{
+"w": "audience",
+"pos": "n",
+"ipa": "/ˈɔːdiəns/",
+"vi": "khán giả, người nghe",
+"ex": "The audience clapped after the talk.",
+"exVi": "Khán giả vỗ tay sau bài nói.",
+"ex2": "Look at the audience when you speak.",
+"ex2Vi": "Hãy nhìn khán giả khi bạn nói.",
+"tip": "audi- = nghe (audio)."
+},
+{
+"w": "gather",
+"pos": "v",
+"ipa": "/ˈɡæðər/",
+"vi": "thu thập; tập hợp",
+"ex": "We need to gather more information.",
+"exVi": "Chúng ta cần thu thập thêm thông tin.",
+"ex2": "Please gather in the meeting room at 9.",
+"ex2Vi": "Mọi người tập trung ở phòng họp lúc 9 giờ nhé."
+},
+{
+"w": "thought",
+"pos": "n",
+"ipa": "/θɔːt/",
+"vi": "ý nghĩ, suy nghĩ",
+"ex": "What's your first thought about this idea?",
+"exVi": "Suy nghĩ đầu tiên của bạn về ý tưởng này là gì?",
+"ex2": "I had a thought: why don't we use more pictures?",
+"ex2Vi": "Tôi có một ý: sao chúng ta không dùng nhiều hình ảnh hơn?",
+"tip": "thought còn là quá khứ của think."
+},
+{
+"w": "subject",
+"pos": "n",
+"ipa": "/ˈsʌbdʒɪkt/",
+"vi": "chủ đề",
+"ex": "The subject of my presentation is online shopping.",
+"exVi": "Chủ đề bài thuyết trình của tôi là mua sắm trực tuyến.",
+"ex2": "Let's change the subject.",
+"ex2Vi": "Mình đổi chủ đề nhé.",
+"tip": "subject còn là “môn học”."
+},
+{
+"w": "role",
+"pos": "n",
+"ipa": "/roʊl/",
+"vi": "vai trò",
+"ex": "What is your role in the project?",
+"exVi": "Vai trò của bạn trong dự án là gì?",
+"ex2": "She plays an important role in our team.",
+"ex2Vi": "Cô ấy đóng vai trò quan trọng trong nhóm chúng tôi.",
+"tip": "play a role = đóng vai trò."
+},
+{
+"w": "project",
+"pos": "n",
+"ipa": "/ˈprɑːdʒekt/",
+"vi": "dự án",
+"ex": "Our team is working on a new project.",
+"exVi": "Nhóm chúng tôi đang làm một dự án mới.",
+"ex2": "The project will finish in June.",
+"ex2Vi": "Dự án sẽ hoàn thành vào tháng Sáu."
+},
+{
+"w": "goal",
+"pos": "n",
+"ipa": "/ɡoʊl/",
+"vi": "mục tiêu",
+"ex": "Our goal is to sell 1,000 products this month.",
+"exVi": "Mục tiêu của chúng tôi là bán 1.000 sản phẩm tháng này.",
+"ex2": "What is the main goal of this presentation?",
+"ex2Vi": "Mục tiêu chính của bài thuyết trình này là gì?",
+"tip": "goal còn là “bàn thắng” trong bóng đá."
+},
+{
+"w": "content",
+"pos": "n",
+"ipa": "/ˈkɑːntent/",
+"vi": "nội dung",
+"ex": "The content of your slides is very good.",
+"exVi": "Nội dung slide của bạn rất tốt.",
+"ex2": "Good content is more important than nice pictures.",
+"ex2Vi": "Nội dung tốt quan trọng hơn hình ảnh đẹp."
+},
+{
+"w": "body language",
+"pos": "n",
+"ipa": "/ˈbɑːdi læŋɡwɪdʒ/",
+"vi": "ngôn ngữ cơ thể",
+"ex": "Good body language makes you look confident.",
+"exVi": "Ngôn ngữ cơ thể tốt giúp bạn trông tự tin.",
+"ex2": "Watch your body language during the interview.",
+"ex2Vi": "Chú ý ngôn ngữ cơ thể khi phỏng vấn."
+},
+{
+"w": "eye contact",
+"pos": "n",
+"ipa": "/ˈaɪ ˌkɑːntækt/",
+"vi": "giao tiếp bằng mắt",
+"ex": "Make eye contact with the audience.",
+"exVi": "Hãy giao tiếp bằng mắt với khán giả.",
+"ex2": "He didn't make eye contact because he was nervous.",
+"ex2Vi": "Anh ấy không nhìn vào mắt mọi người vì hồi hộp.",
+"tip": "make eye contact = nhìn vào mắt người khác khi nói."
+},
+{
+"w": "attention",
+"pos": "n",
+"ipa": "/əˈtenʃn/",
+"vi": "sự chú ý",
+"ex": "Thank you for your attention.",
+"exVi": "Cảm ơn sự chú ý của các bạn.",
+"ex2": "A good story gets the audience's attention.",
+"ex2Vi": "Một câu chuyện hay thu hút sự chú ý của khán giả.",
+"tip": "Câu kết thúc thuyết trình: Thank you for your attention."
+},
+{
+"w": "engage",
+"pos": "v",
+"ipa": "/ɪnˈɡeɪdʒ/",
+"vi": "thu hút (sự tham gia)",
+"ex": "A good speaker can engage the audience.",
+"exVi": "Một diễn giả giỏi có thể thu hút khán giả.",
+"ex2": "Use stories to engage your listeners.",
+"ex2Vi": "Hãy dùng câu chuyện để thu hút người nghe."
+},
+{
+"w": "highlight",
+"pos": "v",
+"ipa": "/ˈhaɪlaɪt/",
+"vi": "nhấn mạnh, làm nổi bật",
+"ex": "I want to highlight three main points.",
+"exVi": "Tôi muốn nhấn mạnh ba ý chính.",
+"ex2": "Please highlight the important numbers in red.",
+"ex2Vi": "Hãy tô đỏ những con số quan trọng.",
+"tip": "high (cao) + light (sáng) → làm nổi bật."
+},
+{
+"w": "popular",
+"pos": "adj",
+"ipa": "/ˈpɑːpjələr/",
+"vi": "phổ biến, được ưa chuộng",
+"ex": "This is the most popular product in our store.",
+"exVi": "Đây là sản phẩm được ưa chuộng nhất ở cửa hàng.",
+"ex2": "Short videos are very popular with young people.",
+"ex2Vi": "Video ngắn rất được giới trẻ ưa chuộng."
+},
+{
+"w": "section",
+"pos": "n",
+"ipa": "/ˈsekʃn/",
+"vi": "phần, mục",
+"ex": "In the next section, I'll talk about prices.",
+"exVi": "Trong phần tiếp theo, tôi sẽ nói về giá cả.",
+"ex2": "This section of the report is too long.",
+"ex2Vi": "Phần này của báo cáo quá dài."
+}
+],
+"grammar": [
+{
+"id": "g1",
+"en": "Relative clause",
+"vi": "Mệnh đề quan hệ là gì?",
+"blocks": [
+{
+"t": "p",
+"vi": "Mệnh đề quan hệ là một **cụm câu nhỏ** đứng ngay sau danh từ để **nói rõ** đó là người/vật nào. Nó giúp **nối 2 câu thành 1**."
+},
+{
+"t": "table",
+"head": [
+"Hai câu",
+"Nối bằng mệnh đề quan hệ"
+],
+"rows": [
+[
+"I met a woman. She gives great presentations.",
+"I met a woman who gives great presentations."
+],
+[
+"This is the report. I wrote it yesterday.",
+"This is the report which I wrote yesterday."
+],
+[
+"That's the room. We have meetings there.",
+"That's the room where we have meetings."
+]
+]
+},
+{
+"t": "p",
+"vi": "Mệnh đề quan hệ đứng **ngay sau** danh từ mà nó bổ nghĩa: The man **who called you** is my boss.",
+"h": "Vị trí"
+},
+{
+"t": "ex",
+"en": "The man who is speaking is our director.",
+"vi": "Người đàn ông đang nói là giám đốc của chúng tôi."
+},
+{
+"t": "ex",
+"en": "The slides which you made are great.",
+"vi": "Những slide bạn làm rất tuyệt."
+},
+{
+"t": "ex",
+"en": "Do you know the place where the event is?",
+"vi": "Bạn có biết nơi diễn ra sự kiện không?"
+},
+{
+"t": "tip",
+"vi": "Từ nối chính: **who** (người), **which** (vật), **that** (người/vật), **where** (nơi chốn), **when** (thời gian)."
+},
+{
+"t": "err",
+"wrong": "The man who he called you is my boss.",
+"right": "The man who called you is my boss.",
+"vi": "Không lặp lại chủ ngữ sau who."
+},
+{
+"t": "err",
+"wrong": "This is the book which I bought it.",
+"right": "This is the book which I bought.",
+"vi": "Không lặp lại tân ngữ."
+}
+],
+"quiz": [
+{
+"q": "The woman ___ is giving the talk is my manager.",
+"o": [
+"who",
+"which",
+"where"
+],
+"a": 0,
+"why": "Người → who."
+},
+{
+"q": "This is the project ___ won the prize.",
+"o": [
+"which",
+"who",
+"where"
+],
+"a": 0,
+"why": "Vật → which."
+},
+{
+"q": "That's the hotel ___ we stayed last year.",
+"o": [
+"where",
+"which",
+"who"
+],
+"a": 0,
+"why": "Nơi chốn → where."
+},
+{
+"q": "",
+"o": [
+"I have a colleague who speaks Japanese.",
+"I have a colleague who she speaks Japanese.",
+"I have a colleague which speaks Japanese."
+],
+"a": 0,
+"why": "Người → who; không lặp lại she.",
+"qvi": "Nối câu: “I have a colleague. She speaks Japanese.”"
+},
+{
+"q": "The slides ___ you made yesterday were very clear.",
+"o": [
+"that",
+"who",
+"where"
+],
+"a": 0,
+"why": "Vật → that/which."
+},
+{
+"q": "Do you remember the day ___ we first met?",
+"o": [
+"when",
+"where",
+"which"
+],
+"a": 0,
+"why": "Thời gian → when."
+},
+{
+"q": "The man ___ called you is waiting.",
+"o": [
+"who",
+"which",
+"when"
+],
+"a": 0,
+"why": "Người → who."
+},
+{
+"q": "",
+"o": [
+"This is the book which I bought.",
+"This is the book which I bought it.",
+"This is the book who I bought."
+],
+"a": 0,
+"why": "Không lặp lại tân ngữ; vật → which.",
+"qvi": "Câu nào đúng?"
+},
+{
+"t": "type",
+"q": "The girl ___ sits next to me is very funny.",
+"ans": "who|that",
+"why": "Người → who/that."
+},
+{
+"t": "type",
+"q": "This is the laptop ___ I use for presentations.",
+"ans": "which|that",
+"why": "Vật → which/that."
+},
+{
+"t": "type",
+"q": "That's the café ___ we have lunch.",
+"ans": "where",
+"why": "Nơi chốn → where."
+}
+],
+"bank": {
+"reuse": false,
+"words": [
+"who",
+"which",
+"where",
+"when",
+"that"
+],
+"items": [
+{
+"s": "A teacher is a person ___ helps students learn.",
+"a": "who",
+"vi": "Giáo viên là người giúp học sinh học."
+},
+{
+"s": "A projector is a machine ___ shows pictures on a wall.",
+"a": "which",
+"vi": "Máy chiếu là máy chiếu hình lên tường."
+},
+{
+"s": "A library is a place ___ you can borrow books.",
+"a": "where",
+"vi": "Thư viện là nơi bạn có thể mượn sách."
+},
+{
+"s": "Monday is the day ___ we have our team meeting.",
+"a": "when",
+"vi": "Thứ Hai là ngày chúng tôi họp nhóm."
+},
+{
+"s": "Is this the bag ___ you lost?",
+"a": "that",
+"vi": "Đây có phải cái túi bạn làm mất không?"
+}
+]
+}
+},
+{
+"id": "g2",
+"en": "Relative pronouns: Who, Which, That",
+"vi": "Đại từ quan hệ who, which, that (và whose)",
+"blocks": [
+{
+"t": "table",
+"head": [
+"Đại từ",
+"Thay cho",
+"Ví dụ"
+],
+"rows": [
+[
+"who",
+"người",
+"The speaker who opened the event was funny."
+],
+[
+"which",
+"vật, con vật",
+"The project which we started in May is finished."
+],
+[
+"that",
+"người hoặc vật",
+"The man that I met / the book that I read"
+]
+]
+},
+{
+"t": "p",
+"vi": "Khi nó là **tân ngữ** (phía sau có chủ ngữ khác) → **được bỏ**: The report (that) I wrote is on your desk. Khi nó là **chủ ngữ** → **không được bỏ**: The man who called is here.",
+"h": "Khi nào được bỏ who/which/that?"
+},
+{
+"t": "ex",
+"en": "People who make eye contact look confident.",
+"vi": "Người giao tiếp bằng mắt trông tự tin."
+},
+{
+"t": "ex",
+"en": "The slide which shows the numbers is too small.",
+"vi": "Slide có các con số quá nhỏ."
+},
+{
+"t": "ex",
+"en": "The feedback she gave me was useful.",
+"vi": "Góp ý cô ấy đưa cho tôi rất hữu ích."
+},
+{
+"t": "p",
+"vi": "**whose** = của người đó: She's the speaker whose presentation won the prize.",
+"h": "whose"
+},
+{
+"t": "tip",
+"vi": "Xem phía sau who/which/that có **chủ ngữ mới** không. Có → có thể bỏ. Không → phải giữ."
+},
+{
+"t": "err",
+"wrong": "The man which is speaking is our CEO.",
+"right": "The man who is speaking is our CEO.",
+"vi": "Người → who."
+},
+{
+"t": "err",
+"wrong": "The book who I read was boring.",
+"right": "The book which I read was boring.",
+"vi": "Vật → which."
+}
+],
+"quiz": [
+{
+"q": "The speaker ___ opened the event was very funny.",
+"o": [
+"who",
+"which",
+"whose"
+],
+"a": 0,
+"why": "Người, làm chủ ngữ → who."
+},
+{
+"q": "I like presentations ___ have many pictures.",
+"o": [
+"which",
+"who",
+"whose"
+],
+"a": 0,
+"why": "Vật → which."
+},
+{
+"q": "The girl ___ laptop was stolen is crying.",
+"o": [
+"whose",
+"who",
+"which"
+],
+"a": 0,
+"why": "laptop của cô gái → whose."
+},
+{
+"q": "The report ___ you sent me is very useful.",
+"o": [
+"that",
+"who",
+"whose"
+],
+"a": 0,
+"why": "Vật → that."
+},
+{
+"q": "He's the manager ___ gave me feedback.",
+"o": [
+"who",
+"which",
+"where"
+],
+"a": 0,
+"why": "Người → who."
+},
+{
+"q": "",
+"o": [
+"The book that I read was good.",
+"The book that is on the desk is mine."
+],
+"a": 0,
+"why": "Sau that có chủ ngữ mới (I) → bỏ được.",
+"qvi": "Câu nào có thể bỏ “that”?"
+},
+{
+"q": "A pilot is a person ___ flies planes.",
+"o": [
+"who",
+"which",
+"whose"
+],
+"a": 0,
+"why": "Người → who."
+},
+{
+"q": "Is this the phone ___ you bought last week?",
+"o": [
+"which",
+"who",
+"whose"
+],
+"a": 0,
+"why": "Vật → which."
+},
+{
+"t": "type",
+"q": "The audience ___ came to the talk loved it.",
+"ans": "who|that",
+"why": "Người → who/that."
+},
+{
+"t": "type",
+"q": "The project ___ we finished last month was a success.",
+"ans": "which|that",
+"why": "Vật → which/that."
+},
+{
+"t": "type",
+"q": "She's the woman ___ husband is a famous chef.",
+"ans": "whose",
+"why": "của cô ấy → whose."
+}
+],
+"bank": {
+"reuse": true,
+"words": [
+"who",
+"which",
+"whose",
+"that"
+],
+"items": [
+{
+"s": "The man ___ is presenting now is from Japan.",
+"a": "who",
+"vi": "Người đàn ông đang thuyết trình đến từ Nhật."
+},
+{
+"s": "The slides ___ he used were beautiful.",
+"a": "which",
+"vi": "Những slide anh ấy dùng rất đẹp."
+},
+{
+"s": "That's the student ___ project got the first prize.",
+"a": "whose",
+"vi": "Đó là sinh viên có dự án đạt giải nhất."
+},
+{
+"s": "Everything ___ she said was interesting.",
+"a": "that",
+"vi": "Mọi điều cô ấy nói đều thú vị."
+},
+{
+"s": "The colleague ___ helped me is very kind.",
+"a": "who",
+"vi": "Người đồng nghiệp đã giúp tôi rất tốt bụng."
+}
+]
+}
+},
+{
+"id": "g3",
+"en": "Relative adverbs: Where & When",
+"vi": "Trạng từ quan hệ where và when",
+"blocks": [
+{
+"t": "p",
+"vi": "**where** dùng sau danh từ chỉ **nơi chốn**; **when** dùng sau danh từ chỉ **thời gian**."
+},
+{
+"t": "table",
+"head": [
+"Từ",
+"Dùng sau",
+"Ví dụ"
+],
+"rows": [
+[
+"where",
+"place, room, city, office…",
+"This is the room where we give presentations."
+],
+[
+"when",
+"day, time, year, moment…",
+"I remember the day when I gave my first talk."
+]
+]
+},
+{
+"t": "ex",
+"en": "Da Nang is the city where I was born.",
+"vi": "Đà Nẵng là thành phố nơi tôi sinh ra."
+},
+{
+"t": "ex",
+"en": "The hotel where the conference is held is very big.",
+"vi": "Khách sạn nơi tổ chức hội nghị rất lớn."
+},
+{
+"t": "ex",
+"en": "2020 was the year when I started this job.",
+"vi": "Năm 2020 là năm tôi bắt đầu công việc này."
+},
+{
+"t": "ex",
+"en": "Lunch time is the only time when the office is quiet.",
+"vi": "Giờ ăn trưa là lúc duy nhất văn phòng yên tĩnh."
+},
+{
+"t": "tip",
+"vi": "Thử thay bằng **there** (ở đó) → dùng where. Thay bằng **then** (lúc đó) → dùng when."
+},
+{
+"t": "err",
+"wrong": "This is the office which I work.",
+"right": "This is the office where I work.",
+"vi": "work ở đó (there) → where."
+},
+{
+"t": "err",
+"wrong": "Do you remember the day where we met?",
+"right": "Do you remember the day when we met?",
+"vi": "day là thời gian → when."
+}
+],
+"quiz": [
+{
+"q": "This is the room ___ we have meetings.",
+"o": [
+"where",
+"when",
+"which"
+],
+"a": 0,
+"why": "Nơi chốn → where."
+},
+{
+"q": "I remember the day ___ I got my first job.",
+"o": [
+"when",
+"where",
+"which"
+],
+"a": 0,
+"why": "Thời gian → when."
+},
+{
+"q": "Hanoi is the city ___ I grew up.",
+"o": [
+"where",
+"when",
+"who"
+],
+"a": 0,
+"why": "Nơi chốn → where."
+},
+{
+"q": "Friday is the day ___ we have team lunch.",
+"o": [
+"when",
+"where",
+"which"
+],
+"a": 0,
+"why": "Thời gian → when."
+},
+{
+"q": "That's the café ___ we first met.",
+"o": [
+"where",
+"when",
+"who"
+],
+"a": 0,
+"why": "Nơi chốn → where."
+},
+{
+"q": "Summer is the time ___ many people travel.",
+"o": [
+"when",
+"where",
+"which"
+],
+"a": 0,
+"why": "Thời gian → when."
+},
+{
+"q": "Is there a place ___ I can print my slides?",
+"o": [
+"where",
+"when",
+"who"
+],
+"a": 0,
+"why": "Nơi chốn → where."
+},
+{
+"q": "",
+"o": [
+"This is the office where I work.",
+"This is the office which I work.",
+"This is the office when I work."
+],
+"a": 0,
+"why": "Nơi chốn → where.",
+"qvi": "Câu nào đúng?"
+},
+{
+"t": "type",
+"q": "This is the hall ___ the conference will be held.",
+"ans": "where",
+"why": "Nơi chốn → where."
+},
+{
+"t": "type",
+"q": "Do you remember the time ___ we lost the slides?",
+"ans": "when",
+"why": "Thời gian → when."
+},
+{
+"t": "type",
+"q": "The village ___ my grandparents live is very quiet.",
+"ans": "where",
+"why": "Nơi chốn → where."
+}
+],
+"bank": {
+"reuse": true,
+"words": [
+"where",
+"when"
+],
+"items": [
+{
+"s": "That's the restaurant ___ we celebrated.",
+"a": "where",
+"vi": "Đó là nhà hàng nơi chúng tôi ăn mừng."
+},
+{
+"s": "9 a.m. is the time ___ the talk starts.",
+"a": "when",
+"vi": "9 giờ sáng là lúc bài nói bắt đầu."
+},
+{
+"s": "This is the office ___ my mother works.",
+"a": "where",
+"vi": "Đây là văn phòng mẹ tôi làm việc."
+},
+{
+"s": "I'll never forget the moment ___ the audience clapped.",
+"a": "when",
+"vi": "Tôi sẽ không bao giờ quên khoảnh khắc khán giả vỗ tay."
+},
+{
+"s": "Tell me about the city ___ you live.",
+"a": "where",
+"vi": "Kể cho tôi về thành phố bạn sống."
+}
+]
+}
+}
+],
+"pron": [
+{
+"id": "p1",
+"en": "Linking words together",
+"vi": "Nối âm giữa các từ",
+"dict": [
+{
+"s": "Turn off your phone, please.",
+"w": "off"
+},
+{
+"s": "Can I have an apple?",
+"w": "apple"
+},
+{
+"s": "Let's go out for lunch.",
+"w": "out"
+},
+{
+"s": "Please look at the screen.",
+"w": "look"
+}
+],
+"blocks": [
+{
+"t": "p",
+"vi": "Khi nói nhanh, người bản xứ **nối âm** giữa các từ, nên nghe như một từ dài. Biết quy tắc nối âm giúp bạn **nghe hiểu** tốt hơn rất nhiều."
+},
+{
+"t": "table",
+"head": [
+"Quy tắc",
+"Ví dụ",
+"Nghe như"
+],
+"rows": [
+[
+"Phụ âm cuối + nguyên âm đầu",
+"turn off, an apple, look at",
+"tur-noff, a-napple, loo-kat"
+],
+[
+"Nguyên âm + nguyên âm: thêm /w/",
+"go on, do it, who is",
+"go-won, do-wit, who-wiz"
+],
+[
+"Nguyên âm + nguyên âm: thêm /j/",
+"I am, she is, the end",
+"I-yam, she-yiz, the-yend"
+],
+[
+"Hai phụ âm giống nhau",
+"bus stop, big game, good day",
+"bu-stop, bi-game, goo-day"
+]
+]
+},
+{
+"t": "tip",
+"vi": "Đừng ngắt quãng từng từ như khi đọc tiếng Việt. Đọc liền: **Can I have a glass of water?** → ca-nai-ha-və-glass-ə-water."
+},
+{
+"t": "ex",
+"en": "Can I have an apple?",
+"vi": "Cho tôi một quả táo được không?"
+},
+{
+"t": "ex",
+"en": "Turn it off, please.",
+"vi": "Làm ơn tắt nó đi."
+},
+{
+"t": "ex",
+"en": "Pick it up.",
+"vi": "Nhặt nó lên."
+},
+{
+"t": "ex",
+"en": "Let's go out.",
+"vi": "Mình ra ngoài đi."
+}
+],
+"quiz": [
+{
+"q": "Trong “turn off”, âm n nối sang đâu?",
+"o": [
+"Sang o của off: tur-noff",
+"Không nối, đọc tách rời"
+],
+"a": 0,
+"why": "Phụ âm cuối + nguyên âm đầu → nối liền.",
+"say": "turn off"
+},
+{
+"q": "“Pick it up” khi nói nhanh nghe gần giống:",
+"o": [
+"pi-ki-tup",
+"pick / it / up (tách rời)"
+],
+"a": 0,
+"why": "Các phụ âm cuối nối sang nguyên âm sau.",
+"say": "Pick it up."
+},
+{
+"q": "“Go on” nối âm bằng cách thêm âm nào?",
+"o": [
+"/w/",
+"/j/",
+"/r/"
+],
+"a": 0,
+"why": "o + o → thêm /w/: go-won.",
+"say": "go on"
+},
+{
+"q": "“I am” nối âm bằng cách thêm âm nào?",
+"o": [
+"/j/",
+"/w/",
+"/t/"
+],
+"a": 0,
+"why": "i + a → thêm /j/: I-yam.",
+"say": "I am"
+},
+{
+"q": "“bus stop”: hai âm s giống nhau thì đọc thế nào?",
+"o": [
+"Đọc một âm s hơi dài",
+"Đọc hai âm s tách rời"
+],
+"a": 0,
+"why": "Hai phụ âm giống nhau → đọc một lần.",
+"say": "bus stop"
+},
+{
+"q": "Trong “an apple”, âm n nối thế nào?",
+"o": [
+"a-napple",
+"an / apple (tách rời)"
+],
+"a": 0,
+"why": "n nối sang nguyên âm a.",
+"say": "an apple"
+},
+{
+"q": "Câu bạn nghe được là:",
+"o": [
+"Look at it.",
+"Look it at."
+],
+"a": 0,
+"why": "look_at_it → loo-ka-tit.",
+"say": "Look at it."
+},
+{
+"q": "“She is” khi nói nhanh nghe như:",
+"o": [
+"she-yiz",
+"she-wiz"
+],
+"a": 0,
+"why": "e + i → thêm /j/.",
+"say": "She is"
+}
+]
+}
+],
+"dialogues": [
+{
+"id": "d1",
+"after": "vocab",
+"en": "I'm a bit nervous.",
+"vi": "Em hơi hồi hộp",
+"scene": "Ngày mai Ly phải thuyết trình trước cả nhóm. Cô hỏi anh Mark, người hướng dẫn, xin lời khuyên.",
+"people": {
+"A": {
+"name": "Ly",
+"voice": "airy"
+},
+"B": {
+"name": "Mark",
+"voice": "buttery"
+}
+},
+"lines": [
+{
+"s": "A",
+"en": "Mark, I have to give a presentation to the whole team tomorrow. I'm a bit nervous.",
+"vi": "Mark, mai em phải thuyết trình trước cả nhóm. Em hơi lo."
+},
+{
+"s": "B",
+"en": "That's normal. What's the subject?",
+"vi": "Bình thường thôi. Chủ đề là gì?"
+},
+{
+"s": "A",
+"en": "Our new project. I want to explain its goal and my role in it.",
+"vi": "Dự án mới của chúng ta. Em muốn giải thích mục tiêu và vai trò của em trong đó."
+},
+{
+"s": "B",
+"en": "Good. Is the content ready?",
+"vi": "Tốt. Nội dung xong chưa?"
+},
+{
+"s": "A",
+"en": "Yes. I gathered all the data last week. There are three sections.",
+"vi": "Rồi ạ. Em đã thu thập hết dữ liệu tuần trước. Có ba phần."
+},
+{
+"s": "B",
+"en": "Great. My first thought is: keep it short and highlight the main points.",
+"vi": "Tuyệt. Ý đầu tiên của anh là: giữ ngắn gọn và nhấn mạnh các ý chính."
+},
+{
+"s": "A",
+"en": "How can I engage the audience?",
+"vi": "Làm sao để em thu hút khán giả?"
+},
+{
+"s": "B",
+"en": "Start with a short story. Stories always get people's attention.",
+"vi": "Hãy bắt đầu bằng một câu chuyện ngắn. Câu chuyện luôn thu hút sự chú ý."
+},
+{
+"s": "A",
+"en": "What about body language?",
+"vi": "Còn ngôn ngữ cơ thể thì sao ạ?"
+},
+{
+"s": "B",
+"en": "Stand up straight and make eye contact. Don't just read your slides.",
+"vi": "Đứng thẳng và giao tiếp bằng mắt. Đừng chỉ đọc slide."
+},
+{
+"s": "A",
+"en": "Thank you. Can you give me some feedback after the talk?",
+"vi": "Cảm ơn anh. Sau bài nói anh góp ý cho em được không?"
+},
+{
+"s": "B",
+"en": "Of course. You'll be great!",
+"vi": "Tất nhiên. Em sẽ làm tốt thôi!"
+}
+],
+"checks": [
+{
+"i": 1,
+"o": [
+"That's normal. What's the subject?",
+"Yes, I'm nervous too yesterday.",
+"No, it isn't a presentation."
+],
+"a": 0,
+"why": "Trấn an rồi hỏi chủ đề."
+},
+{
+"i": 3,
+"o": [
+"Good. Is the content ready?",
+"Good. Is the audience a project?",
+"No, I don't."
+],
+"a": 0,
+"why": "Hỏi tiếp về nội dung."
+},
+{
+"i": 7,
+"o": [
+"Start with a short story.",
+"Start with a long table of numbers.",
+"The audience is engaged."
+],
+"a": 0,
+"why": "How can I…? → đưa lời khuyên."
+},
+{
+"i": 9,
+"o": [
+"Stand up straight and make eye contact.",
+"Body language is a language.",
+"Yes, it's popular."
+],
+"a": 0,
+"why": "What about body language? → lời khuyên về dáng đứng, ánh mắt."
+}
+]
+},
+{
+"id": "d2",
+"after": "grammar",
+"en": "That's a creative idea!",
+"vi": "Ý tưởng sáng tạo đấy!",
+"scene": "Nam và Julia lên ý tưởng cho sự kiện ra mắt điện thoại mới.",
+"people": {
+"A": {
+"name": "Nam",
+"voice": "buttery"
+},
+"B": {
+"name": "Julia",
+"voice": "airy"
+}
+},
+"lines": [
+{
+"s": "A",
+"en": "We need ideas for the launch event. Do you have any thoughts?",
+"vi": "Chúng ta cần ý tưởng cho sự kiện ra mắt. Bạn có ý nào không?"
+},
+{
+"s": "B",
+"en": "Yes. Let's invite a famous YouTuber who reviews phones.",
+"vi": "Có. Mình mời một YouTuber nổi tiếng chuyên review điện thoại nhé."
+},
+{
+"s": "A",
+"en": "That's a creative idea! Where will we hold the event?",
+"vi": "Ý tưởng sáng tạo đấy! Mình tổ chức sự kiện ở đâu?"
+},
+{
+"s": "B",
+"en": "What about the hotel where we had the conference last year?",
+"vi": "Khách sạn nơi mình tổ chức hội nghị năm ngoái thì sao?"
+},
+{
+"s": "A",
+"en": "Good choice. It has a big hall which holds 300 people.",
+"vi": "Chọn tốt đấy. Ở đó có hội trường lớn chứa được 300 người."
+},
+{
+"s": "B",
+"en": "When should we have it?",
+"vi": "Khi nào mình tổ chức?"
+},
+{
+"s": "A",
+"en": "In March. That's the month when most students are free.",
+"vi": "Tháng Ba. Đó là tháng mà hầu hết sinh viên rảnh."
+},
+{
+"s": "B",
+"en": "OK. And who will give the main presentation?",
+"vi": "OK. Vậy ai sẽ thuyết trình chính?"
+},
+{
+"s": "A",
+"en": "Ms. Hoa, the manager whose team designed the phone.",
+"vi": "Chị Hoa, quản lý có nhóm đã thiết kế chiếc điện thoại."
+},
+{
+"s": "B",
+"en": "Perfect. She's the person who knows the product best.",
+"vi": "Tuyệt. Chị ấy là người hiểu sản phẩm nhất."
+},
+{
+"s": "A",
+"en": "Let's write all these ideas in the plan that we send to the director.",
+"vi": "Mình ghi tất cả ý tưởng này vào bản kế hoạch gửi giám đốc nhé."
+},
+{
+"s": "B",
+"en": "Great. I'll start on it now.",
+"vi": "Tuyệt. Mình bắt tay làm ngay."
+}
+],
+"checks": [
+{
+"i": 3,
+"o": [
+"What about the hotel where we had the conference?",
+"What about the hotel which we had the conference?",
+"What about the hotel who we had it?"
+],
+"a": 0,
+"why": "Nơi chốn → where."
+},
+{
+"i": 4,
+"o": [
+"It has a big hall which holds 300 people.",
+"It has a big hall who holds 300 people.",
+"It has a big hall where holds 300 people."
+],
+"a": 0,
+"why": "Vật làm chủ ngữ → which."
+},
+{
+"i": 6,
+"o": [
+"In March. That's the month when students are free.",
+"In March. That's the month where students are free.",
+"In March. That's the month which students free."
+],
+"a": 0,
+"why": "Thời gian → when."
+},
+{
+"i": 8,
+"o": [
+"Ms. Hoa, the manager whose team designed the phone.",
+"Ms. Hoa, the manager who team designed the phone.",
+"Ms. Hoa, the manager which designed."
+],
+"a": 0,
+"why": "team của chị ấy → whose."
+}
+]
+}
+],
+"resp": [
+{
+"q": "How was your presentation?",
+"o": [
+"It went well, thanks.",
+"It's in Room 5.",
+"Yes, I presented."
+],
+"a": 0,
+"vi": "Bài thuyết trình của bạn thế nào?"
+},
+{
+"q": "What's the subject of your talk?",
+"o": [
+"At 10 a.m.",
+"Online marketing.",
+"About 30 people."
+],
+"a": 1,
+"vi": "Chủ đề bài nói của bạn là gì?"
+},
+{
+"q": "Can you give me some feedback?",
+"o": [
+"Yes, I feed back.",
+"No, it's popular.",
+"Sure. Your slides were very clear."
+],
+"a": 2,
+"vi": "Bạn góp ý cho tôi được không?"
+},
+{
+"q": "Who is the woman in the red dress?",
+"o": [
+"She's the speaker who opened the event.",
+"She's red.",
+"Yes, she is."
+],
+"a": 0,
+"vi": "Người phụ nữ mặc váy đỏ là ai?"
+},
+{
+"q": "Where will the conference be held?",
+"o": [
+"Last year.",
+"At the hotel where we stayed last year.",
+"By the manager."
+],
+"a": 1,
+"vi": "Hội nghị sẽ được tổ chức ở đâu?"
+},
+{
+"q": "How many people were in the audience?",
+"o": [
+"They were happy.",
+"In the hall.",
+"About two hundred."
+],
+"a": 2,
+"vi": "Có bao nhiêu khán giả?"
+},
+{
+"q": "What's your role in this project?",
+"o": [
+"I'm the team leader.",
+"It's a big project.",
+"Next month."
+],
+"a": 0,
+"vi": "Vai trò của bạn trong dự án là gì?"
+},
+{
+"q": "Any tips for my presentation?",
+"o": [
+"Yes, it's a tip.",
+"Make eye contact and smile.",
+"At the end."
+],
+"a": 1,
+"vi": "Có mẹo gì cho bài thuyết trình của tôi không?"
+}
+],
+"texts": [
+{
+"id": "t1",
+"kind": "complete",
+"title": "Email góp ý",
+"text": "Hi Linh,\nThank you for your presentation this morning. Here is some {{0}}.\nYour {{1}} was very good, and the section about prices was clear.\nHowever, you looked at your slides most of the time. Next time, try to make more {{2}} with the {{3}}.\nWell done!\nMark",
+"blanks": [
+{
+"o": [
+"feedback",
+"attention",
+"goal",
+"role"
+],
+"a": 0,
+"why": "Here is some feedback = Đây là vài góp ý."
+},
+{
+"o": [
+"content",
+"audience",
+"eye contact",
+"body language"
+],
+"a": 0,
+"why": "Your content was very good = nội dung rất tốt."
+},
+{
+"o": [
+"eye contact",
+"attention",
+"section",
+"subject"
+],
+"a": 0,
+"why": "make eye contact = giao tiếp bằng mắt."
+},
+{
+"o": [
+"audience",
+"project",
+"thought",
+"goal"
+],
+"a": 0,
+"why": "with the audience = với khán giả."
+}
+],
+"vi": "Chào Linh, cảm ơn em về bài thuyết trình sáng nay. Đây là vài góp ý. Nội dung của em rất tốt và phần về giá cả rõ ràng. Tuy nhiên, em nhìn slide gần như suốt. Lần sau hãy cố giao tiếp bằng mắt với khán giả nhiều hơn. Làm tốt lắm! Mark."
+},
+{
+"id": "t2",
+"kind": "read",
+"title": "Thông báo hội thảo kỹ năng",
+"text": "PRESENTATION SKILLS WORKSHOP\nDo you want to give better presentations? Join our free workshop!\nDate: Saturday, April 12, 9 a.m. – 12 p.m.\nPlace: Room 305, where the English Club meets\nYou will learn how to plan your content, use body language, and engage your audience.\nThe trainer is Ms. Rose, who has 15 years of experience.\nPlease sign up with Mr. Tuan before April 10.",
+"qs": [
+{
+"q": "How much does the workshop cost?",
+"qvi": "Hội thảo giá bao nhiêu?",
+"o": [
+"$10",
+"$15",
+"It's free",
+"$12"
+],
+"a": 2
+},
+{
+"q": "Who is Ms. Rose?",
+"qvi": "Cô Rose là ai?",
+"o": [
+"A student",
+"The trainer",
+"Mr. Tuan's boss",
+"A club member"
+],
+"a": 1
+},
+{
+"q": "What should people do before April 10?",
+"qvi": "Mọi người cần làm gì trước ngày 10/4?",
+"o": [
+"Pay the fee",
+"Sign up with Mr. Tuan",
+"Prepare a presentation",
+"Go to Room 305"
+],
+"a": 1
+}
+],
+"vi": "HỘI THẢO KỸ NĂNG THUYẾT TRÌNH. Bạn muốn thuyết trình tốt hơn? Hãy tham gia hội thảo miễn phí! Ngày: thứ Bảy 12/4, 9 giờ sáng – 12 giờ trưa. Địa điểm: phòng 305, nơi Câu lạc bộ tiếng Anh sinh hoạt. Bạn sẽ học cách lên nội dung, dùng ngôn ngữ cơ thể và thu hút khán giả. Người hướng dẫn là cô Rose, người có 15 năm kinh nghiệm. Vui lòng đăng ký với anh Tuấn trước ngày 10/4."
+}
+],
+"n": 14
+}

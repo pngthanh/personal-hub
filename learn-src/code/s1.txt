@@ -1,0 +1,1023 @@
+::lesson 1-1
+::title Git là gì, ba vùng làm việc, cấu hình lần đầu
+::min 70
+::intro
+Ở công ty, không ai gửi code cho nhau qua Zalo hay USB. Mọi dòng code đều đi qua Git. Người phỏng vấn gần như chắc chắn hỏi về Git, và ngày đầu thực tập bạn sẽ phải `clone` một dự án.
+::section Vì sao cần Git?
+Thử nhớ lại lúc làm đồ án mà không có Git: thư mục `doan_final`, `doan_final_2`, `doan_final_that_su`… Không biết bản nào mới nhất, sửa hỏng thì không quay lại được, hai người sửa cùng file thì đè lên nhau.
+
+**Git** là hệ thống quản lý phiên bản (version control). Nó giúp:
+- **Lưu từng bước** làm việc thành các **commit**, giống điểm lưu game. Hỏng thì quay về điểm lưu cũ.
+- **Xem lịch sử:** ai sửa dòng nào, lúc nào, vì sao.
+- **Làm song song:** mỗi người làm trên một **nhánh (branch)** riêng rồi gộp lại.
+
+**Git khác GitHub:** Git là phần mềm chạy trên máy bạn. **GitHub** là trang web lưu kho code (repository) online, cộng thêm công cụ làm nhóm như Pull Request, Issues. Tương tự: GitLab, Bitbucket.
+::section Repository và commit
+- **Repository (repo, kho):** thư mục dự án được Git theo dõi. Git cất toàn bộ lịch sử trong thư mục ẩn `.git` bên trong.
+- **Commit:** một ảnh chụp (snapshot) trạng thái các file tại một thời điểm, kèm lời nhắn (message), tên người tạo và một mã định danh (hash) như `a1b2c3d`.
+
+Lịch sử của dự án là một chuỗi commit nối nhau:
+```
+a1b2c3d  add login form
+9f8e7d6  fix total price bug
+3c4d5e6  init project
+```
+::section Ba vùng làm việc
+Đây là ý quan trọng nhất của Git. Hình dung chụp ảnh nhóm:
+
+| Vùng | Ví dụ chụp ảnh | Trong Git |
+|---|---|---|
+| **Working directory** (thư mục làm việc) | Mọi người đang đứng lung tung | File bạn đang sửa |
+| **Staging area** (vùng chờ, còn gọi index) | Chọn ai đứng vào khung hình | `git add` đưa thay đổi vào đây |
+| **Repository** (kho, lịch sử) | Bấm chụp, ảnh được lưu | `git commit` lưu thành một commit |
+
+Vì có vùng chờ, bạn sửa 5 file nhưng có thể chỉ commit 2 file liên quan tới một việc, 3 file còn lại để commit sau với lời nhắn khác. Nhờ vậy mỗi commit chỉ nói về đúng một việc.
+::section Cấu hình lần đầu
+Mỗi commit ghi tên và email người tạo, nên phải khai báo một lần trên máy. Dùng **email bạn đăng ký GitHub** để GitHub nhận ra commit là của bạn.
+```
+$ git config --global user.name "Pham Ngoc Thanh"
+$ git config --global user.email "email-github-cua-ban@gmail.com"
+$ git config --global init.defaultBranch main
+$ git config --global core.editor "code --wait"
+$ git config --global --list
+```
+- `--global` là áp dụng cho mọi repo trên máy.
+- `init.defaultBranch main`: nhánh chính tên `main` (chuẩn hiện nay, thay cho `master`).
+- `core.editor "code --wait"`: khi Git cần bạn viết gì đó, nó mở VS Code.
+- `--list`: xem lại toàn bộ cấu hình.
+::task
+Mở Git Bash, chạy 4 lệnh `git config --global` ở trên với tên và email GitHub **của bạn**.
+::task
+Chạy `git config --global --list`, kiểm tra `user.name`, `user.email`, `init.defaultbranch` đúng như bạn đặt.
+::cmd 1 | Khai báo tên
+::prompt
+Khai báo tên của bạn cho Git, áp dụng cho mọi repo trên máy. Tên có dấu cách nên phải đặt trong dấu nháy.
+::answer
+git config --global user.name "Pham Ngoc Thanh"
+::regex ^git config --global user\.name ".+"$
+::hint git config, tuỳ chọn --global, khoá user.name, rồi tên trong dấu nháy.
+::cmd 2 | Khai báo email
+::prompt
+Khai báo email `thanh.dev@gmail.com` cho Git, áp dụng cho mọi repo.
+::answer
+git config --global user.email "thanh.dev@gmail.com"
+git config --global user.email thanh.dev@gmail.com
+::hint Giống lệnh khai báo tên, nhưng khoá là user.email.
+::cmd 3 | Nhánh mặc định
+::prompt
+Đặt tên nhánh mặc định cho mọi repo mới là `main`.
+::answer
+git config --global init.defaultBranch main
+::hint Khoá cấu hình là init.defaultBranch.
+::cmd 4 | Xem cấu hình
+::prompt
+Liệt kê toàn bộ cấu hình Git toàn cục (global) của máy.
+::answer
+git config --global --list
+git config --global -l
+git config --list --global
+::hint Thêm tuỳ chọn --list sau --global.
+::quiz
+::q Git và GitHub khác nhau thế nào?
+- Là một
++ Git là phần mềm quản lý phiên bản trên máy; GitHub là dịch vụ lưu repo online và công cụ làm nhóm
+- GitHub là phiên bản mới của Git
+- Git chỉ chạy trên Linux, GitHub chạy trên Windows
+::why
+Bạn dùng Git hoàn toàn được mà không cần GitHub. GitHub chỉ là một nơi lưu và chia sẻ repo.
+::q Lệnh `git add` đưa thay đổi vào đâu?
+- Thẳng lên GitHub
++ Vùng chờ (staging area)
+- Thùng rác
+- Một commit mới
+::why
+`git add` chọn thay đổi vào khung hình, `git commit` mới bấm chụp.
+::q Lịch sử của repo được Git cất ở đâu?
+- Trong file README
+- Trên máy chủ của Git
++ Trong thư mục ẩn `.git` của dự án
+- Trong thư mục `node_modules`
+::why
+Xoá thư mục `.git` là mất toàn bộ lịch sử, thư mục trở lại thành thư mục thường.
+::q Vì sao nên khai báo email trùng với email GitHub?
++ Để GitHub nhận ra commit là của bạn và hiện trong hồ sơ
+- Vì Git gửi email mỗi lần commit
+- Bắt buộc, không thì không commit được
+- Để đăng nhập GitHub
+::why
+Nhà tuyển dụng hay xem hồ sơ GitHub. Commit gắn đúng tài khoản thì ô xanh đóng góp mới hiện.
+::q Một commit **không** chứa thông tin nào?
+- Ảnh chụp trạng thái các file
+- Lời nhắn (message)
+- Tên và email người tạo
++ Mật khẩu GitHub của bạn
+::why
+Commit không chứa mật khẩu. Nhưng nếu bạn lỡ commit một file chứa mật khẩu thì nó nằm mãi trong lịch sử, nên phải rất cẩn thận.
+::iv
+::q Git và GitHub khác nhau thế nào?
+::a
+**Git** là hệ thống quản lý phiên bản phân tán, chạy trên máy: lưu lịch sử thay đổi bằng các commit, hỗ trợ nhánh, gộp nhánh. Mỗi máy có bản đầy đủ của repo.
+
+**GitHub** là dịch vụ lưu repo Git trên mạng, thêm các công cụ cộng tác: Pull Request, code review, Issues, GitHub Actions (CI/CD). Tương tự có GitLab, Bitbucket.
+::q Staging area trong Git là gì, để làm gì?
+::a
+Staging area (index) là vùng trung gian giữa thư mục làm việc và lịch sử commit. `git add` đưa thay đổi vào đó, `git commit` lưu những gì đang ở staging thành một commit.
+
+Tác dụng: chọn lọc chính xác thay đổi nào vào commit, để mỗi commit chỉ chứa một việc có ý nghĩa, dù bạn đang sửa nhiều thứ cùng lúc. Có thể add từng phần của file bằng `git add -p`.
+::terms
+version control | quản lý phiên bản |
+repository | kho chứa code | Viết tắt là repo.
+commit | điểm lưu | Ảnh chụp trạng thái file kèm lời nhắn.
+working directory | thư mục làm việc |
+staging area | vùng chờ | Còn gọi là index.
+snapshot | ảnh chụp trạng thái |
+hash | mã băm | Mã định danh duy nhất của commit.
+global | toàn cục | Áp dụng cho cả máy.
+
+::lesson 1-2
+::title Vòng lặp hằng ngày: status, add, commit, log, diff
+::min 90
+::intro
+Bạn sẽ gõ chuỗi lệnh `status → add → commit` hàng chục lần mỗi ngày. Bài này luyện nó thành phản xạ, và dạy cách viết commit message như người đi làm.
+::section Tạo repo và đọc git status
+```
+$ cd ~/code/hoc-js
+$ git init
+Initialized empty Git repository in /c/Users/PThanh/code/hoc-js/.git/
+$ git status
+```
+`git status` là lệnh quan trọng nhất: **không chắc thì gõ status**. Nó cho biết:
+- **Untracked files:** file mới, Git chưa theo dõi.
+- **Changes not staged for commit:** file đã sửa nhưng chưa `add`.
+- **Changes to be committed:** đã `add`, sẵn sàng commit.
+- **nothing to commit, working tree clean:** mọi thứ đã được lưu.
+::section add và commit
+```
+$ git add hello.js          # đưa một file vào vùng chờ
+$ git add .                 # đưa mọi thay đổi trong thư mục hiện tại
+$ git commit -m "add hello world script"
+$ git status                # kiểm tra lại: working tree clean
+```
+Thói quen tốt: **gõ `git status` trước khi `git add .`** để chắc không lỡ add file rác hay file bí mật.
+::section Xem lịch sử và thay đổi
+```
+$ git log                   # lịch sử đầy đủ
+$ git log --oneline         # mỗi commit một dòng, dễ nhìn
+$ git diff                  # thay đổi chưa add
+$ git diff --staged         # thay đổi đã add, sắp commit
+$ git show a1b2c3d          # xem chi tiết một commit
+```
+`git log` mở trong chế độ xem trang: bấm phím cách để xuống, **q** để thoát. Trong `git diff`, dòng bắt đầu bằng `+` là thêm vào, `-` là bị xoá.
+::section .gitignore: những thứ không bao giờ commit
+File `.gitignore` liệt kê những thứ Git bỏ qua. Với dự án Node.js tối thiểu phải có:
+```
+node_modules/
+.env
+dist/
+*.log
+```
+- `node_modules/`: thư viện tải về, nặng hàng trăm MB, ai cũng tự `npm install` được.
+- `.env`: chứa mật khẩu, khoá bí mật. **Lỡ đẩy lên GitHub là lộ**, kể cả khi xoá ở commit sau vì lịch sử vẫn còn.
+- `dist/`, `build/`: kết quả build, tạo lại được.
+- `*.log`: file log.
+::section Commit message như người đi làm
+Nhiều công ty dùng chuẩn **Conventional Commits**: `loại: mô tả ngắn`, viết tiếng Anh, chữ thường, dạng mệnh lệnh (add, fix, không phải added, fixed).
+
+| Loại | Khi nào | Ví dụ |
+|---|---|---|
+| `feat` | thêm tính năng | `feat: add student search` |
+| `fix` | sửa lỗi | `fix: wrong average when list is empty` |
+| `docs` | tài liệu | `docs: update README setup steps` |
+| `refactor` | sửa cấu trúc, không đổi hành vi | `refactor: split utils into modules` |
+| `test` | thêm, sửa test | `test: add cases for grade calculator` |
+| `chore` | việc lặt vặt | `chore: add .gitignore` |
+
+Quy tắc: **mỗi commit một việc**. Commit "update code" hay "fix bug" không nói lên gì, người review sẽ đánh giá thấp.
+::task
+Trong `~/code/hoc-js`: chạy `git init`, rồi `git status` và đọc các dòng nó in ra.
+::task
+Tạo file `.gitignore` chứa 4 dòng ở trên. Commit nó với message `chore: add gitignore`.
+::task
+Commit `hello.js` và `package.json` (từ bài 0-5) với message `feat: add hello world script`.
+::task
+Sửa `hello.js` thêm một dòng. Xem thay đổi bằng `git diff`, add, xem lại bằng `git diff --staged`, rồi commit với message hợp lý.
+::task
+Chạy `git log --oneline`: thấy 3 commit của bạn.
+::cmd 1 | Khởi tạo repo
+::prompt
+Biến thư mục hiện tại thành một Git repository.
+::answer
+git init
+::hint init là viết tắt của initialize, khởi tạo.
+::cmd 2 | Xem trạng thái
+::prompt
+Xem file nào mới, file nào đã sửa, file nào sắp được commit.
+::answer
+git status
+::hint Lệnh bạn nên gõ nhiều nhất.
+::cmd 3 | Add tất cả
+::prompt
+Đưa **mọi** thay đổi trong thư mục hiện tại vào vùng chờ.
+::answer
+git add .
+git add -A
+git add --all
+::hint git add cộng ký hiệu thư mục hiện tại.
+::cmd 4 | Commit
+::prompt
+Commit những gì đang ở vùng chờ với message `feat: add student list`.
+::answer
+git commit -m "feat: add student list"
+::regex ^git commit -m "feat: add student list"$
+::hint git commit, tuỳ chọn -m, rồi message trong dấu nháy.
+::cmd 5 | Lịch sử gọn
+::prompt
+Xem lịch sử commit, mỗi commit nằm trên một dòng.
+::answer
+git log --oneline
+::hint git log cộng một tuỳ chọn có nghĩa là "một dòng".
+::cmd 6 | Xem thay đổi đã add
+::prompt
+Xem những thay đổi **đã add** vào vùng chờ, chuẩn bị commit.
+::answer
+git diff --staged
+git diff --cached
+::hint git diff không tuỳ chọn chỉ hiện thay đổi chưa add.
+::quiz
+::q Bạn vừa tạo file `app.js`. `git status` xếp nó vào mục nào?
++ Untracked files
+- Changes to be committed
+- Changes not staged for commit
+- Working tree clean
+::why
+File mới chưa từng add là untracked: Git chưa theo dõi.
+::q File nào **không** được đưa lên Git?
+- `package.json`
+- `src/index.js`
++ `.env` chứa mật khẩu database
+- `README.md`
+::why
+`.env` chứa bí mật. Chỉ commit file `.env.example` có tên biến, không có giá trị thật.
+::q Commit message nào tốt nhất?
+- `update`
+- `Fixed some bugs!!!`
++ `fix: average is NaN when score list is empty`
+- `code mới`
+::why
+Có loại (`fix`), nói rõ sửa lỗi gì. Người đọc lịch sử không cần mở code cũng hiểu.
+::q `git diff` (không tuỳ chọn) hiện gì?
++ Thay đổi chưa add
+- Thay đổi đã add
+- Lịch sử commit
+- Khác biệt với GitHub
+::why
+Muốn xem phần đã add thì dùng `git diff --staged`.
+::q Lỡ commit `.env` có mật khẩu lên GitHub, rồi commit tiếp lần sau xoá file đó. Mật khẩu đã an toàn chưa?
+- An toàn, vì file đã bị xoá
++ Chưa, vì lịch sử commit vẫn chứa file đó; phải đổi mật khẩu ngay
+- An toàn nếu repo private
+- An toàn sau 24 giờ
+::why
+Git giữ mọi phiên bản. Xử lý đúng: coi như mật khẩu đã lộ, đổi ngay mật khẩu hoặc khoá.
+::q Đang xem `git log`, thoát bằng phím nào?
+- Esc
+- Ctrl+X
++ q
+- Enter
+::why
+Git hiện log qua trình xem trang (pager); q là quit.
+::iv
+::q Một commit message tốt trông thế nào? Bạn chia commit theo nguyên tắc gì?
+::a
+Message tốt: ngắn (khoảng 50 ký tự), dạng mệnh lệnh, nói **làm gì** và nếu cần thì **vì sao**. Nhiều team dùng Conventional Commits: `feat: add product search`, `fix: handle empty cart total`.
+
+Nguyên tắc chia: **mỗi commit một thay đổi có ý nghĩa** (atomic commit), build và test vẫn chạy được sau mỗi commit. Không gộp sửa lỗi với thêm tính năng với định dạng code vào cùng một commit. Commit nhỏ giúp review dễ, và khi cần `revert` thì chỉ gỡ đúng một việc.
+::q .gitignore dùng làm gì? Dự án Node.js nên ignore những gì?
+::a
+`.gitignore` liệt kê file, thư mục Git sẽ bỏ qua, không theo dõi.
+
+Dự án Node.js: `node_modules/` (thư viện tải về, tái tạo được bằng `npm install`), `.env` và file chứa bí mật, thư mục build như `dist/`, `build/`, `.next/`, file log, file của hệ điều hành và editor (`.DS_Store`, `.vscode/` tuỳ team). Nên commit file `.env.example` để người khác biết cần những biến môi trường nào.
+::terms
+untracked | chưa theo dõi | File mới Git chưa quản lý.
+staged | đã đưa vào vùng chờ |
+working tree clean | không còn thay đổi chưa lưu |
+diff | khác biệt | So sánh hai phiên bản.
+ignore | bỏ qua |
+atomic commit | commit nguyên tử | Mỗi commit đúng một việc.
+message | lời nhắn |
+
+::lesson 1-3
+::title Quay lại quá khứ: restore, amend, revert, reset
+::min 90
+::intro
+Ai cũng có lúc sửa hỏng code, commit nhầm, quên file. Biết cách quay lại an toàn là điều khiến bạn bình tĩnh khi làm việc, và câu "reset khác revert thế nào" là câu phỏng vấn rất phổ biến.
+::section Bỏ thay đổi chưa commit
+```
+$ git restore app.js            # bỏ mọi sửa đổi chưa add của app.js, về bản commit gần nhất
+$ git restore --staged app.js   # rút app.js ra khỏi vùng chờ (thay đổi vẫn còn trong file)
+```
+> `git restore app.js` **xoá thẳng** phần bạn vừa sửa, không hoàn tác được. Chắc chắn rồi hãy chạy.
+::section Sửa commit vừa tạo
+Vừa commit thì phát hiện gõ sai message, hoặc quên một file:
+```
+$ git commit --amend -m "feat: add student search"   # sửa message commit cuối
+$ git add quen.js
+$ git commit --amend --no-edit                       # nhét thêm file vào commit cuối, giữ message
+```
+`--amend` thay commit cuối bằng một commit mới. **Chỉ dùng khi commit đó chưa push** lên GitHub.
+::section HEAD và cách gọi tên commit
+- **HEAD:** con trỏ "bạn đang ở đây", thường trỏ vào commit mới nhất của nhánh hiện tại.
+- `HEAD~1`: commit ngay trước HEAD. `HEAD~2`: lùi 2 commit.
+- Hoặc gọi bằng hash rút gọn trong `git log --oneline`, ví dụ `9f8e7d6`.
+
+Xem lại code của một commit cũ mà không sửa gì:
+```
+$ git switch --detach 9f8e7d6   # nhảy tới commit cũ để xem
+$ git switch main               # quay về nhánh main
+```
+::section revert: hoàn tác an toàn
+`git revert <hash>` tạo một **commit mới** làm ngược lại commit cũ. Lịch sử giữ nguyên, chỉ thêm một commit "gỡ".
+```
+$ git revert 9f8e7d6
+```
+Dùng khi commit đã **push** và người khác có thể đã kéo về. Đây là cách an toàn khi làm nhóm.
+::section reset: lùi nhánh về quá khứ
+`git reset` dời nhánh về một commit cũ, như thể các commit sau chưa từng có. Ba chế độ:
+
+| Lệnh | Commit bị gỡ | Thay đổi của các commit đó |
+|---|---|---|
+| `git reset --soft HEAD~1` | gỡ | còn nguyên, nằm sẵn trong vùng chờ |
+| `git reset HEAD~1` (mặc định `--mixed`) | gỡ | còn trong file, chưa add |
+| `git reset --hard HEAD~1` | gỡ | **mất hết** |
+
+Quy tắc: **chỉ reset những commit chưa push**. Commit đã push thì dùng `revert`. `--hard` là lệnh nguy hiểm nhất bạn học hôm nay.
+::task
+Trong repo `hoc-js`, sửa lung tung một file, rồi dùng `git restore` để trả nó về như cũ. Kiểm tra bằng `git status`.
+::task
+Tạo commit với message gõ sai chính tả, rồi sửa bằng `git commit --amend -m "..."`. Xem lại bằng `git log --oneline`.
+::task
+Tạo một commit thêm file `tam.js`, rồi gỡ commit đó bằng `git revert`. Xem `git log --oneline`: có thêm commit "Revert ...". Bấm lưu và đóng tab nếu VS Code mở ra để bạn sửa message.
+::task
+Tạo một commit thử, rồi gỡ nó bằng `git reset --soft HEAD~1`. Kiểm tra bằng `git status`: thay đổi vẫn nằm trong vùng chờ.
+::cmd 1 | Bỏ sửa đổi
+::prompt
+Bạn sửa hỏng `index.js` (chưa add). Trả nó về đúng như commit gần nhất.
+::answer
+git restore index.js
+git checkout -- index.js
+::hint Lệnh khôi phục, theo sau là tên file.
+::cmd 2 | Rút khỏi vùng chờ
+::prompt
+Bạn lỡ `git add config.js`. Rút nó ra khỏi vùng chờ nhưng **giữ nguyên** phần đã sửa trong file.
+::answer
+git restore --staged config.js
+git reset config.js
+git reset HEAD config.js
+::hint Lệnh restore cần thêm một tuỳ chọn nói về vùng chờ.
+::cmd 3 | Nhét file quên
+::prompt
+Bạn vừa commit nhưng quên file `style.css`. Bạn đã `git add style.css`. Đưa nó vào commit vừa rồi, **giữ nguyên message**.
+::answer
+git commit --amend --no-edit
+::hint Sửa commit cuối với tuỳ chọn không sửa message.
+::cmd 4 | Hoàn tác commit đã push
+::prompt
+Commit `4e5f6a7` đã push lên GitHub và gây lỗi. Hoàn tác nó một cách an toàn với đồng đội.
+::answer
+git revert 4e5f6a7
+::hint Tạo commit mới làm ngược lại commit cũ.
+::cmd 5 | Gỡ commit, giữ thay đổi
+::prompt
+Gỡ commit cuối cùng (chưa push) nhưng giữ toàn bộ thay đổi của nó trong vùng chờ.
+::answer
+git reset --soft HEAD~1
+git reset --soft HEAD^
+::hint reset với chế độ mềm, lùi về HEAD~1.
+::quiz
+::q Commit đã push lên GitHub và đồng đội đã kéo về. Muốn gỡ nó, dùng lệnh nào?
+- `git reset --hard HEAD~1`
++ `git revert <hash>`
+- `git commit --amend`
+- `git restore .`
+::why
+`revert` thêm commit mới, không viết lại lịch sử nên không làm rối máy đồng đội. `reset` và `amend` viết lại lịch sử.
+::q `git reset --hard HEAD~1` làm gì?
+- Gỡ commit cuối, giữ thay đổi trong vùng chờ
+- Gỡ commit cuối, giữ thay đổi trong file
++ Gỡ commit cuối và xoá luôn mọi thay đổi của nó
+- Tạo commit mới đảo ngược commit cuối
+::why
+`--hard` xoá sạch cả commit lẫn thay đổi trong thư mục làm việc. Dùng hết sức cẩn thận.
+::q `HEAD~2` là gì?
+- Nhánh thứ hai
++ Commit lùi 2 bước so với HEAD
+- Commit thứ hai của repo
+- Hai commit mới nhất
+::why
+Dấu `~n` nghĩa là lùi n commit theo đường cha.
+::q Khi nào **không** nên dùng `git commit --amend`?
+- Khi gõ sai message
+- Khi quên add một file
++ Khi commit đó đã push và người khác đã kéo về
+- Khi commit chưa push
+::why
+`amend` tạo commit mới thay commit cũ. Nếu commit cũ đã chia sẻ, lịch sử của bạn và đồng đội sẽ lệch nhau.
+::q `git restore --staged app.js` làm gì?
+- Xoá file app.js
+- Bỏ mọi sửa đổi của app.js
++ Rút app.js khỏi vùng chờ, phần sửa đổi vẫn còn trong file
+- Commit app.js
+::why
+Nó chỉ đảo ngược lệnh `git add`.
+::iv
+::q git reset và git revert khác nhau thế nào? Khi nào dùng cái nào?
+::a
+- **git revert <commit>:** tạo một commit **mới** có nội dung ngược với commit cũ. Lịch sử không bị viết lại, nên an toàn với commit đã push và nhánh dùng chung.
+- **git reset <commit>:** dời nhánh hiện tại về commit cũ, các commit phía sau biến mất khỏi nhánh (viết lại lịch sử). Ba chế độ: `--soft` giữ thay đổi trong staging, `--mixed` (mặc định) giữ trong thư mục làm việc, `--hard` xoá hết.
+
+Dùng `reset` cho commit **chưa push** trên máy mình (dọn dẹp trước khi đẩy). Dùng `revert` cho commit **đã push**, nhất là trên `main`.
+::q HEAD trong Git là gì?
+::a
+HEAD là con trỏ cho biết bạn đang đứng ở đâu: thường nó trỏ vào nhánh hiện tại, và nhánh trỏ vào commit mới nhất của nhánh đó. Commit mới sẽ được tạo nối tiếp từ HEAD.
+
+Khi bạn nhảy thẳng tới một commit cũ (không qua nhánh), Git ở trạng thái **detached HEAD**: xem code thoải mái, nhưng commit ở đây dễ bị lạc nếu không tạo nhánh mới.
+::terms
+restore | khôi phục |
+amend | sửa lại | Thay commit cuối bằng commit mới.
+revert | hoàn tác bằng commit mới |
+reset | đặt lại, lùi nhánh |
+HEAD | vị trí hiện tại |
+detached HEAD | HEAD tách rời | Đứng ở commit cũ, không thuộc nhánh nào.
+rewrite history | viết lại lịch sử |
+
+::lesson 1-4
+::title Nhánh: branch, switch, merge
+::min 90
+::intro
+Ở công ty, không ai code thẳng lên nhánh `main`. Mỗi tính năng, mỗi lần sửa lỗi là một nhánh riêng. Đây cũng là cách bạn sẽ làm cho mọi bài từ giờ trở đi.
+::section Nhánh là gì?
+**Branch (nhánh)** là một dòng phát triển riêng. Về kỹ thuật, nhánh chỉ là một con trỏ nhẹ, trỏ tới một commit. Tạo nhánh gần như không tốn gì.
+```
+main:          A---B---C
+                        \
+feature/login:           D---E
+```
+Bạn làm `D`, `E` trên `feature/login`. Nhánh `main` vẫn chạy ổn ở `C`. Xong việc thì gộp (merge) `feature/login` vào `main`.
+::section Các lệnh nhánh
+```
+$ git branch                      # liệt kê nhánh, dấu * là nhánh hiện tại
+$ git switch -c feature/login     # tạo nhánh mới và chuyển sang
+$ git switch main                 # chuyển về main
+$ git merge feature/login         # gộp feature/login VÀO nhánh đang đứng
+$ git branch -d feature/login     # xoá nhánh đã merge
+$ git log --oneline --graph --all # xem cây nhánh
+```
+Lưu ý thứ tự khi merge: **đứng ở nhánh nhận**, rồi merge nhánh kia vào. Muốn đưa tính năng vào `main` thì `git switch main` trước, rồi `git merge feature/login`.
+
+Đặt tên nhánh theo việc: `feature/student-search`, `fix/empty-average`, `docs/readme`. Viết thường, nối bằng dấu gạch ngang.
+::section Fast-forward và merge commit
+**Fast-forward:** nếu `main` không có commit mới nào từ lúc tách nhánh, Git chỉ việc dời con trỏ `main` lên phía trước. Lịch sử là một đường thẳng.
+```
+Trước:  main: A---B          feature: A---B---C---D
+Sau:    main: A---B---C---D
+```
+**Merge commit (3-way merge):** nếu cả hai nhánh đều có commit mới, Git tạo một commit gộp có hai cha.
+```
+main:     A---B---E-------M
+               \         /
+feature:        C---D---'
+```
+Muốn luôn tạo merge commit để thấy rõ "ở đây có một tính năng được gộp" thì dùng `git merge --no-ff feature/login`.
+::task
+Trong `hoc-js`: tạo nhánh `feature/greeting` bằng `git switch -c`, thêm file `greeting.js`, commit.
+::task
+Về `main` (`git switch main`): thấy `greeting.js` biến mất. Quay lại nhánh feature: file xuất hiện lại. Đây là cách nhánh hoạt động.
+::task
+Từ `main`, merge `feature/greeting` vào. Xem `git log --oneline --graph --all`, rồi xoá nhánh bằng `git branch -d`.
+::task
+Tạo nhánh `feature/a`, commit một thay đổi. Về `main`, commit một thay đổi khác ở **file khác**. Merge `feature/a` vào `main`: lần này Git tạo merge commit. Xem lại bằng `--graph`.
+::cmd 1 | Tạo và chuyển nhánh
+::prompt
+Tạo nhánh mới tên `feature/search` và chuyển sang nó ngay, trong một lệnh.
+::answer
+git switch -c feature/search
+git checkout -b feature/search
+::hint switch cộng tuỳ chọn create.
+::cmd 2 | Liệt kê nhánh
+::prompt
+Xem danh sách các nhánh trên máy và nhánh đang đứng.
+::answer
+git branch
+::hint Lệnh ngắn, đúng tên khái niệm.
+::cmd 3 | Gộp nhánh
+::prompt
+Bạn đang ở `main`. Gộp nhánh `feature/search` vào `main`.
+::answer
+git merge feature/search
+::hint Đứng ở nhánh nhận, gọi merge với tên nhánh kia.
+::cmd 4 | Xoá nhánh đã gộp
+::prompt
+Xoá nhánh `feature/search` (đã merge xong).
+::answer
+git branch -d feature/search
+::hint git branch với tuỳ chọn delete viết thường.
+::cmd 5 | Xem cây nhánh
+::prompt
+Xem lịch sử dạng một dòng, có vẽ cây, gồm mọi nhánh.
+::answer
+git log --oneline --graph --all
+git log --graph --oneline --all
+git log --all --oneline --graph
+git log --all --graph --oneline
+::hint git log cộng ba tuỳ chọn: oneline, graph, all.
+::quiz
+::q Muốn đưa nhánh `fix/total` vào `main`, làm thế nào?
+- Đứng ở `fix/total`, chạy `git merge main`
++ Đứng ở `main`, chạy `git merge fix/total`
+- Chạy `git branch -d main`
+- Chạy `git switch fix/total main`
+::why
+Merge luôn gộp nhánh được nêu tên **vào nhánh đang đứng**.
+::q Fast-forward merge xảy ra khi nào?
++ Nhánh nhận không có commit mới nào từ lúc tách nhánh
+- Hai nhánh sửa cùng một dòng
+- Luôn luôn xảy ra
+- Khi dùng `--no-ff`
+::why
+Không có gì để gộp, Git chỉ dời con trỏ lên trước. `--no-ff` thì ngược lại, ép tạo merge commit.
+::q Tên nhánh nào hợp lý nhất?
+- `nhanh-moi-cua-thanh-2`
+- `Fix`
++ `fix/login-empty-password`
+- `test123`
+::why
+Có loại việc và mô tả ngắn, người khác nhìn tên là biết nhánh làm gì.
+::q Tạo nhánh có tốn nhiều dung lượng không?
+- Có, Git sao chép cả dự án
++ Không, nhánh chỉ là một con trỏ tới commit
+- Tuỳ dự án lớn hay nhỏ
+- Có, mỗi nhánh là một thư mục mới
+::why
+Vì nhẹ nên dân chuyên tạo nhánh cho cả việc nhỏ nhất.
+::q Merge commit khác commit thường ở điểm nào?
+- Không có message
++ Có hai commit cha
+- Không chứa thay đổi nào
+- Chỉ tạo được trên GitHub
+::why
+Nó nối hai dòng lịch sử lại với nhau.
+::iv
+::q Branch trong Git là gì? Vì sao nên làm việc trên nhánh riêng?
+::a
+Branch là một dòng phát triển độc lập; về kỹ thuật chỉ là con trỏ nhẹ tới một commit, nên tạo và chuyển nhánh rất nhanh.
+
+Làm trên nhánh riêng giúp: `main` luôn ở trạng thái chạy được; nhiều người làm nhiều tính năng song song không giẫm chân nhau; có thể mở Pull Request để review trước khi gộp; tính năng dở dang hay thử nghiệm hỏng thì bỏ nhánh, không ảnh hưởng ai.
+::q Fast-forward merge và merge commit khác nhau thế nào?
+::a
+- **Fast-forward:** nhánh nhận không có commit mới kể từ lúc tách, Git chỉ dời con trỏ nhánh nhận lên commit mới nhất của nhánh kia. Lịch sử thẳng, không có commit gộp.
+- **Merge commit (three-way merge):** cả hai nhánh đều có commit mới, Git so sánh với tổ tiên chung, tạo một commit gộp có hai cha.
+
+Có thể ép tạo merge commit bằng `--no-ff` để giữ dấu vết rằng một nhóm commit thuộc về một tính năng.
+::terms
+branch | nhánh |
+merge | gộp nhánh |
+fast-forward | tua tới | Chỉ dời con trỏ, không tạo commit gộp.
+merge commit | commit gộp | Có hai commit cha.
+feature | tính năng |
+switch | chuyển |
+
+::lesson 1-5
+::title Xử lý xung đột (conflict)
+::min 70
+::intro
+Làm nhóm thì sớm muộn cũng gặp conflict. Người mới hay hoảng và nhờ AI, rồi vô tình xoá mất code của đồng đội. Thật ra giải quyết conflict là một việc có quy trình rõ ràng.
+::section Khi nào có conflict?
+Khi hai nhánh **cùng sửa một chỗ trong cùng một file** theo hai cách khác nhau, Git không biết giữ bản nào nên dừng lại hỏi bạn. Sửa ở hai file khác nhau, hoặc hai đoạn cách xa nhau trong một file, thì Git tự gộp được.
+```
+$ git merge feature/price
+Auto-merging cart.js
+CONFLICT (content): Merge conflict in cart.js
+Automatic merge failed; fix conflicts and then commit the result.
+```
+::section Đọc dấu xung đột
+Git chèn dấu vào file để chỉ chỗ xung đột:
+```
+function shipFee(total) {
+<<<<<<< HEAD
+  return total > 500000 ? 0 : 30000;
+=======
+  return total >= 300000 ? 0 : 25000;
+>>>>>>> feature/price
+}
+```
+- Giữa `<<<<<<< HEAD` và `=======`: phiên bản của **nhánh bạn đang đứng** (current).
+- Giữa `=======` và `>>>>>>> feature/price`: phiên bản của **nhánh đang merge vào** (incoming).
+::section Quy trình giải quyết
+1. `git status` xem file nào đang xung đột (mục **both modified**).
+2. Mở file. Với từng chỗ có dấu: **đọc hiểu cả hai bản**, quyết định giữ bản nào, hay kết hợp cả hai. Nếu không chắc logic đúng, **hỏi người viết nhánh kia**, đừng đoán.
+3. Xoá hết các dòng `<<<<<<<`, `=======`, `>>>>>>>`.
+4. Chạy thử code hoặc chạy test.
+5. `git add cart.js` để báo đã xử lý xong.
+6. `git commit` (Git tự điền sẵn message "Merge branch…").
+
+VS Code hiện sẵn các nút **Accept Current Change**, **Accept Incoming Change**, **Accept Both Changes** ngay trên chỗ xung đột. Bấm nút thì nhanh, nhưng vẫn phải đọc hiểu trước khi bấm.
+
+Muốn huỷ cả lần merge, trở về như trước khi merge:
+```
+$ git merge --abort
+```
+::section Phòng tránh xung đột
+- Kéo code mới nhất về thường xuyên.
+- Nhánh sống ngắn, Pull Request nhỏ, merge sớm.
+- Báo trước với nhóm nếu định sửa lớn một file nhiều người dùng.
+- Không định dạng lại (format) cả file nếu không cần: đổi hàng trăm dòng chỉ vì khoảng trắng sẽ gây xung đột khắp nơi.
+::task
+Trong `hoc-js`, tạo file `phi.js` có dòng `const phiShip = 30000;`, commit trên `main`.
+::task
+Tạo nhánh `feature/phi-moi`, sửa dòng đó thành `const phiShip = 25000;`, commit.
+::task
+Về `main`, sửa **cùng dòng** thành `const phiShip = 20000;`, commit. Merge `feature/phi-moi` vào `main`: bạn sẽ gặp conflict.
+::task
+Đọc dấu xung đột trong VS Code, chọn giữ `25000`, xoá hết dấu, `git add phi.js`, `git commit`. Xem `git log --oneline --graph`.
+::task
+Làm lại tình huống tương tự lần nữa, nhưng lần này huỷ merge bằng `git merge --abort` và kiểm tra bằng `git status`.
+::cmd 1 | Huỷ merge
+::prompt
+Đang merge thì gặp conflict rối quá. Huỷ toàn bộ lần merge này, trở về trạng thái trước khi merge.
+::answer
+git merge --abort
+::hint merge với tuỳ chọn có nghĩa là "huỷ bỏ".
+::cmd 2 | Đánh dấu đã giải quyết
+::prompt
+Bạn đã sửa xong xung đột trong `cart.js` và xoá hết dấu. Báo cho Git biết file này đã được giải quyết.
+::answer
+git add cart.js
+::hint Cùng lệnh bạn dùng để đưa file vào vùng chờ.
+::quiz
+::q Trong khối xung đột, phần giữa `<<<<<<< HEAD` và `=======` là gì?
++ Phiên bản của nhánh bạn đang đứng
+- Phiên bản của nhánh đang merge vào
+- Phiên bản gốc trước khi tách nhánh
+- Code bị xoá
+::why
+HEAD là nơi bạn đang đứng, tức nhánh hiện tại (current).
+::q Hai nhánh sửa hai file khác nhau. Merge có bị conflict không?
+- Có, luôn luôn
++ Không, Git tự gộp được
+- Có, nếu file cùng thư mục
+- Chỉ khi dùng `--no-ff`
+::why
+Conflict chỉ xảy ra khi hai bên sửa cùng một chỗ theo hai cách khác nhau.
+::q Sửa xong conflict, bước tiếp theo đúng là gì?
+- `git merge --abort`
++ Xoá dấu xung đột, chạy thử, `git add` file, rồi `git commit`
+- `git push --force`
+- Xoá nhánh kia
+::why
+`add` báo đã giải quyết, `commit` hoàn tất lần merge.
+::q Không hiểu đoạn code ở bản incoming nên giữ hay bỏ. Nên làm gì?
+- Giữ bản của mình cho nhanh
+- Giữ cả hai đoạn
++ Hỏi người viết đoạn đó
+- Nhờ AI chọn
+::why
+Giải quyết conflict sai là lỗi kinh điển làm mất code của đồng đội. Không chắc thì hỏi.
+::q Thói quen nào **làm tăng** xung đột?
+- Kéo code về thường xuyên
+- Pull Request nhỏ
++ Format lại toàn bộ file dù chỉ sửa một hàm
+- Merge sớm
+::why
+Format cả file làm hàng trăm dòng thay đổi, đụng chạm với mọi người đang sửa file đó.
+::iv
+::q Bạn xử lý merge conflict thế nào?
+::a
+1. `git status` xem file nào bị xung đột.
+2. Mở từng file, đọc phần giữa các dấu: `<<<<<<< HEAD` đến `=======` là bản của nhánh hiện tại, `=======` đến `>>>>>>>` là bản của nhánh được merge vào.
+3. Hiểu ý định của cả hai thay đổi rồi quyết định giữ một bên hay kết hợp; nếu không chắc thì hỏi tác giả của thay đổi kia.
+4. Xoá dấu xung đột, chạy build và test.
+5. `git add` các file đã xử lý, rồi `git commit` (hoặc `git rebase --continue` nếu đang rebase).
+
+Cách phòng: nhánh ngắn, PR nhỏ, kéo `main` về thường xuyên, tránh format lại cả file.
+::terms
+conflict | xung đột |
+current change | thay đổi hiện tại | Bản của nhánh đang đứng.
+incoming change | thay đổi đến | Bản của nhánh đang được merge vào.
+resolve | giải quyết |
+abort | huỷ bỏ |
+both modified | cả hai cùng sửa |
+
+::lesson 1-6
+::title GitHub: remote, push, pull, clone
+::min 90
+::intro
+Đưa code lên GitHub để làm việc nhóm, để không mất code khi hỏng máy, và để nhà tuyển dụng xem. Hồ sơ GitHub có commit đều đặn là một điểm cộng thật khi xin việc.
+::section Remote là gì?
+**Remote** là một bản sao của repo nằm ở nơi khác, thường là trên GitHub. Tên mặc định của remote chính là **origin**.
+```
+Máy bạn (local)  --push-->  GitHub (origin)
+                 <--pull--
+```
+- **push:** đẩy commit từ máy lên remote.
+- **fetch:** tải commit mới từ remote về, **chưa** gộp vào code của bạn.
+- **pull:** fetch rồi gộp luôn, tức là `fetch` cộng `merge`.
+- **clone:** tải toàn bộ một repo về máy lần đầu.
+::section Đẩy repo có sẵn lên GitHub
+1. Vào github.com → **New repository** → tên `hoc-js` → **không** tick "Add a README" (vì repo trên máy đã có sẵn).
+2. GitHub cho đường dẫn dạng `https://github.com/pngthanh/hoc-js.git`. Trong Git Bash:
+```
+$ git remote add origin https://github.com/pngthanh/hoc-js.git
+$ git remote -v                  # kiểm tra remote đã thêm
+$ git push -u origin main        # đẩy main lên, -u để lần sau chỉ cần gõ git push
+```
+Lần đầu push, Windows mở cửa sổ **Git Credential Manager** để bạn đăng nhập GitHub qua trình duyệt. Đăng nhập một lần là máy nhớ.
+
+Từ lần sau, sau mỗi lần commit chỉ cần:
+```
+$ git push
+```
+::section Kéo về và clone
+```
+$ git pull                                      # kéo thay đổi mới về nhánh hiện tại
+$ git fetch                                     # chỉ tải về để xem, chưa gộp
+$ git clone https://github.com/pngthanh/hoc-js.git   # tải repo về máy khác
+```
+Ngày đầu thực tập, việc đầu tiên thường là `git clone` dự án của công ty, rồi `npm install`.
+
+Thói quen buổi sáng khi làm nhóm: `git switch main` rồi `git pull` để có code mới nhất, sau đó mới tạo nhánh làm việc.
+::section README.md
+File `README.md` hiện ở trang chủ repo, viết bằng **Markdown**. README tốt có: dự án làm gì, cách cài (`npm install`), cách chạy, công nghệ dùng, ảnh chụp màn hình. Nhà tuyển dụng đọc README trước khi đọc code.
+```
+# Học JavaScript
+
+Bài tập tự học JavaScript nền tảng.
+
+## Cách chạy
+npm install
+node hello.js
+```
+::task
+Tạo repo **hoc-js** trên GitHub (Public, không tick README).
+::task
+Thêm remote, chạy `git remote -v` để kiểm tra, rồi `git push -u origin main`. Đăng nhập Git Credential Manager nếu được hỏi.
+::task
+Mở trang repo trên GitHub, thấy các file và commit của bạn. Bấm vào số commit để xem lịch sử.
+::task
+Viết `README.md` cho `hoc-js` (mô tả, cách chạy), commit với message `docs: add README` và `git push`.
+::task
+Sửa README ngay trên web GitHub (biểu tượng cây bút), commit trên web. Về máy chạy `git pull` để kéo thay đổi đó về.
+::task
+Clone chính repo đó sang một thư mục khác: `cd ~` rồi `git clone https://github.com/pngthanh/hoc-js.git hoc-js-ban-sao`. Xong thì xoá thư mục bản sao bằng `rm -rf hoc-js-ban-sao`.
+::cmd 1 | Thêm remote
+::prompt
+Thêm remote tên `origin` trỏ tới `https://github.com/pngthanh/hoc-js.git`.
+::answer
+git remote add origin https://github.com/pngthanh/hoc-js.git
+::hint git remote add, tên remote, rồi đường dẫn.
+::cmd 2 | Push lần đầu
+::prompt
+Đẩy nhánh `main` lên `origin` lần đầu, và ghi nhớ liên kết để lần sau chỉ cần `git push`.
+::answer
+git push -u origin main
+git push --set-upstream origin main
+::hint Tuỳ chọn -u (set upstream) rồi tên remote và tên nhánh.
+::cmd 3 | Kiểm tra remote
+::prompt
+Xem danh sách remote và đường dẫn của chúng.
+::answer
+git remote -v
+::hint git remote với tuỳ chọn verbose.
+::cmd 4 | Clone
+::prompt
+Tải repo `https://github.com/pngthanh/personal-hub.git` về máy.
+::answer
+git clone https://github.com/pngthanh/personal-hub.git
+::hint git clone cộng đường dẫn repo.
+::cmd 5 | Kéo code mới
+::prompt
+Kéo các commit mới từ remote về và gộp vào nhánh hiện tại.
+::answer
+git pull
+git pull origin main
+::hint Ngược lại với push.
+::quiz
+::q `git pull` tương đương với?
+- `git push` rồi `git fetch`
++ `git fetch` rồi `git merge`
+- `git clone`
+- `git commit` rồi `git push`
+::why
+pull = fetch (tải về) + merge (gộp vào nhánh hiện tại).
+::q `origin` là gì?
+- Nhánh chính
+- Commit đầu tiên
++ Tên mặc định của remote chính
+- Tên người tạo repo
+::why
+Khi clone, Git tự đặt tên remote là origin.
+::q Tạo repo trên GitHub để đẩy một repo **đã có sẵn** trên máy. Có nên tick "Add a README"?
+- Có, luôn luôn
++ Không, vì GitHub sẽ tạo một commit mà máy bạn chưa có, lần push đầu dễ bị từ chối
+- Không quan trọng
+- Bắt buộc phải tick
+::why
+Lúc đó lịch sử hai bên khác nhau. Không tick thì repo GitHub trống, push thẳng lên là xong.
+::q Ý nghĩa của `-u` trong `git push -u origin main`?
+- Cập nhật (update) code
++ Liên kết nhánh main trên máy với origin/main để lần sau chỉ cần `git push`
+- Chỉ đẩy file chưa theo dõi
+- Đẩy ở chế độ ẩn danh
+::why
+`-u` là `--set-upstream`.
+::q Bắt đầu một ngày làm việc nhóm, nên làm gì trước khi tạo nhánh mới?
+- `git push --force`
++ `git switch main` rồi `git pull`
+- Xoá repo, clone lại
+- `git reset --hard`
+::why
+Tạo nhánh từ main mới nhất giúp giảm xung đột về sau.
+::iv
+::q git fetch và git pull khác nhau thế nào?
+::a
+- **git fetch:** tải commit, nhánh mới từ remote về máy (cập nhật `origin/main`…) nhưng **không** đụng vào nhánh và file bạn đang làm. An toàn, dùng để xem trước có gì mới.
+- **git pull:** fetch rồi gộp luôn vào nhánh hiện tại (mặc định bằng merge, hoặc rebase nếu dùng `--rebase` hay đã cấu hình).
+
+Khi không chắc thay đổi trên remote có gây xung đột không, fetch trước, xem `git log origin/main`, rồi mới merge.
+::q Một ngày làm việc với Git ở công ty của bạn diễn ra thế nào?
+::a
+1. `git switch main` và `git pull` để có code mới nhất.
+2. `git switch -c feature/ten-task` tạo nhánh cho task.
+3. Code, commit nhỏ và thường xuyên với message rõ ràng.
+4. `git push -u origin feature/ten-task`, mở Pull Request trên GitHub, mô tả làm gì và cách test.
+5. Sửa theo review, push thêm commit vào cùng nhánh.
+6. Được approve và CI chạy qua thì merge; xoá nhánh; về `main` và `pull`.
+::terms
+remote | kho từ xa | Bản repo ở nơi khác, như GitHub.
+origin | tên remote mặc định |
+push | đẩy lên |
+pull | kéo về và gộp |
+fetch | tải về (chưa gộp) |
+clone | sao chép repo về máy |
+upstream | nhánh theo dõi trên remote |
+credential | thông tin đăng nhập |
+markdown | ngôn ngữ đánh dấu | Cách viết README.
+
+::lesson 1-7
+::title Làm việc nhóm: pull request, stash, rebase
+::min 100
+::intro
+Bài cuối của Ga Git: quy trình làm việc thật ở công ty. Hết bài này, mọi bài thực hành trên máy bạn đều làm trên nhánh và gộp qua Pull Request, để quen tay trước khi đi thực tập.
+::section GitHub Flow
+Quy trình phổ biến nhất ở các công ty vừa và nhỏ:
+1. `main` **luôn** chạy được.
+2. Mỗi task một nhánh, tách từ `main` mới nhất.
+3. Push nhánh lên và mở **Pull Request (PR)**.
+4. Đồng đội **review**, hệ thống CI tự chạy test.
+5. Sửa theo góp ý, push thêm vào cùng nhánh, PR tự cập nhật.
+6. Được duyệt (approve) thì merge vào `main`, xoá nhánh.
+```
+$ git switch main && git pull
+$ git switch -c feature/student-search
+# ... code, commit ...
+$ git push -u origin feature/student-search
+```
+Sau lệnh push, GitHub hiện nút **Compare & pull request**.
+::section Viết một Pull Request tốt
+- **Tiêu đề:** giống commit message, ví dụ `feat: search students by name`.
+- **Mô tả:** làm gì, vì sao, **cách test**, ảnh chụp nếu có giao diện, việc còn dở.
+- **Nhỏ:** dưới khoảng 300 dòng thay đổi thì người review đọc kỹ được. PR 2000 dòng thường bị duyệt qua loa hoặc bị trả về.
+
+Khi nhận góp ý: đừng tự ái. Trả lời từng góp ý, sửa xong thì ghi "đã sửa ở commit abc123". Không đồng ý thì giải thích lý do một cách lịch sự. Người review giỏi là người giúp bạn lên trình nhanh nhất.
+::section stash: cất tạm thay đổi
+Đang code dở thì cần chuyển nhánh gấp để sửa lỗi:
+```
+$ git stash          # cất tạm mọi thay đổi chưa commit, thư mục sạch trở lại
+$ git switch main    # đi làm việc khác
+$ git switch feature/student-search
+$ git stash pop      # lấy lại phần đã cất
+$ git stash list     # xem các lần đã cất
+```
+::section rebase: lịch sử thẳng hàng
+Trong lúc bạn làm nhánh, `main` có thêm commit mới. Hai cách cập nhật nhánh của bạn:
+- `git merge main`: tạo merge commit, lịch sử có nhánh rẽ.
+- `git rebase main`: nhấc các commit của bạn lên **đặt lại ở đầu** `main` mới nhất. Lịch sử thẳng như thể bạn bắt đầu làm từ `main` mới.
+```
+Trước:   main: A---B---E          feature: A---B---C---D
+Sau rebase:  main: A---B---E      feature: A---B---E---C'---D'
+```
+`C'`, `D'` là commit **mới** (hash khác) có cùng nội dung với `C`, `D`.
+
+> **Quy tắc vàng:** không rebase nhánh mà người khác đang dùng chung (như `main`). Rebase viết lại lịch sử, đồng đội sẽ bị lệch. Chỉ rebase nhánh của riêng bạn.
+
+Rebase cũng có thể gặp conflict: giải quyết như bài trước, rồi `git add` và `git rebase --continue` (hoặc `git rebase --abort` để huỷ).
+
+| | merge | rebase |
+|---|---|---|
+| Lịch sử | giữ nguyên, có merge commit | viết lại, thẳng hàng |
+| An toàn với nhánh chung | an toàn | không dùng |
+| Khi nào | gộp PR vào main | cập nhật nhánh riêng của mình |
+::task
+Trong `hoc-js`: `git switch main`, `git pull`, rồi tạo nhánh `feature/readme-detail`.
+::task
+Thêm mục "Mục tiêu học" vào README, commit, rồi `git push -u origin feature/readme-detail`.
+::task
+Trên GitHub, mở **Pull Request** với tiêu đề và mô tả theo đúng mẫu ở trên. Tự đọc lại tab **Files changed** như một người review.
+::task
+Merge PR trên GitHub (Merge pull request), bấm Delete branch. Về máy: `git switch main`, `git pull`, rồi `git branch -d feature/readme-detail`.
+::task
+Luyện stash: sửa một file trên một nhánh, `git stash`, chuyển sang `main`, quay lại, `git stash pop`.
+::task
+Từ giờ, **mọi bài thực hành trên máy** của Ga 2 trở đi đều làm trên nhánh riêng và gộp vào `main` qua Pull Request, giống ở công ty.
+::cmd 1 | Cất tạm
+::prompt
+Cất tạm mọi thay đổi chưa commit để chuyển nhánh.
+::answer
+git stash
+git stash push
+::hint Một từ tiếng Anh nghĩa là cất giấu.
+::cmd 2 | Lấy lại phần đã cất
+::prompt
+Lấy lại phần thay đổi bạn vừa cất tạm và xoá nó khỏi danh sách cất.
+::answer
+git stash pop
+::hint stash cộng một từ nghĩa là "bật ra".
+::cmd 3 | Đẩy nhánh mới
+::prompt
+Đẩy nhánh mới `feature/login` lên `origin` lần đầu và liên kết theo dõi.
+::answer
+git push -u origin feature/login
+git push --set-upstream origin feature/login
+::hint Giống push main lần đầu, chỉ đổi tên nhánh.
+::cmd 4 | Rebase lên main
+::prompt
+Bạn đang ở nhánh riêng `feature/login`. Đặt lại các commit của nhánh lên đầu `main` (trên máy đã là bản mới nhất).
+::answer
+git rebase main
+::hint rebase cộng tên nhánh làm nền mới.
+::cmd 5 | Tiếp tục rebase
+::prompt
+Đang rebase thì gặp conflict. Bạn đã sửa xong và `git add`. Cho rebase chạy tiếp.
+::answer
+git rebase --continue
+::hint rebase với tuỳ chọn "tiếp tục".
+::quiz
+::q Vì sao không nên rebase nhánh `main` dùng chung?
+- Vì rebase chậm
++ Vì rebase viết lại lịch sử, máy đồng đội sẽ lệch với remote
+- Vì GitHub cấm
+- Vì rebase xoá code
+::why
+Commit sau rebase là commit mới có hash khác. Ai đã có commit cũ sẽ gặp rắc rối khi kéo về.
+::q Pull Request dùng để làm gì?
+- Kéo code về máy
++ Đề nghị gộp một nhánh vào nhánh khác, để đồng đội review trước
+- Xoá nhánh
+- Tạo repo mới
+::why
+PR là nơi thảo luận, review và chạy test tự động trước khi code vào `main`.
+::q Đang code dở trên nhánh A thì phải chuyển gấp sang nhánh B. Nhưng chưa muốn commit. Dùng gì?
+- `git reset --hard`
++ `git stash`
+- `git revert`
+- `git clone`
+::why
+stash cất tạm, lát sau `git stash pop` lấy lại.
+::q PR nào dễ được review kỹ nhất?
++ PR nhỏ, một mục đích, có mô tả cách test
+- PR gộp 3 tính năng, 2500 dòng
+- PR không có mô tả
+- PR có tiêu đề "update"
+::why
+Người review có giới hạn chú ý. PR nhỏ thì đọc kỹ, ra ít lỗi hơn.
+::q Sau `git rebase main`, các commit của bạn thay đổi thế nào?
+- Giữ nguyên hash
++ Thành commit mới với hash mới, đặt sau commit mới nhất của main
+- Bị gộp thành một merge commit
+- Bị xoá
+::why
+Rebase "chơi lại" từng commit lên nền mới, nên hash đổi.
+::iv
+::q Merge và rebase khác nhau thế nào? Khi nào dùng cái nào?
+::a
+Cả hai đều đưa thay đổi của một nhánh vào nhánh khác.
+- **Merge:** giữ nguyên lịch sử, tạo merge commit nối hai nhánh. Không viết lại lịch sử nên an toàn với nhánh dùng chung, nhưng lịch sử có nhiều đường rẽ.
+- **Rebase:** chơi lại các commit của nhánh lên trên đầu nhánh đích, tạo commit mới; lịch sử thẳng, dễ đọc. Vì viết lại lịch sử nên **không rebase nhánh đã chia sẻ**.
+
+Thực tế: dùng `rebase` (hoặc `pull --rebase`) để cập nhật nhánh feature riêng của mình theo `main`; dùng `merge` (hoặc squash merge qua PR) để gộp vào `main`.
+::q Bạn làm gì khi nhận được góp ý review mà bạn không đồng ý?
+::a
+Trước hết đọc kỹ và cố hiểu lý do của người review; nhiều khi họ thấy rủi ro mà mình chưa thấy. Nếu vẫn không đồng ý, trả lời lịch sự kèm lý do cụ thể (hiệu năng, tính dễ đọc, yêu cầu nghiệp vụ, tài liệu hay số liệu). Nếu bàn qua lại hai, ba lượt chưa xong thì nói chuyện trực tiếp hoặc nhờ tech lead quyết. Mục tiêu là code tốt cho dự án, không phải thắng tranh luận.
+::q Pull Request tốt cần có những gì?
+::a
+- Tiêu đề rõ ràng theo quy ước của team.
+- Mô tả: thay đổi gì, vì sao, liên kết tới task hoặc issue, **cách test**, ảnh chụp với thay đổi giao diện, những điểm muốn người review chú ý.
+- Phạm vi nhỏ, một mục đích.
+- Đã tự review, đã chạy test, CI xanh, không còn code debug (console.log thừa), không có file rác hay bí mật.
+::terms
+pull request | yêu cầu gộp code | Viết tắt là PR.
+code review | xem xét code |
+approve | duyệt |
+stash | cất tạm |
+rebase | đặt lại nền |
+squash | gộp nhiều commit thành một |
+CI | tích hợp liên tục | Tự động build và test khi có code mới.

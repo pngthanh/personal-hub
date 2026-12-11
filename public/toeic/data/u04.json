@@ -1,0 +1,1478 @@
+{
+"en": "Entertainment",
+"vi": "Giải trí",
+"goals": [
+"Nói về các hoạt động giải trí và thể loại phim: concert, exhibition, comedy, horror…",
+"Mời, nhận lời và từ chối lời mời: invite, accept, decline, Would you like to…?",
+"Dùng **be going to** để nói kế hoạch và dự đoán.",
+"Biết động từ nào theo sau là **V-ing**, động từ nào là **to V**.",
+"Phát âm các nguyên âm đôi /ɪə/, /eə/, /eɪ/, /aɪ/, /ɔɪ/."
+],
+"vocabIntro": [
+{
+"t": "tip",
+"vi": "Thể loại phim thêm **movie** phía sau: an action movie, a horror movie, a science fiction movie."
+},
+{
+"t": "tip",
+"vi": "Mời lịch sự: **Would you like to + V?** Nhận lời: I'd love to! Từ chối: I'm sorry, I can't…"
+}
+],
+"vocab": [
+{
+"w": "cultural",
+"pos": "adj",
+"ipa": "/ˈkʌltʃərəl/",
+"vi": "(thuộc) văn hoá",
+"ex": "Hue has many cultural events.",
+"exVi": "Huế có nhiều sự kiện văn hoá.",
+"ex2": "Hanoi is a cultural city.",
+"ex2Vi": "Hà Nội là một thành phố văn hoá.",
+"tip": "culture (văn hoá) → cultural (thuộc văn hoá)."
+},
+{
+"w": "event",
+"pos": "n",
+"ipa": "/ɪˈvent/",
+"vi": "sự kiện",
+"ex": "The music event starts at 7 p.m.",
+"exVi": "Sự kiện âm nhạc bắt đầu lúc 7 giờ tối.",
+"ex2": "Are you going to the event on Saturday?",
+"ex2Vi": "Bạn có đi sự kiện vào thứ Bảy không?"
+},
+{
+"w": "movie",
+"pos": "n",
+"ipa": "/ˈmuːvi/",
+"vi": "bộ phim",
+"ex": "This movie is very funny.",
+"exVi": "Bộ phim này rất vui.",
+"ex2": "What movie do you want to see?",
+"ex2Vi": "Bạn muốn xem phim gì?",
+"tip": "Anh-Anh hay nói film."
+},
+{
+"w": "play",
+"pos": "n",
+"ipa": "/pleɪ/",
+"vi": "vở kịch",
+"ex": "We are going to see a play at the theater.",
+"exVi": "Chúng tôi sẽ đi xem một vở kịch ở nhà hát.",
+"ex2": "The play lasts two hours.",
+"ex2Vi": "Vở kịch kéo dài hai tiếng.",
+"tip": "play (danh từ) = vở kịch; play (động từ) = chơi."
+},
+{
+"w": "concert",
+"pos": "n",
+"ipa": "/ˈkɑːnsərt/",
+"vi": "buổi hoà nhạc",
+"ex": "The concert is in the park tonight.",
+"exVi": "Tối nay buổi hoà nhạc diễn ra ở công viên.",
+"ex2": "I have two tickets for the concert.",
+"ex2Vi": "Tôi có hai vé xem hoà nhạc."
+},
+{
+"w": "art",
+"pos": "n",
+"ipa": "/ɑːrt/",
+"vi": "nghệ thuật, mỹ thuật",
+"ex": "She loves modern art.",
+"exVi": "Cô ấy rất thích nghệ thuật hiện đại.",
+"ex2": "My brother studies art at university.",
+"ex2Vi": "Anh tôi học mỹ thuật ở đại học."
+},
+{
+"w": "exhibit",
+"pos": "v",
+"ipa": "/ɪɡˈzɪbɪt/",
+"vi": "trưng bày",
+"ex": "The museum is going to exhibit old photos.",
+"exVi": "Bảo tàng sẽ trưng bày những bức ảnh cũ.",
+"ex2": "Many young artists exhibit their paintings here.",
+"ex2Vi": "Nhiều hoạ sĩ trẻ trưng bày tranh ở đây.",
+"tip": "Chữ h câm: ig-ZÍ-bit."
+},
+{
+"w": "exhibition",
+"pos": "n",
+"ipa": "/ˌeksɪˈbɪʃn/",
+"vi": "cuộc triển lãm",
+"ex": "There is a photo exhibition at the museum.",
+"exVi": "Có một cuộc triển lãm ảnh ở bảo tàng.",
+"ex2": "The art exhibition is free on Sundays.",
+"ex2Vi": "Triển lãm nghệ thuật miễn phí vào Chủ nhật.",
+"tip": "exhibit (trưng bày) + -ion → exhibition (cuộc triển lãm)."
+},
+{
+"w": "genre",
+"pos": "n",
+"ipa": "/ˈʒɑːnrə/",
+"vi": "thể loại",
+"ex": "What genre of music do you like?",
+"exVi": "Bạn thích thể loại nhạc nào?",
+"ex2": "Comedy is my favorite movie genre.",
+"ex2Vi": "Hài là thể loại phim tôi thích nhất.",
+"tip": "Đọc kiểu tiếng Pháp: ZHÔN-rờ."
+},
+{
+"w": "classical",
+"pos": "adj",
+"ipa": "/ˈklæsɪkl/",
+"vi": "cổ điển",
+"ex": "My father listens to classical music.",
+"exVi": "Bố tôi nghe nhạc cổ điển.",
+"ex2": "There is a classical concert on Friday.",
+"ex2Vi": "Thứ Sáu có một buổi hoà nhạc cổ điển."
+},
+{
+"w": "action",
+"pos": "n",
+"ipa": "/ˈækʃn/",
+"vi": "(phim) hành động",
+"ex": "I like action movies with fast cars.",
+"exVi": "Tôi thích phim hành động có xe chạy nhanh.",
+"ex2": "This action film is very exciting.",
+"ex2Vi": "Bộ phim hành động này rất hấp dẫn."
+},
+{
+"w": "adventure",
+"pos": "n",
+"ipa": "/ədˈventʃər/",
+"vi": "(phim, truyện) phiêu lưu",
+"ex": "Children love adventure stories.",
+"exVi": "Trẻ con rất thích truyện phiêu lưu.",
+"ex2": "We are going to watch an adventure movie.",
+"ex2Vi": "Chúng tôi sẽ xem một phim phiêu lưu."
+},
+{
+"w": "comedy",
+"pos": "n",
+"ipa": "/ˈkɑːmədi/",
+"vi": "(phim, kịch) hài",
+"ex": "This comedy makes me laugh a lot.",
+"exVi": "Phim hài này làm tôi cười rất nhiều.",
+"ex2": "Let's watch a comedy tonight.",
+"ex2Vi": "Tối nay mình xem phim hài nhé."
+},
+{
+"w": "horror",
+"pos": "n",
+"ipa": "/ˈhɔːrər/",
+"vi": "(phim) kinh dị",
+"ex": "I don't like horror movies. They are scary.",
+"exVi": "Tôi không thích phim kinh dị. Chúng đáng sợ lắm.",
+"ex2": "My brother enjoys watching horror films at night.",
+"ex2Vi": "Anh tôi thích xem phim kinh dị vào ban đêm."
+},
+{
+"w": "romance",
+"pos": "n",
+"ipa": "/ˈroʊmæns/",
+"vi": "(phim, truyện) tình cảm lãng mạn",
+"ex": "She enjoys reading romance novels.",
+"exVi": "Cô ấy thích đọc tiểu thuyết lãng mạn.",
+"ex2": "This movie is a romance about two students.",
+"ex2Vi": "Bộ phim này là chuyện tình lãng mạn về hai sinh viên.",
+"tip": "romantic (tính từ) = lãng mạn."
+},
+{
+"w": "science fiction",
+"pos": "n",
+"ipa": "/ˌsaɪəns ˈfɪkʃn/",
+"vi": "khoa học viễn tưởng",
+"ex": "Star Wars is a famous science fiction movie.",
+"exVi": "Star Wars là một phim khoa học viễn tưởng nổi tiếng.",
+"ex2": "Do you like science fiction books?",
+"ex2Vi": "Bạn có thích sách khoa học viễn tưởng không?",
+"tip": "Viết tắt: sci-fi /ˈsaɪfaɪ/."
+},
+{
+"w": "invite",
+"pos": "v",
+"ipa": "/ɪnˈvaɪt/",
+"vi": "mời",
+"ex": "I want to invite you to my birthday party.",
+"exVi": "Tôi muốn mời bạn đến tiệc sinh nhật của tôi.",
+"ex2": "Let's invite Mai to the concert.",
+"ex2Vi": "Mình mời Mai đi xem hoà nhạc nhé.",
+"tip": "invite sb to sth = mời ai đến đâu. Danh từ: invitation (lời mời)."
+},
+{
+"w": "accept",
+"pos": "v",
+"ipa": "/əkˈsept/",
+"vi": "nhận lời, chấp nhận",
+"ex": "I'm happy to accept your invitation.",
+"exVi": "Tôi rất vui được nhận lời mời của bạn.",
+"ex2": "She is going to accept the offer.",
+"ex2Vi": "Cô ấy sẽ nhận lời đề nghị."
+},
+{
+"w": "decline",
+"pos": "v",
+"ipa": "/dɪˈklaɪn/",
+"vi": "từ chối (lịch sự)",
+"ex": "I'm sorry, but I have to decline your invitation.",
+"exVi": "Xin lỗi, nhưng tôi phải từ chối lời mời của bạn.",
+"ex2": "He is going to decline the offer because he is busy.",
+"ex2Vi": "Anh ấy sẽ từ chối lời đề nghị vì bận.",
+"tip": "accept (nhận lời) ↔ decline (từ chối)."
+}
+],
+"grammar": [
+{
+"id": "g1",
+"en": "To be going to (1)",
+"vi": "Be going to (1): nói về kế hoạch, dự định",
+"blocks": [
+{
+"t": "p",
+"vi": "Dùng **be going to + V (nguyên mẫu)** để nói về **kế hoạch, dự định** đã quyết định từ trước."
+},
+{
+"t": "table",
+"head": [
+"Chủ ngữ",
+"Công thức",
+"Ví dụ"
+],
+"rows": [
+[
+"I",
+"am going to + V",
+"I am going to see a movie."
+],
+[
+"He / She / It",
+"is going to + V",
+"She is going to visit the museum."
+],
+[
+"You / We / They",
+"are going to + V",
+"We are going to have a party."
+]
+]
+},
+{
+"t": "ex",
+"en": "I'm going to invite my friends to the concert.",
+"vi": "Tôi sẽ mời bạn bè đi xem hoà nhạc."
+},
+{
+"t": "ex",
+"en": "They are going to watch a comedy tonight.",
+"vi": "Tối nay họ định xem phim hài."
+},
+{
+"t": "p",
+"vi": "tonight, tomorrow, this weekend, next week / month / year",
+"h": "Dấu hiệu nhận biết"
+},
+{
+"t": "ex",
+"en": "My sister is going to study art next year.",
+"vi": "Năm sau chị tôi định học mỹ thuật."
+},
+{
+"t": "tip",
+"vi": "Khi nói nhanh, going to hay đọc thành **gonna**: I'm gonna… (chỉ dùng khi nói chuyện, không viết trong bài thi)."
+},
+{
+"t": "err",
+"wrong": "I going to see a play.",
+"right": "I am going to see a play.",
+"vi": "Thiếu am."
+},
+{
+"t": "err",
+"wrong": "She is going to watches TV.",
+"right": "She is going to watch TV.",
+"vi": "Sau going to là động từ nguyên mẫu."
+}
+],
+"quiz": [
+{
+"q": "I ___ going to visit the exhibition tomorrow.",
+"o": [
+"am",
+"is",
+"are"
+],
+"a": 0,
+"why": "I → am."
+},
+{
+"q": "We are going to ___ a movie tonight.",
+"o": [
+"watch",
+"watches",
+"watching"
+],
+"a": 0,
+"why": "Sau going to → nguyên mẫu."
+},
+{
+"q": "My parents ___ going to travel next month.",
+"o": [
+"is",
+"are",
+"am"
+],
+"a": 1,
+"why": "My parents số nhiều → are."
+},
+{
+"q": "Lan is going ___ a concert.",
+"o": [
+"to see",
+"see",
+"seeing"
+],
+"a": 0,
+"why": "be going to + V."
+},
+{
+"q": "They ___ buy tickets this weekend.",
+"o": [
+"are going to",
+"going to",
+"is going to"
+],
+"a": 0,
+"why": "They → are going to."
+},
+{
+"q": "He ___ to invite her to the party.",
+"o": [
+"is going",
+"going",
+"goes"
+],
+"a": 0,
+"why": "he → is going to."
+},
+{
+"q": "",
+"o": [
+"She going to sing.",
+"She is going to sing.",
+"She is going sing."
+],
+"a": 1,
+"why": "Đủ 3 phần: is + going to + V.",
+"qvi": "Câu nào đúng?"
+},
+{
+"q": "Next year, I ___ learn the guitar.",
+"o": [
+"am going to",
+"will going to",
+"going to"
+],
+"a": 0,
+"why": "I → am going to."
+},
+{
+"t": "type",
+"q": "I am going ___ watch a horror movie tonight.",
+"ans": "to",
+"why": "be going to + V."
+},
+{
+"t": "type",
+"q": "My friends ___ going to come to the concert.",
+"ans": "are",
+"why": "My friends số nhiều → are."
+},
+{
+"t": "type",
+"q": "She is going to ___ the invitation. (accept)",
+"ans": "accept",
+"why": "Sau going to → nguyên mẫu."
+}
+],
+"bank": {
+"reuse": true,
+"words": [
+"am",
+"is",
+"are",
+"to"
+],
+"items": [
+{
+"s": "I ___ going to buy two concert tickets.",
+"a": "am",
+"vi": "Tôi sẽ mua hai vé xem hoà nhạc."
+},
+{
+"s": "Minh ___ going to invite his cousins.",
+"a": "is",
+"vi": "Minh sẽ mời các anh chị em họ."
+},
+{
+"s": "We are going ___ watch a comedy.",
+"a": "to",
+"vi": "Chúng tôi định xem phim hài."
+},
+{
+"s": "The museum ___ going to exhibit old photos.",
+"a": "is",
+"vi": "Bảo tàng sẽ trưng bày ảnh cũ."
+},
+{
+"s": "My friends ___ going to meet up at 7 p.m.",
+"a": "are",
+"vi": "Bạn bè tôi sẽ gặp nhau lúc 7 giờ tối."
+}
+]
+}
+},
+{
+"id": "g2",
+"en": "To be going to (2)",
+"vi": "Be going to (2): phủ định, câu hỏi, dự đoán",
+"blocks": [
+{
+"t": "table",
+"head": [
+"",
+"Công thức",
+"Ví dụ"
+],
+"rows": [
+[
+"Phủ định",
+"am not / isn't / aren't going to + V",
+"I'm not going to watch TV."
+],
+[
+"Câu hỏi",
+"Am / Is / Are + S + going to + V?",
+"Are you going to come?"
+],
+[
+"Trả lời ngắn",
+"Yes, I am. / No, I'm not.",
+"Is she going to sing? – Yes, she is."
+]
+]
+},
+{
+"t": "ex",
+"en": "We aren't going to see the horror movie. It's too scary.",
+"vi": "Chúng tôi sẽ không xem phim kinh dị đó. Đáng sợ quá."
+},
+{
+"t": "ex",
+"en": "What are you going to do this weekend?",
+"vi": "Cuối tuần này bạn định làm gì?"
+},
+{
+"t": "p",
+"vi": "Dùng be going to khi **nhìn thấy dấu hiệu** ở hiện tại để đoán việc sắp xảy ra.",
+"h": "Dự đoán có căn cứ"
+},
+{
+"t": "ex",
+"en": "Look at the sky! It's going to rain.",
+"vi": "Nhìn trời kìa! Sắp mưa rồi."
+},
+{
+"t": "ex",
+"en": "The concert is going to be great. Everyone loves this band.",
+"vi": "Buổi hoà nhạc chắc chắn sẽ rất hay. Ai cũng thích ban nhạc này."
+},
+{
+"t": "tip",
+"vi": "Câu hỏi rất hay gặp trong bài nghe IIG: **What are you going to do this weekend?**"
+},
+{
+"t": "err",
+"wrong": "Do you going to come?",
+"right": "Are you going to come?",
+"vi": "Dùng am/is/are, không dùng do."
+},
+{
+"t": "err",
+"wrong": "He isn't going to comes.",
+"right": "He isn't going to come.",
+"vi": "Sau going to → nguyên mẫu."
+}
+],
+"quiz": [
+{
+"q": "___ you going to come to the party?",
+"o": [
+"Are",
+"Do",
+"Is"
+],
+"a": 0,
+"why": "you → Are."
+},
+{
+"q": "She ___ going to watch the play. She's busy.",
+"o": [
+"isn't",
+"doesn't",
+"aren't"
+],
+"a": 0,
+"why": "she → isn't."
+},
+{
+"q": "Is he going to accept the invitation? – Yes, he ___.",
+"o": [
+"is",
+"does",
+"will"
+],
+"a": 0,
+"why": "Is…? → Yes, he is."
+},
+{
+"q": "What ___ they going to do tonight?",
+"o": [
+"are",
+"is",
+"do"
+],
+"a": 0,
+"why": "they → are."
+},
+{
+"q": "Look at those dark clouds! It ___ rain.",
+"o": [
+"is going to",
+"going to",
+"is go to"
+],
+"a": 0,
+"why": "Dự đoán có dấu hiệu → is going to."
+},
+{
+"q": "We ___ going to see that movie. It's boring.",
+"o": [
+"aren't",
+"isn't",
+"don't"
+],
+"a": 0,
+"why": "we → aren't."
+},
+{
+"q": "Where ___ you going to meet?",
+"o": [
+"are",
+"do",
+"is"
+],
+"a": 0,
+"why": "you → are."
+},
+{
+"q": "",
+"o": [
+"Is she going to sing?",
+"Does she going to sing?",
+"She is going to sing?"
+],
+"a": 0,
+"why": "Đảo Is lên đầu.",
+"qvi": "Câu hỏi nào đúng?"
+},
+{
+"t": "type",
+"q": "___ you going to watch the concert?",
+"ans": "Are",
+"why": "you → Are."
+},
+{
+"t": "type",
+"q": "I ___ going to decline the invitation. (not)",
+"ans": "am not|'m not",
+"why": "I → am not."
+},
+{
+"t": "type",
+"q": "What are you going to ___ this weekend?",
+"ans": "do",
+"why": "What are you going to do…?"
+}
+],
+"bank": {
+"reuse": false,
+"words": [
+"Are",
+"Is",
+"isn't",
+"aren't",
+"going"
+],
+"items": [
+{
+"s": "___ your friends going to come?",
+"a": "Are",
+"vi": "Bạn của bạn có đến không?"
+},
+{
+"s": "___ it going to rain tomorrow?",
+"a": "Is",
+"vi": "Mai trời có mưa không?"
+},
+{
+"s": "He ___ going to see the movie. He's sick.",
+"a": "isn't",
+"vi": "Anh ấy sẽ không đi xem phim. Anh ấy bị ốm."
+},
+{
+"s": "We ___ going to stay home tonight.",
+"a": "aren't",
+"vi": "Tối nay chúng tôi sẽ không ở nhà."
+},
+{
+"s": "I'm ___ to buy a new guitar.",
+"a": "going",
+"vi": "Tôi định mua một cây đàn guitar mới."
+}
+]
+}
+},
+{
+"id": "g3",
+"en": "Verb + V-ing & Verb + to infinitive",
+"vi": "Động từ + V-ing và động từ + to V",
+"blocks": [
+{
+"t": "p",
+"vi": "Sau một số động từ, động từ thứ hai phải ở dạng **V-ing**; sau một số động từ khác phải là **to + V**."
+},
+{
+"t": "table",
+"head": [
+"+ V-ing",
+"+ to V"
+],
+"rows": [
+[
+"enjoy (thích thú)",
+"want (muốn)"
+],
+[
+"finish (hoàn thành)",
+"would like (muốn — lịch sự)"
+],
+[
+"mind (thấy phiền)",
+"plan (lên kế hoạch)"
+],
+[
+"avoid (tránh)",
+"decide (quyết định)"
+],
+[
+"practice (luyện tập)",
+"hope (hy vọng)"
+]
+]
+},
+{
+"t": "ex",
+"en": "I enjoy watching comedies.",
+"vi": "Tôi thích xem phim hài."
+},
+{
+"t": "ex",
+"en": "She wants to see the exhibition.",
+"vi": "Cô ấy muốn xem triển lãm."
+},
+{
+"t": "ex",
+"en": "Would you like to come to the concert?",
+"vi": "Bạn có muốn đi xem hoà nhạc không?"
+},
+{
+"t": "p",
+"vi": "**like, love, hate** đi được với cả hai: I like reading. = I like to read.",
+"h": "Cả hai đều được"
+},
+{
+"t": "tip",
+"vi": "Mẹo: **want, would like, plan, decide, hope** hướng tới tương lai → **to V**. **enjoy, finish, mind, avoid, practice** → **V-ing**."
+},
+{
+"t": "err",
+"wrong": "I enjoy to watch movies.",
+"right": "I enjoy watching movies.",
+"vi": "enjoy + V-ing."
+},
+{
+"t": "err",
+"wrong": "She wants going to the concert.",
+"right": "She wants to go to the concert.",
+"vi": "want + to V."
+}
+],
+"quiz": [
+{
+"q": "I enjoy ___ action movies.",
+"o": [
+"watching",
+"to watch",
+"watch"
+],
+"a": 0,
+"why": "enjoy + V-ing."
+},
+{
+"q": "Would you like ___ to the cinema?",
+"o": [
+"to come",
+"coming",
+"come"
+],
+"a": 0,
+"why": "would like + to V."
+},
+{
+"q": "She finished ___ the book last night.",
+"o": [
+"reading",
+"to read",
+"read"
+],
+"a": 0,
+"why": "finish + V-ing."
+},
+{
+"q": "We plan ___ the art exhibition.",
+"o": [
+"to visit",
+"visiting",
+"visit"
+],
+"a": 0,
+"why": "plan + to V."
+},
+{
+"q": "Do you mind ___ the window?",
+"o": [
+"opening",
+"to open",
+"open"
+],
+"a": 0,
+"why": "mind + V-ing."
+},
+{
+"q": "He decided ___ the invitation.",
+"o": [
+"to accept",
+"accepting",
+"accept"
+],
+"a": 0,
+"why": "decide + to V."
+},
+{
+"q": "They hope ___ the concert.",
+"o": [
+"to enjoy",
+"enjoying",
+"enjoy"
+],
+"a": 0,
+"why": "hope + to V."
+},
+{
+"q": "My sister avoids ___ horror movies.",
+"o": [
+"watching",
+"to watch",
+"watches"
+],
+"a": 0,
+"why": "avoid + V-ing."
+},
+{
+"t": "type",
+"q": "I want ___ a romance movie. (see)",
+"ans": "to see",
+"why": "want + to V."
+},
+{
+"t": "type",
+"q": "She enjoys ___ to classical music. (listen)",
+"ans": "listening",
+"why": "enjoy + V-ing."
+},
+{
+"t": "type",
+"q": "Would you like ___ us? (join)",
+"ans": "to join",
+"why": "would like + to V."
+}
+],
+"bank": {
+"reuse": false,
+"words": [
+"watching",
+"to go",
+"singing",
+"to invite",
+"reading"
+],
+"items": [
+{
+"s": "Would you like ___ to the movies with me?",
+"a": "to go",
+"vi": "Bạn có muốn đi xem phim với mình không?"
+},
+{
+"s": "My dad enjoys ___ old movies.",
+"a": "watching",
+"vi": "Bố tôi thích xem phim cũ."
+},
+{
+"s": "I want ___ Lan to my party.",
+"a": "to invite",
+"vi": "Tôi muốn mời Lan đến bữa tiệc."
+},
+{
+"s": "She finished ___ the book yesterday.",
+"a": "reading",
+"vi": "Hôm qua cô ấy đọc xong cuốn sách."
+},
+{
+"s": "He practices ___ every day for the concert.",
+"a": "singing",
+"vi": "Anh ấy luyện hát mỗi ngày cho buổi hoà nhạc."
+}
+]
+}
+}
+],
+"pron": [
+{
+"id": "p1",
+"en": "Diphthongs /ɪə/ and /eə/",
+"vi": "Nguyên âm đôi /ɪə/ và /eə/",
+"sounds": [
+{
+"ipa": "/ɪə/",
+"name": "ia",
+"how": "Bắt đầu bằng “i” rồi trượt nhẹ sang “ơ”: i-ơ → “ia”.",
+"words": [
+"here",
+"near",
+"ear",
+"beer",
+"idea",
+"clear",
+"year",
+"dear"
+],
+"spell": "ere, ear, eer"
+},
+{
+"ipa": "/eə/",
+"name": "eơ",
+"how": "Bắt đầu bằng “e” rồi trượt nhẹ sang “ơ”: e-ơ.",
+"words": [
+"hair",
+"where",
+"chair",
+"care",
+"air",
+"wear",
+"there",
+"pair"
+],
+"spell": "air, are, ere, ear"
+}
+],
+"pairs": [
+[
+"ear",
+"air"
+],
+[
+"beer",
+"bear"
+],
+[
+"cheer",
+"chair"
+],
+[
+"here",
+"hair"
+],
+[
+"fear",
+"fair"
+]
+],
+"sent": [
+[
+"I like your beer.",
+"I like your bear."
+]
+],
+"dict": [
+{
+"s": "Is there a cinema near here?",
+"w": "near"
+},
+{
+"s": "Where is my chair?",
+"w": "chair"
+},
+{
+"s": "It's a great idea!",
+"w": "idea"
+},
+{
+"s": "Please take care.",
+"w": "care"
+},
+{
+"s": "See you next year.",
+"w": "year"
+},
+{
+"s": "The concert is over there.",
+"w": "there"
+}
+],
+"note": "Nguyên âm đôi luôn **trượt** từ âm này sang âm kia, không đọc thành một âm."
+},
+{
+"id": "p2",
+"en": "Diphthongs /eɪ/, /aɪ/ and /ɔɪ/",
+"vi": "Nguyên âm đôi /eɪ/, /aɪ/ và /ɔɪ/",
+"sounds": [
+{
+"ipa": "/eɪ/",
+"name": "ây",
+"how": "Trượt từ “e” sang “i”, nghe giống “ây”.",
+"words": [
+"day",
+"play",
+"name",
+"rain",
+"great",
+"take",
+"wait",
+"they"
+],
+"spell": "a_e, ai, ay, ey"
+},
+{
+"ipa": "/aɪ/",
+"name": "ai",
+"how": "Trượt từ “a” sang “i”, giống “ai” tiếng Việt.",
+"words": [
+"my",
+"like",
+"time",
+"nice",
+"fine",
+"buy",
+"invite",
+"night"
+],
+"spell": "i_e, y, igh"
+},
+{
+"ipa": "/ɔɪ/",
+"name": "oi",
+"how": "Trượt từ “o” sang “i”, giống “oi”.",
+"words": [
+"boy",
+"toy",
+"enjoy",
+"voice",
+"noise",
+"join",
+"choice",
+"coin"
+],
+"spell": "oy, oi"
+}
+],
+"pairs": [
+[
+"late",
+"light"
+],
+[
+"way",
+"why"
+],
+[
+"lake",
+"like"
+],
+[
+"tie",
+"toy"
+],
+[
+"buy",
+"boy"
+]
+],
+"dict": [
+{
+"s": "I enjoy playing games.",
+"w": "enjoy"
+},
+{
+"s": "Let's meet at nine.",
+"w": "nine"
+},
+{
+"s": "What's your name?",
+"w": "name"
+},
+{
+"s": "The boy is singing.",
+"w": "boy"
+},
+{
+"s": "I'd like to invite you.",
+"w": "invite"
+},
+{
+"s": "Please wait for me.",
+"w": "wait"
+}
+],
+"note": "Người Việt hay bỏ phần trượt cuối: “name” đọc thành “nem”. Hãy đọc đủ: “nây-m”."
+}
+],
+"dialogues": [
+{
+"id": "d1",
+"after": "vocab",
+"en": "Would you like to come?",
+"vi": "Bạn có muốn đi cùng không?",
+"scene": "Kim có hai vé xem hoà nhạc và muốn mời bạn là Leo.",
+"people": {
+"A": {
+"name": "Kim",
+"voice": "airy"
+},
+"B": {
+"name": "Leo",
+"voice": "buttery"
+}
+},
+"lines": [
+{
+"s": "A",
+"en": "Hi Leo! Are you free this Saturday evening?",
+"vi": "Chào Leo! Tối thứ Bảy này bạn rảnh không?"
+},
+{
+"s": "B",
+"en": "I think so. Why?",
+"vi": "Chắc là rảnh. Sao vậy?"
+},
+{
+"s": "A",
+"en": "There's a classical concert at the Opera House. I have two tickets. Would you like to come?",
+"vi": "Có một buổi hoà nhạc cổ điển ở Nhà hát Lớn. Mình có hai vé. Bạn có muốn đi cùng không?"
+},
+{
+"s": "B",
+"en": "Hmm, classical music isn't really my favorite genre.",
+"vi": "Hmm, nhạc cổ điển không hẳn là thể loại mình thích nhất."
+},
+{
+"s": "A",
+"en": "Oh, what kind of events do you like?",
+"vi": "Ồ, vậy bạn thích kiểu sự kiện nào?"
+},
+{
+"s": "B",
+"en": "I like art exhibitions and action movies.",
+"vi": "Mình thích triển lãm nghệ thuật và phim hành động."
+},
+{
+"s": "A",
+"en": "Then what about the photo exhibition at the museum on Sunday? It's free.",
+"vi": "Vậy triển lãm ảnh ở bảo tàng vào Chủ nhật thì sao? Miễn phí đấy."
+},
+{
+"s": "B",
+"en": "That sounds great! I'd love to come.",
+"vi": "Nghe hay đấy! Mình rất muốn đi."
+},
+{
+"s": "A",
+"en": "Wonderful. I'm also going to invite Mai.",
+"vi": "Tuyệt quá. Mình cũng sẽ mời Mai."
+},
+{
+"s": "B",
+"en": "Good idea. Does she like art?",
+"vi": "Ý hay đấy. Cô ấy có thích nghệ thuật không?"
+},
+{
+"s": "A",
+"en": "Yes, she studies art at university.",
+"vi": "Có, cô ấy học mỹ thuật ở đại học."
+},
+{
+"s": "B",
+"en": "Perfect. See you on Sunday!",
+"vi": "Tuyệt. Hẹn gặp Chủ nhật nhé!"
+}
+],
+"checks": [
+{
+"i": 1,
+"o": [
+"I think so. Why?",
+"Yes, I do.",
+"No, it isn't."
+],
+"a": 0,
+"why": "Are you free…? → I think so (chắc là rảnh)."
+},
+{
+"i": 3,
+"o": [
+"Hmm, classical music isn't my favorite.",
+"Yes, I am.",
+"It's on Saturday."
+],
+"a": 0,
+"why": "Từ chối khéo bằng cách nói lý do."
+},
+{
+"i": 5,
+"o": [
+"I like art exhibitions and action movies.",
+"I like to the cinema.",
+"Yes, I like."
+],
+"a": 0,
+"why": "What kind of… do you like? → I like + danh từ."
+},
+{
+"i": 7,
+"o": [
+"That sounds great! I'd love to come.",
+"No, thanks. I'm going.",
+"Yes, it is free."
+],
+"a": 0,
+"why": "Nhận lời mời: That sounds great / I'd love to."
+}
+]
+},
+{
+"id": "d2",
+"after": "grammar",
+"en": "Movie on Sunday",
+"vi": "Xem phim Chủ nhật",
+"scene": "An và Sophie lên kế hoạch cho ngày Chủ nhật.",
+"people": {
+"A": {
+"name": "An",
+"voice": "buttery"
+},
+"B": {
+"name": "Sophie",
+"voice": "airy"
+}
+},
+"lines": [
+{
+"s": "A",
+"en": "What are you going to do on Sunday, Sophie?",
+"vi": "Chủ nhật này bạn định làm gì, Sophie?"
+},
+{
+"s": "B",
+"en": "I'm going to see a movie with my cousin. Do you want to come?",
+"vi": "Mình định đi xem phim với em họ. Bạn có muốn đi không?"
+},
+{
+"s": "A",
+"en": "Sure! What are you going to see?",
+"vi": "Được chứ! Các bạn định xem phim gì?"
+},
+{
+"s": "B",
+"en": "We want to see the new science fiction movie.",
+"vi": "Bọn mình muốn xem bộ phim khoa học viễn tưởng mới."
+},
+{
+"s": "A",
+"en": "Oh, I enjoy watching sci-fi movies! What time does it start?",
+"vi": "Ồ, mình thích xem phim khoa học viễn tưởng lắm! Mấy giờ phim bắt đầu?"
+},
+{
+"s": "B",
+"en": "At 7 p.m. We're going to have dinner first.",
+"vi": "Lúc 7 giờ tối. Bọn mình sẽ ăn tối trước."
+},
+{
+"s": "A",
+"en": "Are you going to buy the tickets online?",
+"vi": "Các bạn có định mua vé trên mạng không?"
+},
+{
+"s": "B",
+"en": "Yes, I am. I'm going to buy them tonight.",
+"vi": "Có. Tối nay mình sẽ mua."
+},
+{
+"s": "A",
+"en": "Can you buy one for me too?",
+"vi": "Mua giúp mình một vé được không?"
+},
+{
+"s": "B",
+"en": "No problem. Would you like to sit in the middle?",
+"vi": "Không vấn đề gì. Bạn có muốn ngồi giữa không?"
+},
+{
+"s": "A",
+"en": "Yes, please. I hate sitting near the screen.",
+"vi": "Có, cảm ơn. Mình ghét ngồi gần màn hình."
+},
+{
+"s": "B",
+"en": "Me too! See you on Sunday.",
+"vi": "Mình cũng vậy! Hẹn gặp Chủ nhật."
+}
+],
+"checks": [
+{
+"i": 1,
+"o": [
+"I'm going to see a movie with my cousin.",
+"I go to a movie yesterday.",
+"Yes, I am going."
+],
+"a": 0,
+"why": "What are you going to do? → I'm going to + V."
+},
+{
+"i": 3,
+"o": [
+"We want to see the new sci-fi movie.",
+"We want seeing the new movie.",
+"We wants to see it."
+],
+"a": 0,
+"why": "want + to V."
+},
+{
+"i": 7,
+"o": [
+"Yes, I am.",
+"Yes, I do.",
+"Yes, I going."
+],
+"a": 0,
+"why": "Are you going to…? → Yes, I am."
+},
+{
+"i": 10,
+"o": [
+"Yes, please. I hate sitting near the screen.",
+"Yes, I like sit there.",
+"No, I'm not."
+],
+"a": 0,
+"why": "Would you like…? → Yes, please."
+}
+]
+}
+],
+"resp": [
+{
+"q": "Would you like to come to my party?",
+"o": [
+"I'd love to. Thanks!",
+"Yes, I like parties every day.",
+"It's at 8 p.m."
+],
+"a": 0,
+"vi": "Bạn có muốn đến bữa tiệc của mình không?"
+},
+{
+"q": "What are you going to do tonight?",
+"o": [
+"I watched TV.",
+"I'm going to watch a movie.",
+"Yes, I am."
+],
+"a": 1,
+"vi": "Tối nay bạn định làm gì?"
+},
+{
+"q": "What kind of movies do you like?",
+"o": [
+"At the cinema.",
+"Twice a month.",
+"Comedies and action movies."
+],
+"a": 2,
+"vi": "Bạn thích loại phim nào?"
+},
+{
+"q": "Are you going to accept the invitation?",
+"o": [
+"Yes, I am.",
+"Yes, I do.",
+"Yes, it is."
+],
+"a": 0,
+"vi": "Bạn có nhận lời mời không?"
+},
+{
+"q": "Where is the art exhibition?",
+"o": [
+"On Sunday.",
+"At the city museum.",
+"It's free."
+],
+"a": 1,
+"vi": "Triển lãm nghệ thuật ở đâu?"
+},
+{
+"q": "Do you enjoy classical music?",
+"o": [
+"Not really. I prefer pop.",
+"Yes, I enjoy to listen.",
+"It's a concert."
+],
+"a": 0,
+"vi": "Bạn có thích nhạc cổ điển không?"
+},
+{
+"q": "Is the concert free?",
+"o": [
+"At 7 p.m.",
+"Yes, but you need a ticket.",
+"With my friends."
+],
+"a": 1,
+"vi": "Buổi hoà nhạc có miễn phí không?"
+},
+{
+"q": "Why don't we see a play this weekend?",
+"o": [
+"Good idea! Which one?",
+"Because I'm busy yesterday.",
+"Yes, I see."
+],
+"a": 0,
+"vi": "Cuối tuần này mình đi xem kịch nhé?"
+}
+],
+"texts": [
+{
+"id": "t1",
+"kind": "complete",
+"title": "Thư mời",
+"text": "Dear Mr. Kim,\nWe would like to {{0}} you to the opening of our new art {{1}} at City Museum on Friday, May 10th, at 6 p.m.\nThe event is free. There will be music and food.\nPlease let us know if you can {{2}} our invitation by May 5th. We hope {{3}} you there!\nBest regards,\nCity Museum",
+"blanks": [
+{
+"o": [
+"invite",
+"accept",
+"decline",
+"exhibit"
+],
+"a": 0,
+"why": "would like to invite you = trân trọng mời ông."
+},
+{
+"o": [
+"exhibition",
+"exhibit",
+"genre",
+"comedy"
+],
+"a": 0,
+"why": "Cần danh từ: art exhibition = triển lãm nghệ thuật."
+},
+{
+"o": [
+"accept",
+"invite",
+"enjoy",
+"exhibit"
+],
+"a": 0,
+"why": "accept our invitation = nhận lời mời."
+},
+{
+"o": [
+"to see",
+"seeing",
+"see",
+"seen"
+],
+"a": 0,
+"why": "hope + to V."
+}
+],
+"vi": "Kính gửi ông Kim, chúng tôi trân trọng mời ông đến buổi khai mạc triển lãm nghệ thuật mới tại Bảo tàng Thành phố vào thứ Sáu, ngày 10 tháng 5, lúc 6 giờ tối. Sự kiện miễn phí, có âm nhạc và đồ ăn. Vui lòng cho chúng tôi biết ông có nhận lời mời không trước ngày 5 tháng 5. Hy vọng được gặp ông ở đó! Trân trọng, Bảo tàng Thành phố."
+},
+{
+"id": "t2",
+"kind": "read",
+"title": "Lịch sự kiện cuối tuần",
+"text": "CITY EVENTS THIS WEEKEND\nSaturday, 7 p.m. – Rock concert in Central Park. Tickets: $15.\nSaturday, 8 p.m. – Comedy play “Funny Family” at the City Theater. Tickets: $10.\nSunday, all day – Photo exhibition at the Art Museum. Free.\nSunday, 6 p.m. – Science fiction movie night at Star Cinema. Tickets: $5.",
+"qs": [
+{
+"q": "Which event is free?",
+"qvi": "Sự kiện nào miễn phí?",
+"o": [
+"The rock concert",
+"The comedy play",
+"The photo exhibition",
+"The movie night"
+],
+"a": 2
+},
+{
+"q": "Where is the play?",
+"qvi": "Vở kịch diễn ở đâu?",
+"o": [
+"In Central Park",
+"At the City Theater",
+"At the Art Museum",
+"At Star Cinema"
+],
+"a": 1
+},
+{
+"q": "How much is a ticket for the movie night?",
+"qvi": "Vé đêm chiếu phim giá bao nhiêu?",
+"o": [
+"$5",
+"$10",
+"$15",
+"Free"
+],
+"a": 0
+}
+],
+"vi": "SỰ KIỆN CUỐI TUẦN: Thứ Bảy 7h tối – hoà nhạc rock ở Công viên Trung tâm, vé 15 đô. Thứ Bảy 8h tối – vở hài kịch “Gia đình vui nhộn” ở Nhà hát Thành phố, vé 10 đô. Chủ nhật cả ngày – triển lãm ảnh ở Bảo tàng Nghệ thuật, miễn phí. Chủ nhật 6h tối – đêm phim khoa học viễn tưởng ở rạp Star, vé 5 đô."
+}
+],
+"n": 4
+}

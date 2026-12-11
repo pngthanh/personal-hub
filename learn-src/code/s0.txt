@@ -1,0 +1,1142 @@
+::lesson 0-1
+::title Cách học với app này
+::min 40
+::intro
+Bài này không có code. Nó nói rõ luật chơi, để 6 tháng tới bạn học đúng cách và không tự lừa mình.
+::section Bơi không phao nghĩa là gì
+Trước đây, khi làm bài bạn đưa đề cho AI, AI viết code, có lỗi thì dán lỗi cho AI sửa tiếp. Cách đó **ra sản phẩm** nhưng **không ra kỹ năng**: thứ duy nhất bạn luyện là gõ prompt.
+
+Kỹ năng lập trình gồm ba thứ, và cả ba chỉ lớn lên khi chính bạn làm:
+- **Tư duy giải bài:** chia một yêu cầu thành các bước nhỏ máy làm được.
+- **Thuộc tay cú pháp:** gõ ra `for`, `if`, `map` mà không phải nghĩ.
+- **Đọc và sửa lỗi:** nhìn thông báo lỗi là biết hỏng ở đâu.
+
+> Mục tiêu của app: học xong, bạn ngồi trước người phỏng vấn, không có AI, vẫn tự viết được code và giải thích được mình đang làm gì.
+::section Quy trình học một bài
+Mỗi bài đi theo đúng thứ tự này:
+1. **Lý thuyết:** đọc từng phần. Mỗi khung code đều chạy được, hãy sửa thử, cố tình làm sai để xem lỗi trông thế nào.
+2. **Gõ lệnh / Trên máy bạn** (nếu có): làm trên máy thật, trong VS Code và terminal.
+3. **Bài tập:** khung code chặn dán, bạn phải tự gõ. Bấm Chạy & chấm, app chạy code của bạn với nhiều bộ test và báo đúng sai từng bộ.
+4. **Quiz:** kiểm tra hiểu bài. Đạt từ 80% là qua.
+5. **Phỏng vấn:** tập trả lời câu hỏi bằng lời của mình, rồi mới xem đáp án mẫu.
+6. **Ôn tập:** thuật ngữ, bài tập và câu phỏng vấn tự quay lại đúng lúc bạn sắp quên.
+
+Đã biết bài rồi thì cứ làm thẳng bài tập và quiz. Đạt hết là bài đó xong, không cần đọc lại.
+::section Khi bí: đi từ nhẹ đến nặng
+Bí là chuyện bình thường, quan trọng là bí thì làm gì. Đi theo đúng thứ tự:
+1. **Đọc lại đề** và tự viết ra giấy 1, 2 ví dụ: đầu vào là gì, đầu ra phải là gì.
+2. **Sổ tay cú pháp** (menu trên cùng): quên cú pháp thì tra. Tra cú pháp không phải là phao, lập trình viên nào cũng tra hằng ngày.
+3. **Đọc lỗi:** app tô đỏ dòng lỗi và giải thích lỗi bằng tiếng Việt.
+4. **Gợi ý 1, 2, 3:** mỗi gợi ý rõ hơn một chút.
+5. **Hỏi huấn luyện viên AI:** AI chỉ giải thích và hỏi gợi mở, bị cấm viết lời giải.
+6. **Lời giải mẫu:** chỉ mở sau khi đã thử 3 lần và xem hết gợi ý. Xem rồi thì bài bị đánh dấu "chưa thuộc", 2 ngày sau phải làm lại từ trang trắng.
+
+Một bài bí quá 30 phút thì chuyển sang bài khác, hôm sau quay lại. Não vẫn xử lý bài toán trong lúc bạn ngủ.
+::section Một ngày học 3 giờ
+Gợi ý chia buổi:
+
+| Thời gian | Việc |
+|---|---|
+| 20 phút đầu | Ôn tập đến hạn (thẻ, bài làm lại) |
+| 50 phút | Lý thuyết + tự gõ lại ví dụ |
+| 10 phút | Nghỉ, rời màn hình |
+| 50 phút | Bài tập |
+| 10 phút | Nghỉ |
+| 40 phút | Bài tập còn lại, quiz, câu phỏng vấn |
+
+Đồng hồ của app chỉ đếm lúc app đang mở và bạn đang thao tác. Rời máy hơn 5 phút là đồng hồ dừng, nên con số bạn thấy là giờ học thật.
+::section Vì sao tắt AI bây giờ, bật lại ở Ga 10
+Người mới học dùng AI sẽ bị ảo giác "mình hiểu rồi" vì đọc code AI viết thấy hợp lý. Nhưng đọc hiểu khác hẳn tự viết ra.
+
+Ở Ga 10 bạn bật AI lại, lúc đó bạn đủ nền để **giao việc cho AI như một kỹ sư**: biết yêu cầu gì, biết AI viết sai chỗ nào, biết test lại. Đó là kiểu người nhà tuyển dụng thời AI cần, và là kiểu người khó bị thay thế nhất.
+::task
+Vào **Cài đặt**, kiểm tra ngày bắt đầu và nhập **ngày đi thực tập** dự kiến. App sẽ chia lịch theo ngày đó.
+::task
+Chọn một khung giờ học cố định mỗi ngày (ví dụ 19:00 đến 22:00) và đặt nhắc nhở trên điện thoại.
+::task
+Tạo thư mục `C:\Users\PThanh\code`: mọi bài thực hành trên máy trong 6 tháng tới sẽ nằm ở đây.
+::quiz
+::q Bạn đang làm bài tập và quên cách viết vòng lặp `for`. Việc nên làm **đầu tiên** là gì?
+- Mở lời giải mẫu
++ Tra Sổ tay cú pháp
+- Hỏi huấn luyện viên AI
+- Bỏ qua bài đó
+::why
+Quên cú pháp thì tra cú pháp. Đó là việc lập trình viên làm hằng ngày và không làm bạn yếu đi. Lời giải và AI để dành cho lúc bí **cách nghĩ**.
+::q Vì sao xem lời giải mẫu thì bài bị đánh dấu "chưa thuộc"?
+- Để phạt người xem
++ Vì đọc hiểu lời giải không có nghĩa là tự viết lại được, nên cần làm lại từ đầu sau vài ngày
+- Vì lời giải mẫu có thể sai
+- Vì app không lưu được bài đó
+::why
+Đọc code người khác thấy dễ hiểu, nhưng tự viết lại mới là kỹ năng. Làm lại sau 2 ngày giúp bạn biết mình thuộc thật hay chưa.
+::q Đồng hồ học của app tính giờ thế nào?
+- Tính từ lúc mở app đến lúc đóng
+- Bạn tự bấm bắt đầu và kết thúc
++ Chỉ tính khi app đang hiển thị và bạn có thao tác trong 5 phút gần nhất
+- Tính theo số bài tập đã làm
+::why
+Để con số trung thực: treo máy đi ăn cơm thì không được tính.
+::q Kỹ năng nào **không** lớn lên khi bạn chỉ đưa đề cho AI rồi dán lỗi cho AI sửa?
+- Gõ prompt
++ Đọc lỗi và tự sửa lỗi
+- Copy và dán
+- Mở file trong VS Code
+::why
+Khi AI sửa hộ, bạn bỏ qua đúng bước luyện đọc lỗi. Đây là kỹ năng dùng nhiều nhất khi đi làm.
+::q Một bài bí quá 30 phút thì nên làm gì?
+- Ngồi tiếp đến khi ra
+- Xem lời giải ngay
++ Chuyển sang bài khác, hôm sau quay lại
+- Bỏ luôn chặng đó
+::why
+Nghỉ một quãng rồi quay lại thường nghĩ ra nhanh hơn ngồi lì. Chỉ cần đừng bỏ hẳn.
+::terms
+live coding | viết code trực tiếp | Người phỏng vấn ngồi xem bạn vừa nghĩ vừa code.
+spaced repetition | ôn tập ngắt quãng | Ôn lại đúng lúc sắp quên thì nhớ lâu nhất.
+debug | gỡ lỗi | Tìm và sửa lỗi trong code.
+syntax | cú pháp | Quy tắc viết của ngôn ngữ lập trình.
+
+::lesson 0-2
+::title Máy tính chạy chương trình như thế nào
+::min 70
+::intro
+Hiểu máy tính làm gì với code giúp bạn đọc lỗi dễ hơn, và đây cũng là nhóm câu hỏi mở màn của nhiều buổi phỏng vấn.
+::section Ba bộ phận chính
+Hình dung máy tính như một nhà bếp:
+- **CPU (bộ xử lý)** là đầu bếp: làm từng phép tính rất nhanh, nhưng chỉ làm đúng thứ được bảo.
+- **RAM (bộ nhớ trong)** là mặt bàn bếp: đồ đang dùng để trên đó cho nhanh tay, nhưng tắt máy là mất hết.
+- **Ổ cứng (SSD/HDD)** là tủ lạnh, kho: chứa lâu dài, tắt máy không mất, nhưng lấy ra chậm hơn RAM nhiều.
+
+Khi bạn chạy một chương trình, file chương trình được nạp từ ổ cứng lên RAM, rồi CPU đọc từng lệnh và thực hiện. Biến trong code của bạn nằm trên RAM.
+::section Code là gì với máy tính?
+CPU chỉ hiểu **mã máy**: các con số nhị phân 0 và 1. Con người viết **mã nguồn** (source code) bằng ngôn ngữ dễ đọc như JavaScript. Phải có một chương trình khác dịch mã nguồn sang thứ CPU chạy được. Có hai kiểu dịch:
+- **Biên dịch (compile):** dịch toàn bộ chương trình ra mã máy một lần, sau đó chạy file đã dịch. Ví dụ C, C++, Go. Lỗi cú pháp bị phát hiện lúc dịch.
+- **Thông dịch (interpret):** đọc và chạy dần từng phần trong lúc chạy. Ví dụ Python, JavaScript ban đầu.
+
+JavaScript ngày nay dùng **JIT (just-in-time)**: engine vừa thông dịch vừa biên dịch những đoạn chạy nhiều lần ra mã máy để chạy nhanh. Engine phổ biến nhất là **V8** của Google.
+
+Thử chạy: số trong máy tính được lưu dạng nhị phân.
+::code
+console.log((10).toString(2));
+console.log((255).toString(2));
+console.log(0.1 + 0.2);
+::md
+Dòng cuối in ra `0.30000000000000004` chứ không phải `0.3`. Lý do: 0,1 không biểu diễn chính xác được trong hệ nhị phân, giống như 1/3 không viết hết được trong hệ thập phân. Khi làm việc với tiền, người ta lưu số nguyên (đơn vị đồng, xu) để tránh lỗi này.
+::section JavaScript chạy ở đâu?
+JavaScript có hai "nhà":
+- **Trình duyệt** (Chrome, Edge…): có V8 bên trong, cộng thêm khả năng điều khiển trang web (DOM), bấm nút, hiện cửa sổ. Không được đọc file tuỳ tiện trên máy bạn, vì lý do bảo mật.
+- **Node.js:** lấy V8 ra khỏi trình duyệt để chạy trên máy tính, server. Có thêm khả năng đọc ghi file, mở cổng mạng, làm server. Node.js **không phải ngôn ngữ**, nó là **môi trường chạy (runtime)** của JavaScript.
+
+Backend NestJS trong đồ án DPP của bạn chạy trên Node.js. Giao diện Next.js chạy một phần trên Node.js (server), một phần trong trình duyệt.
+
+Các khung "Thử nghiệm" trong app này chạy code ngay trong trình duyệt của bạn, trong một vùng cách ly riêng.
+::section Process và chương trình
+**Chương trình** là file nằm trên ổ cứng. Khi bạn chạy nó, hệ điều hành tạo ra một **process (tiến trình)**: một bản đang chạy, có vùng RAM riêng. Mở hai cửa sổ Chrome là có nhiều process. Mở Task Manager trên Windows (Ctrl+Shift+Esc) là thấy danh sách process đang chạy.
+
+Khi code bị vòng lặp vô hạn, process đó chiếm CPU liên tục. Trong terminal, bấm **Ctrl+C** để dừng process đang chạy.
+::quiz
+::q Biến trong chương trình đang chạy được lưu ở đâu?
+- Ổ cứng
++ RAM
+- CPU
+- Card màn hình
+::why
+Dữ liệu đang dùng nằm trên RAM để CPU truy cập nhanh. Muốn giữ lâu dài thì phải ghi xuống ổ cứng (file, cơ sở dữ liệu).
+::q Node.js là gì?
+- Một ngôn ngữ lập trình mới
+- Một framework giao diện như React
++ Môi trường chạy JavaScript bên ngoài trình duyệt, dựa trên engine V8
+- Một trình soạn code
+::why
+Node.js là runtime. Ngôn ngữ vẫn là JavaScript.
+::q Khác biệt chính giữa biên dịch và thông dịch?
++ Biên dịch dịch toàn bộ ra mã máy trước rồi chạy; thông dịch đọc và chạy dần trong lúc chạy
+- Biên dịch chỉ dùng cho web, thông dịch dùng cho app
+- Thông dịch luôn nhanh hơn biên dịch
+- Không có khác biệt
+::why
+Biên dịch: dịch một lần, chạy nhiều lần, thường nhanh. Thông dịch: linh hoạt, chạy ngay. JavaScript hiện đại kết hợp cả hai bằng JIT.
+::q `0.1 + 0.2` trong JavaScript cho kết quả gì?
+- `0.3`
++ `0.30000000000000004`
+- `0.03`
+- Báo lỗi
+::why
+Số thực được lưu nhị phân nên có sai số nhỏ. Đây là câu hỏi phỏng vấn kinh điển.
+::q Trong terminal, chương trình đang chạy mãi không dừng. Bấm gì để dừng?
+- Ctrl+Z
++ Ctrl+C
+- Ctrl+S
+- Esc
+::why
+Ctrl+C gửi tín hiệu dừng cho process đang chạy trong terminal.
+::q JavaScript chạy trong trình duyệt **không** làm được việc nào sau đây?
+- Thay đổi nội dung trang web
+- Xử lý khi người dùng bấm nút
++ Tự đọc mọi file trong ổ C của người dùng
+- Gửi request lên server
+::why
+Trình duyệt chặn việc đó vì bảo mật. Node.js thì đọc file được.
+::iv
+::q Node.js là gì? Nó khác JavaScript chạy trong trình duyệt thế nào?
+::a
+Node.js là **môi trường chạy (runtime)** JavaScript bên ngoài trình duyệt, xây trên engine V8 của Google. Ngôn ngữ vẫn là JavaScript.
+
+Khác biệt chính:
+- Trình duyệt có DOM, window, sự kiện click… để làm giao diện, nhưng bị giới hạn bảo mật (không đọc file tuỳ ý).
+- Node.js không có DOM, nhưng có module để đọc ghi file, làm server HTTP, kết nối cơ sở dữ liệu. Vì vậy Node.js dùng làm backend.
+::q Ngôn ngữ biên dịch và thông dịch khác nhau thế nào? JavaScript thuộc loại nào?
+::a
+- **Biên dịch:** dịch toàn bộ mã nguồn sang mã máy trước khi chạy (C, C++, Go). Chạy nhanh, lỗi cú pháp phát hiện sớm lúc dịch.
+- **Thông dịch:** đọc và thực thi dần khi chạy (Python). Linh hoạt, chạy ngay không cần bước dịch.
+
+JavaScript ban đầu là thông dịch, nhưng engine hiện đại như V8 dùng **JIT**: thông dịch trước, rồi biên dịch những đoạn chạy nhiều lần ra mã máy để tăng tốc.
+::q Vì sao `0.1 + 0.2 !== 0.3` trong JavaScript? Xử lý tiền tệ thế nào?
+::a
+Số trong JavaScript là số thực dấu phẩy động 64 bit (chuẩn IEEE 754), lưu dạng nhị phân. 0,1 và 0,2 không biểu diễn chính xác được trong nhị phân nên cộng lại bị sai số rất nhỏ: `0.30000000000000004`.
+
+Với tiền: lưu số nguyên theo đơn vị nhỏ nhất (đồng, cent), hoặc dùng kiểu decimal của cơ sở dữ liệu, thư viện decimal. So sánh số thực thì so chênh lệch nhỏ hơn một ngưỡng thay vì `===`.
+::terms
+CPU | bộ xử lý trung tâm | Thực hiện các phép tính và lệnh.
+RAM | bộ nhớ trong | Nhanh, tắt máy là mất dữ liệu.
+source code | mã nguồn | Code con người viết.
+compile | biên dịch | Dịch toàn bộ sang mã máy trước khi chạy.
+interpret | thông dịch | Đọc và chạy dần trong lúc chạy.
+runtime | môi trường chạy | Node.js là runtime của JavaScript.
+engine | bộ máy chạy code | V8 là engine JavaScript của Chrome và Node.js.
+process | tiến trình | Một chương trình đang chạy, có vùng nhớ riêng.
+binary | nhị phân | Hệ số chỉ có 0 và 1.
+
+::lesson 0-3
+::title Terminal trên Windows
+::min 120
+::intro
+Ở công ty, bạn sẽ gõ lệnh trong terminal hằng ngày: chạy dự án, cài thư viện, dùng Git, vào server. Bài này dạy các lệnh dùng 90% thời gian.
+::section Terminal, shell, Git Bash
+**Terminal** là cửa sổ để gõ lệnh. **Shell** là chương trình đọc lệnh bạn gõ và thực hiện. Trên Windows có:
+- **PowerShell:** shell mặc định của Windows (dòng `PS C:\Users\PThanh>` bạn đã thấy).
+- **Git Bash:** cài kèm Git for Windows, dùng lệnh kiểu Linux.
+
+App này dùng **Git Bash**, vì server ở công ty hầu hết chạy Linux, máy Mac cũng dùng lệnh giống vậy. Học một lần dùng được mọi nơi.
+
+Mở Git Bash: bấm Start, gõ "Git Bash". Dấu nhắc trông như sau, ký hiệu `~` là thư mục nhà của bạn (`C:\Users\PThanh`):
+```
+PThanh@LAPTOP MINGW64 ~
+$
+```
+Trong bài, dấu `$` ở đầu dòng nghĩa là "gõ lệnh này", bạn **không** gõ dấu `$`.
+::section Đường dẫn
+Mọi file đều có địa chỉ gọi là **đường dẫn (path)**. Git Bash viết ổ C là `/c/`, và dùng dấu `/` thay cho `\`:
+
+| Windows | Git Bash |
+|---|---|
+| `C:\Users\PThanh` | `/c/Users/PThanh` hoặc `~` |
+| `C:\Users\PThanh\code` | `~/code` |
+
+- **Đường dẫn tuyệt đối:** bắt đầu từ gốc, ví dụ `/c/Users/PThanh/code`.
+- **Đường dẫn tương đối:** tính từ thư mục đang đứng. `.` là thư mục hiện tại, `..` là thư mục cha.
+
+Nếu đang ở `~/code/hoc-js` thì `..` là `~/code`, còn `../..` là `~`.
+::section Đi lại và xem
+```
+$ pwd              # in đường dẫn thư mục đang đứng (print working directory)
+$ ls               # liệt kê file và thư mục
+$ ls -la           # liệt kê chi tiết, kể cả file ẩn (tên bắt đầu bằng dấu chấm)
+$ cd code          # đi vào thư mục code
+$ cd ..            # đi lên thư mục cha
+$ cd ~             # về thư mục nhà (gõ cd không thôi cũng được)
+$ cd -             # quay lại thư mục vừa ở trước đó
+```
+Hai mẹo dùng suốt đời:
+- **Tab:** gõ vài chữ đầu tên file rồi bấm Tab, shell tự điền nốt. Gõ nhanh và không sai chính tả.
+- **Mũi tên lên:** gọi lại lệnh vừa gõ.
+::section Tạo, sửa, chép, xoá
+```
+$ mkdir hoc-js              # tạo thư mục
+$ mkdir -p src/utils        # tạo cả thư mục cha nếu chưa có
+$ touch index.js            # tạo file rỗng
+$ echo "xin chao" > a.txt   # ghi chữ vào file (ghi đè)
+$ echo "dong 2" >> a.txt    # ghi thêm vào cuối file
+$ cat a.txt                 # xem nội dung file
+$ cp a.txt b.txt            # chép file
+$ mv b.txt c.txt            # đổi tên (hoặc di chuyển) file
+$ rm c.txt                  # xoá file
+$ rm -r thu-muc             # xoá thư mục và mọi thứ bên trong
+$ clear                     # xoá màn hình terminal
+```
+> `rm` xoá **thẳng**, không vào Thùng rác, không hoàn tác được. Gõ `rm -r` thì đọc lại đường dẫn hai lần trước khi Enter.
+
+Phần chữ sau dấu `#` là chú thích để bạn đọc, không cần gõ.
+::section Cấu trúc một lệnh
+Lệnh nào cũng theo khuôn: `tên-lệnh  -tuỳ-chọn  đối-số`.
+- `ls -la ~/code`: lệnh `ls`, tuỳ chọn `-l` (chi tiết) và `-a` (tất cả, gộp thành `-la`), đối số là thư mục `~/code`.
+- `mkdir -p src/utils`: lệnh `mkdir`, tuỳ chọn `-p`, đối số `src/utils`.
+
+Quên tuỳ chọn thì gõ `tên-lệnh --help`, ví dụ `ls --help`.
+::task
+Mở **Git Bash**, gõ `pwd` để xem bạn đang ở đâu, rồi `ls` để xem trong đó có gì.
+::task
+Đi vào thư mục code bạn tạo ở bài 0-1: `cd ~/code`. Tạo thư mục luyện tập: `mkdir thu-terminal` rồi `cd thu-terminal`.
+::task
+Trong `thu-terminal`, tạo cây thư mục `src/utils` bằng **một** lệnh, tạo file `src/index.js` và `notes.txt`. Gõ `ls -R` để xem toàn bộ cây.
+::task
+Ghi 2 dòng vào `notes.txt` bằng `echo` với `>` và `>>`, xem lại bằng `cat`. Thử bấm mũi tên lên để gọi lại lệnh cũ, và Tab để điền tên file.
+::task
+Đổi tên `notes.txt` thành `ghichu.txt` bằng `mv`, chép nó thành `ban-sao.txt` bằng `cp`, rồi xoá bản sao bằng `rm`.
+::task
+Ra ngoài một cấp (`cd ..`) và xoá cả thư mục luyện tập bằng `rm -r thu-terminal`. Kiểm tra bằng `ls`.
+::cmd 1 | Đang ở đâu?
+::prompt
+In ra đường dẫn của thư mục bạn đang đứng.
+::answer
+pwd
+::hint Viết tắt của print working directory.
+::cmd 2 | Xem kể cả file ẩn
+::prompt
+Liệt kê mọi thứ trong thư mục hiện tại ở dạng chi tiết, **kể cả file ẩn**.
+::answer
+ls -la
+ls -al
+ls -l -a
+ls -a -l
+::hint Lệnh ls cộng hai tuỳ chọn: l (long, chi tiết) và a (all, tất cả).
+::cmd 3 | Lên thư mục cha
+::prompt
+Bạn đang ở `~/code/hoc-js`. Đi lên `~/code`.
+::answer
+cd ..
+::hint Hai dấu chấm là thư mục cha.
+::cmd 4 | Về nhà
+::prompt
+Từ bất kỳ đâu, quay về thư mục nhà của bạn.
+::answer
+cd ~
+cd
+::hint Dấu ngã ~ là thư mục nhà.
+::cmd 5 | Tạo thư mục lồng nhau
+::prompt
+Tạo thư mục `src/components` trong một lệnh, kể cả khi `src` chưa tồn tại.
+::answer
+mkdir -p src/components
+::hint mkdir cần thêm một tuỳ chọn để tạo luôn thư mục cha.
+::cmd 6 | Tạo file rỗng
+::prompt
+Tạo file rỗng tên `app.js` trong thư mục hiện tại.
+::answer
+touch app.js
+::hint Lệnh này có tên nghĩa là "chạm vào".
+::cmd 7 | Đổi tên file
+::prompt
+Đổi tên file `cu.txt` thành `moi.txt`.
+::answer
+mv cu.txt moi.txt
+::hint Đổi tên và di chuyển dùng cùng một lệnh (move).
+::cmd 8 | Xoá cả thư mục
+::prompt
+Xoá thư mục `rac` và mọi thứ bên trong nó.
+::answer
+rm -r rac
+rm -rf rac
+::hint rm cần một tuỳ chọn để xoá đệ quy (recursive).
+::cmd 9 | Xem nội dung file
+::prompt
+In nội dung file `README.md` ra màn hình.
+::answer
+cat README.md
+::hint Lệnh ba chữ cái, tên giống con mèo.
+::cmd 10 | Ghi thêm vào file
+::prompt
+Ghi thêm dòng chữ `hello` vào **cuối** file `log.txt` (không xoá nội dung cũ).
+::answer
+echo "hello" >> log.txt
+echo hello >> log.txt
+::hint Một dấu > là ghi đè, hai dấu >> là ghi thêm.
+::quiz
+::q Đang ở `~/code/hoc-js/src`. Lệnh `cd ../..` đưa bạn tới đâu?
+- `~/code/hoc-js`
++ `~/code`
+- `~`
+- `/`
+::why
+Mỗi `..` lên một cấp: từ `src` lên `hoc-js`, rồi lên `code`.
+::q Khác biệt giữa `>` và `>>` khi ghi vào file?
++ `>` ghi đè toàn bộ file, `>>` ghi thêm vào cuối
+- `>` ghi thêm, `>>` ghi đè
+- Giống nhau
+- `>>` dùng để so sánh
+::why
+Nhầm hai cái này là mất dữ liệu: `>` xoá sạch nội dung cũ.
+::q Lệnh `rm` xoá file thì file đi đâu?
+- Vào Thùng rác
+- Vào thư mục ẩn của Git
++ Bị xoá hẳn, không hoàn tác được
+- Bị ẩn đi
+::why
+Terminal không có Thùng rác. Vì vậy cẩn thận với `rm -r`.
+::q `C:\Users\PThanh\code` viết thế nào trong Git Bash?
+- `C:/Users/PThanh/code`
++ `/c/Users/PThanh/code`
+- `\c\Users\PThanh\code`
+- `c:\\Users\\PThanh\\code`
+::why
+Git Bash viết ổ đĩa dạng `/c/` và dùng dấu `/`. Viết gọn hơn là `~/code`.
+::q Phím nào giúp tự điền tên file khi gõ lệnh?
+- Enter
+- Ctrl
++ Tab
+- Shift
+::why
+Tab vừa nhanh vừa tránh gõ sai. Bấm Tab hai lần để xem các lựa chọn.
+::q Trong `ls -la ~/code`, phần `~/code` gọi là gì?
+- Tên lệnh
+- Tuỳ chọn
++ Đối số
+- Chú thích
+::why
+Khuôn chung: tên-lệnh, tuỳ chọn (có dấu `-`), đối số.
+::iv
+::q Đường dẫn tuyệt đối và tương đối khác nhau thế nào?
+::a
+- **Tuyệt đối:** đi từ gốc hệ thống file, không phụ thuộc bạn đang đứng đâu. Ví dụ `/home/thanh/code/app.js` hay `C:\Users\PThanh\code\app.js`.
+- **Tương đối:** tính từ thư mục hiện tại. `./app.js` là file trong thư mục hiện tại, `../config` là thư mục `config` nằm ở thư mục cha.
+
+Trong code, đường dẫn tương đối hay dùng khi import file, nhưng nếu chạy chương trình từ thư mục khác thì có thể bị sai, nên cấu hình quan trọng thường dùng đường dẫn tính từ gốc dự án.
+::q Kể vài lệnh Linux bạn dùng thường xuyên.
+::a
+`pwd` (đang ở đâu), `ls -la` (liệt kê kể cả file ẩn), `cd` (di chuyển), `mkdir -p` (tạo thư mục), `touch` (tạo file), `cat` (xem file), `cp`, `mv`, `rm -r` (chép, đổi tên, xoá), `clear`. Thêm điểm cộng nếu kể được: `grep` (tìm chữ trong file), `tail -f` (xem log đang chạy), `chmod` (đổi quyền file), `ps` và `kill` (xem và dừng process).
+::terms
+terminal | cửa sổ dòng lệnh | Nơi gõ lệnh.
+shell | trình thông dịch lệnh | Bash, PowerShell, zsh.
+path | đường dẫn | Địa chỉ của file hoặc thư mục.
+directory | thư mục | Còn gọi là folder.
+absolute path | đường dẫn tuyệt đối | Tính từ gốc.
+relative path | đường dẫn tương đối | Tính từ thư mục hiện tại.
+argument | đối số | Giá trị đưa cho lệnh hoặc hàm.
+option / flag | tuỳ chọn | Phần bắt đầu bằng dấu gạch, như `-la`.
+recursive | đệ quy | Áp dụng cho cả mọi thứ bên trong.
+
+::lesson 0-4
+::title VS Code cho người đi làm
+::min 90
+::intro
+VS Code là công cụ bạn dùng 8 tiếng mỗi ngày khi đi làm. Thao tác nhanh trong VS Code giúp bạn tập trung vào việc nghĩ, và làm người xem bạn live code thấy ấn tượng.
+::section Mở dự án đúng cách
+Luôn mở **cả thư mục dự án**, không mở từng file lẻ. Cách nhanh nhất là từ terminal:
+```
+$ cd ~/code/hoc-js
+$ code .
+```
+`code .` nghĩa là "mở VS Code tại thư mục hiện tại". Nếu Git Bash báo không biết lệnh `code`, mở VS Code, bấm **Ctrl+Shift+P**, gõ "shell command" và chọn mục cài lệnh `code`, rồi mở lại Git Bash. (Trên Windows, trình cài VS Code thường đã thêm sẵn.)
+::section Terminal trong VS Code
+Bấm **Ctrl+`** (phím dấu huyền, cạnh số 1) để bật terminal ngay trong VS Code. Đặt Git Bash làm mặc định: **Ctrl+Shift+P** → gõ "Terminal: Select Default Profile" → chọn **Git Bash**. Đóng terminal cũ, mở lại là thấy dấu `$`.
+::section Phím tắt đáng học
+Học dần, mỗi ngày dùng thêm 2 phím:
+
+| Phím | Việc |
+|---|---|
+| Ctrl+P | Mở nhanh file theo tên |
+| Ctrl+Shift+P | Bảng lệnh: làm được mọi thứ |
+| Ctrl+` | Bật tắt terminal |
+| Ctrl+/ | Comment hoặc bỏ comment dòng |
+| Alt+↑ / Alt+↓ | Di chuyển dòng lên xuống |
+| Shift+Alt+↓ | Nhân bản dòng |
+| Ctrl+D | Chọn thêm chỗ giống từ đang chọn (sửa nhiều chỗ cùng lúc) |
+| F2 | Đổi tên biến ở mọi nơi |
+| Ctrl+Shift+F | Tìm trong cả dự án |
+| Ctrl+G | Nhảy tới dòng số… |
+| F12 | Đi tới chỗ khai báo |
+| Shift+Alt+F | Định dạng (format) code |
+
+Ctrl+G rất hữu ích khi đọc lỗi: lỗi báo dòng 27 thì Ctrl+G, gõ 27.
+::section Extension cần cài
+Bấm **Ctrl+Shift+X** để mở Extensions:
+- **ESLint:** gạch chân code có nguy cơ lỗi.
+- **Prettier - Code formatter:** tự định dạng code cho đẹp, đều.
+- **Error Lens:** hiện thông báo lỗi ngay trên dòng code.
+
+Bật tự định dạng khi lưu: **Ctrl+,** mở Settings, tìm "format on save", tick vào. Tìm "default formatter", chọn Prettier.
+::section Tháo phao: tắt AI trong VS Code
+Đây là bước quan trọng nhất của bài.
+1. **Ctrl+Shift+X**, gõ lần lượt "Copilot", "Codeium", "Tabnine", "IntelliCode", "Continue", "Cline". Extension nào đã cài thì bấm **Disable**.
+2. **Ctrl+,** mở Settings, tìm `inline suggest`, **bỏ tick** "Editor > Inline Suggest: Enabled". Việc này tắt mọi gợi ý code mờ (ghost text) do AI tự điền.
+3. Cũng trong Settings, tìm "AI features". Nếu có mục tắt các tính năng AI và Chat thì bật nó lên để tắt.
+
+Phần gợi ý danh sách tên hàm (IntelliSense) không phải AI, cứ giữ. Nhưng đừng dựa vào nó: trong bài thi của app và nhiều buổi phỏng vấn sẽ không có.
+::task
+Cài 3 extension: **ESLint**, **Prettier - Code formatter**, **Error Lens**.
+::task
+Bật **Format On Save** và chọn **Prettier** làm Default Formatter.
+::task
+Tắt mọi extension AI và bỏ tick **Editor > Inline Suggest: Enabled**. Mở một file .js, gõ thử vài dòng, chắc chắn không còn chữ mờ tự hiện ra.
+::task
+Đặt **Git Bash** làm terminal mặc định trong VS Code. Bấm Ctrl+` và thấy dấu `$`.
+::task
+Từ Git Bash: `cd ~/code`, `mkdir hoc-js`, `cd hoc-js`, `code .`. VS Code mở đúng thư mục `hoc-js`.
+::task
+Tạo file `thu.js`, gõ 5 dòng bất kỳ rồi luyện: Alt+↓ di chuyển dòng, Shift+Alt+↓ nhân bản dòng, Ctrl+/ comment, Ctrl+G nhảy dòng, Ctrl+P mở file.
+::cmd 1 | Mở VS Code tại chỗ
+::prompt
+Bạn đang đứng trong thư mục dự án ở Git Bash. Gõ lệnh mở VS Code tại thư mục này.
+::answer
+code .
+::hint Lệnh code cộng với ký hiệu của thư mục hiện tại.
+::quiz
+::q Phím tắt mở bảng lệnh (Command Palette) của VS Code?
+- Ctrl+P
++ Ctrl+Shift+P
+- Ctrl+Shift+F
+- F1+P
+::why
+Ctrl+Shift+P mở bảng lệnh. Ctrl+P (không Shift) là mở file nhanh theo tên.
+::q Lỗi báo ở dòng 143 của một file dài. Cách nhảy tới nhanh nhất?
+- Cuộn chuột
++ Ctrl+G rồi gõ 143
+- Ctrl+F rồi gõ 143
+- F12
+::why
+Ctrl+G là Go to Line. Ctrl+F sẽ tìm chữ "143" trong file, không phải dòng 143.
+::q Muốn đổi tên biến `tong` thành `total` ở mọi chỗ dùng, an toàn nhất là?
+- Tìm và thay thế toàn file
++ Đặt con trỏ vào biến rồi bấm F2
+- Sửa tay từng chỗ
+- Ctrl+D
+::why
+F2 (Rename Symbol) hiểu code nên chỉ đổi đúng biến đó, không đổi nhầm chữ "tong" nằm trong chữ khác.
+::q Cài đặt nào tắt chữ gợi ý code mờ do AI tự điền?
++ Editor > Inline Suggest: Enabled
+- Format On Save
+- Word Wrap
+- Auto Save
+::why
+Inline suggest là các gợi ý "ghost text" xám nhạt mà AI điền sẵn, chỉ cần bấm Tab là nhận. Tắt nó đi để tự gõ.
+::q Prettier dùng để làm gì?
+- Tìm lỗi logic
++ Tự định dạng code cho thống nhất (thụt lề, dấu nháy, xuống dòng)
+- Chạy code
+- Viết code hộ
+::why
+Prettier chỉ lo hình thức. ESLint mới cảnh báo code có nguy cơ sai.
+::terms
+extension | tiện ích mở rộng | Cài thêm vào VS Code.
+shortcut | phím tắt |
+format | định dạng | Sắp xếp thụt lề, khoảng trắng cho đều.
+linter | công cụ soát lỗi | ESLint là một linter.
+command palette | bảng lệnh | Ctrl+Shift+P.
+inline suggestion | gợi ý chèn sẵn | Chữ mờ AI điền, bấm Tab để nhận.
+
+::lesson 0-5
+::title Chạy JavaScript đầu tiên bằng Node.js
+::min 90
+::intro
+Từ bài này, bạn bắt đầu viết code. Mục tiêu: tự tạo file, chạy, sửa, chạy lại trên máy của mình, và làm quen với khung bài tập tự chấm của app.
+::section Chạy file bằng Node
+Trong thư mục `~/code/hoc-js`, tạo file `hello.js` với nội dung:
+```
+console.log("Xin chào!");
+console.log(2 + 3);
+```
+Lưu file (Ctrl+S), rồi trong terminal:
+```
+$ node hello.js
+Xin chào!
+5
+```
+`console.log(...)` in giá trị ra màn hình. Đây là công cụ bạn dùng nhiều nhất để xem code đang làm gì.
+
+Thử trong khung dưới đây: sửa chữ, thêm dòng, rồi bấm Chạy.
+::code
+console.log("Xin chào!");
+console.log(2 + 3);
+console.log("Tổng là", 10 + 20);
+::section Câu lệnh, chú thích, hoa thường
+- Mỗi **câu lệnh (statement)** thường nằm trên một dòng và kết thúc bằng dấu chấm phẩy `;`. JavaScript tự thêm `;` nếu bạn quên, nhưng nên luôn viết để tránh lỗi khó hiểu.
+- **Chú thích (comment)** là chữ để người đọc, máy bỏ qua: `//` cho một dòng, `/* ... */` cho nhiều dòng.
+- JavaScript **phân biệt hoa thường**: `console.log` chạy được, `Console.log` báo lỗi.
+::code
+// Dòng này là chú thích, không chạy
+console.log("Dòng 1");
+/* Chú thích
+   nhiều dòng */
+console.log("Dòng 2");
+::section REPL: thử nhanh một dòng
+Gõ `node` không kèm tên file sẽ vào chế độ **REPL** (Read, Eval, Print, Loop): gõ một biểu thức, Enter, thấy kết quả ngay.
+```
+$ node
+> 7 * 6
+42
+> "abc".toUpperCase()
+'ABC'
+> .exit
+```
+Thoát bằng `.exit` hoặc bấm Ctrl+C hai lần. REPL rất tiện để thử nhanh một hàm bạn chưa chắc.
+::section npm và package.json
+**npm** (Node Package Manager) cài kèm Node.js, dùng để cài thư viện người khác viết. Mỗi dự án có file **package.json** ghi tên dự án, thư viện đang dùng, các lệnh chạy.
+```
+$ npm init -y        # tạo nhanh package.json với giá trị mặc định
+$ npm install lodash # cài thư viện lodash vào thư mục node_modules
+```
+Ở Ga 2 bạn chỉ cần biết npm tồn tại. Ga 7 sẽ dùng nhiều.
+::task
+Trong `~/code/hoc-js`, tạo `hello.js` in ra 3 dòng: tên bạn, năm sinh, và kết quả `2026 - năm sinh`. Chạy bằng `node hello.js`.
+::task
+Cố tình gõ sai `Console.log` (chữ C hoa), lưu và chạy lại. Đọc thông báo lỗi trong terminal: tìm **tên lỗi**, **tên file** và **số dòng**. Sửa lại cho đúng.
+::task
+Gõ `node` để vào REPL, thử `10 / 3`, `"hoc".length`, `Math.max(4, 9, 2)`. Thoát bằng `.exit`.
+::task
+Gõ `npm init -y` trong `hoc-js`, mở `package.json` vừa tạo và đọc qua các dòng trong đó.
+::cmd 1 | Chạy file
+::prompt
+Chạy file `app.js` trong thư mục hiện tại bằng Node.js.
+::answer
+node app.js
+::hint Tên chương trình, cách một khoảng, tên file.
+::cmd 2 | Phiên bản Node
+::prompt
+Kiểm tra máy đang cài Node.js phiên bản nào.
+::answer
+node -v
+node --version
+::hint Tuỳ chọn v viết tắt của version.
+::cmd 3 | Tạo package.json
+::prompt
+Tạo nhanh file `package.json` với toàn bộ giá trị mặc định, không phải trả lời câu hỏi nào.
+::answer
+npm init -y
+npm init --yes
+::hint npm init cộng tuỳ chọn "yes".
+::ex a | In ba dòng
+::out
+::prompt
+Viết code in ra **đúng** ba dòng sau (chú ý dấu câu và hoa thường).
+::expect
+Xin chào!
+Mình đang học JavaScript.
+Hôm nay là ngày đầu tiên.
+::starter
+// Dùng console.log ba lần
+::hint
+Mỗi dòng là một lệnh `console.log("...")`.
+::hint
+Chữ phải nằm trong dấu nháy kép `"` hoặc nháy đơn `'`. Kiểm tra từng dấu chấm, dấu chấm than.
+::sol
+console.log("Xin chào!");
+console.log("Mình đang học JavaScript.");
+console.log("Hôm nay là ngày đầu tiên.");
+::ex b | In kết quả phép tính
+::out
+::prompt
+Một tuần có 7 ngày, mỗi ngày bạn học 3 giờ. In ra **hai dòng**: dòng 1 là số giờ học một tuần, dòng 2 là số giờ học trong 26 tuần. Dùng phép tính trong code, **đừng tự tính rồi gõ số**.
+::expect
+21
+546
+::starter
+// In số giờ một tuần, rồi số giờ trong 26 tuần
+::hint
+Trong `console.log(...)` bạn có thể đặt một phép tính như `7 * 3`.
+::hint
+Dòng 2 là 26 tuần nhân với số giờ một tuần: `26 * 7 * 3`.
+::sol
+console.log(7 * 3);
+console.log(26 * 7 * 3);
+::ex c | Sửa lỗi: chữ hoa chữ thường
+::out
+::debug
+::prompt
+Đoạn code này chạy bị lỗi. Bấm Chạy để đọc lỗi, tìm và sửa cho nó in ra đúng kết quả.
+::expect
+Bắt đầu học
+Kết thúc buổi học
+::starter
+console.log("Bắt đầu học");
+Console.log("Kết thúc buổi học");
+::hint
+Đọc tên lỗi: `ReferenceError: Console is not defined`. Máy nói nó không biết `Console` là gì.
+::hint
+JavaScript phân biệt hoa thường. So sánh dòng 1 và dòng 2 từng chữ cái.
+::sol
+console.log("Bắt đầu học");
+console.log("Kết thúc buổi học");
+::note
+`Console` (C hoa) và `console` là hai tên khác nhau. Lỗi `X is not defined` thường do gõ sai tên.
+::ex d | Sửa lỗi: thiếu dấu
+::out
+::debug
+::prompt
+Code này bị lỗi cú pháp. Tìm và sửa.
+::expect
+Tổng: 15
+::starter
+console.log("Tổng:", 10 + 5;
+::hint
+Lỗi cú pháp (SyntaxError) nghĩa là viết sai "ngữ pháp". Đếm dấu ngoặc mở `(` và ngoặc đóng `)`.
+::hint
+`console.log(` mở một ngoặc, phải có một `)` đóng lại trước dấu `;`.
+::sol
+console.log("Tổng:", 10 + 5);
+::note
+`console.log` nhận nhiều giá trị ngăn bằng dấu phẩy và in chúng cách nhau một khoảng trắng.
+::quiz
+::q Lệnh nào chạy file `bai1.js`?
+- `run bai1.js`
++ `node bai1.js`
+- `npm bai1.js`
+- `bai1.js`
+::why
+Chương trình Node đọc file và chạy code bên trong.
+::q `console.log("Tuổi:", 2026 - 2005)` in ra gì?
+- `Tuổi:, 21`
++ `Tuổi: 21`
+- `Tuổi:2026 - 2005`
+- Báo lỗi
+::why
+Các giá trị ngăn bằng dấu phẩy được in cách nhau một khoảng trắng, phép tính được tính trước.
+::q Dòng nào là chú thích, không được chạy?
+- `console.log("// hi")`
++ `// console.log("hi")`
+- `/console.log("hi")/`
+- `# console.log("hi")`
+::why
+`//` ở đầu dòng biến cả dòng thành chú thích. Trong dòng đầu tiên, `//` nằm trong chuỗi nên chỉ là chữ thường.
+::q REPL của Node dùng để làm gì?
+- Cài thư viện
++ Gõ thử từng biểu thức và thấy kết quả ngay
+- Định dạng code
+- Chạy test
+::why
+Read, Eval, Print, Loop: đọc, tính, in, lặp lại.
+::q File nào ghi tên dự án và danh sách thư viện của một dự án Node?
+- `index.js`
+- `node_modules`
++ `package.json`
+- `.gitignore`
+::why
+`package.json` là "giấy khai sinh" của dự án Node.
+::iv
+::q npm là gì? File package.json dùng để làm gì?
+::a
+**npm** là trình quản lý gói của Node.js: cài, cập nhật, gỡ thư viện, và chạy các script của dự án (`npm run dev`, `npm test`).
+
+**package.json** mô tả dự án: tên, phiên bản, các script, danh sách thư viện cần cho chạy (`dependencies`) và chỉ cần khi phát triển (`devDependencies`). Người khác clone dự án về chỉ cần `npm install` là cài đủ thư viện. Còn **package-lock.json** khoá chính xác phiên bản đã cài để mọi máy giống nhau.
+::terms
+statement | câu lệnh |
+comment | chú thích | Máy bỏ qua, chỉ để người đọc.
+REPL | vòng đọc, tính, in | Chế độ gõ thử từng dòng.
+package | gói thư viện | Code người khác viết sẵn để dùng lại.
+dependency | thư viện phụ thuộc | Dự án cần nó để chạy.
+case-sensitive | phân biệt hoa thường |
+
+::lesson 0-6
+::title Đọc thông báo lỗi và tài liệu tiếng Anh
+::min 90
+::intro
+Đi làm, phần lớn thời gian không phải viết code mới mà là đọc lỗi và sửa. Thông báo lỗi luôn bằng tiếng Anh, nhưng dùng đi dùng lại khoảng 30 từ. Thuộc 30 từ đó là đọc được hầu hết lỗi.
+::section Giải phẫu một thông báo lỗi
+Khi chạy `node app.js` bị lỗi, terminal in ra kiểu thế này:
+```
+/c/Users/PThanh/code/hoc-js/app.js:3
+console.log(tong);
+            ^
+
+ReferenceError: tong is not defined
+    at Object.<anonymous> (/c/Users/PThanh/code/hoc-js/app.js:3:13)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+```
+Đọc theo thứ tự:
+1. **Tên lỗi:** `ReferenceError`. Cho biết loại lỗi.
+2. **Thông điệp:** `tong is not defined`. Cho biết chuyện gì xảy ra.
+3. **Vị trí:** `app.js:3:13` là file `app.js`, **dòng 3, cột 13**. Dấu `^` chỉ đúng chỗ.
+4. **Stack trace:** các dòng `at ...` là đường đi của chương trình tới chỗ lỗi. Dòng có tên file **của bạn** thường là chỗ cần xem. Dòng có `node:internal` là code của Node, bỏ qua.
+::section Bốn loại lỗi hay gặp nhất
+**SyntaxError: sai cú pháp.** Code viết sai "ngữ pháp" nên máy không đọc được, chưa chạy dòng nào.
+::code err
+console.log("Thiếu ngoặc";
+::md
+**ReferenceError: dùng tên chưa có.** Thường do gõ sai tên hoặc quên khai báo.
+::code err
+let tongDiem = 10;
+console.log(tongdiem);
+::md
+**TypeError: dùng sai kiểu.** Gọi một thứ không phải hàm, hoặc lấy thuộc tính của `undefined`.
+::code err
+let sinhVien;
+console.log(sinhVien.ten);
+::md
+**RangeError: giá trị nằm ngoài khoảng cho phép.** Ví dụ tạo mảng độ dài âm, đệ quy vô hạn.
+::code err
+let a = new Array(-1);
+::section 30 từ đọc lỗi
+| Từ | Nghĩa |
+|---|---|
+| unexpected | không mong đợi (có thứ nằm sai chỗ) |
+| expected | đáng lẽ phải có |
+| token | ký hiệu, từ (một mẩu code) |
+| identifier | tên (biến, hàm) |
+| is not defined | chưa được khai báo |
+| undefined | chưa có giá trị |
+| null | rỗng (cố ý không có giá trị) |
+| declare / declared | khai báo / đã khai báo |
+| initialization | khởi tạo (gán giá trị lần đầu) |
+| assign / assignment | gán / phép gán |
+| constant | hằng (biến `const`) |
+| property | thuộc tính |
+| reading | khi đang đọc |
+| is not a function | không phải là hàm |
+| argument | đối số truyền vào hàm |
+| parameter | tham số khai báo ở hàm |
+| return | trả về |
+| invalid | không hợp lệ |
+| missing | bị thiếu |
+| iterable | duyệt được (bằng vòng lặp) |
+| exceeded | vượt quá |
+| call stack | ngăn xếp lời gọi hàm |
+| deprecated | đã lỗi thời, sắp bị bỏ |
+| warning | cảnh báo (chưa phải lỗi) |
+| module | mô-đun, một file code |
+| cannot find module | không tìm thấy file hoặc thư viện |
+| permission denied | không có quyền |
+| timeout | quá thời gian chờ |
+| port already in use | cổng mạng đang bị chương trình khác dùng |
+| failed | thất bại |
+::section Tra cứu đúng cách
+- **MDN** ([developer.mozilla.org](https://developer.mozilla.org/vi/)) là tài liệu JavaScript chuẩn nhất, có một phần tiếng Việt. Mỗi trang có ví dụ chạy được.
+- **Tìm Google:** copy phần `TênLỗi: thông điệp`, **bỏ tên biến riêng của bạn**, thêm chữ "javascript". Ví dụ tìm `TypeError: Cannot read properties of undefined javascript`.
+- **Stack Overflow:** đọc câu trả lời được nhiều phiếu nhất, nhưng hiểu rồi mới áp dụng, đừng copy nguyên.
+- **Google Dịch:** dùng để hiểu câu, nhưng **giữ nguyên thuật ngữ tiếng Anh** (function, array, property). Ở công ty mọi người nói thuật ngữ bằng tiếng Anh.
+::ex a | Sửa lỗi ReferenceError
+::out
+::debug
+::prompt
+Chạy, đọc lỗi, sửa sao cho in ra đúng kết quả. Chỉ sửa chỗ sai, đừng viết lại cả đoạn.
+::expect
+Điểm trung bình: 8
+::starter
+let diemTrungBinh = 8;
+console.log("Điểm trung bình:", diemTrungbinh);
+::hint
+Lỗi nói tên nào "is not defined"? So sánh tên đó với tên ở dòng 1.
+::hint
+Chữ `b` trong `Binh`: một chỗ viết hoa, một chỗ viết thường.
+::sol
+let diemTrungBinh = 8;
+console.log("Điểm trung bình:", diemTrungBinh);
+::ex b | Sửa lỗi TypeError
+::out
+::debug
+::prompt
+Code muốn in tên môn học bằng chữ in hoa nhưng bị lỗi. Đọc lỗi và sửa.
+::expect
+LẬP TRÌNH WEB
+::starter
+let monHoc = "Lập trình Web";
+console.log(monHoc.toUppercase());
+::hint
+`... is not a function` nghĩa là tên phương thức không tồn tại. Thường do gõ sai tên.
+::hint
+Tên đúng của phương thức là `toUpperCase`: chú ý chữ C.
+::sol
+let monHoc = "Lập trình Web";
+console.log(monHoc.toUpperCase());
+::note
+Tên phương thức trong JavaScript viết kiểu **camelCase**: chữ đầu thường, mỗi từ sau viết hoa chữ cái đầu: `toUpperCase`, `indexOf`, `forEach`.
+::ex c | Sửa lỗi SyntaxError
+::out
+::debug
+::prompt
+Đoạn code có **hai** lỗi cú pháp. Sửa từng lỗi một: sửa lỗi đầu, chạy lại để thấy lỗi tiếp theo.
+::expect
+Học kỳ 1
+Học kỳ 2
+::starter
+console.log("Học kỳ 1);
+console.log("Học kỳ 2";
+::hint
+Lỗi đầu: một chuỗi chưa được đóng dấu nháy. Chuỗi mở bằng `"` thì phải đóng bằng `"`.
+::hint
+Lỗi thứ hai: thiếu dấu ngoặc đóng `)` trước dấu `;`.
+::sol
+console.log("Học kỳ 1");
+console.log("Học kỳ 2");
+::note
+Với SyntaxError, máy dừng ngay ở lỗi đầu tiên nó gặp. Có nhiều lỗi thì sửa lần lượt từng cái.
+::quiz
+::q `app.js:12:5` trong thông báo lỗi nghĩa là gì?
+- Lỗi thứ 12, loại 5
++ File app.js, dòng 12, cột 5
+- 12 giờ 5 phút
+- Dòng 5, cột 12
+::why
+Định dạng chuẩn là `file:dòng:cột`.
+::q `TypeError: Cannot read properties of undefined (reading 'length')` nghĩa là gì?
+- Biến `length` chưa khai báo
++ Bạn lấy `.length` của một thứ đang là `undefined`
+- Chuỗi quá dài
+- Thiếu dấu ngoặc
+::why
+"Cannot read properties of undefined" là không đọc được thuộc tính của undefined. Thứ đứng trước `.length` chưa có giá trị.
+::q Lỗi nào xảy ra **trước khi** chạy bất kỳ dòng code nào?
++ SyntaxError
+- ReferenceError
+- TypeError
+- RangeError
+::why
+Code sai cú pháp thì máy không đọc được nên không chạy dòng nào. Các lỗi còn lại xảy ra lúc chạy tới dòng đó.
+::q Trong stack trace, nên xem dòng nào trước?
+- Dòng cuối cùng
+- Dòng có chữ `node:internal`
++ Dòng đầu tiên có tên file của bạn
+- Không cần xem
+::why
+Dòng `node:internal` là code bên trong Node. Lỗi thường nằm ở code của bạn.
+::q `ReferenceError: x is not defined`. Khả năng cao nhất là gì?
+- Biến x bằng 0
++ Gõ sai tên hoặc chưa khai báo x
+- x là số âm
+- x là chuỗi rỗng
+::why
+"not defined" là chưa được định nghĩa, khai báo.
+::q Khi tìm lỗi trên Google, nên làm gì với tên biến riêng trong thông báo?
+- Giữ nguyên
++ Bỏ đi, chỉ giữ phần chung của thông báo
+- Dịch sang tiếng Việt
+- Viết hoa
+::why
+Tên biến riêng chỉ có trong code của bạn, giữ lại thì kết quả tìm kiếm ít đi.
+::iv
+::q Khi gặp một lỗi chưa thấy bao giờ, bạn xử lý thế nào?
+::a
+Người phỏng vấn muốn nghe một quy trình, không phải "tôi hỏi AI":
+1. **Đọc kỹ thông báo lỗi:** tên lỗi, thông điệp, file và dòng.
+2. **Tái hiện được lỗi:** biết bước nào gây ra lỗi.
+3. **Khoanh vùng:** in giá trị bằng `console.log` hoặc đặt breakpoint, xem biến có giá trị như mình nghĩ không.
+4. **Tra cứu:** tài liệu chính thức, Google phần chung của thông báo lỗi, Stack Overflow, issue trên GitHub của thư viện.
+5. **Sửa và kiểm tra lại**, thêm test để lỗi không quay lại.
+6. Nếu kẹt quá lâu (khoảng 30 phút đến 1 giờ) thì hỏi đồng nghiệp, kèm những gì mình đã thử.
+::q Phân biệt SyntaxError, ReferenceError, TypeError.
+::a
+- **SyntaxError:** code sai cú pháp, máy không phân tích được, chưa dòng nào chạy. Ví dụ thiếu ngoặc, thiếu dấu nháy.
+- **ReferenceError:** dùng một tên chưa được khai báo hoặc dùng trước khi khai báo. Ví dụ gõ sai tên biến.
+- **TypeError:** thao tác không hợp với kiểu dữ liệu. Ví dụ gọi một thứ không phải hàm, đọc thuộc tính của `undefined` hay `null`, gán lại biến `const`.
+::terms
+error message | thông báo lỗi |
+stack trace | dấu vết ngăn xếp | Đường đi của chương trình tới chỗ lỗi.
+unexpected | không mong đợi | Có thứ nằm sai chỗ.
+token | ký hiệu | Một mẩu nhỏ nhất của code.
+identifier | tên định danh | Tên biến, tên hàm.
+undefined | chưa có giá trị |
+declare | khai báo |
+property | thuộc tính |
+invalid | không hợp lệ |
+deprecated | lỗi thời | Vẫn chạy nhưng sắp bị bỏ.
+
+::lesson 0-7
+::title Bài kiểm tra đầu vào
+::min 60
+::intro
+Bài này để biết nền JavaScript của bạn đang ở đâu, **không phải để lấy điểm**. Tự làm thật, không tra cứu, không gợi ý nếu được.
+
+Cách dùng kết quả:
+- **Quiz từ 12/15 và làm được cả 3 bài tập:** ở Ga 2 bạn có thể làm thẳng bài tập và quiz của mỗi bài, đạt hết là bài đó xong.
+- **Quiz từ 8 đến 11:** học Ga 2 bình thường, đọc nhanh phần lý thuyết.
+- **Quiz dưới 8:** hoàn toàn bình thường với người học "cho qua môn". Học kỹ từng bài của Ga 2, không bỏ qua phần nào.
+::ex a | Tổng các số trong mảng
+::fn tong
+::prompt
+Viết hàm `tong(mang)` nhận một mảng số và trả về tổng các số. Mảng rỗng thì trả về `0`.
+::starter
+function tong(mang) {
+  // viết code ở đây
+}
+::tests
+[1, 2, 3] ==> 6
+[10] ==> 10
+[] ==> 0
+[-5, 5, 7] ==> 7
+::hint
+Tạo một biến bắt đầu bằng 0, đi qua từng phần tử và cộng dồn vào.
+::hint
+Dùng vòng lặp `for (let i = 0; i < mang.length; i++)` hoặc `for (const x of mang)`. Cuối hàm nhớ `return`.
+::sol
+function tong(mang) {
+  let s = 0;
+  for (const x of mang) {
+    s += x;
+  }
+  return s;
+}
+::ex b | Đếm nguyên âm
+::fn demNguyenAm
+::prompt
+Viết hàm `demNguyenAm(chuoi)` đếm số nguyên âm `a, e, i, o, u` (không dấu, cả chữ hoa và chữ thường) trong chuỗi.
+::starter
+function demNguyenAm(chuoi) {
+
+}
+::tests
+"hello" ==> 2
+"AEIOU" ==> 5
+"xyz" ==> 0
+"Programming" ==> 3
+"" ==> 0
+::hint
+Đổi cả chuỗi sang chữ thường trước để không phải xét chữ hoa.
+::hint
+Duyệt từng ký tự, kiểm tra ký tự đó có nằm trong `"aeiou"` không bằng `.includes(...)`.
+::sol
+function demNguyenAm(chuoi) {
+  let dem = 0;
+  for (const c of chuoi.toLowerCase()) {
+    if ("aeiou".includes(c)) dem++;
+  }
+  return dem;
+}
+::ex c | Số lớn nhất
+::fn lonNhat
+::prompt
+Viết hàm `lonNhat(mang)` trả về số lớn nhất trong mảng (mảng luôn có ít nhất 1 phần tử). **Không dùng** `Math.max`.
+::starter
+function lonNhat(mang) {
+
+}
+::tests
+[3, 9, 2] ==> 9
+[-4, -1, -8] ==> -1
+[7] ==> 7
+[5, 5, 5] ==> 5
+::hint
+Giả sử phần tử đầu tiên là lớn nhất, lưu vào một biến.
+::hint
+Đi qua các phần tử còn lại, gặp số nào lớn hơn biến đang lưu thì cập nhật. Cẩn thận: nếu bắt đầu bằng 0 thì sai với mảng toàn số âm.
+::sol
+function lonNhat(mang) {
+  let max = mang[0];
+  for (let i = 1; i < mang.length; i++) {
+    if (mang[i] > max) max = mang[i];
+  }
+  return max;
+}
+::quiz
+::q Kết quả của `typeof "5"`?
+- `"number"`
++ `"string"`
+- `"text"`
+- `"char"`
+::why
+Có dấu nháy là chuỗi, dù bên trong là chữ số.
+::q `5 === "5"` cho ra gì?
+- `true`
++ `false`
+- Báo lỗi
+- `undefined`
+::why
+`===` so sánh cả giá trị lẫn kiểu: số khác chuỗi.
+::q Biến khai báo bằng `const` thì sao?
+- Không bao giờ thay đổi được bất cứ thứ gì bên trong
++ Không gán lại được bằng dấu `=`
+- Chỉ chứa được số
+- Giống hệt `var`
+::why
+`const` cấm gán lại. Nếu nó chứa mảng, object thì nội dung bên trong vẫn sửa được.
+::q Vòng lặp sau in ra bao nhiêu dòng?
+::qcode
+for (let i = 0; i < 5; i++) {
+  console.log(i);
+}
+::opts
+- 4
++ 5
+- 6
+- Vô hạn
+::why
+i chạy 0, 1, 2, 3, 4: năm giá trị.
+::q `[1, 2, 3].length` bằng bao nhiêu?
+- 2
++ 3
+- 4
+- `undefined`
+::why
+`length` là số phần tử.
+::q `[10, 20, 30][1]` bằng bao nhiêu?
+- 10
++ 20
+- 30
+- `undefined`
+::why
+Chỉ số mảng bắt đầu từ 0.
+::q Hàm không có `return` thì trả về gì?
+- `0`
+- `null`
++ `undefined`
+- Báo lỗi
+::why
+Mọi hàm đều trả về một giá trị; không có `return` thì là `undefined`.
+::q `"abc" + 1` cho ra gì?
+- `NaN`
+- Báo lỗi
++ `"abc1"`
+- `"abc" + 1`
+::why
+Cộng chuỗi với số thì số bị đổi thành chuỗi rồi nối lại.
+::q Kết quả của đoạn code?
+::qcode
+let x = 10;
+if (x > 5 && x < 8) {
+  console.log("A");
+} else {
+  console.log("B");
+}
+::opts
+- A
++ B
+- A rồi B
+- Không in gì
+::why
+`&&` cần cả hai điều kiện đúng. `x < 8` sai nên vào `else`.
+::q `[1, 2, 3, 4].filter(x => x % 2 === 0)` trả về gì?
+- `[1, 3]`
++ `[2, 4]`
+- `2`
+- `[true, false, true, false]`
+::why
+`filter` giữ lại phần tử thoả điều kiện: số chẵn.
+::q `[1, 2, 3].map(x => x * 2)` trả về gì?
++ `[2, 4, 6]`
+- `12`
+- `[1, 2, 3]`
+- `[2]`
+::why
+`map` tạo mảng mới, mỗi phần tử được biến đổi.
+::q Lấy tên sinh viên từ `const sv = { ten: "An", tuoi: 20 }`?
+- `sv[ten]`
++ `sv.ten`
+- `sv->ten`
+- `ten.sv`
+::why
+Dùng dấu chấm, hoặc `sv["ten"]` (có dấu nháy).
+::q `Boolean(0)` bằng gì?
+- `true`
++ `false`
+- `0`
+- `undefined`
+::why
+0 là một giá trị "falsy" (bị coi là sai).
+::q Đoạn code in ra gì?
+::qcode
+let a = 3;
+let b = a;
+b = 7;
+console.log(a);
+::opts
++ 3
+- 7
+- 10
+- `undefined`
+::why
+Với số, `b = a` sao chép giá trị. Đổi `b` không ảnh hưởng `a`.
+::q Kiểu dữ liệu nào **không** phải là kiểu nguyên thuỷ (primitive) trong JavaScript?
+- string
+- number
+- boolean
++ array
+::why
+Mảng là object. Các kiểu nguyên thuỷ: string, number, bigint, boolean, undefined, null, symbol.

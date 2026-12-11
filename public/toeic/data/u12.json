@@ -1,0 +1,1355 @@
+{
+"en": "Meetings",
+"vi": "Cuộc họp",
+"goals": [
+"Sắp xếp, đề xuất và xác nhận lịch họp: schedule, suggest, confirm, suit.",
+"Nói lịch sự qua điện thoại và email công việc: Does Monday suit you? I look forward to…",
+"Dùng **will** (quyết định ngay, đề nghị, hứa, dự đoán) và **Shall I / Shall we…?**",
+"Phân biệt **will**, **be going to** và **hiện tại tiếp diễn** khi nói về tương lai.",
+"Phát âm /r/ và /w/ – /j/."
+],
+"vocabIntro": [
+{
+"t": "tip",
+"vi": "Đặt lịch họp: **schedule** a meeting → **suggest** a time → xem có **suit** mọi người không → **confirm** → **attend**."
+},
+{
+"t": "tip",
+"vi": "**I'm tied up** = Tôi đang bận. **I look forward to + V-ing** = Tôi rất mong…"
+}
+],
+"vocab": [
+{
+"w": "meeting",
+"pos": "n",
+"ipa": "/ˈmiːtɪŋ/",
+"vi": "cuộc họp",
+"ex": "We have a team meeting every Monday.",
+"exVi": "Chúng tôi họp nhóm mỗi thứ Hai.",
+"ex2": "The meeting will start at 9 a.m.",
+"ex2Vi": "Cuộc họp sẽ bắt đầu lúc 9 giờ sáng."
+},
+{
+"w": "schedule",
+"pos": "v",
+"ipa": "/ˈskedʒuːl/",
+"vi": "lên lịch, sắp xếp",
+"ex": "Let's schedule a meeting for Friday.",
+"exVi": "Mình lên lịch họp vào thứ Sáu nhé.",
+"ex2": "Can you schedule a call with the client?",
+"ex2Vi": "Bạn sắp xếp một cuộc gọi với khách hàng được không?",
+"tip": "schedule (danh từ) = lịch trình."
+},
+{
+"w": "go over",
+"pos": "phr v",
+"ipa": "/ɡoʊ ˈoʊvər/",
+"vi": "xem lại, rà soát",
+"ex": "Let's go over the report before the meeting.",
+"exVi": "Hãy xem lại báo cáo trước cuộc họp.",
+"ex2": "Can you go over the details with me?",
+"ex2Vi": "Bạn có thể rà lại các chi tiết với tôi không?"
+},
+{
+"w": "detail",
+"pos": "n",
+"ipa": "/ˈdiːteɪl/",
+"vi": "chi tiết",
+"ex": "I need more detail about the plan.",
+"exVi": "Tôi cần thêm chi tiết về kế hoạch.",
+"ex2": "Every detail is important.",
+"ex2Vi": "Mọi chi tiết đều quan trọng.",
+"tip": "details (số nhiều) = thông tin chi tiết: Please send me the details."
+},
+{
+"w": "appointment",
+"pos": "n",
+"ipa": "/əˈpɔɪntmənt/",
+"vi": "cuộc hẹn",
+"ex": "I have an appointment with the dentist at 3.",
+"exVi": "Tôi có hẹn với nha sĩ lúc 3 giờ.",
+"ex2": "Can I make an appointment with Mr. Long?",
+"ex2Vi": "Tôi có thể đặt lịch hẹn với anh Long không?",
+"tip": "make an appointment = đặt lịch hẹn."
+},
+{
+"w": "tie up",
+"pos": "phr v",
+"ipa": "/taɪ ʌp/",
+"vi": "làm cho bận rộn",
+"ex": "Meetings tie up most of my morning.",
+"exVi": "Các cuộc họp chiếm gần hết buổi sáng của tôi.",
+"ex2": "Don't let small problems tie up the whole team.",
+"ex2Vi": "Đừng để những vấn đề nhỏ làm cả nhóm bận rộn.",
+"tip": "Hay dùng dạng bị động: I'm tied up until 3 p.m. = Tôi bận đến 3 giờ."
+},
+{
+"w": "possible",
+"pos": "adj",
+"ipa": "/ˈpɑːsəbl/",
+"vi": "có thể",
+"ex": "Is it possible to meet tomorrow?",
+"exVi": "Ngày mai gặp được không?",
+"ex2": "Please reply as soon as possible.",
+"ex2Vi": "Vui lòng trả lời càng sớm càng tốt.",
+"tip": "as soon as possible (ASAP) = càng sớm càng tốt."
+},
+{
+"w": "suggest",
+"pos": "v",
+"ipa": "/səɡˈdʒest/",
+"vi": "đề xuất, gợi ý",
+"ex": "I suggest we meet on Tuesday.",
+"exVi": "Tôi đề xuất chúng ta gặp vào thứ Ba.",
+"ex2": "Can you suggest a good time?",
+"ex2Vi": "Bạn có thể gợi ý một thời gian phù hợp không?",
+"tip": "suggestion (danh từ) = lời đề xuất."
+},
+{
+"w": "attend",
+"pos": "v",
+"ipa": "/əˈtend/",
+"vi": "tham dự",
+"ex": "All managers must attend the meeting.",
+"exVi": "Tất cả quản lý phải dự cuộc họp.",
+"ex2": "I can't attend because I'm sick.",
+"ex2Vi": "Tôi không thể tham dự vì bị ốm.",
+"tip": "attend + sự kiện (không có to): attend a meeting."
+},
+{
+"w": "confirm",
+"pos": "v",
+"ipa": "/kənˈfɜːrm/",
+"vi": "xác nhận",
+"ex": "Please confirm the time by email.",
+"exVi": "Vui lòng xác nhận thời gian qua email.",
+"ex2": "I'll confirm the meeting tomorrow.",
+"ex2Vi": "Mai tôi sẽ xác nhận cuộc họp.",
+"tip": "confirmation (danh từ) = sự xác nhận."
+},
+{
+"w": "suit",
+"pos": "v",
+"ipa": "/suːt/",
+"vi": "phù hợp, tiện (cho ai)",
+"ex": "Does Monday suit you?",
+"exVi": "Thứ Hai có tiện cho anh không?",
+"ex2": "Ten o'clock doesn't suit me.",
+"ex2Vi": "Mười giờ không tiện cho tôi.",
+"tip": "suit (danh từ) = bộ com-lê."
+},
+{
+"w": "look forward to",
+"pos": "phr v",
+"ipa": "/lʊk ˈfɔːrwərd tuː/",
+"vi": "mong đợi",
+"ex": "I look forward to meeting you.",
+"exVi": "Tôi rất mong được gặp anh.",
+"ex2": "We look forward to your reply.",
+"ex2Vi": "Chúng tôi mong nhận được phản hồi của anh.",
+"tip": "Sau look forward to là V-ing hoặc danh từ. Hay dùng cuối email."
+}
+],
+"grammar": [
+{
+"id": "g1",
+"en": "Future Simple Tense (1)",
+"vi": "Tương lai đơn (1): will — quyết định ngay, đề nghị, hứa",
+"blocks": [
+{
+"t": "table",
+"head": [
+"",
+"Công thức",
+"Ví dụ"
+],
+"rows": [
+[
+"Khẳng định",
+"S + will ('ll) + V",
+"I'll call you later."
+],
+[
+"Phủ định",
+"S + will not (won't) + V",
+"He won't attend the meeting."
+],
+[
+"Câu hỏi",
+"Will + S + V?",
+"Will you be there? – Yes, I will."
+]
+]
+},
+{
+"t": "p",
+"vi": "**Quyết định ngay lúc nói**: The phone is ringing. I'll answer it. **Đề nghị giúp**: I'll send you the details. **Hứa**: I'll be on time, I promise.",
+"h": "Dùng will khi"
+},
+{
+"t": "ex",
+"en": "It's hot in here. I'll open the window.",
+"vi": "Trong này nóng quá. Tôi sẽ mở cửa sổ."
+},
+{
+"t": "ex",
+"en": "Don't worry. I'll help you with the report.",
+"vi": "Đừng lo. Tôi sẽ giúp bạn làm báo cáo."
+},
+{
+"t": "ex",
+"en": "I promise I won't be late again.",
+"vi": "Tôi hứa sẽ không đến muộn nữa."
+},
+{
+"t": "tip",
+"vi": "Sau will luôn là **động từ nguyên mẫu**, cho mọi chủ ngữ: I will go, she will go."
+},
+{
+"t": "err",
+"wrong": "She will attends the meeting.",
+"right": "She will attend the meeting.",
+"vi": "Sau will → nguyên mẫu."
+},
+{
+"t": "err",
+"wrong": "I will to call you.",
+"right": "I will call you.",
+"vi": "Không có to sau will."
+}
+],
+"quiz": [
+{
+"q": "The phone is ringing. I ___ answer it.",
+"o": [
+"will",
+"am going",
+"going to"
+],
+"a": 0,
+"why": "Quyết định ngay lúc nói → will."
+},
+{
+"q": "She will ___ the meeting tomorrow.",
+"o": [
+"attend",
+"attends",
+"attending"
+],
+"a": 0,
+"why": "will + V nguyên mẫu."
+},
+{
+"q": "Don't worry, I ___ send you the details.",
+"o": [
+"'ll",
+"am",
+"do"
+],
+"a": 0,
+"why": "Đề nghị giúp → I'll."
+},
+{
+"q": "He ___ come to the party. He is busy.",
+"o": [
+"won't",
+"willn't",
+"doesn't will"
+],
+"a": 0,
+"why": "will not = won't."
+},
+{
+"q": "___ you be at the office tomorrow?",
+"o": [
+"Will",
+"Do",
+"Are"
+],
+"a": 0,
+"why": "Câu hỏi tương lai → Will."
+},
+{
+"q": "Will you attend? – Yes, I ___.",
+"o": [
+"will",
+"do",
+"am"
+],
+"a": 0,
+"why": "Will…? → Yes, I will."
+},
+{
+"q": "I promise I ___ be late again.",
+"o": [
+"won't",
+"don't",
+"am not"
+],
+"a": 0,
+"why": "Hứa → won't."
+},
+{
+"q": "I'm thirsty. – OK, I ___ get you some water.",
+"o": [
+"will",
+"am",
+"did"
+],
+"a": 0,
+"why": "Đề nghị ngay → will."
+},
+{
+"t": "type",
+"q": "I ___ call you back in five minutes.",
+"ans": "will|'ll",
+"why": "Hứa/đề nghị → will."
+},
+{
+"t": "type",
+"q": "He ___ be at the meeting. He's on holiday. (not)",
+"ans": "won't|will not",
+"why": "Phủ định → won't."
+},
+{
+"t": "type",
+"q": "___ you help me with this report?",
+"ans": "Will",
+"why": "Câu hỏi → Will."
+}
+],
+"bank": {
+"reuse": true,
+"words": [
+"will",
+"won't",
+"Will"
+],
+"items": [
+{
+"s": "I ___ send you the agenda tonight.",
+"a": "will",
+"vi": "Tối nay tôi sẽ gửi bạn chương trình họp."
+},
+{
+"s": "She ___ attend. She has another appointment.",
+"a": "won't",
+"vi": "Cô ấy sẽ không tham dự. Cô ấy có hẹn khác."
+},
+{
+"s": "___ the meeting finish before 5?",
+"a": "Will",
+"vi": "Cuộc họp có xong trước 5 giờ không?"
+},
+{
+"s": "Don't worry. We ___ finish on time.",
+"a": "will",
+"vi": "Đừng lo. Chúng tôi sẽ xong đúng hạn."
+},
+{
+"s": "They ___ come because the flight was cancelled.",
+"a": "won't",
+"vi": "Họ sẽ không đến vì chuyến bay bị huỷ."
+}
+]
+}
+},
+{
+"id": "g2",
+"en": "Future Simple Tense (2)",
+"vi": "Tương lai đơn (2): dự đoán và Shall I / Shall we",
+"blocks": [
+{
+"t": "p",
+"vi": "Dùng will để **dự đoán** (không có dấu hiệu rõ ràng), thường đi với: I think, I'm sure, probably, maybe."
+},
+{
+"t": "ex",
+"en": "I think the meeting will be short.",
+"vi": "Tôi nghĩ cuộc họp sẽ ngắn."
+},
+{
+"t": "ex",
+"en": "It will probably rain tomorrow.",
+"vi": "Mai có lẽ trời sẽ mưa."
+},
+{
+"t": "ex",
+"en": "I'm sure you'll like the new office.",
+"vi": "Tôi chắc bạn sẽ thích văn phòng mới."
+},
+{
+"t": "ex",
+"en": "I don't think they'll agree.",
+"vi": "Tôi không nghĩ họ sẽ đồng ý."
+},
+{
+"t": "p",
+"vi": "Dùng **Shall** với I / we để **đề nghị** hoặc **gợi ý**: Shall I book a room? (Tôi đặt phòng nhé?) Shall we meet at 10? (Chúng ta gặp lúc 10 giờ nhé?)",
+"h": "Shall I / Shall we…?"
+},
+{
+"t": "ex",
+"en": "Shall I send you the details?",
+"vi": "Tôi gửi anh thông tin chi tiết nhé?"
+},
+{
+"t": "ex",
+"en": "Shall we start the meeting?",
+"vi": "Chúng ta bắt đầu họp nhé?"
+},
+{
+"t": "tip",
+"vi": "Nói “tôi không nghĩ là…” dùng **I don't think + will**: I don't think he'll come (tự nhiên hơn I think he won't come)."
+},
+{
+"t": "err",
+"wrong": "I think it rains tomorrow.",
+"right": "I think it will rain tomorrow.",
+"vi": "Dự đoán tương lai → will."
+},
+{
+"t": "err",
+"wrong": "Will I open the window? (đề nghị)",
+"right": "Shall I open the window?",
+"vi": "Đề nghị với I → Shall I."
+}
+],
+"quiz": [
+{
+"q": "I think the meeting ___ long.",
+"o": [
+"will be",
+"is being",
+"be"
+],
+"a": 0,
+"why": "Dự đoán → will be."
+},
+{
+"q": "___ I book a meeting room for you?",
+"o": [
+"Shall",
+"Will",
+"Do"
+],
+"a": 0,
+"why": "Đề nghị → Shall I."
+},
+{
+"q": "___ we meet at 10 a.m.?",
+"o": [
+"Shall",
+"Are",
+"Do"
+],
+"a": 0,
+"why": "Gợi ý → Shall we."
+},
+{
+"q": "It ___ probably rain this afternoon.",
+"o": [
+"will",
+"is",
+"does"
+],
+"a": 0,
+"why": "Dự đoán → will probably."
+},
+{
+"q": "I don't think the client ___ agree.",
+"o": [
+"will",
+"won't",
+"doesn't"
+],
+"a": 0,
+"why": "I don't think + will."
+},
+{
+"q": "I'm sure you ___ the new manager.",
+"o": [
+"'ll like",
+"like will",
+"liking"
+],
+"a": 0,
+"why": "I'm sure + will."
+},
+{
+"q": "Maybe they ___ late.",
+"o": [
+"will be",
+"are being",
+"be"
+],
+"a": 0,
+"why": "Dự đoán → will be."
+},
+{
+"q": "",
+"o": [
+"I don't think he'll come.",
+"I think he won't come.",
+"I think he doesn't come."
+],
+"a": 0,
+"why": "Cách nói tự nhiên: I don't think + will.",
+"qvi": "Câu nào tự nhiên nhất?"
+},
+{
+"t": "type",
+"q": "___ I open the window? (đề nghị)",
+"ans": "Shall",
+"why": "Đề nghị → Shall I."
+},
+{
+"t": "type",
+"q": "I'm sure the plan ___ work.",
+"ans": "will",
+"why": "I'm sure + will."
+},
+{
+"t": "type",
+"q": "I don't think it ___ rain today.",
+"ans": "will",
+"why": "I don't think + will."
+}
+],
+"bank": {
+"reuse": false,
+"words": [
+"will",
+"Shall",
+"probably",
+"think",
+"won't"
+],
+"items": [
+{
+"s": "I ___ the meeting will finish early.",
+"a": "think",
+"vi": "Tôi nghĩ cuộc họp sẽ kết thúc sớm."
+},
+{
+"s": "It will ___ be sunny tomorrow.",
+"a": "probably",
+"vi": "Mai có lẽ trời sẽ nắng."
+},
+{
+"s": "___ I print the report for you?",
+"a": "Shall",
+"vi": "Tôi in báo cáo cho anh nhé?"
+},
+{
+"s": "I'm sure you ___ do well.",
+"a": "will",
+"vi": "Tôi chắc bạn sẽ làm tốt."
+},
+{
+"s": "Don't worry, it ___ take long.",
+"a": "won't",
+"vi": "Đừng lo, sẽ không lâu đâu."
+}
+]
+}
+},
+{
+"id": "g3",
+"en": "Future Simple Tense (3)",
+"vi": "Tương lai đơn (3): will, be going to hay hiện tại tiếp diễn?",
+"blocks": [
+{
+"t": "table",
+"head": [
+"Cách nói tương lai",
+"Dùng khi",
+"Ví dụ"
+],
+"rows": [
+[
+"will + V",
+"quyết định ngay lúc nói, dự đoán chung, đề nghị, hứa",
+"I'll call him now."
+],
+[
+"be going to + V",
+"kế hoạch đã định trước; dự đoán có dấu hiệu",
+"I'm going to visit the client next week."
+],
+[
+"hiện tại tiếp diễn",
+"lịch hẹn đã sắp xếp cụ thể",
+"I'm meeting Mr. Long at 3 p.m. tomorrow."
+]
+]
+},
+{
+"t": "ex",
+"en": "We need more chairs. – OK, I'll get some.",
+"vi": "Chúng ta cần thêm ghế. – OK, tôi sẽ đi lấy."
+},
+{
+"t": "ex",
+"en": "I'm going to ask for a promotion this year.",
+"vi": "Năm nay tôi định xin thăng chức."
+},
+{
+"t": "ex",
+"en": "We're having a meeting with the client on Friday.",
+"vi": "Thứ Sáu chúng tôi có cuộc họp với khách hàng."
+},
+{
+"t": "ex",
+"en": "Look at those clouds. It's going to rain.",
+"vi": "Nhìn mây kìa. Sắp mưa rồi."
+},
+{
+"t": "tip",
+"vi": "Quyết định **ngay lúc nói** → will. Đã quyết định **từ trước** → be going to. Đã **hẹn cụ thể** (ngày giờ, với ai) → hiện tại tiếp diễn."
+},
+{
+"t": "err",
+"wrong": "The printer is broken. – I'm going to fix it now. (vừa quyết định)",
+"right": "The printer is broken. – I'll fix it now.",
+"vi": "Quyết định ngay lúc nói → will."
+},
+{
+"t": "err",
+"wrong": "Look at the sky! It will rain.",
+"right": "Look at the sky! It's going to rain.",
+"vi": "Có dấu hiệu rõ → be going to."
+}
+],
+"quiz": [
+{
+"q": "We've run out of paper. – I ___ buy some.",
+"o": [
+"'ll",
+"'m going to",
+"'m buying"
+],
+"a": 0,
+"why": "Quyết định ngay → will."
+},
+{
+"q": "I ___ visit my parents this weekend. I bought the ticket last week.",
+"o": [
+"am going to",
+"will",
+"shall"
+],
+"a": 0,
+"why": "Kế hoạch đã định → be going to."
+},
+{
+"q": "We ___ the client at 2 p.m. tomorrow. It's in my calendar.",
+"o": [
+"are meeting",
+"meets",
+"met"
+],
+"a": 0,
+"why": "Lịch hẹn cụ thể → hiện tại tiếp diễn."
+},
+{
+"q": "Look at those black clouds! It ___ rain.",
+"o": [
+"is going to",
+"will",
+"rains"
+],
+"a": 0,
+"why": "Có dấu hiệu → is going to."
+},
+{
+"q": "I think it ___ be a good meeting.",
+"o": [
+"will",
+"is going",
+"is"
+],
+"a": 0,
+"why": "Dự đoán chung → will."
+},
+{
+"q": "The phone is ringing. – I ___ get it.",
+"o": [
+"'ll",
+"'m going to",
+"am getting"
+],
+"a": 0,
+"why": "Quyết định ngay → will."
+},
+{
+"q": "She ___ start a new job next month. She signed the contract yesterday.",
+"o": [
+"is going to",
+"will",
+"shall"
+],
+"a": 0,
+"why": "Đã quyết định trước → is going to."
+},
+{
+"q": "What ___ you doing tomorrow evening? – I'm having dinner with clients.",
+"o": [
+"are",
+"will",
+"do"
+],
+"a": 0,
+"why": "Hỏi lịch đã hẹn → What are you doing…?"
+},
+{
+"t": "type",
+"q": "I'm cold. – I ___ close the window.",
+"ans": "'ll|will",
+"why": "Quyết định ngay → will."
+},
+{
+"t": "type",
+"q": "We ___ going to launch a new product next year.",
+"ans": "are",
+"why": "we → are going to."
+},
+{
+"t": "type",
+"q": "I ___ meeting my boss at 9 tomorrow. (be)",
+"ans": "am|'m",
+"why": "Lịch hẹn → am meeting."
+}
+],
+"bank": {
+"reuse": false,
+"words": [
+"will",
+"going to",
+"am meeting",
+"are going to",
+"won't"
+],
+"items": [
+{
+"s": "Someone is at the door. – I ___ open it.",
+"a": "will",
+"vi": "Có người ở cửa. – Tôi sẽ ra mở."
+},
+{
+"s": "I'm ___ apply for the job. I've already decided.",
+"a": "going to",
+"vi": "Tôi sẽ nộp đơn. Tôi đã quyết định rồi."
+},
+{
+"s": "I ___ Mr. Long at 4 p.m. today. It's in my calendar.",
+"a": "am meeting",
+"vi": "Hôm nay tôi gặp anh Long lúc 4 giờ. Có trong lịch rồi."
+},
+{
+"s": "Look at the time! We ___ miss the train.",
+"a": "are going to",
+"vi": "Nhìn giờ kìa! Chúng ta sắp lỡ tàu rồi."
+},
+{
+"s": "Don't worry, I ___ forget your birthday.",
+"a": "won't",
+"vi": "Đừng lo, tôi sẽ không quên sinh nhật bạn."
+}
+]
+}
+}
+],
+"pron": [
+{
+"id": "p1",
+"en": "Consonant /r/",
+"vi": "Phụ âm /r/",
+"sounds": [
+{
+"ipa": "/r/",
+"name": "r",
+"how": "Cong đầu lưỡi về phía sau, **không chạm** vòm miệng, môi hơi tròn. Không rung lưỡi như “r” tiếng Việt.",
+"words": [
+"right",
+"red",
+"room",
+"report",
+"very",
+"sorry",
+"tomorrow",
+"Friday"
+],
+"spell": "r, rr, wr"
+}
+],
+"pairs": [
+[
+"right",
+"light"
+],
+[
+"rice",
+"lice"
+],
+[
+"road",
+"load"
+],
+[
+"red",
+"led"
+],
+[
+"pray",
+"play"
+],
+[
+"grass",
+"glass"
+]
+],
+"sent": [
+[
+"Please correct it.",
+"Please collect it."
+]
+],
+"dict": [
+{
+"s": "The meeting room is on the right.",
+"w": "right"
+},
+{
+"s": "Please read the report.",
+"w": "report"
+},
+{
+"s": "I'm very sorry.",
+"w": "sorry"
+},
+{
+"s": "See you tomorrow.",
+"w": "tomorrow"
+},
+{
+"s": "We meet every Friday.",
+"w": "Friday"
+},
+{
+"s": "Can you repeat that?",
+"w": "repeat"
+}
+],
+"note": "Âm /r/ cuối từ trong giọng Mỹ (car, door) vẫn cong lưỡi nhẹ; giọng Anh thì gần như không đọc."
+},
+{
+"id": "p2",
+"en": "Consonants /w/ and /j/",
+"vi": "Phụ âm /w/ và /j/",
+"sounds": [
+{
+"ipa": "/w/",
+"name": "w",
+"how": "Chu tròn môi như “u” rồi mở ra nhanh. Không đọc thành “qu” hay “v”.",
+"words": [
+"we",
+"week",
+"work",
+"will",
+"way",
+"wait",
+"Wednesday",
+"one"
+],
+"spell": "w, wh, (o)ne"
+},
+{
+"ipa": "/j/",
+"name": "y",
+"how": "Như “i” lướt rất nhanh rồi sang nguyên âm sau, giống “d” giọng miền Nam (“dê”).",
+"words": [
+"yes",
+"you",
+"year",
+"yet",
+"young",
+"use",
+"usually",
+"new"
+],
+"spell": "y, u (use), ew"
+}
+],
+"pairs": [
+[
+"wet",
+"yet"
+],
+[
+"woo",
+"you"
+],
+[
+"wail",
+"Yale"
+],
+[
+"vest",
+"west"
+],
+[
+"vine",
+"wine"
+]
+],
+"dict": [
+{
+"s": "Will you attend the meeting?",
+"w": "Will"
+},
+{
+"s": "Have you finished yet?",
+"w": "yet"
+},
+{
+"s": "See you next week.",
+"w": "week"
+},
+{
+"s": "Yes, of course.",
+"w": "Yes"
+},
+{
+"s": "Please wait a moment.",
+"w": "wait"
+},
+{
+"s": "Is Wednesday OK for you?",
+"w": "Wednesday"
+}
+],
+"note": "Người Việt hay đọc /w/ thành “v” (week → “vích”). Hãy chu môi tròn như “u” rồi mở ra: “u-ích”. Hai cặp cuối là /v/ – /w/."
+}
+],
+"dialogues": [
+{
+"id": "d1",
+"after": "vocab",
+"en": "My boss would like to schedule a meeting.",
+"vi": "Sếp tôi muốn sắp xếp một cuộc họp",
+"scene": "Mai, trợ lý ở công ty ABC, gọi điện cho văn phòng ông Brown để hẹn lịch họp.",
+"people": {
+"A": {
+"name": "Mai",
+"voice": "airy"
+},
+"B": {
+"name": "Paul",
+"voice": "buttery"
+}
+},
+"lines": [
+{
+"s": "A",
+"en": "Hello, this is Mai from ABC Company. My boss would like to schedule a meeting with Mr. Brown.",
+"vi": "Xin chào, tôi là Mai từ công ty ABC. Sếp tôi muốn sắp xếp một cuộc họp với ông Brown."
+},
+{
+"s": "B",
+"en": "Of course. What is the meeting about?",
+"vi": "Vâng. Cuộc họp về vấn đề gì ạ?"
+},
+{
+"s": "A",
+"en": "We want to go over the details of the new contract.",
+"vi": "Chúng tôi muốn rà soát các chi tiết của hợp đồng mới."
+},
+{
+"s": "B",
+"en": "I see. Mr. Brown is tied up all day on Monday. Is Tuesday possible?",
+"vi": "Tôi hiểu. Ông Brown bận cả ngày thứ Hai. Thứ Ba có được không ạ?"
+},
+{
+"s": "A",
+"en": "Tuesday morning doesn't suit my boss. He has another appointment.",
+"vi": "Sáng thứ Ba không tiện cho sếp tôi. Ông ấy có hẹn khác."
+},
+{
+"s": "B",
+"en": "Then can I suggest Wednesday at 2 p.m.?",
+"vi": "Vậy tôi đề xuất thứ Tư lúc 2 giờ chiều được không?"
+},
+{
+"s": "A",
+"en": "Wednesday at 2 p.m. is fine. How long will the meeting take?",
+"vi": "Thứ Tư 2 giờ chiều được. Cuộc họp kéo dài bao lâu?"
+},
+{
+"s": "B",
+"en": "About one hour. Who will attend from your company?",
+"vi": "Khoảng một tiếng. Bên chị ai sẽ tham dự?"
+},
+{
+"s": "A",
+"en": "My boss, Mr. Hai, and our lawyer.",
+"vi": "Sếp tôi, anh Hải, và luật sư của chúng tôi."
+},
+{
+"s": "B",
+"en": "Great. I'll send you an email to confirm.",
+"vi": "Tốt quá. Tôi sẽ gửi email để xác nhận."
+},
+{
+"s": "A",
+"en": "Thank you. We look forward to meeting Mr. Brown.",
+"vi": "Cảm ơn anh. Chúng tôi rất mong được gặp ông Brown."
+},
+{
+"s": "B",
+"en": "You're welcome. Goodbye.",
+"vi": "Không có gì. Tạm biệt chị."
+}
+],
+"checks": [
+{
+"i": 2,
+"o": [
+"We want to go over the details of the new contract.",
+"It's on Monday.",
+"Yes, it is about."
+],
+"a": 0,
+"why": "What is the meeting about? → nói nội dung cuộc họp."
+},
+{
+"i": 4,
+"o": [
+"Tuesday morning doesn't suit my boss.",
+"Tuesday morning doesn't suits my boss.",
+"Yes, it's Tuesday."
+],
+"a": 0,
+"why": "suit = tiện; doesn't + nguyên mẫu."
+},
+{
+"i": 7,
+"o": [
+"About one hour.",
+"At 2 p.m.",
+"On Wednesday."
+],
+"a": 0,
+"why": "How long…? → thời lượng."
+},
+{
+"i": 10,
+"o": [
+"Thank you. We look forward to meeting Mr. Brown.",
+"Thank you. We look forward to meet him.",
+"No, thanks."
+],
+"a": 0,
+"why": "look forward to + V-ing."
+}
+]
+},
+{
+"id": "d2",
+"after": "grammar",
+"en": "Monday works for me.",
+"vi": "Thứ Hai thì được",
+"scene": "Ken và Lucy lên lịch họp nhóm cho tuần sau.",
+"people": {
+"A": {
+"name": "Ken",
+"voice": "buttery"
+},
+"B": {
+"name": "Lucy",
+"voice": "airy"
+}
+},
+"lines": [
+{
+"s": "A",
+"en": "Lucy, we need to plan the team meeting. When are you free?",
+"vi": "Lucy, mình cần lên lịch họp nhóm. Khi nào bạn rảnh?"
+},
+{
+"s": "B",
+"en": "Let me check my calendar. I'm visiting a client on Thursday.",
+"vi": "Để mình xem lịch. Thứ Năm mình đi gặp khách hàng."
+},
+{
+"s": "A",
+"en": "How about Monday morning?",
+"vi": "Sáng thứ Hai thì sao?"
+},
+{
+"s": "B",
+"en": "Monday works for me. Shall we meet at 9?",
+"vi": "Thứ Hai được đấy. Mình gặp lúc 9 giờ nhé?"
+},
+{
+"s": "A",
+"en": "OK. I'll book the small meeting room.",
+"vi": "OK. Mình sẽ đặt phòng họp nhỏ."
+},
+{
+"s": "B",
+"en": "Is everyone going to attend?",
+"vi": "Mọi người đều sẽ tham dự chứ?"
+},
+{
+"s": "A",
+"en": "I think so, but Nam is going to be on holiday next week.",
+"vi": "Mình nghĩ vậy, nhưng tuần sau Nam sẽ đi nghỉ."
+},
+{
+"s": "B",
+"en": "Then I'll email him the notes after the meeting.",
+"vi": "Vậy mình sẽ gửi email biên bản cho cậu ấy sau cuộc họp."
+},
+{
+"s": "A",
+"en": "Good idea. Will you prepare the slides?",
+"vi": "Ý hay. Bạn chuẩn bị slide nhé?"
+},
+{
+"s": "B",
+"en": "Sure, I'll do it this weekend.",
+"vi": "Được, cuối tuần này mình sẽ làm."
+},
+{
+"s": "A",
+"en": "Thanks. I think it will be a short meeting.",
+"vi": "Cảm ơn. Mình nghĩ cuộc họp sẽ ngắn thôi."
+},
+{
+"s": "B",
+"en": "I hope so! See you on Monday.",
+"vi": "Mong là vậy! Hẹn gặp thứ Hai."
+}
+],
+"checks": [
+{
+"i": 1,
+"o": [
+"Let me check my calendar.",
+"I checked my calendar tomorrow.",
+"Yes, I'm calendar."
+],
+"a": 0,
+"why": "When are you free? → để mình xem lịch."
+},
+{
+"i": 3,
+"o": [
+"Monday works for me. Shall we meet at 9?",
+"Monday is work for me.",
+"Will I meet at 9?"
+],
+"a": 0,
+"why": "Gợi ý → Shall we…?"
+},
+{
+"i": 4,
+"o": [
+"OK. I'll book the small meeting room.",
+"OK. I'm going book the room.",
+"OK. I booking the room."
+],
+"a": 0,
+"why": "Quyết định ngay → I'll."
+},
+{
+"i": 9,
+"o": [
+"Sure, I'll do it this weekend.",
+"Sure, I do it last weekend.",
+"Sure, I will doing it."
+],
+"a": 0,
+"why": "will + V nguyên mẫu."
+}
+]
+}
+],
+"resp": [
+{
+"q": "When would you like to meet?",
+"o": [
+"How about Monday at 10?",
+"Yes, I'd like.",
+"In the meeting room."
+],
+"a": 0,
+"vi": "Bạn muốn gặp khi nào?"
+},
+{
+"q": "Does Friday afternoon suit you?",
+"o": [
+"I'm wearing a suit.",
+"Yes, that's fine.",
+"On Monday."
+],
+"a": 1,
+"vi": "Chiều thứ Sáu có tiện cho bạn không?"
+},
+{
+"q": "Shall I book a meeting room?",
+"o": [
+"Yes, you shall.",
+"No, I don't.",
+"Yes, please. That would be great."
+],
+"a": 2,
+"vi": "Tôi đặt phòng họp nhé?"
+},
+{
+"q": "Will you attend the conference?",
+"o": [
+"Yes, I will.",
+"Yes, I do.",
+"Yes, I am."
+],
+"a": 0,
+"vi": "Bạn có tham dự hội nghị không?"
+},
+{
+"q": "Can you confirm the time?",
+"o": [
+"Yes, I'm confirmed.",
+"Sure. It's at 3 p.m.",
+"For an hour."
+],
+"a": 1,
+"vi": "Bạn xác nhận thời gian được không?"
+},
+{
+"q": "Are you free this afternoon?",
+"o": [
+"Yes, it's free of charge.",
+"I'm in the afternoon.",
+"Sorry, I'm tied up until 5."
+],
+"a": 2,
+"vi": "Chiều nay bạn rảnh không?"
+},
+{
+"q": "What will we discuss at the meeting?",
+"o": [
+"The budget for next year.",
+"At 10 a.m.",
+"Room 302."
+],
+"a": 0,
+"vi": "Chúng ta sẽ thảo luận gì trong cuộc họp?"
+},
+{
+"q": "Who is going to lead the meeting?",
+"o": [
+"Tomorrow morning.",
+"Ms. Hoa, our manager.",
+"For two hours."
+],
+"a": 1,
+"vi": "Ai sẽ chủ trì cuộc họp?"
+}
+],
+"texts": [
+{
+"id": "t1",
+"kind": "complete",
+"title": "Email hẹn họp",
+"text": "Dear Mr. Kim,\nThank you for your email. I would like to {{0}} a meeting to {{1}} the details of our project.\nWould Thursday at 10 a.m. {{2}} you? If not, please {{3}} another time.\nI look forward to hearing from you.\nBest regards,\nLinh Tran",
+"blanks": [
+{
+"o": [
+"schedule",
+"attend",
+"confirm",
+"suit"
+],
+"a": 0,
+"why": "schedule a meeting = sắp xếp cuộc họp."
+},
+{
+"o": [
+"go over",
+"tie up",
+"look forward",
+"suggest"
+],
+"a": 0,
+"why": "go over the details = rà soát chi tiết."
+},
+{
+"o": [
+"suit",
+"attend",
+"confirm",
+"schedule"
+],
+"a": 0,
+"why": "Would Thursday suit you? = Thứ Năm có tiện cho anh không?"
+},
+{
+"o": [
+"suggest",
+"attend",
+"tie up",
+"possible"
+],
+"a": 0,
+"why": "suggest another time = đề xuất thời gian khác."
+}
+],
+"vi": "Kính gửi anh Kim, cảm ơn anh đã gửi email. Tôi muốn sắp xếp một cuộc họp để rà soát chi tiết dự án. Thứ Năm lúc 10 giờ sáng có tiện cho anh không? Nếu không, anh vui lòng đề xuất thời gian khác. Mong nhận được phản hồi của anh. Trân trọng, Linh Trần."
+},
+{
+"id": "t2",
+"kind": "read",
+"title": "Thông báo họp",
+"text": "MEETING NOTICE\nTopic: Sales plan for next year\nDate: Monday, October 14\nTime: 9:00 – 10:30 a.m.\nPlace: Meeting Room B, 3rd floor\nAll sales staff must attend. Ms. Thao will go over last year's results, and then we will discuss new ideas.\nPlease tell Mr. Duc by Friday if you cannot come.\nCoffee will be served.",
+"qs": [
+{
+"q": "What is the meeting about?",
+"qvi": "Cuộc họp nói về gì?",
+"o": [
+"A new office",
+"The sales plan for next year",
+"A training course",
+"A party"
+],
+"a": 1
+},
+{
+"q": "Where will the meeting be?",
+"qvi": "Cuộc họp ở đâu?",
+"o": [
+"In Room B on the 3rd floor",
+"In Ms. Thao's office",
+"In a café",
+"At Mr. Duc's house"
+],
+"a": 0
+},
+{
+"q": "What should staff do if they cannot come?",
+"qvi": "Nếu không đến được, nhân viên cần làm gì?",
+"o": [
+"Call Ms. Thao",
+"Email the director",
+"Tell Mr. Duc by Friday",
+"Do nothing"
+],
+"a": 2
+}
+],
+"vi": "THÔNG BÁO HỌP. Chủ đề: Kế hoạch bán hàng năm sau. Ngày: thứ Hai, 14/10. Giờ: 9:00 – 10:30 sáng. Địa điểm: Phòng họp B, tầng 3. Toàn bộ nhân viên kinh doanh phải tham dự. Chị Thảo sẽ trình bày lại kết quả năm ngoái, sau đó chúng ta thảo luận ý tưởng mới. Nếu không đến được, vui lòng báo anh Đức trước thứ Sáu. Có phục vụ cà phê."
+}
+],
+"n": 12
+}

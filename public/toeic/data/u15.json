@@ -1,0 +1,1300 @@
+{
+"en": "Phone calls",
+"vi": "Gọi điện thoại",
+"goals": [
+"Gọi điện báo sự cố, khiếu nại sản phẩm: problem, missing, blurry, incorrect…",
+"Xin lỗi và đưa giải pháp lịch sự: apologize, inconvenience, solution, refund.",
+"Dùng liên từ **and, but, or, so**.",
+"Dùng **because, although, when, before, after, if** để nối câu.",
+"Dùng đúng **ngữ điệu** lên / xuống ở cuối câu."
+],
+"vocabIntro": [
+{
+"t": "tip",
+"vi": "Gọi cho chăm sóc khách hàng: **get through** (gọi được) → nói **problem** → đọc số **invoice** → nhận **explanation** và **solution** (fix / refund)."
+},
+{
+"t": "tip",
+"vi": "Câu xin lỗi chuẩn trong công việc: **We apologize for the inconvenience.**"
+}
+],
+"vocab": [
+{
+"w": "problem",
+"pos": "n",
+"ipa": "/ˈprɑːbləm/",
+"vi": "vấn đề",
+"ex": "There is a problem with my order.",
+"exVi": "Đơn hàng của tôi có vấn đề.",
+"ex2": "No problem. I'll send it again.",
+"ex2Vi": "Không sao. Tôi sẽ gửi lại.",
+"tip": "No problem = Không sao / Không có gì."
+},
+{
+"w": "inform",
+"pos": "v",
+"ipa": "/ɪnˈfɔːrm/",
+"vi": "thông báo",
+"ex": "Please inform us if you change your address.",
+"exVi": "Vui lòng thông báo cho chúng tôi nếu bạn đổi địa chỉ.",
+"ex2": "We will inform you by email.",
+"ex2Vi": "Chúng tôi sẽ thông báo cho bạn qua email.",
+"tip": "inform sb about sth = thông báo cho ai về điều gì."
+},
+{
+"w": "information",
+"pos": "n",
+"ipa": "/ˌɪnfərˈmeɪʃn/",
+"vi": "thông tin",
+"ex": "Can you give me more information about this product?",
+"exVi": "Bạn cho tôi thêm thông tin về sản phẩm này được không?",
+"ex2": "All the information is on our website.",
+"ex2Vi": "Mọi thông tin đều có trên website.",
+"tip": "Không đếm được: không nói informations."
+},
+{
+"w": "model",
+"pos": "n",
+"ipa": "/ˈmɑːdl/",
+"vi": "mẫu (sản phẩm)",
+"ex": "Which model of phone did you buy?",
+"exVi": "Bạn đã mua mẫu điện thoại nào?",
+"ex2": "This is our newest model.",
+"ex2Vi": "Đây là mẫu mới nhất của chúng tôi.",
+"tip": "model còn có nghĩa người mẫu."
+},
+{
+"w": "invoice",
+"pos": "n",
+"ipa": "/ˈɪnvɔɪs/",
+"vi": "hoá đơn (bán hàng)",
+"ex": "Please check the invoice and pay by Friday.",
+"exVi": "Vui lòng kiểm tra hoá đơn và thanh toán trước thứ Sáu.",
+"ex2": "The invoice shows the wrong price.",
+"ex2Vi": "Hoá đơn ghi sai giá.",
+"tip": "invoice = hoá đơn đề nghị thanh toán; receipt = biên lai sau khi đã trả."
+},
+{
+"w": "item",
+"pos": "n",
+"ipa": "/ˈaɪtəm/",
+"vi": "món hàng, mặt hàng",
+"ex": "One item in my order is missing.",
+"exVi": "Một món trong đơn hàng của tôi bị thiếu.",
+"ex2": "Each item costs ten dollars.",
+"ex2Vi": "Mỗi món giá mười đô."
+},
+{
+"w": "refund",
+"pos": "n",
+"ipa": "/ˈriːfʌnd/",
+"vi": "tiền hoàn lại",
+"ex": "Can I get a refund for this phone?",
+"exVi": "Tôi có thể được hoàn tiền cho chiếc điện thoại này không?",
+"ex2": "You will receive a full refund in five days.",
+"ex2Vi": "Bạn sẽ nhận lại toàn bộ tiền trong năm ngày.",
+"tip": "get a refund = được hoàn tiền."
+},
+{
+"w": "get through",
+"pos": "phr v",
+"ipa": "/ɡet θruː/",
+"vi": "gọi được (điện thoại)",
+"ex": "I tried to call, but I couldn't get through.",
+"exVi": "Tôi đã gọi nhưng không gọi được.",
+"ex2": "It's hard to get through to customer service.",
+"ex2Vi": "Rất khó gọi được cho bộ phận chăm sóc khách hàng."
+},
+{
+"w": "blurry",
+"pos": "adj",
+"ipa": "/ˈblɜːri/",
+"vi": "mờ, nhoè",
+"ex": "The camera takes blurry photos.",
+"exVi": "Máy ảnh chụp ra ảnh bị mờ.",
+"ex2": "My screen is blurry. Can you fix it?",
+"ex2Vi": "Màn hình của tôi bị mờ. Bạn sửa được không?"
+},
+{
+"w": "urgently",
+"pos": "adv",
+"ipa": "/ˈɜːrdʒəntli/",
+"vi": "một cách gấp gáp",
+"ex": "I need to speak to the manager urgently.",
+"exVi": "Tôi cần nói chuyện gấp với quản lý.",
+"ex2": "Please call me back urgently.",
+"ex2Vi": "Vui lòng gọi lại cho tôi gấp.",
+"tip": "urgent (tính từ) + -ly → urgently (trạng từ)."
+},
+{
+"w": "fix",
+"pos": "v",
+"ipa": "/fɪks/",
+"vi": "sửa, khắc phục",
+"ex": "Can you fix my phone?",
+"exVi": "Bạn sửa điện thoại cho tôi được không?",
+"ex2": "The technician will fix the problem today.",
+"ex2Vi": "Kỹ thuật viên sẽ khắc phục sự cố hôm nay."
+},
+{
+"w": "contact",
+"pos": "v",
+"ipa": "/ˈkɑːntækt/",
+"vi": "liên hệ",
+"ex": "Please contact us at this number.",
+"exVi": "Vui lòng liên hệ với chúng tôi qua số này.",
+"ex2": "How can I contact the manager?",
+"ex2Vi": "Làm sao tôi liên hệ được với quản lý?",
+"tip": "contact + người (không có with): contact us."
+},
+{
+"w": "apologize",
+"pos": "v",
+"ipa": "/əˈpɑːlədʒaɪz/",
+"vi": "xin lỗi",
+"ex": "We apologize for the delay.",
+"exVi": "Chúng tôi xin lỗi vì sự chậm trễ.",
+"ex2": "I want to apologize for my mistake.",
+"ex2Vi": "Tôi muốn xin lỗi vì lỗi của mình.",
+"tip": "apologize for + việc. Danh từ: apology."
+},
+{
+"w": "inconvenience",
+"pos": "n",
+"ipa": "/ˌɪnkənˈviːniəns/",
+"vi": "sự bất tiện",
+"ex": "We are sorry for the inconvenience.",
+"exVi": "Chúng tôi xin lỗi vì sự bất tiện.",
+"ex2": "The late delivery caused a lot of inconvenience.",
+"ex2Vi": "Việc giao hàng trễ gây ra rất nhiều bất tiện.",
+"tip": "in- (không) + convenience (sự tiện lợi)."
+},
+{
+"w": "explanation",
+"pos": "n",
+"ipa": "/ˌekspləˈneɪʃn/",
+"vi": "lời giải thích",
+"ex": "Can you give me an explanation?",
+"exVi": "Bạn có thể giải thích cho tôi không?",
+"ex2": "Thank you for your clear explanation.",
+"ex2Vi": "Cảm ơn lời giải thích rõ ràng của bạn.",
+"tip": "explain (v) → explanation (n). Chính tả: explanation không có i sau a."
+},
+{
+"w": "solution",
+"pos": "n",
+"ipa": "/səˈluːʃn/",
+"vi": "giải pháp",
+"ex": "We need to find a solution quickly.",
+"exVi": "Chúng ta cần tìm ra giải pháp nhanh.",
+"ex2": "The best solution is to send a new phone.",
+"ex2Vi": "Giải pháp tốt nhất là gửi điện thoại mới.",
+"tip": "solve (giải quyết) → solution."
+},
+{
+"w": "disappointed",
+"pos": "adj",
+"ipa": "/ˌdɪsəˈpɔɪntɪd/",
+"vi": "thất vọng",
+"ex": "I'm very disappointed with your service.",
+"exVi": "Tôi rất thất vọng với dịch vụ của bạn.",
+"ex2": "The customer was disappointed because the item was broken.",
+"ex2Vi": "Khách hàng thất vọng vì món hàng bị hỏng.",
+"tip": "disappointed (cảm thấy thất vọng) — disappointing (gây thất vọng)."
+},
+{
+"w": "quality",
+"pos": "n",
+"ipa": "/ˈkwɑːləti/",
+"vi": "chất lượng",
+"ex": "The quality of this product is excellent.",
+"exVi": "Chất lượng sản phẩm này rất tốt.",
+"ex2": "We check the quality of every item.",
+"ex2Vi": "Chúng tôi kiểm tra chất lượng từng món hàng."
+},
+{
+"w": "incorrect",
+"pos": "adj",
+"ipa": "/ˌɪnkəˈrekt/",
+"vi": "không đúng, sai",
+"ex": "The address on the invoice is incorrect.",
+"exVi": "Địa chỉ trên hoá đơn bị sai.",
+"ex2": "Sorry, I gave you incorrect information.",
+"ex2Vi": "Xin lỗi, tôi đã đưa bạn thông tin sai.",
+"tip": "in- (không) + correct (đúng)."
+},
+{
+"w": "missing",
+"pos": "adj",
+"ipa": "/ˈmɪsɪŋ/",
+"vi": "bị thiếu, bị mất",
+"ex": "Two items are missing from my order.",
+"exVi": "Hai món bị thiếu trong đơn hàng của tôi.",
+"ex2": "My bag is missing!",
+"ex2Vi": "Túi của tôi bị mất rồi!"
+},
+{
+"w": "conversation",
+"pos": "n",
+"ipa": "/ˌkɑːnvərˈseɪʃn/",
+"vi": "cuộc trò chuyện",
+"ex": "I had a long conversation with the customer.",
+"exVi": "Tôi đã nói chuyện lâu với khách hàng.",
+"ex2": "This conversation may be recorded.",
+"ex2Vi": "Cuộc gọi này có thể được ghi âm."
+}
+],
+"grammar": [
+{
+"id": "g1",
+"en": "Conjunctions (1)",
+"vi": "Liên từ (1): and, but, or, so",
+"blocks": [
+{
+"t": "p",
+"vi": "Liên từ dùng để **nối hai từ, hai cụm hoặc hai câu**."
+},
+{
+"t": "table",
+"head": [
+"Liên từ",
+"Nghĩa",
+"Ví dụ"
+],
+"rows": [
+[
+"and",
+"và (thêm ý)",
+"I called the shop and asked for a refund."
+],
+[
+"but",
+"nhưng (ý trái ngược)",
+"I called three times, but nobody answered."
+],
+[
+"or",
+"hoặc (lựa chọn)",
+"You can call us or send an email."
+],
+[
+"so",
+"nên, vì vậy (kết quả)",
+"The screen was blurry, so I returned the phone."
+]
+]
+},
+{
+"t": "ex",
+"en": "The phone is cheap and the quality is good.",
+"vi": "Điện thoại rẻ và chất lượng tốt."
+},
+{
+"t": "ex",
+"en": "I tried to call, but I couldn't get through.",
+"vi": "Tôi đã gọi nhưng không gọi được."
+},
+{
+"t": "ex",
+"en": "Would you like a refund or a new item?",
+"vi": "Bạn muốn hoàn tiền hay nhận món mới?"
+},
+{
+"t": "ex",
+"en": "The invoice was incorrect, so I contacted the company.",
+"vi": "Hoá đơn sai nên tôi liên hệ công ty."
+},
+{
+"t": "p",
+"vi": "Khi nối hai câu đầy đủ, thường có **dấu phẩy** trước **but** và **so**.",
+"h": "Dấu phẩy"
+},
+{
+"t": "tip",
+"vi": "**so** đứng trước **kết quả**; **because** (bài sau) đứng trước **lý do**."
+},
+{
+"t": "err",
+"wrong": "I called, so nobody answered.",
+"right": "I called, but nobody answered.",
+"vi": "Ý trái ngược → but."
+},
+{
+"t": "err",
+"wrong": "Do you want tea and coffee? (chọn một)",
+"right": "Do you want tea or coffee?",
+"vi": "Lựa chọn → or."
+}
+],
+"quiz": [
+{
+"q": "I called the shop ___ asked for a refund.",
+"o": [
+"and",
+"but",
+"or"
+],
+"a": 0,
+"why": "Thêm ý → and."
+},
+{
+"q": "I called three times, ___ nobody answered.",
+"o": [
+"but",
+"so",
+"or"
+],
+"a": 0,
+"why": "Trái ngược → but."
+},
+{
+"q": "You can pay by card ___ in cash.",
+"o": [
+"or",
+"and",
+"so"
+],
+"a": 0,
+"why": "Lựa chọn → or."
+},
+{
+"q": "The screen was blurry, ___ I returned the phone.",
+"o": [
+"so",
+"but",
+"or"
+],
+"a": 0,
+"why": "Kết quả → so."
+},
+{
+"q": "The product is cheap ___ the quality is poor.",
+"o": [
+"but",
+"so",
+"or"
+],
+"a": 0,
+"why": "Trái ngược → but."
+},
+{
+"q": "Would you like a refund ___ a new item?",
+"o": [
+"or",
+"and",
+"but"
+],
+"a": 0,
+"why": "Lựa chọn → or."
+},
+{
+"q": "The line was busy, ___ I sent an email.",
+"o": [
+"so",
+"but",
+"or"
+],
+"a": 0,
+"why": "Kết quả → so."
+},
+{
+"q": "She apologized ___ explained the problem.",
+"o": [
+"and",
+"or",
+"so"
+],
+"a": 0,
+"why": "Thêm ý → and."
+},
+{
+"t": "type",
+"q": "I want to call him, ___ I don't have his number.",
+"ans": "but",
+"why": "Trái ngược → but."
+},
+{
+"t": "type",
+"q": "The item was missing, ___ I asked for a refund.",
+"ans": "so",
+"why": "Kết quả → so."
+},
+{
+"t": "type",
+"q": "Do you prefer email ___ phone?",
+"ans": "or",
+"why": "Lựa chọn → or."
+}
+],
+"bank": {
+"reuse": true,
+"words": [
+"and",
+"but",
+"or",
+"so"
+],
+"items": [
+{
+"s": "The invoice was incorrect, ___ I called the company.",
+"a": "so",
+"vi": "Hoá đơn sai nên tôi gọi cho công ty."
+},
+{
+"s": "The phone looks nice, ___ the battery is weak.",
+"a": "but",
+"vi": "Điện thoại trông đẹp nhưng pin yếu."
+},
+{
+"s": "Please call ___ email us.",
+"a": "or",
+"vi": "Vui lòng gọi hoặc email cho chúng tôi."
+},
+{
+"s": "She fixed the problem ___ sent me a new invoice.",
+"a": "and",
+"vi": "Cô ấy đã khắc phục sự cố và gửi tôi hoá đơn mới."
+},
+{
+"s": "I tried to get through, ___ the line was busy.",
+"a": "but",
+"vi": "Tôi cố gọi nhưng máy bận."
+}
+]
+}
+},
+{
+"id": "g2",
+"en": "Conjunctions (2)",
+"vi": "Liên từ (2): because, although, when, before, after, if",
+"blocks": [
+{
+"t": "table",
+"head": [
+"Liên từ",
+"Nghĩa",
+"Ví dụ"
+],
+"rows": [
+[
+"because",
+"vì (lý do)",
+"I'm calling because my order is missing."
+],
+[
+"although",
+"mặc dù",
+"Although I called twice, nobody answered."
+],
+[
+"when",
+"khi",
+"Please call me when you get the information."
+],
+[
+"before / after",
+"trước khi / sau khi",
+"Check the invoice before you pay."
+],
+[
+"if",
+"nếu",
+"If the item is broken, we will give you a refund."
+]
+]
+},
+{
+"t": "ex",
+"en": "I'm disappointed because the quality is poor.",
+"vi": "Tôi thất vọng vì chất lượng kém."
+},
+{
+"t": "ex",
+"en": "Although the phone is expensive, it takes blurry photos.",
+"vi": "Mặc dù điện thoại đắt, nó chụp ảnh mờ."
+},
+{
+"t": "ex",
+"en": "After I explained the problem, they sent a new model.",
+"vi": "Sau khi tôi giải thích vấn đề, họ gửi mẫu mới."
+},
+{
+"t": "ex",
+"en": "Call me back if you need more information.",
+"vi": "Gọi lại cho tôi nếu bạn cần thêm thông tin."
+},
+{
+"t": "p",
+"vi": "**because** + lý do: I returned it because it was broken. **so** + kết quả: It was broken, so I returned it.",
+"h": "because hay so?"
+},
+{
+"t": "p",
+"vi": "Cùng nói ý trái ngược nhưng **không dùng cả hai** trong một câu: Although it's cheap, it's good. = It's cheap, but it's good.",
+"h": "although hay but?"
+},
+{
+"t": "tip",
+"vi": "Mệnh đề có although / because / when / if đứng đầu câu thì có **dấu phẩy** ở giữa."
+},
+{
+"t": "err",
+"wrong": "Although the phone is new, but it doesn't work.",
+"right": "Although the phone is new, it doesn't work.",
+"vi": "Không dùng although và but cùng lúc."
+},
+{
+"t": "err",
+"wrong": "I'm calling because of my order is late.",
+"right": "I'm calling because my order is late.",
+"vi": "because + mệnh đề (chủ ngữ + động từ)."
+}
+],
+"quiz": [
+{
+"q": "I'm calling ___ my order hasn't arrived.",
+"o": [
+"because",
+"so",
+"although"
+],
+"a": 0,
+"why": "Lý do → because."
+},
+{
+"q": "___ I called twice, nobody answered.",
+"o": [
+"Although",
+"Because",
+"So"
+],
+"a": 0,
+"why": "Mặc dù → Although."
+},
+{
+"q": "Please check the invoice ___ you pay.",
+"o": [
+"before",
+"after",
+"because"
+],
+"a": 0,
+"why": "Kiểm tra trước khi trả → before."
+},
+{
+"q": "___ the item is broken, we will send a new one.",
+"o": [
+"If",
+"Although",
+"But"
+],
+"a": 0,
+"why": "Điều kiện → If."
+},
+{
+"q": "Call me ___ you get home.",
+"o": [
+"when",
+"but",
+"so"
+],
+"a": 0,
+"why": "Khi → when."
+},
+{
+"q": "She was disappointed ___ the quality was poor.",
+"o": [
+"because",
+"although",
+"so"
+],
+"a": 0,
+"why": "Lý do → because."
+},
+{
+"q": "___ I explained the problem, they gave me a refund.",
+"o": [
+"After",
+"Although",
+"Or"
+],
+"a": 0,
+"why": "Sau khi → After."
+},
+{
+"q": "",
+"o": [
+"Although it's cheap, it's good.",
+"Although it's cheap, but it's good.",
+"Because it's cheap, but it's good."
+],
+"a": 0,
+"why": "Không dùng although cùng but.",
+"qvi": "Câu nào đúng?"
+},
+{
+"t": "type",
+"q": "I can't hear you ___ the line is bad.",
+"ans": "because",
+"why": "Lý do → because."
+},
+{
+"t": "type",
+"q": "___ the price is high, the quality is excellent.",
+"ans": "Although",
+"why": "Mặc dù → Although."
+},
+{
+"t": "type",
+"q": "Please inform us ___ you change your address.",
+"ans": "if|when",
+"why": "Nếu / khi → if / when."
+}
+],
+"bank": {
+"reuse": false,
+"words": [
+"because",
+"Although",
+"before",
+"If",
+"after"
+],
+"items": [
+{
+"s": "I'm disappointed ___ my phone is broken again.",
+"a": "because",
+"vi": "Tôi thất vọng vì điện thoại lại hỏng."
+},
+{
+"s": "___ he apologized, I was still angry.",
+"a": "Although",
+"vi": "Mặc dù anh ấy đã xin lỗi, tôi vẫn giận."
+},
+{
+"s": "Read the instructions ___ you use the machine.",
+"a": "before",
+"vi": "Hãy đọc hướng dẫn trước khi dùng máy."
+},
+{
+"s": "___ you need help, please contact us.",
+"a": "If",
+"vi": "Nếu bạn cần giúp, hãy liên hệ chúng tôi."
+},
+{
+"s": "The problem was fixed ___ I called the IT team.",
+"a": "after",
+"vi": "Sự cố được khắc phục sau khi tôi gọi nhóm IT."
+}
+]
+}
+}
+],
+"pron": [
+{
+"id": "p1",
+"en": "Intonation",
+"vi": "Ngữ điệu",
+"dict": [
+{
+"s": "Could you repeat that, please?",
+"w": "repeat"
+},
+{
+"s": "What's the problem?",
+"w": "problem"
+},
+{
+"s": "Is it urgent?",
+"w": "urgent"
+},
+{
+"s": "Please hold on.",
+"w": "hold"
+}
+],
+"blocks": [
+{
+"t": "p",
+"vi": "Ngữ điệu là **giọng lên hoặc xuống** ở cuối câu. Nó cho người nghe biết bạn đang hỏi, đang khẳng định hay đang liệt kê."
+},
+{
+"t": "table",
+"head": [
+"Loại câu",
+"Cuối câu",
+"Ví dụ"
+],
+"rows": [
+[
+"Câu khẳng định",
+"xuống ↘",
+"I'd like a refund. ↘"
+],
+[
+"Câu hỏi Wh- (what, where…)",
+"xuống ↘",
+"What's the problem? ↘"
+],
+[
+"Câu hỏi Yes/No",
+"lên ↗",
+"Is it broken? ↗"
+],
+[
+"Liệt kê",
+"lên ↗ … lên ↗ … xuống ↘",
+"the phone ↗, the charger ↗, and the box ↘"
+],
+[
+"Hỏi lại, ngạc nhiên",
+"lên ↗",
+"Sorry? ↗ / Really? ↗"
+]
+]
+},
+{
+"t": "tip",
+"vi": "Khi nghe điện thoại: nhấc máy nói **Hello? ↗**, nhờ đợi máy **Can you hold on, please? ↗**"
+},
+{
+"t": "ex",
+"en": "Could you repeat that, please?",
+"vi": "Bạn nhắc lại được không?"
+},
+{
+"t": "ex",
+"en": "What's your order number?",
+"vi": "Số đơn hàng của bạn là gì?"
+},
+{
+"t": "ex",
+"en": "I need the invoice, the receipt, and the refund form.",
+"vi": "Tôi cần hoá đơn, biên lai và mẫu đơn hoàn tiền."
+}
+],
+"quiz": [
+{
+"q": "Câu “Is your phone broken?” cuối câu lên hay xuống giọng?",
+"o": [
+"Lên ↗",
+"Xuống ↘"
+],
+"a": 0,
+"why": "Câu hỏi Yes/No → lên giọng.",
+"say": "Is your phone broken?"
+},
+{
+"q": "Câu “What's your name?” cuối câu lên hay xuống?",
+"o": [
+"Lên ↗",
+"Xuống ↘"
+],
+"a": 1,
+"why": "Câu hỏi Wh- → xuống giọng.",
+"say": "What's your name?"
+},
+{
+"q": "Câu “I'd like a refund.” cuối câu lên hay xuống?",
+"o": [
+"Lên ↗",
+"Xuống ↘"
+],
+"a": 1,
+"why": "Câu khẳng định → xuống giọng.",
+"say": "I'd like a refund."
+},
+{
+"q": "Câu “Can you fix it?” cuối câu lên hay xuống?",
+"o": [
+"Lên ↗",
+"Xuống ↘"
+],
+"a": 0,
+"why": "Câu hỏi Yes/No → lên giọng.",
+"say": "Can you fix it?"
+},
+{
+"q": "Câu “Where is the invoice?” cuối câu lên hay xuống?",
+"o": [
+"Lên ↗",
+"Xuống ↘"
+],
+"a": 1,
+"why": "Câu hỏi Wh- → xuống giọng.",
+"say": "Where is the invoice?"
+},
+{
+"q": "Khi liệt kê “red, blue, and green”, từ cuối “green” lên hay xuống?",
+"o": [
+"Lên ↗",
+"Xuống ↘"
+],
+"a": 1,
+"why": "Từ cuối danh sách → xuống giọng.",
+"say": "red, blue, and green"
+},
+{
+"q": "Khi không nghe rõ và hỏi lại “Sorry?”, bạn lên hay xuống giọng?",
+"o": [
+"Lên ↗",
+"Xuống ↘"
+],
+"a": 0,
+"why": "Hỏi lại → lên giọng.",
+"say": "Sorry?"
+},
+{
+"q": "Câu “Do you have the receipt?” cuối câu lên hay xuống?",
+"o": [
+"Lên ↗",
+"Xuống ↘"
+],
+"a": 0,
+"why": "Câu hỏi Yes/No → lên giọng.",
+"say": "Do you have the receipt?"
+},
+{
+"q": "Câu “Thank you for calling.” cuối câu lên hay xuống?",
+"o": [
+"Lên ↗",
+"Xuống ↘"
+],
+"a": 1,
+"why": "Câu khẳng định → xuống giọng.",
+"say": "Thank you for calling."
+},
+{
+"q": "Câu “How can I help you?” cuối câu lên hay xuống?",
+"o": [
+"Lên ↗",
+"Xuống ↘"
+],
+"a": 1,
+"why": "Câu hỏi Wh- → xuống giọng.",
+"say": "How can I help you?"
+}
+]
+}
+],
+"dialogues": [
+{
+"id": "d1",
+"after": "vocab",
+"en": "Call me back later!",
+"vi": "Gọi lại cho tôi sau nhé!",
+"scene": "Anh Long gọi đến cửa hàng Tech Store vì chiếc điện thoại mới mua có vấn đề.",
+"people": {
+"A": {
+"name": "Amy",
+"voice": "airy"
+},
+"B": {
+"name": "Mr. Long",
+"voice": "buttery"
+}
+},
+"lines": [
+{
+"s": "A",
+"en": "Thank you for calling Tech Store. This is Amy. How can I help you?",
+"vi": "Cảm ơn quý khách đã gọi đến Tech Store. Tôi là Amy. Tôi có thể giúp gì ạ?"
+},
+{
+"s": "B",
+"en": "Hi. Finally I got through! I have a problem with a phone I bought last week.",
+"vi": "Chào chị. Cuối cùng cũng gọi được! Tôi có vấn đề với chiếc điện thoại mua tuần trước."
+},
+{
+"s": "A",
+"en": "I'm sorry to hear that. Which model is it?",
+"vi": "Tôi rất tiếc. Đó là mẫu nào ạ?"
+},
+{
+"s": "B",
+"en": "It's the X10. The camera takes blurry photos.",
+"vi": "Mẫu X10. Camera chụp ảnh bị mờ."
+},
+{
+"s": "A",
+"en": "I apologize for the inconvenience. Do you have the invoice number?",
+"vi": "Tôi xin lỗi vì sự bất tiện. Anh có số hoá đơn không ạ?"
+},
+{
+"s": "B",
+"en": "Yes, it's 4528. Also, one item was missing: the charger.",
+"vi": "Có, số 4528. Ngoài ra còn thiếu một món: bộ sạc."
+},
+{
+"s": "A",
+"en": "Thank you for the information. I'll inform our technical team.",
+"vi": "Cảm ơn anh đã cung cấp thông tin. Tôi sẽ báo cho đội kỹ thuật."
+},
+{
+"s": "B",
+"en": "Can you fix it, or can I get a refund?",
+"vi": "Các chị có sửa được không, hay tôi được hoàn tiền?"
+},
+{
+"s": "A",
+"en": "We can send you a new phone. That's the fastest solution.",
+"vi": "Chúng tôi có thể gửi anh điện thoại mới. Đó là giải pháp nhanh nhất."
+},
+{
+"s": "B",
+"en": "Good. I'm a bit disappointed with the quality, but thank you.",
+"vi": "Tốt. Tôi hơi thất vọng về chất lượng, nhưng cảm ơn chị."
+},
+{
+"s": "A",
+"en": "I need to check with my manager. Can I call you back later?",
+"vi": "Tôi cần hỏi lại quản lý. Tôi gọi lại cho anh sau được không?"
+},
+{
+"s": "B",
+"en": "Sure. Call me back later, but please do it urgently. I need my phone for work.",
+"vi": "Được. Gọi lại cho tôi sau nhé, nhưng làm ơn gấp. Tôi cần điện thoại để làm việc."
+}
+],
+"checks": [
+{
+"i": 2,
+"o": [
+"I'm sorry to hear that. Which model is it?",
+"Yes, it is a model.",
+"No problem. Goodbye."
+],
+"a": 0,
+"why": "Thông cảm rồi hỏi thêm thông tin."
+},
+{
+"i": 4,
+"o": [
+"I apologize for the inconvenience.",
+"I'm inconvenience.",
+"It's blurry for me."
+],
+"a": 0,
+"why": "Xin lỗi khách: I apologize for the inconvenience."
+},
+{
+"i": 8,
+"o": [
+"We can send you a new phone.",
+"We can blurry it.",
+"Yes, we can refund or fix."
+],
+"a": 0,
+"why": "Đưa ra giải pháp cụ thể."
+},
+{
+"i": 11,
+"o": [
+"Sure. Call me back later, but please do it urgently.",
+"Sure. I'll call me later.",
+"No, I don't back."
+],
+"a": 0,
+"why": "Đồng ý và nhắc gọi lại gấp (urgently)."
+}
+]
+},
+{
+"id": "d2",
+"after": "grammar",
+"en": "Thanks for your help.",
+"vi": "Cảm ơn chị đã giúp đỡ",
+"scene": "Amy gọi lại cho anh Long để báo giải pháp.",
+"people": {
+"A": {
+"name": "Amy",
+"voice": "airy"
+},
+"B": {
+"name": "Mr. Long",
+"voice": "buttery"
+}
+},
+"lines": [
+{
+"s": "A",
+"en": "Hello, Mr. Long. This is Amy from Tech Store. I'm calling because I have some news.",
+"vi": "Chào anh Long. Tôi là Amy ở Tech Store. Tôi gọi vì có tin cho anh."
+},
+{
+"s": "B",
+"en": "Great. Thanks for calling back so quickly.",
+"vi": "Tuyệt. Cảm ơn chị đã gọi lại nhanh thế."
+},
+{
+"s": "A",
+"en": "Although the X10 is out of stock, we have the X11. It's a newer model.",
+"vi": "Mặc dù X10 đã hết hàng, chúng tôi có X11. Đó là mẫu mới hơn."
+},
+{
+"s": "B",
+"en": "Is it more expensive?",
+"vi": "Nó đắt hơn không?"
+},
+{
+"s": "A",
+"en": "Yes, but you don't have to pay more. We'll give it to you for the same price.",
+"vi": "Có, nhưng anh không phải trả thêm. Chúng tôi bán cho anh với giá cũ."
+},
+{
+"s": "B",
+"en": "That's very kind. When will it arrive?",
+"vi": "Chị tốt quá. Khi nào thì hàng đến?"
+},
+{
+"s": "A",
+"en": "If we send it today, it will arrive on Thursday.",
+"vi": "Nếu chúng tôi gửi hôm nay, hàng sẽ đến vào thứ Năm."
+},
+{
+"s": "B",
+"en": "What should I do with the old phone?",
+"vi": "Tôi nên làm gì với chiếc điện thoại cũ?"
+},
+{
+"s": "A",
+"en": "Please give it to the driver when he delivers the new one.",
+"vi": "Vui lòng đưa nó cho tài xế khi anh ấy giao máy mới."
+},
+{
+"s": "B",
+"en": "OK. And the charger?",
+"vi": "Được. Còn bộ sạc?"
+},
+{
+"s": "A",
+"en": "It will be in the box, so you'll have everything.",
+"vi": "Nó sẽ có trong hộp, nên anh sẽ có đủ mọi thứ."
+},
+{
+"s": "B",
+"en": "Perfect. Thanks for your help, Amy.",
+"vi": "Tuyệt. Cảm ơn chị đã giúp đỡ, Amy."
+}
+],
+"checks": [
+{
+"i": 2,
+"o": [
+"Although the X10 is out of stock, we have the X11.",
+"Although the X10 is out of stock, but we have the X11.",
+"Because the X10 is out of stock, but we have it."
+],
+"a": 0,
+"why": "Không dùng although cùng but."
+},
+{
+"i": 4,
+"o": [
+"Yes, but you don't have to pay more.",
+"Yes, so you don't have to pay more.",
+"Yes, or you pay."
+],
+"a": 0,
+"why": "Ý trái ngược → but."
+},
+{
+"i": 6,
+"o": [
+"If we send it today, it will arrive on Thursday.",
+"If we will send it today, it arrives Thursday.",
+"Although we send it, it arrives."
+],
+"a": 0,
+"why": "If + hiện tại đơn, will + V."
+},
+{
+"i": 10,
+"o": [
+"It will be in the box, so you'll have everything.",
+"It will be in the box, because you'll have everything.",
+"It will be in the box, but you have nothing."
+],
+"a": 0,
+"why": "Kết quả → so."
+}
+]
+}
+],
+"resp": [
+{
+"q": "Hello, can I speak to Mr. Hung, please?",
+"o": [
+"I'm sorry, he's not here. Can I take a message?",
+"Yes, I'm speaking English.",
+"He's a manager."
+],
+"a": 0,
+"vi": "Cho tôi gặp anh Hùng được không?"
+},
+{
+"q": "Why are you calling?",
+"o": [
+"So my order is missing.",
+"Because my order is missing.",
+"At 3 p.m."
+],
+"a": 1,
+"vi": "Bạn gọi có việc gì?"
+},
+{
+"q": "Can I get a refund?",
+"o": [
+"Yes, it's a refund.",
+"No, I'm fine.",
+"Yes, if you have the receipt."
+],
+"a": 2,
+"vi": "Tôi có được hoàn tiền không?"
+},
+{
+"q": "Could you spell your name, please?",
+"o": [
+"Sure. It's L-A-N.",
+"My name is long.",
+"Yes, I could."
+],
+"a": 0,
+"vi": "Bạn đánh vần tên được không?"
+},
+{
+"q": "I'm sorry, the line is busy.",
+"o": [
+"Yes, I'm busy too.",
+"OK, I'll call back later.",
+"It's a line."
+],
+"a": 1,
+"vi": "Xin lỗi, máy đang bận."
+},
+{
+"q": "What's the problem with the printer?",
+"o": [
+"It's a new model.",
+"In the office.",
+"It prints blurry pages."
+],
+"a": 2,
+"vi": "Máy in bị vấn đề gì?"
+},
+{
+"q": "Would you like a new item or a refund?",
+"o": [
+"A new item, please.",
+"Yes, I would.",
+"Both are items."
+],
+"a": 0,
+"vi": "Bạn muốn món mới hay hoàn tiền?"
+},
+{
+"q": "We apologize for the inconvenience.",
+"o": [
+"Yes, it's inconvenient.",
+"That's OK. Thanks for fixing it.",
+"You're welcome."
+],
+"a": 1,
+"vi": "Chúng tôi xin lỗi vì sự bất tiện."
+}
+],
+"texts": [
+{
+"id": "t1",
+"kind": "complete",
+"title": "Email khiếu nại",
+"text": "Dear Customer Service,\nI am writing {{0}} I have a problem with my order (Invoice No. 7781).\nI ordered three items, {{1}} only two arrived. The {{2}} item is a black phone case.\nAlso, the price on the invoice is {{3}}. Please check and contact me as soon as possible.\nRegards,\nNguyen Thu Trang",
+"blanks": [
+{
+"o": [
+"because",
+"although",
+"so",
+"but"
+],
+"a": 0,
+"why": "Nêu lý do viết thư → because."
+},
+{
+"o": [
+"but",
+"so",
+"or",
+"because"
+],
+"a": 0,
+"why": "Đặt 3 món nhưng chỉ đến 2 → but."
+},
+{
+"o": [
+"missing",
+"blurry",
+"disappointed",
+"urgent"
+],
+"a": 0,
+"why": "Món không đến → missing (bị thiếu)."
+},
+{
+"o": [
+"incorrect",
+"missing",
+"quality",
+"refund"
+],
+"a": 0,
+"why": "Giá trên hoá đơn sai → incorrect."
+}
+],
+"vi": "Kính gửi bộ phận Chăm sóc khách hàng, tôi viết thư vì đơn hàng của tôi (hoá đơn số 7781) có vấn đề. Tôi đặt ba món nhưng chỉ nhận được hai. Món bị thiếu là một ốp điện thoại màu đen. Ngoài ra, giá trên hoá đơn bị sai. Vui lòng kiểm tra và liên hệ tôi càng sớm càng tốt. Trân trọng, Nguyễn Thu Trang."
+},
+{
+"id": "t2",
+"kind": "read",
+"title": "Email phản hồi khiếu nại",
+"text": "Dear Ms. Trang,\nThank you for contacting us. We apologize for the inconvenience.\nThe missing phone case will be sent to you today by express mail, so you will receive it tomorrow.\nWe have also checked your invoice. Although the price was incorrect, you paid the right amount. A new invoice is attached to this email.\nIf you have any other problems, please call us at 1800 6789.\nBest regards,\nCustomer Service Team",
+"qs": [
+{
+"q": "When will Ms. Trang receive the phone case?",
+"qvi": "Khi nào chị Trang nhận được ốp điện thoại?",
+"o": [
+"Today",
+"Tomorrow",
+"Next week",
+"In two days"
+],
+"a": 1
+},
+{
+"q": "What is true about the payment?",
+"qvi": "Điều nào đúng về khoản thanh toán?",
+"o": [
+"She paid too much",
+"She paid the right amount",
+"She didn't pay",
+"She got a refund"
+],
+"a": 1
+},
+{
+"q": "What is attached to the email?",
+"qvi": "Thứ gì được đính kèm email?",
+"o": [
+"A new invoice",
+"A refund",
+"A photo",
+"A phone case"
+],
+"a": 0
+}
+],
+"vi": "Kính gửi chị Trang, cảm ơn chị đã liên hệ. Chúng tôi xin lỗi vì sự bất tiện. Ốp điện thoại bị thiếu sẽ được gửi chuyển phát nhanh hôm nay, nên chị sẽ nhận được vào ngày mai. Chúng tôi cũng đã kiểm tra hoá đơn. Mặc dù giá ghi sai, chị đã thanh toán đúng số tiền. Hoá đơn mới được đính kèm trong email này. Nếu có vấn đề khác, vui lòng gọi 1800 6789. Trân trọng, Bộ phận Chăm sóc khách hàng."
+}
+],
+"n": 15
+}
