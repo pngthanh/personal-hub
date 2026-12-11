@@ -1,0 +1,1334 @@
+{
+"en": "Problems at work",
+"vi": "Rắc rối nơi làm việc",
+"goals": [
+"Nói về các rắc rối nơi làm việc: printer, computer, urgent request, noisy office…",
+"Thể hiện cảm xúc và sự thông cảm: I'm sorry to hear that. Sorry to bother you.",
+"Dùng **thì quá khứ tiếp diễn** (was/were + V-ing).",
+"Dùng **when / while** để kể việc đang xảy ra thì bị xen ngang.",
+"Nhấn đúng trọng âm của từ 2 âm tiết, danh từ ghép và từ dài."
+],
+"vocabIntro": [
+{
+"t": "tip",
+"vi": "Câu lịch sự hay dùng: **Sorry to bother you, but…** (Xin lỗi làm phiền, nhưng…). Đáp lại tin xấu: **I'm sorry to hear that.**"
+},
+{
+"t": "tip",
+"vi": "Cặp trái nghĩa: **noisy** (ồn ào) ↔ **quiet** (yên tĩnh)."
+}
+],
+"vocab": [
+{
+"w": "printer",
+"pos": "n",
+"ipa": "/ˈprɪntər/",
+"vi": "máy in",
+"ex": "The printer isn't working again.",
+"exVi": "Máy in lại hỏng rồi.",
+"ex2": "Can you add paper to the printer?",
+"ex2Vi": "Bạn cho thêm giấy vào máy in được không?",
+"tip": "print (in) + -er (máy, người)."
+},
+{
+"w": "computer",
+"pos": "n",
+"ipa": "/kəmˈpjuːtər/",
+"vi": "máy tính",
+"ex": "My computer is very slow today.",
+"exVi": "Hôm nay máy tính của tôi chạy rất chậm.",
+"ex2": "I was working on my computer when the power went off.",
+"ex2Vi": "Tôi đang làm việc trên máy tính thì mất điện."
+},
+{
+"w": "stressful",
+"pos": "adj",
+"ipa": "/ˈstresfl/",
+"vi": "căng thẳng",
+"ex": "My job is very stressful this month.",
+"exVi": "Tháng này công việc của tôi rất căng thẳng.",
+"ex2": "Working with angry customers is stressful.",
+"ex2Vi": "Làm việc với khách hàng giận dữ thật căng thẳng.",
+"tip": "stress (căng thẳng) + -ful."
+},
+{
+"w": "noisy",
+"pos": "adj",
+"ipa": "/ˈnɔɪzi/",
+"vi": "ồn ào",
+"ex": "The office is too noisy. I can't think.",
+"exVi": "Văn phòng ồn quá. Tôi không tập trung được.",
+"ex2": "Our new office is near a noisy road.",
+"ex2Vi": "Văn phòng mới của chúng tôi gần một con đường ồn ào.",
+"tip": "noise (tiếng ồn) → noisy."
+},
+{
+"w": "quiet",
+"pos": "adj",
+"ipa": "/ˈkwaɪət/",
+"vi": "yên tĩnh",
+"ex": "I need a quiet place to work.",
+"exVi": "Tôi cần một chỗ yên tĩnh để làm việc.",
+"ex2": "Please be quiet. We're in a meeting.",
+"ex2Vi": "Làm ơn giữ yên lặng. Chúng tôi đang họp.",
+"tip": "quiet /ˈkwaɪət/ (yên tĩnh, 2 âm tiết) ≠ quite /kwaɪt/ (khá)."
+},
+{
+"w": "urgent",
+"pos": "adj",
+"ipa": "/ˈɜːrdʒənt/",
+"vi": "gấp, khẩn cấp",
+"ex": "This is an urgent email. Please reply now.",
+"exVi": "Đây là email khẩn. Vui lòng trả lời ngay.",
+"ex2": "I have an urgent meeting at 3.",
+"ex2Vi": "Tôi có cuộc họp gấp lúc 3 giờ.",
+"tip": "urgently (trạng từ) = một cách khẩn cấp."
+},
+{
+"w": "request",
+"pos": "n",
+"ipa": "/rɪˈkwest/",
+"vi": "yêu cầu, đề nghị",
+"ex": "I sent a request to the IT team.",
+"exVi": "Tôi đã gửi yêu cầu cho nhóm IT.",
+"ex2": "The manager agreed to my request for a day off.",
+"ex2Vi": "Quản lý đồng ý với yêu cầu xin nghỉ một ngày của tôi.",
+"tip": "request còn là động từ: request a meeting."
+},
+{
+"w": "break",
+"pos": "n",
+"ipa": "/breɪk/",
+"vi": "giờ nghỉ giải lao",
+"ex": "Let's take a 15-minute break.",
+"exVi": "Mình nghỉ giải lao 15 phút nhé.",
+"ex2": "I was having a coffee break when the boss called.",
+"ex2Vi": "Tôi đang nghỉ uống cà phê thì sếp gọi.",
+"tip": "take a break = nghỉ giải lao; lunch break = giờ nghỉ trưa."
+},
+{
+"w": "angry",
+"pos": "adj",
+"ipa": "/ˈæŋɡri/",
+"vi": "tức giận",
+"ex": "The customer was angry about the late delivery.",
+"exVi": "Khách hàng giận vì giao hàng trễ.",
+"ex2": "Please don't be angry with me.",
+"ex2Vi": "Xin đừng giận tôi.",
+"tip": "angry with + người / about + việc."
+},
+{
+"w": "turnover",
+"pos": "n",
+"ipa": "/ˈtɜːrnoʊvər/",
+"vi": "tỉ lệ nghỉ việc, biến động nhân sự",
+"ex": "The company has a high staff turnover.",
+"exVi": "Công ty có tỉ lệ nhân viên nghỉ việc cao.",
+"ex2": "Low pay causes high turnover.",
+"ex2Vi": "Lương thấp gây ra tỉ lệ nghỉ việc cao.",
+"tip": "high turnover = nhiều người nghỉ việc, phải tuyển người mới liên tục."
+},
+{
+"w": "sympathy",
+"pos": "n",
+"ipa": "/ˈsɪmpəθi/",
+"vi": "sự thông cảm",
+"ex": "I have a lot of sympathy for new staff.",
+"exVi": "Tôi rất thông cảm với nhân viên mới.",
+"ex2": "She showed sympathy when I was sick.",
+"ex2Vi": "Cô ấy đã tỏ ra thông cảm khi tôi ốm."
+},
+{
+"w": "sorry",
+"pos": "adj",
+"ipa": "/ˈsɑːri/",
+"vi": "xin lỗi; lấy làm tiếc",
+"ex": "I'm sorry I'm late. The traffic was terrible.",
+"exVi": "Xin lỗi tôi đến muộn. Giao thông tệ quá.",
+"ex2": "I'm sorry to hear that your computer broke.",
+"ex2Vi": "Rất tiếc khi nghe máy tính của bạn bị hỏng.",
+"tip": "I'm sorry to hear that = Tôi rất tiếc khi nghe điều đó."
+},
+{
+"w": "bother",
+"pos": "v",
+"ipa": "/ˈbɑːðər/",
+"vi": "làm phiền",
+"ex": "Sorry to bother you, but the printer isn't working.",
+"exVi": "Xin lỗi đã làm phiền, nhưng máy in không chạy.",
+"ex2": "Does the noise bother you?",
+"ex2Vi": "Tiếng ồn có làm phiền bạn không?",
+"tip": "Sorry to bother you = câu mở đầu lịch sự khi nhờ việc."
+},
+{
+"w": "worth",
+"pos": "adj",
+"ipa": "/wɜːrθ/",
+"vi": "đáng (làm gì)",
+"ex": "This job is hard, but it's worth it.",
+"exVi": "Công việc này vất vả, nhưng đáng.",
+"ex2": "Is the training worth the money?",
+"ex2Vi": "Khoá đào tạo có đáng tiền không?",
+"tip": "be worth + V-ing / danh từ: It's worth trying."
+}
+],
+"grammar": [
+{
+"id": "g1",
+"en": "Past Continuous Tense (1)",
+"vi": "Quá khứ tiếp diễn (1): việc đang xảy ra trong quá khứ",
+"blocks": [
+{
+"t": "p",
+"vi": "Thì quá khứ tiếp diễn diễn tả việc **đang xảy ra tại một thời điểm trong quá khứ**."
+},
+{
+"t": "table",
+"head": [
+"",
+"Công thức",
+"Ví dụ"
+],
+"rows": [
+[
+"Khẳng định",
+"was / were + V-ing",
+"I was working at 9 p.m."
+],
+[
+"Phủ định",
+"wasn't / weren't + V-ing",
+"They weren't listening."
+],
+[
+"Câu hỏi",
+"Was / Were + S + V-ing?",
+"Were you sleeping? – No, I wasn't."
+]
+]
+},
+{
+"t": "p",
+"vi": "I / he / she / it → **was**; you / we / they → **were**."
+},
+{
+"t": "ex",
+"en": "At 10 a.m. yesterday, I was talking to a customer.",
+"vi": "Lúc 10 giờ sáng hôm qua, tôi đang nói chuyện với một khách hàng."
+},
+{
+"t": "ex",
+"en": "What were you doing at 8 p.m. last night?",
+"vi": "Lúc 8 giờ tối qua bạn đang làm gì?"
+},
+{
+"t": "ex",
+"en": "The printer wasn't working all morning.",
+"vi": "Máy in không chạy suốt cả buổi sáng."
+},
+{
+"t": "p",
+"vi": "at + giờ + yesterday / last night, at that time, all morning / all day.",
+"h": "Dấu hiệu nhận biết"
+},
+{
+"t": "tip",
+"vi": "Giống hiện tại tiếp diễn, chỉ đổi am/is/are → **was/were**."
+},
+{
+"t": "err",
+"wrong": "I was work at 9 p.m.",
+"right": "I was working at 9 p.m.",
+"vi": "Thiếu -ing."
+},
+{
+"t": "err",
+"wrong": "They was waiting.",
+"right": "They were waiting.",
+"vi": "they → were."
+}
+],
+"quiz": [
+{
+"q": "At 9 p.m. yesterday, I ___ a report.",
+"o": [
+"was writing",
+"wrote",
+"am writing"
+],
+"a": 0,
+"why": "Đang làm tại thời điểm quá khứ → was writing."
+},
+{
+"q": "They ___ lunch at 12:30.",
+"o": [
+"were having",
+"was having",
+"had having"
+],
+"a": 0,
+"why": "they → were + V-ing."
+},
+{
+"q": "What ___ you doing at 3 p.m.?",
+"o": [
+"were",
+"was",
+"did"
+],
+"a": 0,
+"why": "you → were."
+},
+{
+"q": "The printer ___ working all morning.",
+"o": [
+"wasn't",
+"weren't",
+"didn't"
+],
+"a": 0,
+"why": "the printer → wasn't."
+},
+{
+"q": "She ___ on the phone at that time.",
+"o": [
+"was talking",
+"were talking",
+"talked"
+],
+"a": 0,
+"why": "at that time → was talking."
+},
+{
+"q": "Were you sleeping? – No, I ___.",
+"o": [
+"wasn't",
+"weren't",
+"didn't"
+],
+"a": 0,
+"why": "I → wasn't."
+},
+{
+"q": "We ___ for the bus at 7 a.m.",
+"o": [
+"were waiting",
+"was waiting",
+"waited for"
+],
+"a": 0,
+"why": "we → were waiting."
+},
+{
+"q": "It ___ heavily all night.",
+"o": [
+"was raining",
+"were raining",
+"rains"
+],
+"a": 0,
+"why": "all night → was raining."
+},
+{
+"t": "type",
+"q": "I ___ my emails at 8 a.m. (check)",
+"ans": "was checking",
+"why": "I → was checking."
+},
+{
+"t": "type",
+"q": "My colleagues ___ a meeting at 10. (have)",
+"ans": "were having",
+"why": "colleagues số nhiều → were having."
+},
+{
+"t": "type",
+"q": "___ he working late last night?",
+"ans": "Was",
+"why": "he → Was."
+}
+],
+"bank": {
+"reuse": true,
+"words": [
+"was",
+"were",
+"wasn't",
+"weren't"
+],
+"items": [
+{
+"s": "I ___ fixing the printer at 4 p.m.",
+"a": "was",
+"vi": "Lúc 4 giờ chiều tôi đang sửa máy in."
+},
+{
+"s": "The customers ___ waiting for an hour.",
+"a": "were",
+"vi": "Khách hàng đã đợi suốt một tiếng."
+},
+{
+"s": "The air conditioner ___ working, so it was very hot.",
+"a": "wasn't",
+"vi": "Máy lạnh không chạy nên rất nóng."
+},
+{
+"s": "We ___ listening, so we missed the news.",
+"a": "weren't",
+"vi": "Chúng tôi không nghe nên bỏ lỡ tin tức."
+},
+{
+"s": "What ___ you doing when I called?",
+"a": "were",
+"vi": "Bạn đang làm gì khi tôi gọi?"
+}
+]
+}
+},
+{
+"id": "g2",
+"en": "Past Continuous Tense (2)",
+"vi": "Quá khứ tiếp diễn (2): với when và while",
+"blocks": [
+{
+"t": "p",
+"vi": "Dùng quá khứ tiếp diễn cùng quá khứ đơn: việc **đang diễn ra** (tiếp diễn) thì **bị một việc khác xen vào** (quá khứ đơn)."
+},
+{
+"t": "table",
+"head": [
+"Mẫu câu",
+"Ví dụ"
+],
+"rows": [
+[
+"S + was/were + V-ing + **when** + S + V2",
+"I was typing when the computer crashed."
+],
+[
+"**While** + S + was/were + V-ing, S + V2",
+"While I was having lunch, my boss called."
+],
+[
+"Hai việc cùng diễn ra (cả hai tiếp diễn)",
+"While I was cooking, my sister was watching TV."
+]
+]
+},
+{
+"t": "ex",
+"en": "The lights went off while we were having a meeting.",
+"vi": "Đèn tắt trong lúc chúng tôi đang họp."
+},
+{
+"t": "ex",
+"en": "I was making coffee when the fire alarm rang.",
+"vi": "Tôi đang pha cà phê thì chuông báo cháy reo."
+},
+{
+"t": "ex",
+"en": "What were you doing when the customer arrived?",
+"vi": "Bạn đang làm gì khi khách hàng đến?"
+},
+{
+"t": "tip",
+"vi": "**when** + việc ngắn, xen vào (quá khứ đơn). **while** + việc dài, đang diễn ra (quá khứ tiếp diễn)."
+},
+{
+"t": "err",
+"wrong": "I was typing when the computer was crashing.",
+"right": "I was typing when the computer crashed.",
+"vi": "Việc xen vào → quá khứ đơn."
+},
+{
+"t": "err",
+"wrong": "While I had lunch, my boss called.",
+"right": "While I was having lunch, my boss called.",
+"vi": "Sau while → tiếp diễn."
+}
+],
+"quiz": [
+{
+"q": "I was typing ___ the computer crashed.",
+"o": [
+"when",
+"while",
+"during"
+],
+"a": 0,
+"why": "Việc xen vào ngắn → when."
+},
+{
+"q": "___ I was having lunch, my boss called.",
+"o": [
+"While",
+"When",
+"During"
+],
+"a": 0,
+"why": "Việc đang diễn ra → while."
+},
+{
+"q": "She ___ a report when the printer broke.",
+"o": [
+"was printing",
+"printed",
+"prints"
+],
+"a": 0,
+"why": "Việc đang diễn ra → was printing."
+},
+{
+"q": "The phone ___ while I was talking to a customer.",
+"o": [
+"rang",
+"was ringing",
+"rings"
+],
+"a": 0,
+"why": "Việc xen vào → quá khứ đơn."
+},
+{
+"q": "What were you doing when the fire alarm ___?",
+"o": [
+"rang",
+"was ringing",
+"rings"
+],
+"a": 0,
+"why": "Việc xen vào → rang."
+},
+{
+"q": "While he was driving, it ___ to rain.",
+"o": [
+"started",
+"was starting",
+"starts"
+],
+"a": 0,
+"why": "Việc xen vào → started."
+},
+{
+"q": "While I was working, my colleagues ___ noisy music.",
+"o": [
+"were playing",
+"played",
+"play"
+],
+"a": 0,
+"why": "Hai việc cùng diễn ra → cả hai tiếp diễn."
+},
+{
+"q": "",
+"o": [
+"I was walking home when I saw an accident.",
+"I walked home when I was seeing an accident.",
+"I was walk home when I saw an accident."
+],
+"a": 0,
+"why": "Việc dài → tiếp diễn; việc xen vào → quá khứ đơn.",
+"qvi": "Câu nào đúng?"
+},
+{
+"t": "type",
+"q": "I was sleeping when the phone ___. (ring)",
+"ans": "rang",
+"why": "Việc xen vào → rang."
+},
+{
+"t": "type",
+"q": "___ we were having a meeting, the lights went off.",
+"ans": "While",
+"why": "Việc đang diễn ra → While."
+},
+{
+"t": "type",
+"q": "She ___ dinner when I arrived. (cook)",
+"ans": "was cooking",
+"why": "Việc đang diễn ra → was cooking."
+}
+],
+"bank": {
+"reuse": false,
+"words": [
+"when",
+"While",
+"was working",
+"broke",
+"were talking"
+],
+"items": [
+{
+"s": "I was sleeping ___ my phone rang.",
+"a": "when",
+"vi": "Tôi đang ngủ thì điện thoại reo."
+},
+{
+"s": "___ I was waiting, I read the news.",
+"a": "While",
+"vi": "Trong lúc đợi, tôi đọc tin tức."
+},
+{
+"s": "I ___ late when the power went off.",
+"a": "was working",
+"vi": "Tôi đang làm việc muộn thì mất điện."
+},
+{
+"s": "The printer ___ while I was printing the report.",
+"a": "broke",
+"vi": "Máy in hỏng trong lúc tôi đang in báo cáo."
+},
+{
+"s": "They ___ when the manager came in.",
+"a": "were talking",
+"vi": "Họ đang nói chuyện thì quản lý bước vào."
+}
+]
+}
+}
+],
+"pron": [
+{
+"id": "p1",
+"en": "Stress in two-syllable words and compound nouns",
+"vi": "Trọng âm từ 2 âm tiết và danh từ ghép",
+"dict": [
+{
+"s": "The printer is broken.",
+"w": "printer"
+},
+{
+"s": "Please be quiet.",
+"w": "quiet"
+},
+{
+"s": "Let's take a lunch break.",
+"w": "lunch"
+},
+{
+"s": "I want to relax.",
+"w": "relax"
+}
+],
+"blocks": [
+{
+"t": "p",
+"vi": "Trọng âm là âm tiết được đọc **to hơn, dài hơn, cao hơn**. Từ 2 âm tiết có quy tắc chung:"
+},
+{
+"t": "table",
+"head": [
+"Loại từ",
+"Trọng âm thường ở",
+"Ví dụ"
+],
+"rows": [
+[
+"Danh từ, tính từ 2 âm tiết",
+"âm tiết **đầu**",
+"PRINT-er, QUI-et, NOI-sy, AN-gry"
+],
+[
+"Động từ 2 âm tiết",
+"âm tiết **sau**",
+"re-QUEST, be-GIN, re-LAX, de-CIDE"
+],
+[
+"Danh từ ghép",
+"**từ đầu**",
+"BUS stop, BED-room, NOTE-book, LUNCH break"
+]
+]
+},
+{
+"t": "p",
+"vi": "Một số từ đổi trọng âm khi đổi loại từ: a PRE-sent (món quà) – to pre-SENT (trình bày); a RE-cord (hồ sơ) – to re-CORD (ghi âm); an EX-port – to ex-PORT.",
+"h": "Một từ, hai cách nhấn"
+},
+{
+"t": "tip",
+"vi": "Âm tiết không nhấn thường đọc nhẹ thành /ə/: com-PU-ter → kəm-PJUː-tər."
+}
+],
+"quiz": [
+{
+"q": "Từ “printer” nhấn ở âm nào?",
+"o": [
+"PRINT-er",
+"print-ER"
+],
+"a": 0,
+"why": "Danh từ 2 âm tiết → nhấn âm đầu.",
+"say": "printer"
+},
+{
+"q": "Động từ “request” nhấn ở âm nào?",
+"o": [
+"RE-quest",
+"re-QUEST"
+],
+"a": 1,
+"why": "Từ này nhấn âm sau: re-QUEST.",
+"say": "request"
+},
+{
+"q": "Từ “quiet” nhấn ở âm nào?",
+"o": [
+"QUI-et",
+"qui-ET"
+],
+"a": 0,
+"why": "Tính từ 2 âm tiết → nhấn âm đầu.",
+"say": "quiet"
+},
+{
+"q": "“bus stop” nhấn ở đâu?",
+"o": [
+"BUS stop",
+"bus STOP"
+],
+"a": 0,
+"why": "Danh từ ghép → nhấn từ đầu.",
+"say": "bus stop"
+},
+{
+"q": "“present” trong câu “I want to present my idea.” nhấn ở đâu?",
+"o": [
+"PRE-sent",
+"pre-SENT"
+],
+"a": 1,
+"why": "Động từ → pre-SENT.",
+"say": "I want to present my idea."
+},
+{
+"q": "“present” trong câu “This is a present for you.” nhấn ở đâu?",
+"o": [
+"PRE-sent",
+"pre-SENT"
+],
+"a": 0,
+"why": "Danh từ → PRE-sent.",
+"say": "This is a present for you."
+},
+{
+"q": "Động từ “begin” nhấn ở âm nào?",
+"o": [
+"BE-gin",
+"be-GIN"
+],
+"a": 1,
+"why": "Động từ 2 âm tiết → nhấn âm sau.",
+"say": "begin"
+},
+{
+"q": "Từ “angry” nhấn ở âm nào?",
+"o": [
+"AN-gry",
+"an-GRY"
+],
+"a": 0,
+"why": "Tính từ → nhấn âm đầu.",
+"say": "angry"
+},
+{
+"q": "“bedroom” nhấn ở đâu?",
+"o": [
+"BED-room",
+"bed-ROOM"
+],
+"a": 0,
+"why": "Danh từ ghép → nhấn từ đầu.",
+"say": "bedroom"
+},
+{
+"q": "Động từ “relax” nhấn ở âm nào?",
+"o": [
+"RE-lax",
+"re-LAX"
+],
+"a": 1,
+"why": "Động từ → nhấn âm sau.",
+"say": "relax"
+}
+]
+},
+{
+"id": "p2",
+"en": "Stress in longer words",
+"vi": "Trọng âm của từ dài",
+"dict": [
+{
+"s": "I need more information.",
+"w": "information"
+},
+{
+"s": "She studies at the university.",
+"w": "university"
+},
+{
+"s": "It was a difficult decision.",
+"w": "decision"
+},
+{
+"s": "He is a famous photographer.",
+"w": "photographer"
+}
+],
+"blocks": [
+{
+"t": "p",
+"vi": "Từ dài (3 âm tiết trở lên) thường nhấn theo **đuôi từ**:"
+},
+{
+"t": "table",
+"head": [
+"Đuôi từ",
+"Trọng âm",
+"Ví dụ"
+],
+"rows": [
+[
+"-tion, -sion",
+"âm **ngay trước** đuôi",
+"in-for-MA-tion, de-CI-sion"
+],
+[
+"-ic",
+"âm **ngay trước** đuôi",
+"e-co-NOM-ic, e-lec-TRON-ic"
+],
+[
+"-ity",
+"âm **ngay trước** đuôi",
+"u-ni-VER-si-ty, e-QUAL-i-ty"
+],
+[
+"-ful, -less, -ment, -ness",
+"**giữ nguyên** trọng âm của từ gốc",
+"STRESS-ful, em-PLOY-ment"
+]
+]
+},
+{
+"t": "p",
+"vi": "PHO-to-graph → pho-TOG-ra-pher → pho-to-GRAPH-ic",
+"h": "Họ từ đổi trọng âm"
+},
+{
+"t": "tip",
+"vi": "Đuôi -tion, -ic, -ity như một “nam châm” kéo trọng âm về âm tiết **ngay trước** nó."
+}
+],
+"quiz": [
+{
+"q": "“information” nhấn ở đâu?",
+"o": [
+"IN-for-ma-tion",
+"in-for-MA-tion",
+"in-FOR-ma-tion"
+],
+"a": 1,
+"why": "-tion → nhấn âm ngay trước: MA.",
+"say": "information"
+},
+{
+"q": "“economic” nhấn ở đâu?",
+"o": [
+"e-CO-no-mic",
+"e-co-NOM-ic",
+"E-co-no-mic"
+],
+"a": 1,
+"why": "-ic → nhấn âm ngay trước: NOM.",
+"say": "economic"
+},
+{
+"q": "“university” nhấn ở đâu?",
+"o": [
+"u-ni-VER-si-ty",
+"U-ni-ver-si-ty",
+"u-NI-ver-si-ty"
+],
+"a": 0,
+"why": "-ity → nhấn âm ngay trước: VER.",
+"say": "university"
+},
+{
+"q": "“photographer” nhấn ở đâu?",
+"o": [
+"PHO-to-gra-pher",
+"pho-TOG-ra-pher",
+"pho-to-GRA-pher"
+],
+"a": 1,
+"why": "pho-TOG-ra-pher.",
+"say": "photographer"
+},
+{
+"q": "“decision” nhấn ở đâu?",
+"o": [
+"DE-ci-sion",
+"de-CI-sion",
+"de-ci-SION"
+],
+"a": 1,
+"why": "-sion → nhấn âm ngay trước: CI.",
+"say": "decision"
+},
+{
+"q": "“stressful” nhấn ở đâu?",
+"o": [
+"STRESS-ful",
+"stress-FUL"
+],
+"a": 0,
+"why": "-ful giữ trọng âm từ gốc: STRESS.",
+"say": "stressful"
+},
+{
+"q": "“employment” nhấn ở đâu?",
+"o": [
+"EM-ploy-ment",
+"em-PLOY-ment",
+"em-ploy-MENT"
+],
+"a": 1,
+"why": "-ment giữ trọng âm của employ: em-PLOY.",
+"say": "employment"
+},
+{
+"q": "“electronic” nhấn ở đâu?",
+"o": [
+"e-LEC-tron-ic",
+"e-lec-TRON-ic",
+"E-lec-tron-ic"
+],
+"a": 1,
+"why": "-ic → nhấn âm ngay trước: TRON.",
+"say": "electronic"
+}
+]
+}
+],
+"dialogues": [
+{
+"id": "d1",
+"after": "vocab",
+"en": "A long day at work",
+"vi": "Một ngày dài ở chỗ làm",
+"scene": "Cuối ngày, Hạnh thấy đồng nghiệp Tom có vẻ rất mệt.",
+"people": {
+"A": {
+"name": "Hanh",
+"voice": "airy"
+},
+"B": {
+"name": "Tom",
+"voice": "buttery"
+}
+},
+"lines": [
+{
+"s": "A",
+"en": "You look tired, Tom. Are you OK?",
+"vi": "Trông anh mệt quá, Tom. Anh ổn chứ?"
+},
+{
+"s": "B",
+"en": "Not really. It was a long and stressful day.",
+"vi": "Không ổn lắm. Hôm nay là một ngày dài và căng thẳng."
+},
+{
+"s": "A",
+"en": "Oh no. What happened?",
+"vi": "Ôi không. Có chuyện gì vậy?"
+},
+{
+"s": "B",
+"en": "First, my computer stopped working. Then the printer broke.",
+"vi": "Đầu tiên máy tính của tôi hỏng. Sau đó máy in bị hỏng."
+},
+{
+"s": "A",
+"en": "I'm sorry to hear that. Did you ask IT for help?",
+"vi": "Tôi rất tiếc. Anh có nhờ IT giúp không?"
+},
+{
+"s": "B",
+"en": "Yes, I sent an urgent request, but they were too busy.",
+"vi": "Có, tôi gửi yêu cầu khẩn, nhưng họ bận quá."
+},
+{
+"s": "A",
+"en": "That's terrible. Did you take a break?",
+"vi": "Tệ thật. Anh có nghỉ giải lao không?"
+},
+{
+"s": "B",
+"en": "No, I didn't. And an angry customer called me three times!",
+"vi": "Không. Và một khách hàng giận dữ gọi cho tôi ba lần!"
+},
+{
+"s": "A",
+"en": "You have my sympathy. The office is so noisy these days too.",
+"vi": "Tôi rất thông cảm. Dạo này văn phòng cũng ồn quá."
+},
+{
+"s": "B",
+"en": "I know. I need a quiet place to work. Maybe that's why the turnover here is so high.",
+"vi": "Đúng vậy. Tôi cần chỗ yên tĩnh để làm việc. Có lẽ vì thế mà tỉ lệ nghỉ việc ở đây cao."
+},
+{
+"s": "A",
+"en": "Is this job worth it?",
+"vi": "Công việc này có đáng không?"
+},
+{
+"s": "B",
+"en": "I think so. I like my team. Tomorrow will be better!",
+"vi": "Tôi nghĩ là có. Tôi thích nhóm của mình. Mai sẽ tốt hơn thôi!"
+}
+],
+"checks": [
+{
+"i": 1,
+"o": [
+"Not really. It was a long and stressful day.",
+"Yes, I'm tired yesterday.",
+"No, I'm not OK, thanks."
+],
+"a": 0,
+"why": "Are you OK? → Not really + lý do."
+},
+{
+"i": 4,
+"o": [
+"I'm sorry to hear that.",
+"I'm sorry, I'm late.",
+"That's worth it."
+],
+"a": 0,
+"why": "Nghe tin xấu → I'm sorry to hear that."
+},
+{
+"i": 7,
+"o": [
+"No, I didn't.",
+"No, I wasn't break.",
+"Yes, I broke."
+],
+"a": 0,
+"why": "Did you…? → No, I didn't."
+},
+{
+"i": 11,
+"o": [
+"I think so. I like my team.",
+"Yes, it's worth.",
+"It costs a lot."
+],
+"a": 0,
+"why": "Is it worth it? → I think so + lý do."
+}
+]
+},
+{
+"id": "d2",
+"after": "grammar",
+"en": "What were you doing at lunch time?",
+"vi": "Lúc trưa bạn đang làm gì?",
+"scene": "Chị Vy, quản lý, hỏi Đức vì sao quầy lễ tân không có ai lúc trưa.",
+"people": {
+"A": {
+"name": "Ms. Vy",
+"voice": "airy"
+},
+"B": {
+"name": "Duc",
+"voice": "buttery"
+}
+},
+"lines": [
+{
+"s": "A",
+"en": "Duc, a customer came to the front desk at 12:30, but nobody was there. What were you doing at lunch time?",
+"vi": "Đức, một khách hàng đến quầy lễ tân lúc 12:30 nhưng không có ai. Lúc trưa em đang làm gì?"
+},
+{
+"s": "B",
+"en": "I'm sorry. I was having lunch in the break room.",
+"vi": "Em xin lỗi. Lúc đó em đang ăn trưa ở phòng nghỉ."
+},
+{
+"s": "A",
+"en": "Where was Lisa?",
+"vi": "Còn Lisa ở đâu?"
+},
+{
+"s": "B",
+"en": "She was fixing the printer on the second floor.",
+"vi": "Chị ấy đang sửa máy in ở tầng hai."
+},
+{
+"s": "A",
+"en": "And what was Ben doing?",
+"vi": "Còn Ben đang làm gì?"
+},
+{
+"s": "B",
+"en": "He was talking to a client on the phone.",
+"vi": "Anh ấy đang nói chuyện điện thoại với khách hàng."
+},
+{
+"s": "A",
+"en": "I see. Was the customer angry?",
+"vi": "Chị hiểu. Khách hàng có giận không?"
+},
+{
+"s": "B",
+"en": "A little. While he was waiting, he called the main office.",
+"vi": "Hơi giận ạ. Trong lúc đợi, ông ấy gọi lên văn phòng chính."
+},
+{
+"s": "A",
+"en": "Did anyone help him in the end?",
+"vi": "Cuối cùng có ai giúp ông ấy không?"
+},
+{
+"s": "B",
+"en": "Yes. I came back when he was leaving, and I helped him.",
+"vi": "Có ạ. Em quay lại lúc ông ấy đang ra về và em đã giúp ông ấy."
+},
+{
+"s": "A",
+"en": "OK. From now on, someone has to stay at the desk during lunch.",
+"vi": "Được rồi. Từ giờ phải có người trực quầy trong giờ ăn trưa."
+},
+{
+"s": "B",
+"en": "Of course. It won't happen again.",
+"vi": "Vâng ạ. Sẽ không lặp lại nữa."
+}
+],
+"checks": [
+{
+"i": 1,
+"o": [
+"I'm sorry. I was having lunch.",
+"I'm sorry. I had lunch tomorrow.",
+"I'm sorry. I am having lunch."
+],
+"a": 0,
+"why": "What were you doing…? → I was + V-ing."
+},
+{
+"i": 3,
+"o": [
+"She was fixing the printer.",
+"She fixing the printer.",
+"She were fixing the printer."
+],
+"a": 0,
+"why": "she → was + V-ing."
+},
+{
+"i": 7,
+"o": [
+"A little. While he was waiting, he called the office.",
+"A little. While he waited, he was calling.",
+"Yes, he is angry now."
+],
+"a": 0,
+"why": "while + việc đang diễn ra; việc xen vào → quá khứ đơn."
+},
+{
+"i": 9,
+"o": [
+"Yes. I came back when he was leaving.",
+"Yes. I was come back when he leave.",
+"Yes. I come back when he leaves."
+],
+"a": 0,
+"why": "Việc xen vào (came back) khi việc khác đang diễn ra (was leaving)."
+}
+]
+}
+],
+"resp": [
+{
+"q": "Why do you look so tired?",
+"o": [
+"I had a really stressful day.",
+"Yes, I'm tired.",
+"At 5 p.m."
+],
+"a": 0,
+"vi": "Sao trông bạn mệt thế?"
+},
+{
+"q": "The printer isn't working again.",
+"o": [
+"Yes, it's a printer.",
+"Let me call the IT team.",
+"I'm printing."
+],
+"a": 1,
+"vi": "Máy in lại hỏng rồi."
+},
+{
+"q": "What were you doing at 10 a.m.?",
+"o": [
+"I meet a client.",
+"At the office.",
+"I was meeting a client."
+],
+"a": 2,
+"vi": "Lúc 10 giờ sáng bạn đang làm gì?"
+},
+{
+"q": "Sorry to bother you. Do you have a minute?",
+"o": [
+"Sure. What's the problem?",
+"Yes, it's a bother.",
+"No, I don't have minutes."
+],
+"a": 0,
+"vi": "Xin lỗi làm phiền. Bạn có rảnh một phút không?"
+},
+{
+"q": "Is this request urgent?",
+"o": [
+"Yes, it's a request.",
+"Yes, please do it today.",
+"No, I'm not."
+],
+"a": 1,
+"vi": "Yêu cầu này có gấp không?"
+},
+{
+"q": "Can we take a break?",
+"o": [
+"Yes, it's broken.",
+"No, I break it.",
+"Good idea. Let's stop for 10 minutes."
+],
+"a": 2,
+"vi": "Mình nghỉ giải lao được không?"
+},
+{
+"q": "Why was the customer angry?",
+"o": [
+"Because his order was late.",
+"He's at the front desk.",
+"Yes, he was."
+],
+"a": 0,
+"vi": "Sao khách hàng giận?"
+},
+{
+"q": "I lost my wallet on the way to work.",
+"o": [
+"Yes, it's worth it.",
+"Oh no, I'm sorry to hear that.",
+"Congratulations!"
+],
+"a": 1,
+"vi": "Tôi làm mất ví trên đường đi làm."
+}
+],
+"texts": [
+{
+"id": "t1",
+"kind": "complete",
+"title": "Email báo sự cố",
+"text": "Dear IT Team,\nI'm sorry to {{0}} you again, but my {{1}} stopped working this morning.\nI was writing an important report {{2}} the screen went black.\nThis is quite {{3}} because the report must be sent to the client by 5 p.m. today.\nCould someone come and help me?\nThanks,\nMinh – Sales Department",
+"blanks": [
+{
+"o": [
+"bother",
+"worth",
+"request",
+"break"
+],
+"a": 0,
+"why": "Sorry to bother you = xin lỗi làm phiền."
+},
+{
+"o": [
+"computer",
+"sympathy",
+"turnover",
+"break"
+],
+"a": 0,
+"why": "Màn hình tắt → máy tính hỏng."
+},
+{
+"o": [
+"when",
+"while",
+"during",
+"so"
+],
+"a": 0,
+"why": "Việc đang làm + việc xen vào → when."
+},
+{
+"o": [
+"urgent",
+"quiet",
+"noisy",
+"sorry"
+],
+"a": 0,
+"why": "Phải gửi trước 5 giờ → urgent (gấp)."
+}
+],
+"vi": "Gửi nhóm IT, xin lỗi lại làm phiền các anh chị, nhưng sáng nay máy tính của tôi bị hỏng. Tôi đang viết một báo cáo quan trọng thì màn hình tối đen. Việc này khá gấp vì báo cáo phải gửi cho khách hàng trước 5 giờ chiều nay. Có ai đến giúp tôi được không? Cảm ơn, Minh – Phòng Kinh doanh."
+},
+{
+"id": "t2",
+"kind": "read",
+"title": "Biên bản họp",
+"text": "Staff Meeting Notes – Problems at Work\n1. Noise: Many staff said the open office is too noisy. We will create two quiet rooms.\n2. Printer: The printer on the 3rd floor breaks every week. A new printer will be bought in May.\n3. Breaks: Staff can now take two 15-minute breaks every day.\n4. Turnover: Ten people left the company this year. Managers will talk to each team about the reasons.",
+"qs": [
+{
+"q": "What will the company do about the noise?",
+"qvi": "Công ty sẽ làm gì với vấn đề tiếng ồn?",
+"o": [
+"Buy a new printer",
+"Create two quiet rooms",
+"Close the office",
+"Give longer breaks"
+],
+"a": 1
+},
+{
+"q": "When will a new printer be bought?",
+"qvi": "Khi nào sẽ mua máy in mới?",
+"o": [
+"This week",
+"In May",
+"Next year",
+"Every week"
+],
+"a": 1
+},
+{
+"q": "How many people left the company this year?",
+"qvi": "Năm nay có bao nhiêu người nghỉ việc?",
+"o": [
+"Two",
+"Five",
+"Ten",
+"Fifteen"
+],
+"a": 2
+}
+],
+"vi": "Biên bản họp nhân viên – Rắc rối nơi làm việc. 1. Tiếng ồn: nhiều nhân viên nói văn phòng mở quá ồn. Công ty sẽ làm hai phòng yên tĩnh. 2. Máy in: máy in tầng 3 tuần nào cũng hỏng. Sẽ mua máy in mới vào tháng 5. 3. Giờ nghỉ: từ nay nhân viên được nghỉ hai lần 15 phút mỗi ngày. 4. Nghỉ việc: năm nay 10 người đã nghỉ. Các quản lý sẽ nói chuyện với từng nhóm về lý do."
+}
+],
+"n": 13
+}

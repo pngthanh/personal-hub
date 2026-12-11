@@ -1,0 +1,1561 @@
+{
+ "n": 1,
+ "en": "Introductions",
+ "vi": "Giới thiệu bản thân",
+ "goals": [
+  "Chào hỏi, giới thiệu tên, quê quán và nghề nghiệp của mình.",
+  "Giới thiệu một người bạn với người khác.",
+  "Gọi tên 10 nghề phổ biến và khen bằng các tính từ: great, wonderful, fantastic, terrific…",
+  "Dùng đúng am / is / are; đặt câu hỏi Yes/No và câu hỏi What, Where, Who, How.",
+  "Phân biệt âm /iː/ – /ɪ/ (sheep – ship) và /uː/ – /ʊ/ (pool – pull)."
+ ],
+ "vocabIntro": [
+  {
+   "t": "tip",
+   "vi": "Đuôi chỉ **người làm nghề**: -er (teacher, lawyer), -ist (pharmacist), -ant (accountant), -or (actor). Thấy đuôi này là đoán được đó là một người."
+  },
+  {
+   "t": "tip",
+   "vi": "Trước tên nghề phải có **a** hoặc **an**: **an** + từ bắt đầu bằng nguyên âm (an accountant, an architect), **a** + phụ âm (a chef, a lawyer)."
+  }
+ ],
+ "vocab": [
+  {
+   "w": "accountant",
+   "pos": "n",
+   "ipa": "/əˈkaʊntənt/",
+   "vi": "kế toán",
+   "ex": "My mother is an accountant at a bank.",
+   "exVi": "Mẹ tôi là kế toán ở một ngân hàng.",
+   "tip": "account (tài khoản, sổ sách) + -ant (người) → người lo sổ sách.",
+   "ex2": "We need a good accountant for our small company.",
+   "ex2Vi": "Chúng tôi cần một kế toán giỏi cho công ty nhỏ của mình."
+  },
+  {
+   "w": "architect",
+   "pos": "n",
+   "ipa": "/ˈɑːrkɪtekt/",
+   "vi": "kiến trúc sư",
+   "ex": "The architect draws plans for new houses.",
+   "exVi": "Kiến trúc sư vẽ bản thiết kế cho những ngôi nhà mới.",
+   "tip": "Chữ ch ở đây đọc là /k/: AR-ki-tekt.",
+   "ex2": "Is your sister an architect?",
+   "ex2Vi": "Chị gái bạn là kiến trúc sư à?"
+  },
+  {
+   "w": "beautiful",
+   "pos": "adj",
+   "ipa": "/ˈbjuːtɪfl/",
+   "vi": "đẹp",
+   "ex": "She has a beautiful smile.",
+   "exVi": "Cô ấy có nụ cười rất đẹp.",
+   "tip": "beauty (vẻ đẹp) + -ful (đầy) → đầy vẻ đẹp.",
+   "ex2": "Da Nang is a beautiful city.",
+   "ex2Vi": "Đà Nẵng là một thành phố đẹp."
+  },
+  {
+   "w": "call",
+   "pos": "v",
+   "ipa": "/kɔːl/",
+   "vi": "gọi (tên); gọi điện",
+   "ex": "Please call me Thanh.",
+   "exVi": "Cứ gọi tôi là Thanh nhé.",
+   "ex2": "You can call me Mai.",
+   "ex2Vi": "Bạn có thể gọi tôi là Mai."
+  },
+  {
+   "w": "chef",
+   "pos": "n",
+   "ipa": "/ʃef/",
+   "vi": "bếp trưởng, đầu bếp",
+   "ex": "The chef cooks Italian food.",
+   "exVi": "Bếp trưởng nấu món Ý.",
+   "tip": "ch ở đây đọc là /ʃ/ (giống “s” nặng): SHEF.",
+   "ex2": "He is the best chef in this hotel.",
+   "ex2Vi": "Anh ấy là bếp trưởng giỏi nhất ở khách sạn này."
+  },
+  {
+   "w": "content creator",
+   "pos": "n",
+   "ipa": "/ˈkɑːntent kriˈeɪtər/",
+   "vi": "người sáng tạo nội dung",
+   "ex": "He is a content creator on YouTube.",
+   "exVi": "Anh ấy là người sáng tạo nội dung trên YouTube.",
+   "tip": "content (nội dung) + creator (người tạo ra).",
+   "ex2": "My cousin wants to be a content creator.",
+   "ex2Vi": "Em họ tôi muốn trở thành người sáng tạo nội dung."
+  },
+  {
+   "w": "cook",
+   "pos": "n",
+   "ipa": "/kʊk/",
+   "vi": "đầu bếp, người nấu ăn",
+   "ex": "My brother is a cook in a small restaurant.",
+   "exVi": "Anh trai tôi là đầu bếp ở một nhà hàng nhỏ.",
+   "tip": "cook vừa là “nấu ăn” (động từ) vừa là “người nấu ăn” (danh từ). Không dùng “cooker” cho người — cooker là cái nồi/bếp!",
+   "ex2": "My father is a very good cook.",
+   "ex2Vi": "Bố tôi nấu ăn rất giỏi."
+  },
+  {
+   "w": "famous",
+   "pos": "adj",
+   "ipa": "/ˈfeɪməs/",
+   "vi": "nổi tiếng",
+   "ex": "This singer is famous in Vietnam.",
+   "exVi": "Ca sĩ này nổi tiếng ở Việt Nam.",
+   "ex2": "Is he a famous actor?",
+   "ex2Vi": "Anh ấy có phải là diễn viên nổi tiếng không?"
+  },
+  {
+   "w": "fantastic",
+   "pos": "adj",
+   "ipa": "/fænˈtæstɪk/",
+   "vi": "tuyệt vời",
+   "ex": "The food here is fantastic!",
+   "exVi": "Đồ ăn ở đây tuyệt vời!",
+   "ex2": "You look fantastic today!",
+   "ex2Vi": "Hôm nay trông bạn tuyệt lắm!"
+  },
+  {
+   "w": "flight attendant",
+   "pos": "n",
+   "ipa": "/ˈflaɪt ətendənt/",
+   "vi": "tiếp viên hàng không",
+   "ex": "The flight attendant gave us some water.",
+   "exVi": "Tiếp viên hàng không đưa cho chúng tôi ít nước.",
+   "tip": "flight (chuyến bay) + attendant (người phục vụ).",
+   "ex2": "She works as a flight attendant for Vietnam Airlines.",
+   "ex2Vi": "Cô ấy làm tiếp viên hàng không cho Vietnam Airlines."
+  },
+  {
+   "w": "great",
+   "pos": "adj",
+   "ipa": "/ɡreɪt/",
+   "vi": "tuyệt, rất tốt; to lớn",
+   "ex": "It's great to see you again.",
+   "exVi": "Gặp lại bạn thật tuyệt.",
+   "ex2": "This is a great idea!",
+   "ex2Vi": "Đây là một ý tưởng tuyệt vời!"
+  },
+  {
+   "w": "handsome",
+   "pos": "adj",
+   "ipa": "/ˈhænsəm/",
+   "vi": "đẹp trai",
+   "ex": "Your brother is very handsome.",
+   "exVi": "Anh trai bạn rất đẹp trai.",
+   "tip": "Chữ d câm: đọc HAN-sầm. Dùng cho nam; nữ thì dùng beautiful.",
+   "ex2": "The new teacher is young and handsome.",
+   "ex2Vi": "Thầy giáo mới trẻ và đẹp trai."
+  },
+  {
+   "w": "introduce",
+   "pos": "v",
+   "ipa": "/ˌɪntrəˈduːs/",
+   "vi": "giới thiệu",
+   "ex": "Let me introduce my friend, Nam.",
+   "exVi": "Để tôi giới thiệu bạn tôi, Nam.",
+   "ex2": "Can I introduce myself?",
+   "ex2Vi": "Tôi có thể tự giới thiệu được không?"
+  },
+  {
+   "w": "lawyer",
+   "pos": "n",
+   "ipa": "/ˈlɔɪər/",
+   "vi": "luật sư",
+   "ex": "She is a lawyer in Hanoi.",
+   "exVi": "Cô ấy là luật sư ở Hà Nội.",
+   "tip": "law (luật) + -yer (người) → luật sư.",
+   "ex2": "My uncle is a lawyer, and he works very hard.",
+   "ex2Vi": "Chú tôi là luật sư, và chú ấy làm việc rất chăm chỉ."
+  },
+  {
+   "w": "marketing executive",
+   "pos": "np",
+   "ipa": "/ˈmɑːrkɪtɪŋ ɪɡˈzekjətɪv/",
+   "vi": "nhân viên tiếp thị (marketing)",
+   "ex": "He works as a marketing executive.",
+   "exVi": "Anh ấy làm nhân viên tiếp thị.",
+   "ex2": "The marketing executive has a meeting at 9 a.m.",
+   "ex2Vi": "Nhân viên tiếp thị có một cuộc họp lúc 9 giờ sáng."
+  },
+  {
+   "w": "meet",
+   "pos": "v",
+   "ipa": "/miːt/",
+   "vi": "gặp, gặp gỡ",
+   "ex": "Nice to meet you!",
+   "exVi": "Rất vui được gặp bạn!",
+   "ex2": "I meet my friends every Sunday.",
+   "ex2Vi": "Tôi gặp bạn bè vào mỗi Chủ nhật."
+  },
+  {
+   "w": "occupation",
+   "pos": "n",
+   "ipa": "/ˌɑːkjuˈpeɪʃn/",
+   "vi": "nghề nghiệp",
+   "ex": "Please write your occupation on the form.",
+   "exVi": "Vui lòng ghi nghề nghiệp của bạn vào tờ đơn.",
+   "tip": "Từ trang trọng của job. Hay gặp trong các mẫu đơn, tờ khai.",
+   "ex2": "What is your father's occupation?",
+   "ex2Vi": "Nghề nghiệp của bố bạn là gì?"
+  },
+  {
+   "w": "pharmacist",
+   "pos": "n",
+   "ipa": "/ˈfɑːrməsɪst/",
+   "vi": "dược sĩ",
+   "ex": "The pharmacist works in a drugstore.",
+   "exVi": "Dược sĩ làm việc ở hiệu thuốc.",
+   "tip": "pharmacy (hiệu thuốc) + -ist (người) → dược sĩ. ph đọc là /f/.",
+   "ex2": "Ask the pharmacist about this medicine.",
+   "ex2Vi": "Hãy hỏi dược sĩ về loại thuốc này."
+  },
+  {
+   "w": "pleasure",
+   "pos": "n",
+   "ipa": "/ˈpleʒər/",
+   "vi": "niềm vui, sự hân hạnh",
+   "ex": "It's a pleasure to meet you.",
+   "exVi": "Rất hân hạnh được gặp bạn.",
+   "tip": "“It's a pleasure to meet you” = cách nói lịch sự hơn của “Nice to meet you”.",
+   "ex2": "It's my pleasure to help you.",
+   "ex2Vi": "Tôi rất vui được giúp bạn."
+  },
+  {
+   "w": "terrific",
+   "pos": "adj",
+   "ipa": "/təˈrɪfɪk/",
+   "vi": "tuyệt vời, xuất sắc",
+   "ex": "We had a terrific time at the party.",
+   "exVi": "Chúng tôi đã có khoảng thời gian tuyệt vời ở bữa tiệc.",
+   "tip": "Cẩn thận: terrific = tuyệt vời, còn terrible = tồi tệ!",
+   "ex2": "Your English is terrific!",
+   "ex2Vi": "Tiếng Anh của bạn tuyệt quá!"
+  },
+  {
+   "w": "wonderful",
+   "pos": "adj",
+   "ipa": "/ˈwʌndərfl/",
+   "vi": "tuyệt diệu, rất tuyệt",
+   "ex": "What a wonderful day!",
+   "exVi": "Thật là một ngày tuyệt vời!",
+   "tip": "wonder (điều kỳ diệu) + -ful (đầy).",
+   "ex2": "She is a wonderful mother.",
+   "ex2Vi": "Cô ấy là một người mẹ tuyệt vời."
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g1",
+   "en": "To Be in Present Tense",
+   "vi": "Động từ To be ở hiện tại (am / is / are)",
+   "blocks": [
+    {
+     "t": "p",
+     "vi": "**To be** nghĩa là “là / thì / ở”. Dùng để nói **tên, tuổi, nghề nghiệp, quê quán, tính chất** của người hoặc vật."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Chủ ngữ",
+      "To be",
+      "Viết tắt"
+     ],
+     "rows": [
+      [
+       "I",
+       "am",
+       "I'm"
+      ],
+      [
+       "He / She / It / 1 người, 1 vật",
+       "is",
+       "he's, she's, it's"
+      ],
+      [
+       "You / We / They / nhiều người, nhiều vật",
+       "are",
+       "you're, we're, they're"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "en": "I am a student.",
+     "vi": "Tôi là sinh viên."
+    },
+    {
+     "t": "ex",
+     "en": "My father is an accountant.",
+     "vi": "Bố tôi là kế toán."
+    },
+    {
+     "t": "ex",
+     "en": "They are from Japan.",
+     "vi": "Họ đến từ Nhật Bản."
+    },
+    {
+     "t": "p",
+     "h": "Câu phủ định",
+     "vi": "Thêm **not** sau am / is / are: am not, is not (**isn't**), are not (**aren't**)."
+    },
+    {
+     "t": "ex",
+     "en": "She isn't a chef. She's a cook.",
+     "vi": "Cô ấy không phải bếp trưởng. Cô ấy là đầu bếp."
+    },
+    {
+     "t": "ex",
+     "en": "We aren't lawyers.",
+     "vi": "Chúng tôi không phải luật sư."
+    },
+    {
+     "t": "tip",
+     "vi": "Mẹo nhớ: **I → am**, **một → is**, **nhiều → are**. Riêng **you** luôn đi với **are** (kể cả khi nói với 1 người)."
+    },
+    {
+     "t": "err",
+     "wrong": "She a teacher.",
+     "right": "She is a teacher.",
+     "vi": "Tiếng Việt có thể bỏ chữ “là” (Cô ấy giáo viên), nhưng tiếng Anh **không được bỏ** to be."
+    },
+    {
+     "t": "err",
+     "wrong": "I is a student.",
+     "right": "I am a student.",
+     "vi": "I chỉ đi với am."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "I ___ a student.",
+     "o": [
+      "am",
+      "is",
+      "are"
+     ],
+     "a": 0,
+     "why": "Chủ ngữ I luôn đi với am."
+    },
+    {
+     "q": "My father ___ a lawyer.",
+     "o": [
+      "am",
+      "is",
+      "are"
+     ],
+     "a": 1,
+     "why": "My father = he (một người) → is."
+    },
+    {
+     "q": "Lan and Mai ___ pharmacists.",
+     "o": [
+      "is",
+      "am",
+      "are"
+     ],
+     "a": 2,
+     "why": "Lan and Mai là hai người (số nhiều) → are."
+    },
+    {
+     "q": "She ___ a chef. She's a cook.",
+     "o": [
+      "isn't",
+      "aren't",
+      "not"
+     ],
+     "a": 0,
+     "why": "She → is → phủ định là is not = isn't."
+    },
+    {
+     "q": "___ is an architect.",
+     "o": [
+      "We",
+      "He",
+      "They"
+     ],
+     "a": 1,
+     "why": "is đi với chủ ngữ số ít: He."
+    },
+    {
+     "q": "Mai is ___ accountant.",
+     "o": [
+      "a",
+      "an"
+     ],
+     "a": 1,
+     "why": "accountant bắt đầu bằng nguyên âm → an."
+    },
+    {
+     "qvi": "Chọn câu đúng:",
+     "q": "",
+     "o": [
+      "She a teacher.",
+      "She is a teacher.",
+      "She are a teacher."
+     ],
+     "a": 1,
+     "why": "Phải có to be, và she đi với is."
+    },
+    {
+     "q": "You ___ very handsome!",
+     "o": [
+      "is",
+      "am",
+      "are"
+     ],
+     "a": 2,
+     "why": "You luôn đi với are."
+    },
+    {
+     "t": "type",
+     "q": "They ___ from Korea. (be)",
+     "ans": "are",
+     "why": "They → are."
+    },
+    {
+     "t": "type",
+     "q": "It ___ a beautiful day. (be)",
+     "ans": "is|'s",
+     "why": "It → is."
+    },
+    {
+     "t": "type",
+     "q": "I ___ not a lawyer. (be)",
+     "ans": "am",
+     "why": "I → am → I am not."
+    }
+   ],
+   "bank": {
+    "reuse": true,
+    "words": [
+     "am",
+     "is",
+     "are",
+     "isn't",
+     "aren't"
+    ],
+    "items": [
+     {
+      "s": "My mother ___ a pharmacist.",
+      "a": "is",
+      "vi": "Mẹ tôi là dược sĩ."
+     },
+     {
+      "s": "I ___ from Hue.",
+      "a": "am",
+      "vi": "Tôi đến từ Huế."
+     },
+     {
+      "s": "Tom and Linda ___ famous singers.",
+      "a": "are",
+      "vi": "Tom và Linda là ca sĩ nổi tiếng."
+     },
+     {
+      "s": "We ___ lawyers. We are accountants.",
+      "a": "aren't",
+      "vi": "Chúng tôi không phải luật sư. Chúng tôi là kế toán."
+     },
+     {
+      "s": "He ___ a chef. He is a cook.",
+      "a": "isn't",
+      "vi": "Anh ấy không phải bếp trưởng. Anh ấy là đầu bếp."
+     }
+    ]
+   }
+  },
+  {
+   "id": "g2",
+   "en": "Yes/No questions",
+   "vi": "Câu hỏi Yes/No với To be",
+   "blocks": [
+    {
+     "t": "p",
+     "vi": "Muốn hỏi “có phải… không?”, chỉ cần **đưa am / is / are lên đầu câu**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Câu khẳng định",
+      "Câu hỏi"
+     ],
+     "rows": [
+      [
+       "You are a student.",
+       "Are you a student?"
+      ],
+      [
+       "She is a chef.",
+       "Is she a chef?"
+      ],
+      [
+       "They are from Korea.",
+       "Are they from Korea?"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "h": "Trả lời ngắn",
+     "vi": "Trả lời bằng **Yes / No + chủ ngữ + to be**."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Câu hỏi",
+      "Có",
+      "Không"
+     ],
+     "rows": [
+      [
+       "Are you…?",
+       "Yes, I am.",
+       "No, I'm not."
+      ],
+      [
+       "Is he / she / it…?",
+       "Yes, he is.",
+       "No, he isn't."
+      ],
+      [
+       "Are they / you…?",
+       "Yes, they are.",
+       "No, they aren't."
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "en": "Are you a student? – Yes, I am.",
+     "vi": "Bạn là sinh viên à? – Đúng vậy."
+    },
+    {
+     "t": "ex",
+     "en": "Is she a pharmacist? – No, she isn't. She's an accountant.",
+     "vi": "Cô ấy là dược sĩ à? – Không. Cô ấy là kế toán."
+    },
+    {
+     "t": "tip",
+     "vi": "Hỏi bằng gì thì trả lời bằng nấy: hỏi **Are** → trả lời **am / are**, hỏi **Is** → trả lời **is**."
+    },
+    {
+     "t": "err",
+     "wrong": "Yes, I'm.",
+     "right": "Yes, I am.",
+     "vi": "Câu trả lời ngắn dạng **Yes** không được viết tắt."
+    },
+    {
+     "t": "err",
+     "wrong": "Are you a student? – Yes, I do.",
+     "right": "Are you a student? – Yes, I am.",
+     "vi": "Câu hỏi với to be thì trả lời bằng to be, không dùng do."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "___ you a student?",
+     "o": [
+      "Is",
+      "Are",
+      "Am"
+     ],
+     "a": 1,
+     "why": "you đi với are → Are you…?"
+    },
+    {
+     "q": "Is he a cook? – Yes, he ___.",
+     "o": [
+      "is",
+      "are",
+      "does"
+     ],
+     "a": 0,
+     "why": "Hỏi Is → trả lời is."
+    },
+    {
+     "q": "Are they from Korea? – No, they ___.",
+     "o": [
+      "isn't",
+      "aren't",
+      "don't"
+     ],
+     "a": 1,
+     "why": "they → are → phủ định aren't."
+    },
+    {
+     "q": "Are you a lawyer? – Yes, ___.",
+     "o": [
+      "I am",
+      "I'm",
+      "I is"
+     ],
+     "a": 0,
+     "why": "Câu trả lời Yes không viết tắt: Yes, I am."
+    },
+    {
+     "qvi": "Câu hỏi đúng là:",
+     "q": "",
+     "o": [
+      "Is she a flight attendant?",
+      "She is a flight attendant?",
+      "A flight attendant is she?"
+     ],
+     "a": 0,
+     "why": "Đưa is lên đầu: Is she…?"
+    },
+    {
+     "q": "Is your phone new? – No, ___.",
+     "o": [
+      "it isn't",
+      "it aren't",
+      "it not"
+     ],
+     "a": 0,
+     "why": "it → is → isn't."
+    },
+    {
+     "q": "___ I late?",
+     "o": [
+      "Am",
+      "Is",
+      "Are"
+     ],
+     "a": 0,
+     "why": "I đi với am → Am I…?"
+    },
+    {
+     "t": "type",
+     "q": "___ she your sister? – Yes, she is.",
+     "ans": "Is",
+     "why": "she → is, đưa Is lên đầu câu hỏi."
+    },
+    {
+     "t": "type",
+     "q": "Are you a teacher? – Yes, I ___.",
+     "ans": "am",
+     "why": "Câu trả lời ngắn: Yes, I am."
+    },
+    {
+     "t": "type",
+     "q": "Are they students? – No, they ___.",
+     "ans": "aren't|are not",
+     "why": "they → are → phủ định aren't."
+    }
+   ],
+   "bank": {
+    "reuse": false,
+    "words": [
+     "Are",
+     "Is",
+     "aren't",
+     "is",
+     "I'm not"
+    ],
+    "items": [
+     {
+      "s": "___ you a student? – Yes, I am.",
+      "a": "Are",
+      "vi": "Bạn là sinh viên à? – Đúng vậy."
+     },
+     {
+      "s": "___ he a lawyer? – No, he isn't.",
+      "a": "Is",
+      "vi": "Anh ấy là luật sư à? – Không."
+     },
+     {
+      "s": "Are they from Japan? – No, they ___.",
+      "a": "aren't",
+      "vi": "Họ đến từ Nhật à? – Không phải."
+     },
+     {
+      "s": "Is it your phone? – Yes, it ___.",
+      "a": "is",
+      "vi": "Đó là điện thoại của bạn à? – Đúng vậy."
+     },
+     {
+      "s": "Are you a chef? – No, ___.",
+      "a": "I'm not",
+      "vi": "Bạn là bếp trưởng à? – Không phải."
+     }
+    ]
+   }
+  },
+  {
+   "id": "g3",
+   "en": "Wh- questions",
+   "vi": "Câu hỏi có từ để hỏi (What, Where, Who, How…)",
+   "blocks": [
+    {
+     "t": "p",
+     "vi": "Khi muốn hỏi thông tin (tên gì, ở đâu, ai…), đặt **từ để hỏi** lên đầu, sau đó là **am / is / are** + chủ ngữ."
+    },
+    {
+     "t": "table",
+     "head": [
+      "Từ để hỏi",
+      "Nghĩa",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "What",
+       "cái gì",
+       "What is your name?"
+      ],
+      [
+       "Where",
+       "ở đâu",
+       "Where are you from?"
+      ],
+      [
+       "Who",
+       "ai",
+       "Who is that man?"
+      ],
+      [
+       "How",
+       "thế nào",
+       "How are you?"
+      ],
+      [
+       "How old",
+       "bao nhiêu tuổi",
+       "How old is she?"
+      ],
+      [
+       "When",
+       "khi nào",
+       "When is your birthday?"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "en": "What is your name? – My name is Nam.",
+     "vi": "Bạn tên là gì? – Tôi tên là Nam."
+    },
+    {
+     "t": "ex",
+     "en": "Where are you from? – I'm from Vietnam.",
+     "vi": "Bạn đến từ đâu? – Tôi đến từ Việt Nam."
+    },
+    {
+     "t": "ex",
+     "en": "Who is she? – She's my teacher.",
+     "vi": "Cô ấy là ai? – Cô ấy là giáo viên của tôi."
+    },
+    {
+     "t": "ex",
+     "en": "How old are you? – I'm twenty.",
+     "vi": "Bạn bao nhiêu tuổi? – Tôi 20 tuổi."
+    },
+    {
+     "t": "p",
+     "h": "Câu hỏi về nghề nghiệp",
+     "vi": "Hỏi nghề có 2 cách: **What do you do?** (hay dùng nhất) hoặc **What is your job?** Trả lời: **I'm a / an + nghề**."
+    },
+    {
+     "t": "ex",
+     "en": "What do you do? – I'm a pharmacist.",
+     "vi": "Bạn làm nghề gì? – Tôi là dược sĩ."
+    },
+    {
+     "t": "tip",
+     "vi": "Viết tắt hay gặp: **What's** = What is, **Where's** = Where is, **Who's** = Who is."
+    },
+    {
+     "t": "err",
+     "wrong": "How old you are?",
+     "right": "How old are you?",
+     "vi": "Trong câu hỏi, to be đứng **trước** chủ ngữ."
+    },
+    {
+     "t": "err",
+     "wrong": "I have twenty years old.",
+     "right": "I am twenty (years old).",
+     "vi": "Nói tuổi dùng **to be**, không dùng have."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "___ are you from? – I'm from Vietnam.",
+     "o": [
+      "What",
+      "Where",
+      "Who"
+     ],
+     "a": 1,
+     "why": "Hỏi nơi chốn → Where."
+    },
+    {
+     "q": "___ is your name? – My name is Nam.",
+     "o": [
+      "What",
+      "How",
+      "Where"
+     ],
+     "a": 0,
+     "why": "Hỏi tên → What."
+    },
+    {
+     "q": "___ is that woman? – She's my teacher.",
+     "o": [
+      "Who",
+      "What",
+      "Where"
+     ],
+     "a": 0,
+     "why": "Hỏi người → Who."
+    },
+    {
+     "q": "___ old are you? – I'm 20.",
+     "o": [
+      "What",
+      "How",
+      "Who"
+     ],
+     "a": 1,
+     "why": "Hỏi tuổi → How old."
+    },
+    {
+     "q": "___ do you do? – I'm a pharmacist.",
+     "o": [
+      "What",
+      "Where",
+      "How"
+     ],
+     "a": 0,
+     "why": "What do you do? = Bạn làm nghề gì?"
+    },
+    {
+     "q": "Where ___ your parents from?",
+     "o": [
+      "is",
+      "are",
+      "am"
+     ],
+     "a": 1,
+     "why": "your parents là số nhiều → are."
+    },
+    {
+     "q": "___ are you? – I'm fine, thanks.",
+     "o": [
+      "How",
+      "What",
+      "Who"
+     ],
+     "a": 0,
+     "why": "Hỏi thăm sức khoẻ → How are you?"
+    },
+    {
+     "qvi": "Câu nào đúng?",
+     "q": "",
+     "o": [
+      "How old you are?",
+      "How old are you?",
+      "How are old you?"
+     ],
+     "a": 1,
+     "why": "Từ để hỏi + to be + chủ ngữ."
+    },
+    {
+     "t": "type",
+     "q": "___ do you do? – I'm an accountant.",
+     "ans": "What",
+     "why": "What do you do? = Bạn làm nghề gì?"
+    },
+    {
+     "t": "type",
+     "q": "Where ___ you from? – I'm from Hanoi.",
+     "ans": "are",
+     "why": "you → are."
+    },
+    {
+     "t": "type",
+     "q": "___ is that girl? – She's my cousin.",
+     "ans": "Who",
+     "why": "Hỏi người → Who."
+    }
+   ],
+   "bank": {
+    "reuse": false,
+    "words": [
+     "What",
+     "Where",
+     "Who",
+     "How",
+     "How old"
+    ],
+    "items": [
+     {
+      "s": "___ is your favorite food? – Pizza.",
+      "a": "What",
+      "vi": "Món ăn yêu thích của bạn là gì? – Pizza."
+     },
+     {
+      "s": "___ is your English teacher? – Ms. Hoa.",
+      "a": "Who",
+      "vi": "Giáo viên tiếng Anh của bạn là ai? – Cô Hoa."
+     },
+     {
+      "s": "___ are you from? – I'm from Can Tho.",
+      "a": "Where",
+      "vi": "Bạn đến từ đâu? – Tôi đến từ Cần Thơ."
+     },
+     {
+      "s": "___ is your brother? – He's twenty-five.",
+      "a": "How old",
+      "vi": "Anh trai bạn bao nhiêu tuổi? – Anh ấy 25 tuổi."
+     },
+     {
+      "s": "___ are you? – I'm great, thanks.",
+      "a": "How",
+      "vi": "Bạn khoẻ không? – Mình khoẻ, cảm ơn."
+     }
+    ]
+   }
+  }
+ ],
+ "pron": [
+  {
+   "id": "p1",
+   "en": "Vowels /iː/ and /ɪ/",
+   "vi": "Nguyên âm /iː/ và /ɪ/",
+   "sounds": [
+    {
+     "ipa": "/iː/",
+     "name": "i dài",
+     "how": "Kéo dài như “iii”, môi hơi kéo sang hai bên như đang cười. Giống chữ “i” tiếng Việt nhưng dài gấp đôi.",
+     "spell": "ee, ea, e_e, ie",
+     "words": [
+      "see",
+      "meet",
+      "eat",
+      "sheep",
+      "beat",
+      "leave",
+      "these",
+      "teacher"
+     ]
+    },
+    {
+     "ipa": "/ɪ/",
+     "name": "i ngắn",
+     "how": "Ngắn và nhanh, miệng thả lỏng, nghe gần giữa “i” và “ê”. Bật ra rồi dừng ngay.",
+     "spell": "i (trong từ ngắn)",
+     "words": [
+      "sit",
+      "bit",
+      "ship",
+      "live",
+      "this",
+      "fish",
+      "big",
+      "it"
+     ]
+    }
+   ],
+   "pairs": [
+    [
+     "sheep",
+     "ship"
+    ],
+    [
+     "beat",
+     "bit"
+    ],
+    [
+     "seat",
+     "sit"
+    ],
+    [
+     "leave",
+     "live"
+    ],
+    [
+     "eat",
+     "it"
+    ],
+    [
+     "feel",
+     "fill"
+    ],
+    [
+     "heel",
+     "hill"
+    ],
+    [
+     "these",
+     "this"
+    ]
+   ],
+   "note": "Đọc sai dài–ngắn là đổi nghĩa: sheep (con cừu) ≠ ship (con tàu), leave (rời đi) ≠ live (sống).",
+   "sent": [
+    [
+     "Look at that sheep.",
+     "Look at that ship."
+    ],
+    [
+     "Don't leave here.",
+     "Don't live here."
+    ],
+    [
+     "He beat me.",
+     "He bit me."
+    ],
+    [
+     "Can you feel it?",
+     "Can you fill it?"
+    ]
+   ],
+   "dict": [
+    {
+     "s": "Please sit down.",
+     "w": "sit"
+    },
+    {
+     "s": "I eat rice every day.",
+     "w": "eat"
+    },
+    {
+     "s": "She lives in a big house.",
+     "w": "big"
+    },
+    {
+     "s": "Nice to meet you.",
+     "w": "meet"
+    },
+    {
+     "s": "This is my teacher.",
+     "w": "teacher"
+    },
+    {
+     "s": "I like green tea.",
+     "w": "green"
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "en": "Vowels /uː/ and /ʊ/",
+   "vi": "Nguyên âm /uː/ và /ʊ/",
+   "sounds": [
+    {
+     "ipa": "/uː/",
+     "name": "u dài",
+     "how": "Chu môi tròn ra phía trước và kéo dài “uuu”, như khi huýt sáo.",
+     "spell": "oo, ue, o, ew",
+     "words": [
+      "food",
+      "blue",
+      "school",
+      "too",
+      "moon",
+      "two",
+      "room",
+      "new"
+     ]
+    },
+    {
+     "ipa": "/ʊ/",
+     "name": "u ngắn",
+     "how": "Môi tròn nhẹ, thả lỏng, đọc nhanh và ngắn — gần giống “ưu” đọc vội.",
+     "spell": "oo (trước k), u, ou",
+     "words": [
+      "book",
+      "good",
+      "look",
+      "cook",
+      "put",
+      "foot",
+      "full",
+      "could"
+     ]
+    }
+   ],
+   "pairs": [
+    [
+     "pool",
+     "pull"
+    ],
+    [
+     "fool",
+     "full"
+    ],
+    [
+     "Luke",
+     "look"
+    ],
+    [
+     "who'd",
+     "hood"
+    ],
+    [
+     "suit",
+     "soot"
+    ]
+   ],
+   "note": "Chữ oo có thể đọc dài (food, school) hoặc ngắn (book, good, cook). Khi gặp oo + k thì gần như luôn là âm ngắn /ʊ/.",
+   "dict": [
+    {
+     "s": "I like this book.",
+     "w": "book"
+    },
+    {
+     "s": "The food is good.",
+     "w": "food"
+    },
+    {
+     "s": "My room is blue.",
+     "w": "blue"
+    },
+    {
+     "s": "Put it on the table.",
+     "w": "put"
+    },
+    {
+     "s": "He is a good cook.",
+     "w": "cook"
+    },
+    {
+     "s": "We go to school at seven.",
+     "w": "school"
+    }
+   ]
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d1",
+   "after": "vocab",
+   "en": "What do you do?",
+   "vi": "Bạn làm nghề gì?",
+   "scene": "Mai gặp David ở một buổi tiệc của công ty bạn. Họ làm quen và hỏi nhau về nghề nghiệp.",
+   "people": {
+    "A": {
+     "name": "Mai",
+     "voice": "airy"
+    },
+    "B": {
+     "name": "David",
+     "voice": "buttery"
+    },
+    "C": {
+     "name": "Leo",
+     "voice": "rounded"
+    }
+   },
+   "lines": [
+    {
+     "s": "A",
+     "en": "Hi, I'm Mai. Nice to meet you.",
+     "vi": "Chào bạn, mình là Mai. Rất vui được gặp bạn."
+    },
+    {
+     "s": "B",
+     "en": "Nice to meet you too, Mai. My name is David, but please call me Dave.",
+     "vi": "Mình cũng rất vui được gặp bạn, Mai. Mình tên là David, nhưng cứ gọi mình là Dave nhé."
+    },
+    {
+     "s": "A",
+     "en": "So, what do you do, Dave?",
+     "vi": "Vậy bạn làm nghề gì, Dave?"
+    },
+    {
+     "s": "B",
+     "en": "I'm an architect. I design houses. What about you?",
+     "vi": "Mình là kiến trúc sư. Mình thiết kế nhà. Còn bạn thì sao?"
+    },
+    {
+     "s": "A",
+     "en": "I'm a pharmacist. I work at a drugstore near here.",
+     "vi": "Mình là dược sĩ. Mình làm ở một hiệu thuốc gần đây."
+    },
+    {
+     "s": "B",
+     "en": "That's great! Do you like your job?",
+     "vi": "Tuyệt quá! Bạn có thích công việc của mình không?"
+    },
+    {
+     "s": "A",
+     "en": "Yes, I do. It's a wonderful job. I help people every day.",
+     "vi": "Có chứ. Đó là một công việc tuyệt vời. Ngày nào mình cũng giúp được mọi người."
+    },
+    {
+     "s": "B",
+     "en": "Oh, look! That's my friend Leo. Let me introduce you. Leo, this is Mai.",
+     "vi": "Ồ, nhìn kìa! Đó là bạn mình, Leo. Để mình giới thiệu nhé. Leo, đây là Mai."
+    },
+    {
+     "s": "C",
+     "en": "Hi, Mai. It's a pleasure to meet you.",
+     "vi": "Chào Mai. Rất hân hạnh được gặp bạn."
+    },
+    {
+     "s": "A",
+     "en": "Nice to meet you too, Leo. Are you an architect too?",
+     "vi": "Mình cũng rất vui được gặp bạn, Leo. Bạn cũng là kiến trúc sư à?"
+    },
+    {
+     "s": "C",
+     "en": "No, I'm not. I'm a chef. I cook Italian food.",
+     "vi": "Không phải đâu. Mình là đầu bếp. Mình nấu món Ý."
+    },
+    {
+     "s": "A",
+     "en": "Fantastic! I love Italian food.",
+     "vi": "Tuyệt vời! Mình rất thích đồ ăn Ý."
+    }
+   ],
+   "checks": [
+    {
+     "i": 1,
+     "o": [
+      "Nice to meet you too, Mai.",
+      "I'm fine, thanks. And you?",
+      "Goodbye, Mai. See you later."
+     ],
+     "a": 0,
+     "why": "Đáp lại “Nice to meet you” bằng “Nice to meet you too”."
+    },
+    {
+     "i": 3,
+     "o": [
+      "I'm from Canada. What about you?",
+      "I'm an architect. What about you?",
+      "I'm twenty-five. What about you?"
+     ],
+     "a": 1,
+     "why": "“What do you do?” hỏi về nghề → trả lời I'm a/an + nghề."
+    },
+    {
+     "i": 6,
+     "o": [
+      "Yes, I am. I'm a pharmacist.",
+      "No, I'm not. It's boring.",
+      "Yes, I do. It's a wonderful job."
+     ],
+     "a": 2,
+     "why": "Hỏi bằng Do you…? thì trả lời Yes, I do / No, I don't."
+    },
+    {
+     "i": 10,
+     "o": [
+      "No, I don't. I'm a chef.",
+      "No, I'm not. I'm a chef.",
+      "Yes, I'm. I'm an architect."
+     ],
+     "a": 1,
+     "why": "Hỏi Are you…? → trả lời No, I'm not / Yes, I am (không viết tắt “Yes, I'm”)."
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "after": "grammar",
+   "en": "Where are you from?",
+   "vi": "Bạn đến từ đâu?",
+   "scene": "Buổi học đầu tiên ở một lớp tiếng Anh. Lan ngồi cạnh Ken, một bạn mới.",
+   "people": {
+    "A": {
+     "name": "Lan",
+     "voice": "airy"
+    },
+    "B": {
+     "name": "Ken",
+     "voice": "buttery"
+    }
+   },
+   "lines": [
+    {
+     "s": "A",
+     "en": "Excuse me, is this seat free?",
+     "vi": "Xin lỗi, chỗ này còn trống không?"
+    },
+    {
+     "s": "B",
+     "en": "Yes, it is. Please sit down.",
+     "vi": "Còn trống. Mời bạn ngồi."
+    },
+    {
+     "s": "A",
+     "en": "Thanks. I'm Lan. What's your name?",
+     "vi": "Cảm ơn bạn. Mình là Lan. Bạn tên là gì?"
+    },
+    {
+     "s": "B",
+     "en": "I'm Ken. Nice to meet you, Lan.",
+     "vi": "Mình là Ken. Rất vui được gặp bạn, Lan."
+    },
+    {
+     "s": "A",
+     "en": "Nice to meet you too. Where are you from, Ken?",
+     "vi": "Mình cũng rất vui được gặp bạn. Bạn đến từ đâu vậy, Ken?"
+    },
+    {
+     "s": "B",
+     "en": "I'm from Japan. I'm from Osaka. And you?",
+     "vi": "Mình đến từ Nhật Bản, ở Osaka. Còn bạn?"
+    },
+    {
+     "s": "A",
+     "en": "I'm from Vietnam. I'm from Da Nang. Is this your first English class?",
+     "vi": "Mình đến từ Việt Nam, ở Đà Nẵng. Đây là buổi học tiếng Anh đầu tiên của bạn à?"
+    },
+    {
+     "s": "B",
+     "en": "Yes, it is. I'm a little nervous.",
+     "vi": "Đúng vậy. Mình hơi hồi hộp một chút."
+    },
+    {
+     "s": "A",
+     "en": "Me too! How old are you, Ken?",
+     "vi": "Mình cũng thế! Bạn bao nhiêu tuổi rồi, Ken?"
+    },
+    {
+     "s": "B",
+     "en": "I'm twenty-two. I'm a student at the university. What do you do?",
+     "vi": "Mình 22 tuổi. Mình là sinh viên đại học. Còn bạn làm nghề gì?"
+    },
+    {
+     "s": "A",
+     "en": "I'm an accountant. Oh, who is that man?",
+     "vi": "Mình là kế toán. Ồ, người đàn ông kia là ai vậy?"
+    },
+    {
+     "s": "B",
+     "en": "He's our teacher, Mr. Brown. He's from Australia.",
+     "vi": "Đó là giáo viên của chúng ta, thầy Brown. Thầy đến từ Úc."
+    }
+   ],
+   "checks": [
+    {
+     "i": 1,
+     "o": [
+      "Yes, I am. Please sit down.",
+      "Yes, it is. Please sit down.",
+      "Yes, it's. Please sit down."
+     ],
+     "a": 1,
+     "why": "Hỏi Is this…? → trả lời Yes, it is (không viết tắt “it's” ở câu trả lời ngắn)."
+    },
+    {
+     "i": 5,
+     "o": [
+      "I'm a student. And you?",
+      "I'm fine, thank you. And you?",
+      "I'm from Japan. And you?"
+     ],
+     "a": 2,
+     "why": "Where are you from? → I'm from + nơi chốn."
+    },
+    {
+     "i": 7,
+     "o": [
+      "Yes, it is. I'm a little nervous.",
+      "Yes, I do. I'm a little nervous.",
+      "Yes, I'm. I'm a little nervous."
+     ],
+     "a": 0,
+     "why": "Is this…? → Yes, it is."
+    },
+    {
+     "i": 9,
+     "o": [
+      "I have twenty-two years old.",
+      "I'm twenty-two.",
+      "I'm from the university."
+     ],
+     "a": 1,
+     "why": "Nói tuổi dùng to be: I'm twenty-two. Không nói “I have … years old”."
+    },
+    {
+     "i": 11,
+     "o": [
+      "He's our teacher, Mr. Brown.",
+      "It's our teacher, Mr. Brown.",
+      "He's fine, thank you."
+     ],
+     "a": 0,
+     "why": "Who is that man? hỏi người đó là ai → He's + người đó là ai. Dùng he cho người, không dùng it."
+    }
+   ]
+  }
+ ],
+ "resp": [
+  {
+   "q": "What do you do?",
+   "o": [
+    "I'm a pharmacist.",
+    "I'm fine, thanks.",
+    "Nice to meet you."
+   ],
+   "a": 0,
+   "vi": "Bạn làm nghề gì?"
+  },
+  {
+   "q": "Nice to meet you.",
+   "o": [
+    "Yes, I am.",
+    "Nice to meet you too.",
+    "I'm from Japan."
+   ],
+   "a": 1,
+   "vi": "Rất vui được gặp bạn."
+  },
+  {
+   "q": "Where are you from?",
+   "o": [
+    "I'm a lawyer.",
+    "I'm twenty.",
+    "I'm from Vietnam."
+   ],
+   "a": 2,
+   "vi": "Bạn đến từ đâu?"
+  },
+  {
+   "q": "Is she an architect?",
+   "o": [
+    "No, she isn't. She's a chef.",
+    "No, she doesn't.",
+    "Yes, I am."
+   ],
+   "a": 0,
+   "vi": "Cô ấy là kiến trúc sư à?"
+  },
+  {
+   "q": "How are you today?",
+   "o": [
+    "I'm an accountant.",
+    "I'm great, thanks.",
+    "It's a pleasure."
+   ],
+   "a": 1,
+   "vi": "Hôm nay bạn khoẻ không?"
+  },
+  {
+   "q": "Who is that man?",
+   "o": [
+    "He's in the office.",
+    "He's fine.",
+    "He's my teacher, Mr. Smith."
+   ],
+   "a": 2,
+   "vi": "Người đàn ông kia là ai?"
+  },
+  {
+   "q": "Let me introduce my friend, Lan.",
+   "o": [
+    "Hi, Lan. It's a pleasure to meet you.",
+    "Goodbye, Lan.",
+    "Yes, she is."
+   ],
+   "a": 0,
+   "vi": "Để mình giới thiệu bạn mình, Lan."
+  },
+  {
+   "q": "What's your name?",
+   "o": [
+    "I'm a student.",
+    "My name is Thanh.",
+    "I'm from Hue."
+   ],
+   "a": 1,
+   "vi": "Bạn tên là gì?"
+  }
+ ],
+ "texts": [
+  {
+   "id": "t1",
+   "kind": "complete",
+   "title": "Email giới thiệu",
+   "text": "Hi everyone,\nMy name is Anna. I am the new {{0}} in the marketing team. I am from Canada, and I am very happy to {{1}} you all.\nIn my free time, I love cooking, but I am not a good {{2}}! Please {{3}} me Annie.\nThanks,\nAnna",
+   "blanks": [
+    {
+     "o": [
+      "marketing executive",
+      "flight attendant",
+      "pharmacist",
+      "lawyer"
+     ],
+     "a": 0,
+     "why": "“in the marketing team” → marketing executive."
+    },
+    {
+     "o": [
+      "meet",
+      "introduce",
+      "cook",
+      "call"
+     ],
+     "a": 0,
+     "why": "happy to meet you = rất vui được gặp bạn."
+    },
+    {
+     "o": [
+      "cook",
+      "accountant",
+      "architect",
+      "lawyer"
+     ],
+     "a": 0,
+     "why": "I love cooking, but I am not a good cook = thích nấu ăn nhưng nấu không giỏi."
+    },
+    {
+     "o": [
+      "call",
+      "meet",
+      "introduce",
+      "work"
+     ],
+     "a": 0,
+     "why": "Please call me … = Cứ gọi tôi là …"
+    }
+   ],
+   "vi": "Chào mọi người, tôi là Anna, nhân viên tiếp thị mới của nhóm marketing. Tôi đến từ Canada và rất vui được gặp mọi người. Lúc rảnh tôi rất thích nấu ăn, nhưng tôi nấu không giỏi! Mọi người cứ gọi tôi là Annie nhé. Cảm ơn, Anna."
+  },
+  {
+   "id": "t2",
+   "kind": "read",
+   "title": "Tin nhắn nhóm",
+   "text": "Minh: Hi Sarah! Welcome to our company. I'm Minh, the accountant.\nSarah: Hi Minh. Nice to meet you. I'm the new architect.\nMinh: Great! Where are you from?\nSarah: I'm from Australia. I'm from Sydney.\nMinh: Wonderful. Let me introduce you to Lisa. She is our lawyer.",
+   "qs": [
+    {
+     "q": "What is Minh's occupation?",
+     "qvi": "Minh làm nghề gì?",
+     "o": [
+      "An architect",
+      "An accountant",
+      "A lawyer",
+      "A chef"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Where is Sarah from?",
+     "qvi": "Sarah đến từ đâu?",
+     "o": [
+      "Canada",
+      "The UK",
+      "Australia",
+      "Vietnam"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Who is Lisa?",
+     "qvi": "Lisa là ai?",
+     "o": [
+      "A new architect",
+      "Minh's sister",
+      "The company's lawyer",
+      "A flight attendant"
+     ],
+     "a": 2
+    }
+   ],
+   "vi": "Minh: Chào Sarah! Chào mừng đến công ty. Mình là Minh, kế toán. / Sarah: Chào Minh, rất vui được gặp bạn. Mình là kiến trúc sư mới. / Minh: Tuyệt! Bạn đến từ đâu? / Sarah: Mình đến từ Úc, ở Sydney. / Minh: Tuyệt quá. Để mình giới thiệu bạn với Lisa. Cô ấy là luật sư của công ty."
+  }
+ ]
+}

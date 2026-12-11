@@ -24,9 +24,28 @@ App quản lý cá nhân: học tập, chi tiêu, nhà trọ, bảo trì xe, thi
 
 ## Cài đặt đồng bộ (làm 1 lần)
 
-1. Supabase → SQL Editor → chạy file `supabase/pthanh_hub_v7.sql` (tạo bảng `pthanh_hub_v7`, không đụng bảng cũ `personal_hub_state`).
+1. Supabase → SQL Editor → chạy file `supabase/pthanh_hub_v7.sql` (tạo bảng `pthanh_hub_v7`, không đụng bảng cũ `personal_hub_state`) và `supabase/pthanh_learn.sql` (tiến độ các app học).
 2. GitHub → Settings → Secrets and variables → Actions → *Variables*: `VITE_SUPABASE_URL`, `VITE_SUPABASE_PUBLISHABLE_KEY` (đã có từ app cũ). Khi build Pages, app xuất thêm `config.json` để bản `.exe` tự lấy cấu hình.
 3. Đăng nhập trong app: điện thoại hiện màn hình đăng nhập; laptop vào **Cài đặt → Đồng bộ laptop ↔ điện thoại**.
+
+## App học (đồng bộ chung tài khoản)
+
+Ba app học nằm cùng trang GitHub Pages, dùng chung project Supabase và **chung tài khoản** với PThanh Hub (đăng nhập ở một app là các app khác cũng đăng nhập theo):
+
+| App | Địa chỉ | Thư mục |
+|---|---|---|
+| Pre TOEIC – Học dễ, nhớ lâu | https://pngthanh.github.io/personal-hub/toeic/ | `public/toeic` |
+| Anh văn căn bản 2 | https://pngthanh.github.io/personal-hub/av2/ | `public/av2` |
+| Bơi Không Phao (học code) | https://pngthanh.github.io/personal-hub/code/ | `public/code` (nội dung gốc ở `learn-src/code`) |
+
+- Ba app lưu tiến độ trên Supabase qua public/learn/learn-sync.js.
+- Nút ☁ ở góc màn hình: đăng nhập, đăng xuất, nhập tiến độ từ file. Xanh = đã đồng bộ, cam = đang lưu/chờ mạng, xám = chưa đăng nhập.
+- Mất mạng vẫn học được (service worker riêng mỗi app); có mạng lại tự gửi lên. Mở lại app thì lấy tiến độ mới từ máy khác.
+- Giọng đọc dùng giọng có sẵn của máy.
+- Cài như app: iPhone → Safari → Chia sẻ → *Thêm vào MH chính*; laptop → Edge/Chrome → biểu tượng *Cài đặt ứng dụng* trên thanh địa chỉ.
+
+SQL: chạy thêm `supabase/pthanh_learn.sql` (bảng + RLS + hàm `pthanh_keepalive`).
+`.github/workflows/keep-alive.yml` gọi `pthanh_keepalive` 3 ngày một lần để project Supabase miễn phí không bị tạm dừng vì ít hoạt động.
 
 ## Chạy và đóng gói
 

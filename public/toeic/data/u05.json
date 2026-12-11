@@ -1,0 +1,1428 @@
+{
+"en": "Travelling",
+"vi": "Du lịch",
+"goals": [
+"Kể về chuyến đi và cảm nhận: scenic, bumpy, relaxing, incredible…",
+"Phân biệt tính từ đuôi **-ing** và **-ed** (boring / bored).",
+"Dùng **thì quá khứ đơn**: was/were, động từ có quy tắc (-ed) và bất quy tắc.",
+"Đặt câu phủ định và câu hỏi với **did / didn't**.",
+"Phân biệt âm /aʊ/ – /əʊ/ (now – know) và /p/ – /b/ (pig – big)."
+],
+"vocabIntro": [
+{
+"t": "tip",
+"vi": "Tính từ đuôi **-ing** mô tả sự vật gây ra cảm giác: The trip was boring. Đuôi **-ed** mô tả cảm giác của người: I was bored."
+},
+{
+"t": "tip",
+"vi": "Hỏi về chuyến đi: **How was your trip?** → It was great / relaxing / boring…"
+}
+],
+"vocab": [
+{
+"w": "trip",
+"pos": "n",
+"ipa": "/trɪp/",
+"vi": "chuyến đi",
+"ex": "We took a trip to Sapa last month.",
+"exVi": "Tháng trước chúng tôi đi một chuyến lên Sa Pa.",
+"ex2": "How was your trip?",
+"ex2Vi": "Chuyến đi của bạn thế nào?",
+"tip": "trip = chuyến đi (thường ngắn); journey = hành trình dài."
+},
+{
+"w": "flight",
+"pos": "n",
+"ipa": "/flaɪt/",
+"vi": "chuyến bay",
+"ex": "Our flight to Da Nang was one hour.",
+"exVi": "Chuyến bay của chúng tôi đến Đà Nẵng mất một tiếng.",
+"ex2": "The flight leaves at 8 a.m.",
+"ex2Vi": "Chuyến bay cất cánh lúc 8 giờ sáng.",
+"tip": "Chữ gh câm: FLAI-t."
+},
+{
+"w": "scary",
+"pos": "adj",
+"ipa": "/ˈskeri/",
+"vi": "đáng sợ",
+"ex": "The road through the mountains was scary.",
+"exVi": "Con đường xuyên núi thật đáng sợ.",
+"ex2": "I think flying is scary.",
+"ex2Vi": "Tôi nghĩ đi máy bay thật đáng sợ.",
+"tip": "scare (làm sợ) → scary (đáng sợ) → scared (cảm thấy sợ)."
+},
+{
+"w": "bumpy",
+"pos": "adj",
+"ipa": "/ˈbʌmpi/",
+"vi": "xóc, gập ghềnh, rung lắc",
+"ex": "The bus ride was very bumpy.",
+"exVi": "Chuyến xe buýt rất xóc.",
+"ex2": "It was a bumpy flight because of the storm.",
+"ex2Vi": "Đó là một chuyến bay rung lắc vì cơn bão.",
+"tip": "bump (va, xóc) + y."
+},
+{
+"w": "scenic",
+"pos": "adj",
+"ipa": "/ˈsiːnɪk/",
+"vi": "có phong cảnh đẹp",
+"ex": "We took the scenic road along the coast.",
+"exVi": "Chúng tôi đi con đường ven biển có cảnh đẹp.",
+"ex2": "Ha Long Bay is a very scenic place.",
+"ex2Vi": "Vịnh Hạ Long là một nơi có phong cảnh rất đẹp.",
+"tip": "scene (cảnh) → scenic. Đọc SI-nic."
+},
+{
+"w": "comfortable",
+"pos": "adj",
+"ipa": "/ˈkʌmftəbl/",
+"vi": "thoải mái, dễ chịu",
+"ex": "The hotel bed was very comfortable.",
+"exVi": "Giường khách sạn rất êm.",
+"ex2": "Wear comfortable shoes for the trip.",
+"ex2Vi": "Hãy mang giày thoải mái cho chuyến đi."
+},
+{
+"w": "boring",
+"pos": "adj",
+"ipa": "/ˈbɔːrɪŋ/",
+"vi": "nhàm chán",
+"ex": "The train ride was long and boring.",
+"exVi": "Chuyến tàu dài và nhàm chán.",
+"ex2": "The museum was boring for the kids.",
+"ex2Vi": "Bảo tàng nhàm chán đối với bọn trẻ.",
+"tip": "boring (gây chán) ≠ bored (cảm thấy chán)."
+},
+{
+"w": "incredible",
+"pos": "adj",
+"ipa": "/ɪnˈkredəbl/",
+"vi": "tuyệt vời, khó tin",
+"ex": "The view from the top was incredible.",
+"exVi": "Cảnh nhìn từ trên đỉnh thật tuyệt vời.",
+"ex2": "We had an incredible time in Phu Quoc.",
+"ex2Vi": "Chúng tôi đã có quãng thời gian tuyệt vời ở Phú Quốc.",
+"tip": "in- (không) + credible (có thể tin) → khó tin."
+},
+{
+"w": "relaxing",
+"pos": "adj",
+"ipa": "/rɪˈlæksɪŋ/",
+"vi": "thư giãn",
+"ex": "A week on the beach was very relaxing.",
+"exVi": "Một tuần ở bãi biển thật thư giãn.",
+"ex2": "I want a relaxing holiday this summer.",
+"ex2Vi": "Mùa hè này tôi muốn một kỳ nghỉ thư giãn.",
+"tip": "relax (thư giãn) → relaxing (khiến thư giãn) → relaxed (cảm thấy thư thái)."
+},
+{
+"w": "exciting",
+"pos": "adj",
+"ipa": "/ɪkˈsaɪtɪŋ/",
+"vi": "hào hứng, sôi động",
+"ex": "Riding a motorbike in Ha Giang was exciting.",
+"exVi": "Đi xe máy ở Hà Giang thật hào hứng.",
+"ex2": "The boat trip was really exciting.",
+"ex2Vi": "Chuyến đi thuyền thật sự thú vị.",
+"tip": "exciting (gây hào hứng) → excited (cảm thấy hào hứng)."
+},
+{
+"w": "interesting",
+"pos": "adj",
+"ipa": "/ˈɪntrəstɪŋ/",
+"vi": "thú vị",
+"ex": "Hoi An is an interesting old town.",
+"exVi": "Hội An là một phố cổ thú vị.",
+"ex2": "Our tour guide told us interesting stories.",
+"ex2Vi": "Hướng dẫn viên kể cho chúng tôi những câu chuyện thú vị.",
+"tip": "Đọc gọn 3 âm tiết: IN-trờ-sting."
+},
+{
+"w": "unusual",
+"pos": "adj",
+"ipa": "/ʌnˈjuːʒuəl/",
+"vi": "khác thường, lạ",
+"ex": "We ate some unusual food in Thailand.",
+"exVi": "Chúng tôi đã ăn vài món lạ ở Thái Lan.",
+"ex2": "It's unusual to see snow in Vietnam.",
+"ex2Vi": "Thấy tuyết ở Việt Nam là điều hiếm gặp.",
+"tip": "un- (không) + usual (bình thường)."
+},
+{
+"w": "mood",
+"pos": "n",
+"ipa": "/muːd/",
+"vi": "tâm trạng",
+"ex": "The sunny weather put us in a good mood.",
+"exVi": "Thời tiết nắng đẹp làm chúng tôi vui vẻ.",
+"ex2": "I'm not in the mood for a long walk.",
+"ex2Vi": "Tôi không có hứng đi bộ xa.",
+"tip": "in a good/bad mood = tâm trạng tốt/xấu; in the mood for = có hứng làm gì."
+}
+],
+"grammar": [
+{
+"id": "g1",
+"en": "Past Simple Tense (1)",
+"vi": "Quá khứ đơn (1): was / were",
+"blocks": [
+{
+"t": "p",
+"vi": "Dùng **was / were** (quá khứ của to be) để nói về trạng thái, cảm xúc, nơi chốn **trong quá khứ**."
+},
+{
+"t": "table",
+"head": [
+"Chủ ngữ",
+"Khẳng định",
+"Phủ định",
+"Câu hỏi"
+],
+"rows": [
+[
+"I / He / She / It",
+"was",
+"wasn't",
+"Was … ?"
+],
+[
+"You / We / They",
+"were",
+"weren't",
+"Were … ?"
+]
+]
+},
+{
+"t": "ex",
+"en": "The trip was wonderful.",
+"vi": "Chuyến đi thật tuyệt vời."
+},
+{
+"t": "ex",
+"en": "We were in Hoi An last week.",
+"vi": "Tuần trước chúng tôi ở Hội An."
+},
+{
+"t": "ex",
+"en": "The flight wasn't bumpy.",
+"vi": "Chuyến bay không bị rung lắc."
+},
+{
+"t": "ex",
+"en": "Were you tired? – Yes, I was.",
+"vi": "Bạn có mệt không? – Có."
+},
+{
+"t": "p",
+"vi": "yesterday, last week / month / year, two days ago, in 2020",
+"h": "Dấu hiệu nhận biết"
+},
+{
+"t": "tip",
+"vi": "am / is → **was**; are → **were**."
+},
+{
+"t": "err",
+"wrong": "We was in Hue yesterday.",
+"right": "We were in Hue yesterday.",
+"vi": "we → were."
+},
+{
+"t": "err",
+"wrong": "I were happy.",
+"right": "I was happy.",
+"vi": "I → was."
+}
+],
+"quiz": [
+{
+"q": "Yesterday the weather ___ very hot.",
+"o": [
+"was",
+"were",
+"is"
+],
+"a": 0,
+"why": "the weather số ít + yesterday → was."
+},
+{
+"q": "We ___ in Da Lat last weekend.",
+"o": [
+"was",
+"were",
+"are"
+],
+"a": 1,
+"why": "we → were."
+},
+{
+"q": "The bus ride ___ bumpy. It was smooth.",
+"o": [
+"wasn't",
+"weren't",
+"didn't"
+],
+"a": 0,
+"why": "the bus ride → wasn't."
+},
+{
+"q": "___ you at home last night?",
+"o": [
+"Were",
+"Was",
+"Did"
+],
+"a": 0,
+"why": "you → Were."
+},
+{
+"q": "Was the trip boring? – No, it ___.",
+"o": [
+"wasn't",
+"isn't",
+"didn't"
+],
+"a": 0,
+"why": "Was…? → No, it wasn't."
+},
+{
+"q": "My parents ___ in Japan two years ago.",
+"o": [
+"were",
+"was",
+"are"
+],
+"a": 0,
+"why": "My parents số nhiều → were."
+},
+{
+"q": "Where ___ you yesterday?",
+"o": [
+"were",
+"was",
+"did"
+],
+"a": 0,
+"why": "you → were."
+},
+{
+"q": "I ___ very tired after the flight.",
+"o": [
+"was",
+"were",
+"am"
+],
+"a": 0,
+"why": "I → was."
+},
+{
+"t": "type",
+"q": "The view ___ incredible! (be)",
+"ans": "was",
+"why": "the view → was."
+},
+{
+"t": "type",
+"q": "___ the people friendly? – Yes, they were.",
+"ans": "Were",
+"why": "the people số nhiều → Were."
+},
+{
+"t": "type",
+"q": "We ___ at the beach. We were at the hotel. (not)",
+"ans": "weren't|were not",
+"why": "we → weren't."
+}
+],
+"bank": {
+"reuse": true,
+"words": [
+"was",
+"were",
+"wasn't",
+"weren't"
+],
+"items": [
+{
+"s": "The flight ___ long but comfortable.",
+"a": "was",
+"vi": "Chuyến bay dài nhưng thoải mái."
+},
+{
+"s": "My friends ___ very excited about the trip.",
+"a": "were",
+"vi": "Bạn tôi rất háo hức về chuyến đi."
+},
+{
+"s": "The food ___ good. It was too salty.",
+"a": "wasn't",
+"vi": "Đồ ăn không ngon. Mặn quá."
+},
+{
+"s": "We ___ late for the train. We arrived early.",
+"a": "weren't",
+"vi": "Chúng tôi không trễ tàu. Chúng tôi đến sớm."
+},
+{
+"s": "Where ___ you last summer?",
+"a": "were",
+"vi": "Hè năm ngoái bạn ở đâu?"
+}
+]
+}
+},
+{
+"id": "g2",
+"en": "Past Simple Tense (2)",
+"vi": "Quá khứ đơn (2): động từ có quy tắc và bất quy tắc",
+"blocks": [
+{
+"t": "p",
+"vi": "Dùng thì quá khứ đơn cho hành động **đã xảy ra và kết thúc** trong quá khứ."
+},
+{
+"t": "p",
+"vi": "visit → visited, play → played. Tận cùng e → thêm d: like → liked. Phụ âm + y → ied: study → studied. Từ ngắn nguyên âm + phụ âm → gấp đôi: stop → stopped.",
+"h": "Động từ có quy tắc: thêm -ed"
+},
+{
+"t": "table",
+"head": [
+"Cách đọc -ed",
+"Khi động từ tận cùng bằng âm",
+"Ví dụ"
+],
+"rows": [
+[
+"/ɪd/",
+"t, d",
+"visited, needed"
+],
+[
+"/t/",
+"p, k, s, sh, ch, f",
+"stopped, looked, watched"
+],
+[
+"/d/",
+"các âm còn lại",
+"played, stayed, traveled"
+]
+]
+},
+{
+"t": "p",
+"vi": "go → went, have → had, take → took, see → saw, eat → ate, buy → bought, fly → flew, leave → left, get → got, come → came.",
+"h": "Động từ bất quy tắc: phải học thuộc"
+},
+{
+"t": "ex",
+"en": "We visited Hoi An last month.",
+"vi": "Tháng trước chúng tôi đến thăm Hội An."
+},
+{
+"t": "ex",
+"en": "I took a lot of photos.",
+"vi": "Tôi chụp rất nhiều ảnh."
+},
+{
+"t": "ex",
+"en": "They flew to Phu Quoc on Monday.",
+"vi": "Họ bay đến Phú Quốc vào thứ Hai."
+},
+{
+"t": "tip",
+"vi": "Quá khứ đơn **giống nhau cho mọi chủ ngữ**: I went, she went, they went — không thêm s."
+},
+{
+"t": "err",
+"wrong": "We goed to the beach.",
+"right": "We went to the beach.",
+"vi": "go là động từ bất quy tắc: went."
+},
+{
+"t": "err",
+"wrong": "She visit Hue last year.",
+"right": "She visited Hue last year.",
+"vi": "last year → quá khứ: visited."
+}
+],
+"quiz": [
+{
+"q": "Last summer we ___ to Nha Trang.",
+"o": [
+"go",
+"went",
+"goes"
+],
+"a": 1,
+"why": "go → went."
+},
+{
+"q": "I ___ a lot of photos yesterday.",
+"o": [
+"took",
+"take",
+"taked"
+],
+"a": 0,
+"why": "take → took."
+},
+{
+"q": "They ___ in a lovely hotel.",
+"o": [
+"stayed",
+"stay",
+"staied"
+],
+"a": 0,
+"why": "stay → stayed (nguyên âm + y chỉ thêm ed)."
+},
+{
+"q": "She ___ English in London last year.",
+"o": [
+"studied",
+"studyed",
+"study"
+],
+"a": 0,
+"why": "phụ âm + y → ied."
+},
+{
+"q": "We ___ seafood on the beach.",
+"o": [
+"ate",
+"eated",
+"eat"
+],
+"a": 0,
+"why": "eat → ate."
+},
+{
+"q": "He ___ a ticket online.",
+"o": [
+"bought",
+"buyed",
+"buy"
+],
+"a": 0,
+"why": "buy → bought."
+},
+{
+"q": "",
+"o": [
+"/ɪd/",
+"/t/",
+"/d/"
+],
+"a": 0,
+"why": "visit tận cùng âm t → đọc /ɪd/.",
+"qvi": "Đuôi -ed trong “visited” đọc là:"
+},
+{
+"q": "",
+"o": [
+"/ɪd/",
+"/t/",
+"/d/"
+],
+"a": 1,
+"why": "watch tận cùng âm ch → đọc /t/.",
+"qvi": "Đuôi -ed trong “watched” đọc là:"
+},
+{
+"t": "type",
+"q": "We ___ to Sapa by bus. (go)",
+"ans": "went",
+"why": "go → went."
+},
+{
+"t": "type",
+"q": "I ___ my aunt in Hue last week. (visit)",
+"ans": "visited",
+"why": "visit → visited."
+},
+{
+"t": "type",
+"q": "The plane ___ at 10 a.m. (leave)",
+"ans": "left",
+"why": "leave → left."
+}
+],
+"bank": {
+"reuse": false,
+"words": [
+"flew",
+"saw",
+"had",
+"stopped",
+"enjoyed"
+],
+"items": [
+{
+"s": "We ___ to Da Nang last Friday.",
+"a": "flew",
+"vi": "Thứ Sáu tuần trước chúng tôi bay đến Đà Nẵng."
+},
+{
+"s": "I ___ a beautiful sunset on the beach.",
+"a": "saw",
+"vi": "Tôi đã ngắm hoàng hôn tuyệt đẹp trên bãi biển."
+},
+{
+"s": "They ___ a relaxing holiday.",
+"a": "had",
+"vi": "Họ đã có một kỳ nghỉ thư giãn."
+},
+{
+"s": "The bus ___ at a small village.",
+"a": "stopped",
+"vi": "Xe buýt dừng ở một ngôi làng nhỏ."
+},
+{
+"s": "She ___ the trip very much.",
+"a": "enjoyed",
+"vi": "Cô ấy rất thích chuyến đi."
+}
+]
+}
+},
+{
+"id": "g3",
+"en": "Past Simple Tense (3)",
+"vi": "Quá khứ đơn (3): phủ định và câu hỏi với did",
+"blocks": [
+{
+"t": "table",
+"head": [
+"",
+"Công thức",
+"Ví dụ"
+],
+"rows": [
+[
+"Phủ định",
+"didn't + V (nguyên mẫu)",
+"I didn't go to the beach."
+],
+[
+"Câu hỏi",
+"Did + S + V?",
+"Did you enjoy the trip?"
+],
+[
+"Trả lời ngắn",
+"Yes, I did. / No, I didn't.",
+"Did she fly? – No, she didn't."
+]
+]
+},
+{
+"t": "ex",
+"en": "We didn't take the train. We took a bus.",
+"vi": "Chúng tôi không đi tàu. Chúng tôi đi xe buýt."
+},
+{
+"t": "ex",
+"en": "Did you have a good time? – Yes, we did.",
+"vi": "Các bạn đi chơi vui không? – Vui lắm."
+},
+{
+"t": "ex",
+"en": "Where did you go last summer?",
+"vi": "Hè năm ngoái bạn đi đâu?"
+},
+{
+"t": "ex",
+"en": "What did you eat in Hue?",
+"vi": "Ở Huế bạn đã ăn gì?"
+},
+{
+"t": "p",
+"vi": "yesterday (hôm qua), last night / week / year, … ago (… trước): two days ago, in 2023.",
+"h": "Từ chỉ thời gian quá khứ"
+},
+{
+"t": "tip",
+"vi": "Có **did / didn't** thì động từ chính trở về **nguyên mẫu**: didn't went → didn't go."
+},
+{
+"t": "err",
+"wrong": "I didn't went to school.",
+"right": "I didn't go to school.",
+"vi": "Sau didn't → nguyên mẫu."
+},
+{
+"t": "err",
+"wrong": "Did you enjoyed the trip?",
+"right": "Did you enjoy the trip?",
+"vi": "Sau Did → nguyên mẫu."
+},
+{
+"t": "err",
+"wrong": "Were you go to Hue?",
+"right": "Did you go to Hue?",
+"vi": "Câu hỏi với động từ thường dùng Did."
+}
+],
+"quiz": [
+{
+"q": "We ___ visit the museum. It was closed.",
+"o": [
+"didn't",
+"weren't",
+"don't"
+],
+"a": 0,
+"why": "Động từ thường + quá khứ → didn't."
+},
+{
+"q": "___ you enjoy the flight?",
+"o": [
+"Did",
+"Were",
+"Do"
+],
+"a": 0,
+"why": "enjoy là động từ thường → Did."
+},
+{
+"q": "Did she take a taxi? – Yes, she ___.",
+"o": [
+"did",
+"was",
+"does"
+],
+"a": 0,
+"why": "Did…? → Yes, she did."
+},
+{
+"q": "Where ___ you stay in Hanoi?",
+"o": [
+"did",
+"were",
+"do"
+],
+"a": 0,
+"why": "stay là động từ thường → did."
+},
+{
+"q": "I didn't ___ any souvenirs.",
+"o": [
+"buy",
+"bought",
+"buying"
+],
+"a": 0,
+"why": "Sau didn't → nguyên mẫu."
+},
+{
+"q": "They went to Hue three days ___.",
+"o": [
+"ago",
+"last",
+"before"
+],
+"a": 0,
+"why": "three days ago = ba ngày trước."
+},
+{
+"q": "What did you ___ yesterday?",
+"o": [
+"do",
+"did",
+"does"
+],
+"a": 0,
+"why": "Sau did → nguyên mẫu do."
+},
+{
+"q": "",
+"o": [
+"Did you went to the beach?",
+"Did you go to the beach?",
+"You did go to the beach?"
+],
+"a": 1,
+"why": "Did + S + V nguyên mẫu.",
+"qvi": "Câu nào đúng?"
+},
+{
+"t": "type",
+"q": "___ you have a good time?",
+"ans": "Did",
+"why": "Câu hỏi quá khứ với động từ thường → Did."
+},
+{
+"t": "type",
+"q": "We ___ the train. We took a bus. (not / take)",
+"ans": "didn't take|did not take",
+"why": "didn't + nguyên mẫu."
+},
+{
+"t": "type",
+"q": "When did they ___ home? (come)",
+"ans": "come",
+"why": "Sau did → nguyên mẫu."
+}
+],
+"bank": {
+"reuse": true,
+"words": [
+"did",
+"didn't",
+"ago",
+"last"
+],
+"items": [
+{
+"s": "Where ___ you go on holiday?",
+"a": "did",
+"vi": "Bạn đi nghỉ ở đâu?"
+},
+{
+"s": "I ___ like the hotel. It was dirty.",
+"a": "didn't",
+"vi": "Tôi không thích khách sạn. Nó bẩn."
+},
+{
+"s": "We visited Sapa two years ___.",
+"a": "ago",
+"vi": "Chúng tôi đến Sa Pa hai năm trước."
+},
+{
+"s": "She flew to Seoul ___ month.",
+"a": "last",
+"vi": "Tháng trước cô ấy bay đến Seoul."
+},
+{
+"s": "They ___ take many photos.",
+"a": "didn't",
+"vi": "Họ không chụp nhiều ảnh."
+}
+]
+}
+}
+],
+"pron": [
+{
+"id": "p1",
+"en": "Diphthongs /aʊ/ and /əʊ/",
+"vi": "Nguyên âm đôi /aʊ/ và /əʊ/",
+"sounds": [
+{
+"ipa": "/aʊ/",
+"name": "ao",
+"how": "Trượt từ “a” sang “u”, giống “ao” tiếng Việt.",
+"words": [
+"now",
+"how",
+"town",
+"house",
+"mouth",
+"cloud",
+"down",
+"flower"
+],
+"spell": "ow, ou"
+},
+{
+"ipa": "/əʊ/",
+"name": "âu",
+"how": "Trượt từ “ơ” sang “u”, giống “âu” (giọng Mỹ gần “ô-u”).",
+"words": [
+"no",
+"go",
+"home",
+"boat",
+"slow",
+"phone",
+"road",
+"cold"
+],
+"spell": "o, oa, ow, o_e"
+}
+],
+"pairs": [
+[
+"now",
+"know"
+],
+[
+"loud",
+"load"
+],
+[
+"town",
+"tone"
+],
+[
+"found",
+"phoned"
+]
+],
+"dict": [
+{
+"s": "We went home by boat.",
+"w": "boat"
+},
+{
+"s": "The town is very old.",
+"w": "town"
+},
+{
+"s": "How was your trip?",
+"w": "How"
+},
+{
+"s": "Don't drive too slow.",
+"w": "slow"
+},
+{
+"s": "I called you on the phone.",
+"w": "phone"
+},
+{
+"s": "There are many clouds today.",
+"w": "clouds"
+}
+],
+"note": "Chữ ow có thể đọc /aʊ/ (now, town) hoặc /əʊ/ (know, slow) — phải nghe và nhớ từng từ."
+},
+{
+"id": "p2",
+"en": "Consonants /p/ and /b/",
+"vi": "Phụ âm /p/ và /b/",
+"sounds": [
+{
+"ipa": "/p/",
+"name": "p bật hơi",
+"how": "Mím môi rồi bật mạnh hơi ra, cổ họng không rung. Đặt tay trước miệng sẽ thấy luồng hơi.",
+"words": [
+"pen",
+"park",
+"plane",
+"trip",
+"map",
+"happy",
+"people",
+"pay"
+],
+"spell": "p, pp"
+},
+{
+"ipa": "/b/",
+"name": "b",
+"how": "Mím môi rồi mở ra nhẹ, cổ họng rung, không bật hơi mạnh.",
+"words": [
+"bus",
+"bag",
+"beach",
+"boat",
+"bumpy",
+"job",
+"baby",
+"book"
+],
+"spell": "b, bb"
+}
+],
+"pairs": [
+[
+"pea",
+"bee"
+],
+[
+"pack",
+"back"
+],
+[
+"pig",
+"big"
+],
+[
+"cap",
+"cab"
+],
+[
+"rope",
+"robe"
+],
+[
+"pear",
+"bear"
+]
+],
+"sent": [
+[
+"She has a pear.",
+"She has a bear."
+],
+[
+"Put it in the pack.",
+"Put it in the back."
+]
+],
+"dict": [
+{
+"s": "We went to the beach by bus.",
+"w": "beach"
+},
+{
+"s": "I need a map of the city.",
+"w": "map"
+},
+{
+"s": "Pack your bag tonight.",
+"w": "bag"
+},
+{
+"s": "The plane is late.",
+"w": "plane"
+},
+{
+"s": "It was a bumpy ride.",
+"w": "bumpy"
+},
+{
+"s": "He is a happy baby.",
+"w": "baby"
+}
+],
+"note": "Âm /p/ cuối từ (map, trip) người Việt hay nuốt mất. Hãy mím môi và bật nhẹ ra ở cuối."
+}
+],
+"dialogues": [
+{
+"id": "d1",
+"after": "vocab",
+"en": "Remember our last trip",
+"vi": "Nhớ chuyến đi lần trước",
+"scene": "Huy và Anna xem lại ảnh chuyến đi Hà Giang năm ngoái.",
+"people": {
+"A": {
+"name": "Huy",
+"voice": "buttery"
+},
+"B": {
+"name": "Anna",
+"voice": "airy"
+}
+},
+"lines": [
+{
+"s": "A",
+"en": "Look, Anna! These are photos from our last trip to Ha Giang.",
+"vi": "Nhìn này, Anna! Đây là ảnh chuyến đi Hà Giang lần trước của tụi mình."
+},
+{
+"s": "B",
+"en": "Wow! I remember that trip. The roads were so scary!",
+"vi": "Ồ! Mình nhớ chuyến đó. Đường đi đáng sợ thật!"
+},
+{
+"s": "A",
+"en": "Yes, and the bus ride was really bumpy.",
+"vi": "Đúng vậy, và đi xe buýt xóc kinh khủng."
+},
+{
+"s": "B",
+"en": "But the mountains were incredible. It was such a scenic place.",
+"vi": "Nhưng núi non đẹp không tưởng. Đúng là một nơi phong cảnh tuyệt đẹp."
+},
+{
+"s": "A",
+"en": "I agree. What was your favorite part?",
+"vi": "Mình đồng ý. Bạn thích nhất phần nào?"
+},
+{
+"s": "B",
+"en": "The motorbike tour. It was so exciting!",
+"vi": "Chuyến đi xe máy. Hào hứng lắm!"
+},
+{
+"s": "A",
+"en": "Really? I was in a bad mood that day. I was so tired.",
+"vi": "Thật à? Hôm đó mình bực bội lắm. Mình mệt quá."
+},
+{
+"s": "B",
+"en": "Oh, I remember. But the homestay was very comfortable.",
+"vi": "À, mình nhớ rồi. Nhưng homestay thì rất thoải mái."
+},
+{
+"s": "A",
+"en": "Yes, and the food was unusual but delicious.",
+"vi": "Ừ, và đồ ăn lạ nhưng ngon."
+},
+{
+"s": "B",
+"en": "We should take another trip soon.",
+"vi": "Tụi mình nên đi chuyến nữa sớm thôi."
+},
+{
+"s": "A",
+"en": "Good idea! Maybe somewhere relaxing, like a beach.",
+"vi": "Ý hay! Có lẽ đi đâu đó thư giãn, như bãi biển."
+},
+{
+"s": "B",
+"en": "Perfect. No more bumpy roads!",
+"vi": "Tuyệt. Không còn đường xóc nữa!"
+}
+],
+"checks": [
+{
+"i": 1,
+"o": [
+"Wow! I remember that trip.",
+"Yes, I go there.",
+"No, I'm not."
+],
+"a": 0,
+"why": "Huy cho xem ảnh → Anna nhớ lại chuyến đi."
+},
+{
+"i": 5,
+"o": [
+"The motorbike tour. It was so exciting!",
+"Yes, it was.",
+"I was tired."
+],
+"a": 0,
+"why": "What was your favorite part? → kể phần thích nhất."
+},
+{
+"i": 7,
+"o": [
+"Oh, I remember. But the homestay was comfortable.",
+"Yes, you are tired.",
+"No, I didn't."
+],
+"a": 0,
+"why": "Đồng cảm rồi nói điều tích cực."
+},
+{
+"i": 10,
+"o": [
+"Good idea! Maybe somewhere relaxing.",
+"Yes, we took.",
+"No, it isn't."
+],
+"a": 0,
+"why": "Đáp lại lời rủ: Good idea!"
+}
+]
+},
+{
+"id": "d2",
+"after": "grammar",
+"en": "Did you have a good time?",
+"vi": "Bạn đi chơi vui không?",
+"scene": "Jessica vừa đi nghỉ về. Anh Long, đồng nghiệp, hỏi thăm về chuyến đi.",
+"people": {
+"A": {
+"name": "Mr. Long",
+"voice": "buttery"
+},
+"B": {
+"name": "Jessica",
+"voice": "airy"
+}
+},
+"lines": [
+{
+"s": "A",
+"en": "Hi Jessica! Welcome back. Did you have a good time?",
+"vi": "Chào Jessica! Mừng bạn trở lại. Bạn đi chơi vui không?"
+},
+{
+"s": "B",
+"en": "Yes, I did. It was a wonderful trip.",
+"vi": "Vui lắm. Đó là một chuyến đi tuyệt vời."
+},
+{
+"s": "A",
+"en": "Where did you go?",
+"vi": "Bạn đã đi đâu?"
+},
+{
+"s": "B",
+"en": "I went to Hoi An with my sister.",
+"vi": "Mình đi Hội An với chị gái."
+},
+{
+"s": "A",
+"en": "How did you get there?",
+"vi": "Bạn đến đó bằng gì?"
+},
+{
+"s": "B",
+"en": "We flew to Da Nang and then took a taxi.",
+"vi": "Bọn mình bay đến Đà Nẵng rồi đi taxi."
+},
+{
+"s": "A",
+"en": "Was the flight OK?",
+"vi": "Chuyến bay ổn chứ?"
+},
+{
+"s": "B",
+"en": "No, it wasn't. It was very bumpy, but it was short.",
+"vi": "Không ổn lắm. Rung lắc nhiều, nhưng ngắn thôi."
+},
+{
+"s": "A",
+"en": "What did you do in Hoi An?",
+"vi": "Ở Hội An bạn làm gì?"
+},
+{
+"s": "B",
+"en": "We walked around the old town and ate a lot of local food.",
+"vi": "Bọn mình dạo quanh phố cổ và ăn rất nhiều món địa phương."
+},
+{
+"s": "A",
+"en": "Did you buy any souvenirs?",
+"vi": "Bạn có mua quà lưu niệm không?"
+},
+{
+"s": "B",
+"en": "Yes, I bought this lantern for you!",
+"vi": "Có, mình mua chiếc đèn lồng này tặng bạn đây!"
+}
+],
+"checks": [
+{
+"i": 1,
+"o": [
+"Yes, I did.",
+"Yes, I was.",
+"Yes, I had."
+],
+"a": 0,
+"why": "Did you…? → Yes, I did."
+},
+{
+"i": 3,
+"o": [
+"I went to Hoi An with my sister.",
+"I go to Hoi An.",
+"I goed to Hoi An."
+],
+"a": 0,
+"why": "go → went."
+},
+{
+"i": 7,
+"o": [
+"No, it wasn't. It was very bumpy.",
+"No, it didn't.",
+"No, it isn't bumpy."
+],
+"a": 0,
+"why": "Was…? → No, it wasn't."
+},
+{
+"i": 9,
+"o": [
+"We walked around the old town.",
+"We walk around the old town.",
+"We walking around the old town."
+],
+"a": 0,
+"why": "Hỏi quá khứ → walked."
+},
+{
+"i": 11,
+"o": [
+"Yes, I bought this lantern for you!",
+"Yes, I buyed some.",
+"Yes, I was."
+],
+"a": 0,
+"why": "buy → bought."
+}
+]
+}
+],
+"resp": [
+{
+"q": "How was your trip?",
+"o": [
+"It was great, thanks!",
+"I went by plane.",
+"Next week."
+],
+"a": 0,
+"vi": "Chuyến đi của bạn thế nào?"
+},
+{
+"q": "Where did you go last summer?",
+"o": [
+"I go every summer.",
+"I went to Phu Quoc.",
+"It was hot."
+],
+"a": 1,
+"vi": "Hè năm ngoái bạn đi đâu?"
+},
+{
+"q": "Did you enjoy the flight?",
+"o": [
+"Not really. It was bumpy.",
+"Yes, I was.",
+"At 8 a.m."
+],
+"a": 0,
+"vi": "Bạn có thích chuyến bay không?"
+},
+{
+"q": "When did you come back?",
+"o": [
+"By train.",
+"With my friends.",
+"Last Sunday."
+],
+"a": 2,
+"vi": "Bạn về khi nào?"
+},
+{
+"q": "Was the hotel comfortable?",
+"o": [
+"Yes, it did.",
+"Yes, it was very nice.",
+"I stayed two nights."
+],
+"a": 1,
+"vi": "Khách sạn có thoải mái không?"
+},
+{
+"q": "How did you get to Sapa?",
+"o": [
+"We took a night bus.",
+"It was cold.",
+"Two days ago."
+],
+"a": 0,
+"vi": "Bạn đến Sa Pa bằng gì?"
+},
+{
+"q": "What did you do on the beach?",
+"o": [
+"Yes, we did.",
+"It's in Nha Trang.",
+"We swam and relaxed."
+],
+"a": 2,
+"vi": "Bạn làm gì ở bãi biển?"
+},
+{
+"q": "Are you in the mood for a walk?",
+"o": [
+"Sure, let's go!",
+"Yes, I was.",
+"It's scenic."
+],
+"a": 0,
+"vi": "Bạn có hứng đi dạo không?"
+}
+],
+"texts": [
+{
+"id": "t1",
+"kind": "complete",
+"title": "Đánh giá khách sạn",
+"text": "Sea View Hotel – Review\nI stayed at Sea View Hotel last week. The room was clean and very {{0}}, and the bed was soft.\nThe hotel is on a {{1}} road along the beach, so the view from my window was {{2}}!\nThe only problem was the bus from the airport. It was old and the ride was {{3}}.\nI would stay here again. – Kevin",
+"blanks": [
+{
+"o": [
+"comfortable",
+"bumpy",
+"boring",
+"scary"
+],
+"a": 0,
+"why": "Phòng sạch, giường êm → comfortable."
+},
+{
+"o": [
+"scenic",
+"boring",
+"scary",
+"unusual"
+],
+"a": 0,
+"why": "Con đường dọc bãi biển → scenic (cảnh đẹp)."
+},
+{
+"o": [
+"incredible",
+"bored",
+"mood",
+"trip"
+],
+"a": 0,
+"why": "Cần tính từ khen view: incredible."
+},
+{
+"o": [
+"bumpy",
+"relaxing",
+"comfortable",
+"scenic"
+],
+"a": 0,
+"why": "Xe cũ, là vấn đề → bumpy (xóc)."
+}
+],
+"vi": "Khách sạn Sea View – Đánh giá. Tuần trước tôi ở khách sạn Sea View. Phòng sạch sẽ và rất thoải mái, giường êm. Khách sạn nằm trên con đường ven biển cảnh đẹp nên view từ cửa sổ tuyệt vời! Vấn đề duy nhất là xe buýt từ sân bay. Xe cũ và đi rất xóc. Tôi sẽ ở đây lần nữa. – Kevin"
+},
+{
+"id": "t2",
+"kind": "read",
+"title": "Email kể chuyến đi",
+"text": "Hi Tom,\nI'm back from my trip to Japan! I flew to Tokyo on Monday. The flight was long but comfortable.\nI stayed with my cousin, Yuki. On Tuesday we visited an old temple. It was very interesting.\nOn Wednesday we took a fast train to Osaka. We didn't go shopping because everything was expensive.\nSee you soon,\nLan",
+"qs": [
+{
+"q": "How did Lan get to Tokyo?",
+"qvi": "Lan đến Tokyo bằng gì?",
+"o": [
+"By train",
+"By plane",
+"By bus",
+"By boat"
+],
+"a": 1
+},
+{
+"q": "Who did Lan stay with?",
+"qvi": "Lan ở cùng ai?",
+"o": [
+"Tom",
+"A friend",
+"Her cousin",
+"Her sister"
+],
+"a": 2
+},
+{
+"q": "Why didn't they go shopping?",
+"qvi": "Tại sao họ không đi mua sắm?",
+"o": [
+"They were tired",
+"Things were expensive",
+"The shops were closed",
+"It was raining"
+],
+"a": 1
+}
+],
+"vi": "Chào Tom, mình vừa đi Nhật về! Thứ Hai mình bay đến Tokyo. Chuyến bay dài nhưng thoải mái. Mình ở với em họ, Yuki. Thứ Ba bọn mình thăm một ngôi chùa cổ, rất thú vị. Thứ Tư bọn mình đi tàu cao tốc đến Osaka. Bọn mình không đi mua sắm vì cái gì cũng đắt. Hẹn gặp lại, Lan."
+}
+],
+"n": 5
+}

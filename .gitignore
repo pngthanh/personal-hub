@@ -6,3 +6,4 @@ tests/fixtures/portal-raw.mjs
 *.dc.html
 tests/portal-real.test.mjs
 scripts/make-seed.mjs
+/node_modules
