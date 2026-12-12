@@ -21,18 +21,22 @@ function safeStorage(win) {
   };
 }
 
+/** Đường dẫn hiện tại với tham số demo: value = null (bỏ), '' (?demo) hoặc giá trị (?demo=fresh). */
 function urlWith(win, value) {
   const u = new URL(win.location.href);
-  if (value === null) u.searchParams.delete(PARAM); else u.searchParams.set(PARAM, value);
-  return u.pathname + u.search + u.hash;
+  u.searchParams.delete(PARAM);
+  let q = u.search;
+  if (value !== null) q += (q ? '&' : '?') + PARAM + (value ? '=' + encodeURIComponent(value) : '');
+  return u.pathname + q + u.hash;
 }
 
 /**
  * Quyết định tab này có ở chế độ mẫu không.
- * - URL có ?demo: LUÔN là chế độ mẫu. Ghi được cờ vào sessionStorage thì xoá ?demo khỏi thanh địa chỉ;
- *   không ghi được thì giữ ?demo trên URL để tải lại trang vẫn ở chế độ mẫu, dữ liệu để trong RAM.
- * - ?demo=fresh: bỏ qua dữ liệu mẫu cũ (dùng khi đặt lại mà không xoá được bộ nhớ).
- * - Không có ?demo: chỉ là chế độ mẫu khi cờ trong sessionStorage là '1'.
+ * URL là nguồn chính: suốt thời gian ở chế độ mẫu, thanh địa chỉ luôn giữ ?demo (kể cả sau khi đặt lại),
+ * chỉ bỏ khi người dùng chủ động thoát. Vì vậy tải lại trang, mất hoặc bị chặn sessionStorage giữa chừng
+ * cũng không rơi về dữ liệu thật. Cờ trong sessionStorage chỉ là lớp dự phòng (vd khi ai đó tự xoá ?demo khỏi URL).
+ * - ?demo=fresh: vừa đặt lại, bỏ dữ liệu mẫu cũ. Xoá được thì đổi URL về ?demo; không xoá được thì
+ *   giữ ?demo=fresh và dùng RAM để không đọc lại dữ liệu cũ.
  */
 export function resolveDemo(win) {
   const off = { demo: false, persistent: false, fresh: false };
@@ -40,18 +44,17 @@ export function resolveDemo(win) {
   const st = safeStorage(win);
   let u = null;
   try { u = new URL(win.location.href); } catch { u = null; }
-  if (u && u.searchParams.has(PARAM)) {
-    const fresh = u.searchParams.get(PARAM) === 'fresh';
-    const persistent = st.set(FLAG_KEY, '1');
-    // Đặt lại: xoá được dữ liệu cũ thì như mở mới; không xoá được thì dùng RAM và giữ ?demo=fresh trên URL.
-    const stale = fresh && !(persistent && st.del(DEMO_DATA_KEY));
-    if (persistent && !stale) {
-      try { win.history.replaceState(null, '', urlWith(win, null)); } catch { /* bỏ qua */ }
-    }
-    return { demo: true, persistent, fresh: stale };
+  const inUrl = !!u && u.searchParams.has(PARAM);
+  if (!inUrl && st.get(FLAG_KEY) !== '1') return off;
+  const persistent = st.set(FLAG_KEY, '1');
+  const fresh = inUrl && u.searchParams.get(PARAM) === 'fresh';
+  const stale = fresh && !(persistent && st.del(DEMO_DATA_KEY));
+  // Chuẩn hoá URL về ?demo (giữ ?demo=fresh nếu chưa xoá được dữ liệu cũ).
+  const want = urlWith(win, stale ? 'fresh' : '');
+  if (u && want !== u.pathname + u.search + u.hash) {
+    try { win.history.replaceState(null, '', want); } catch { /* bỏ qua */ }
   }
-  const on = st.get(FLAG_KEY) === '1';
-  return { demo: on, persistent: on, fresh: false };
+  return { demo: true, persistent, fresh: stale };
 }
 
 /** Tạo bộ điều khiển chế độ mẫu cho một cửa sổ (tách riêng để test được trong Node). */
@@ -72,10 +75,10 @@ export function createDemo(win) {
     /** Đặt lại: bỏ dữ liệu mẫu đã sửa, giữ chế độ mẫu. */
     resetDemo() {
       memory.clear();
-      if (mode.persistent && st.del(DEMO_DATA_KEY)) go(urlWith(win, null));
+      if (mode.persistent && st.del(DEMO_DATA_KEY)) go(urlWith(win, ''));
       else go(urlWith(win, 'fresh'));
     },
-    /** Thoát: chỉ rời chế độ mẫu khi chắc chắn đã gỡ được cờ; không thì báo và ở lại chế độ mẫu. */
+    /** Thoát: cách duy nhất bỏ ?demo khỏi URL. Chỉ rời chế độ mẫu khi chắc chắn đã gỡ được cờ; không thì báo và ở lại chế độ mẫu. */
     exitDemo() {
       memory.clear();
       st?.del(DEMO_DATA_KEY);
