@@ -11,10 +11,10 @@ await win.waitForLoadState('load'); await win.waitForTimeout(2500);
 const info = await win.evaluate(() => ({ url: location.href, desktop: !!window.pthubDesktop, learnSync: !!window.pthanhLearn, fab: !!document.querySelector('.pl-fab'), text: document.body.innerText.slice(0, 160).replace(/\s+/g, ' ') }));
 console.log(id, JSON.stringify(info));
 console.log('  title:', await app.evaluate(({ BrowserWindow }) => BrowserWindow.getAllWindows()[0].getTitle()));
-await win.screenshot({ path: `/tmp/X-${id}.png` });
+await win.screenshot({ path: `${process.env.E2E_OUT || '/tmp'}/X-${id}.png` });
 if (id === 'code') {
   // chạy thử code trong Worker: mở bài đầu tiên nếu có nút Vào học
-  const b = win.getByRole('button', { name: 'Vào học' }); if (await b.count()) { await b.first().click(); await win.waitForTimeout(1200); await win.screenshot({ path: `/tmp/X-code-lesson.png` }); }
+  const b = win.getByRole('button', { name: 'Vào học' }); if (await b.count()) { await b.first().click(); await win.waitForTimeout(1200); await win.screenshot({ path: `${process.env.E2E_OUT || '/tmp'}/X-code-lesson.png` }); }
 }
 console.log('  lỗi:', errs.filter((e) => !/fonts\.g|pngthanh\.github\.io|ERR_TUNNEL|ERR_NAME|net::/.test(e)).slice(0, 5));
 await app.close();

@@ -6,7 +6,7 @@ import { monthItems, loanStatus, rentBill, parseNum, upcoming } from '../src/lib
 const v6 = {
   version: 6,
   utilitySettings: { rent: 2000000, electricPrice: 4000, waterPrice: 12000 },
-  utilityReadings: [{ id: 'a', month: 9, year: 2026, electricOld: 500, electricNew: 560, waterOld: 96, waterNew: 100, rent: 2000000, electricPrice: 4000, waterPrice: 12000 }],
+  utilityReadings: [{ id: 'a', month: 9, year: 2026, electricOld: 500, electricNew: 560, waterOld: 100, waterNew: 104, rent: 2000000, electricPrice: 4000, waterPrice: 12000 }],
   debtTrackers: [{ id: 't1', name: 'Trả góp A', type: 'loan', totalDebt: 2400000 }],
   fixedExpenses: [{ id: 'f1', name: 'Internet', amount: 200000, active: true }],
   debtPayments: [
@@ -15,7 +15,7 @@ const v6 = {
     { id: 'p3', name: 'Internet', amount: 200000, type: 'fixed', fixedId: 'f1', year: 2026, month: 10, paid: true },
     { id: 'p4', name: 'Mua sách', amount: 80000, type: 'regular', tracker: '', trackerId: '', year: 2026, month: 10, paid: false }
   ],
-  maintenance: [{ id: 'm1', category: 'oil', date: '2026-09-20', activity: 'Thay nhớt', odometer: 2000, cost: 120000, location: 'Tiệm', notes: '' }, { id: 'm2', category: 'repair', date: '2026-10-02', activity: 'Thay má phanh', odometer: 2600, cost: 150000, location: 'Honda', notes: '' }],
+  maintenance: [{ id: 'm1', category: 'oil', date: '2026-09-20', activity: 'Thay nhớt', odometer: 2000, cost: 100000, location: 'Tiệm', notes: '' }, { id: 'm2', category: 'repair', date: '2026-10-02', activity: 'Thay má phanh', odometer: 2600, cost: 180000, location: 'Tiệm', notes: '' }],
   battery: { deviceName: 'Điện thoại mẫu', replacementDate: '2026-03-01', designCapacity: '4000', fullChargeCapacity: '3800', cycleCount: '150' },
   semesters: [], forecasts: []
 };
@@ -44,10 +44,10 @@ test('file v7 chỉ thay phần có trong file (file dữ liệu ban đầu ch�
 
 test('lịch tháng: trả góp, tiền trọ tháng trước, gói năm', () => {
   const d = normalize(emptyData());
-  d.money.loans.push({ id: 'l', name: 'Trả góp B', installment: 400000, periods: 6, dueDay: 3, startMonth: '2026-09' });
+  d.money.loans.push({ id: 'l', name: 'Trả góp B', installment: 500000, periods: 6, dueDay: 3, startMonth: '2026-09' });
   d.money.subscriptions.push({ id: 's', name: 'Lưu trữ đám mây', price: 20000, cycle: 'month', anchorDate: '2026-06-12', active: true });
   d.money.subscriptions.push({ id: 'y', name: 'Domain', price: 300000, cycle: 'year', anchorDate: '2025-12-31', active: true });
-  d.rent = { ...d.rent, roomPrice: 2000000, elecPrice: 4000, waterPrice: 12000, dueDay: 5, billOffset: 1, readings: [{ id: 'r', month: '2026-11', elecOld: 600, elecNew: 668, waterOld: 101, waterNew: 106, roomPrice: 2000000, elecPrice: 4000, waterPrice: 12000, extras: [] }] };
+  d.rent = { ...d.rent, roomPrice: 2000000, elecPrice: 4000, waterPrice: 12000, dueDay: 5, billOffset: 1, readings: [{ id: 'r', month: '2026-11', elecOld: 500, elecNew: 568, waterOld: 100, waterNew: 105, roomPrice: 2000000, elecPrice: 4000, waterPrice: 12000, extras: [] }] };
   const dec = monthItems(d, '2026-12');
   assert.deepEqual(dec.map((i) => [i.date, i.name]), [['2026-12-03', 'Trả góp B'], ['2026-12-05', 'Tiền trọ tháng 11/2026'], ['2026-12-12', 'Lưu trữ đám mây'], ['2026-12-31', 'Domain']]);
   assert.equal(dec[1].amount, 2000000 + 68 * 4000 + 5 * 12000);
@@ -68,7 +68,7 @@ test('đọc số kiểu Việt Nam', () => {
   assert.equal(rentBill({ elecOld: 10, elecNew: 20, waterOld: 1, waterNew: 3, elecPrice: 3500, waterPrice: 15000, roomPrice: 100, extras: [{ amount: 5 }] }).total, 100 + 35000 + 30000 + 5);
 });
 
-test('khoản vay mỗi kỳ một số tiền khác nhau ', () => {
+test('khoản vay mỗi kỳ một số tiền khác nhau', () => {
   const d = normalize(emptyData());
   d.money.loans.push({ id: 't', name: 'Trả góp C', periods: 4, dueDay: 10, startMonth: '2026-12', amounts: [210000, 180000, 180000, 150000], installment: 210000 });
   assert.equal(monthItems(d, '2026-12')[0].amount, 210000);

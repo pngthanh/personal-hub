@@ -9,7 +9,7 @@ const SYNCED_KEY = 'pthanh-hub-synced-user';
 const Ctx = createContext(null);
 export const useCloud = () => useContext(Ctx);
 
-export function CloudProvider({ children }) {
+function RealCloudProvider({ children }) {
   const { update, getLatest, cloudHook } = useData();
   const toast = useToast();
   const [cfg, setCfg] = useState(null);
@@ -166,4 +166,12 @@ export function CloudProvider({ children }) {
       )}
     </Ctx.Provider>
   );
+}
+
+// Chế độ dữ liệu mẫu: không tạo client Supabase, không đăng nhập, không gửi/nhận gì.
+const DEMO_CLOUD = { cfg: null, cfgLoaded: true, session: null, user: null, status: 'demo', lastSync: null, error: null, configured: false,
+  signIn: async () => ({ ok: false }), signOut: async () => {}, setConfig: () => {}, syncNow: () => {}, importOldApp: async () => ({ ok: false }) };
+export function CloudProvider({ children }) {
+  if (api.isDemo) return <Ctx.Provider value={DEMO_CLOUD}>{children}</Ctx.Provider>;
+  return <RealCloudProvider>{children}</RealCloudProvider>;
 }

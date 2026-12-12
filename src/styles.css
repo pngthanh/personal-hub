@@ -235,6 +235,17 @@ kbd{font:inherit;font-size:11px;padding:1px 6px;border:1px solid var(--bd);borde
 .sheet-item.on{background:var(--acs);color:var(--ac);font-weight:600}
 .sheet-item svg{width:20px;height:20px}
 
+/* ===== Chế độ dữ liệu mẫu ===== */
+.demo-bar{flex:0 0 auto;display:flex;align-items:center;gap:12px;padding:8px 16px;background:var(--was);border-bottom:1px solid var(--bd);color:var(--tx);font-size:13px}
+.demo-tag{flex:0 0 auto;font-size:11px;font-weight:700;letter-spacing:.06em;padding:2px 8px;border-radius:99px;background:var(--wa);color:var(--sf)}
+.demo-txt{flex:1 1 auto;min-width:0}
+.demo-act{display:flex;gap:8px;flex:0 0 auto}
+.dot.demo{background:var(--wa)}
+.demo-card{border-color:var(--wa)}
+.login-or{display:flex;align-items:center;gap:10px;margin:16px 0 12px;color:var(--mu);font-size:12px}
+.login-or::before,.login-or::after{content:"";flex:1;height:1px;background:var(--bd)}
+.demo-btn{width:100%;justify-content:center}
+
 /* ===== Điện thoại (iPhone) ===== */
 @media (max-width:820px){
   body{font-size:15px}
@@ -250,6 +261,9 @@ kbd{font:inherit;font-size:11px;padding:1px 6px;border:1px solid var(--bd);borde
   .tabbar button.on .ti{background:var(--acs)}
   .tabbar svg{width:20px;height:20px}
   .tb-badge{position:absolute;top:-5px;right:0;font-style:normal;font-size:10px;font-weight:700;min-width:17px;height:17px;padding:0 4px;border-radius:99px;background:var(--wa);color:var(--sf);display:grid;place-items:center}
+  .demo-bar{position:fixed;left:8px;right:8px;bottom:calc(70px + env(safe-area-inset-bottom));z-index:49;border:1px solid var(--bd);border-radius:12px;padding:8px 10px;gap:8px;flex-wrap:wrap;box-shadow:0 6px 20px rgba(0,0,0,.18);background:var(--sf)}
+  .demo-bar .demo-txt{font-size:12px}
+  .is-demo .main{padding-bottom:calc(128px + env(safe-area-inset-bottom))}
   .main{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
   .page{padding:16px 14px 24px;gap:14px}
   .page-head h1{font-size:23px}

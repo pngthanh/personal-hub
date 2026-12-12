@@ -35,15 +35,15 @@ await win.getByLabel('Publishable key').fill('sb_publishable_test_key_1234567890
 await win.getByRole('button', { name: 'Lưu cấu hình' }).click();
 await win.getByLabel('Email').fill('thanh@example.com'); await win.getByLabel('Mật khẩu').fill('mat-khau');
 await win.getByRole('button', { name: 'Đăng nhập', exact: true }).click();
-await win.waitForTimeout(2500); await win.screenshot({ path: '/tmp/e2e-after-login.png' }); console.log('server rpc', server.rpc);
+await win.waitForTimeout(2500); await win.screenshot({ path: (process.env.E2E_OUT || '/tmp') + '/e2e-after-login.png' }); console.log('server rpc', server.rpc);
 await win.waitForSelector('text=Chọn dữ liệu để dùng', { timeout: 8000 });
-await win.screenshot({ path: '/tmp/e2e-choice.png' });
+await win.screenshot({ path: (process.env.E2E_OUT || '/tmp') + '/e2e-choice.png' });
 await win.getByRole('button', { name: 'Dùng dữ liệu máy này' }).click();
 await win.waitForTimeout(2500);
 console.log('hỏi chọn dữ liệu: có | rpc:', server.rpc, '| server paid =', Object.keys(server.row.money.paid).length, '(máy này', localPaid + ')');
 server.row.vehicle.name = 'Xe sửa từ điện thoại'; server.row.meta.updatedAt.vehicle = new Date(Date.parse(server.row.meta.updatedAt.vehicle) + 1000).toISOString(); // máy kia sửa sau đó
 await win.getByRole('button', { name: 'Đồng bộ ngay' }).click(); await win.waitForTimeout(1500);
 console.log('file trên laptop sau khi kéo về:', JSON.parse(readFileSync(ud + '/data.json', 'utf8')).vehicle.name);
-await win.screenshot({ path: '/tmp/e2e-cloud-settings.png' });
+await win.screenshot({ path: (process.env.E2E_OUT || '/tmp') + '/e2e-cloud-settings.png' });
 console.log('badge:', await win.locator('.cloud-badge').innerText(), '| lỗi:', errs.length ? errs : 'không');
 await app.close();

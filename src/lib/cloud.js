@@ -26,6 +26,7 @@ export const clearConfig = () => localStorage.removeItem(CFG_KEY);
 
 /** Phần dữ liệu đưa lên mạng (không gồm cài đặt riêng của máy). */
 export function payloadOf(data) {
+  if (data?.meta?.demo) throw new Error('Dữ liệu mẫu không được đồng bộ lên mạng.');
   const p = { version: data.version, meta: { updatedAt: { ...(data.meta?.updatedAt || {}) } } };
   for (const s of SYNC_SECTIONS) p[s] = data[s];
   return p;

@@ -676,7 +676,7 @@ function nextCard(c){const ns=nextStep(c);
  return `<div class="card"><b>${esc(c.short)}: bạn đã học xong!</b><p class="muted">Tiếp tục ôn tập hằng ngày để không quên.</p></div>`}
 function vHome(){
  view='home';const due=dueIds().length;const ws=Object.entries(S.items).filter(([k])=>isW(k));const learned=ws.length,mastered=ws.filter(([,it])=>it.b>=4).length;
- app.innerHTML=`<header class="band"><div class="wrap"><p class="hello">Chào Thanh! Mỗi ngày: ôn bài cũ trước, học bài mới sau.</p>
+ app.innerHTML=`<header class="band"><div class="wrap"><p class="hello">Chào bạn! Mỗi ngày: ôn bài cũ trước, học bài mới sau.</p>
  <div class="today"><div><span class="big">${due}</span><span class="lab">${due?'mục cần ôn hôm nay':learned?'Hôm nay đã ôn xong':'Chưa có gì cần ôn. Bắt đầu học bên dưới nhé!'}</span></div>${due?`<a class="btn on" href="#review">Ôn tập ngay</a>`:''}</div>
  <div class="stats"><div class="fire"><b>${streak()}</b><span>ngày liên tiếp</span></div><div><b>${learned}</b><span>từ đã học</span></div><div><b>${mastered}</b><span>từ đã thuộc</span></div></div>${weekChart()}</div></header>
  <main class="wrap home"><section class="h-next">${M.courses.map(nextCard).join('')}</section><div class="h-courses">${M.courses.map(courseList).join('')}</div>

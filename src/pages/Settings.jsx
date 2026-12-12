@@ -5,6 +5,7 @@ import { importFile, emptyData } from '../lib/data.js';
 import { todayISO } from '../lib/money.js';
 import { PageHead, Seg, Switch, NumField, TextField, Field, ask } from '../components/ui.jsx';
 import { useCloud } from '../lib/sync.jsx';
+import { enterDemo, exitDemo, resetDemo } from '../lib/demo.js';
 
 export const STATUS_TEXT = { off: 'Chưa bật', 'signed-out': 'Chưa đăng nhập', syncing: 'Đang đồng bộ…', ok: 'Đã đồng bộ', offline: 'Chưa có mạng', error: 'Lỗi đồng bộ', choose: 'Chờ bạn chọn dữ liệu' };
 
@@ -85,9 +86,14 @@ export default function Settings() {
   return (
     <div className="page" style={{ maxWidth: 920 }}>
       <PageHead eyebrow="Giao diện, nhắc nhở, dữ liệu trên máy" title="Cài đặt" />
-      <CloudSection />
+      {api.isDemo ? <section className="card demo-card">
+        <div className="card-head pad"><div><h2>Đang xem dữ liệu mẫu</h2><div className="sub">Toàn bộ dữ liệu ở đây là giả lập. Thay đổi chỉ lưu trong tab này, không đồng bộ lên mạng và không đụng tới dữ liệu thật.</div></div></div>
+        <div className="setting"><div><div className="t">Đặt lại dữ liệu mẫu</div><div className="d">Bỏ mọi thay đổi, quay về bộ dữ liệu mẫu ban đầu</div></div><button className="btn sm" onClick={resetDemo}>Đặt lại</button></div>
+        <div className="setting"><div><div className="t">Thoát chế độ mẫu</div><div className="d">Xoá dữ liệu mẫu và quay về dữ liệu của bạn</div></div><button className="btn sm primary" onClick={exitDemo}>Thoát</button></div>
+      </section> : <CloudSection />}
       <section className="card">
         <div className="card-head pad"><h2>Giao diện & hệ thống</h2></div>
+        <div className="setting"><div><div className="t">Tên hiển thị</div><div className="d">Dùng trong lời chào ở Tổng quan (chỉ lưu trên máy này)</div></div><div style={{ width: 220 }}><TextField label="" aria-label="Tên hiển thị" value={s.displayName || ''} onChange={(v) => set({ displayName: v.slice(0, 40) })} placeholder="VD: Thanh" /></div></div>
         <div className="setting"><div><div className="t">Giao diện</div><div className="d">Sáng, tối hoặc theo cài đặt của Windows</div></div><Seg label="Giao diện" value={s.theme} onChange={(v) => set({ theme: v })} options={[['dark', 'Tối'], ['light', 'Sáng'], ['system', 'Theo Windows']]} /></div>
         {api.isDesktop && <>
         <div className="setting"><div><div className="t">Thông báo Windows khi tới hạn đóng tiền</div><div className="d">Báo trước và vào đúng ngày phải đóng (trả góp, tiền trọ, gia hạn…)</div></div><Switch label="Thông báo" on={s.notify} onChange={(v) => set({ notify: v })} /></div>
@@ -104,7 +110,8 @@ export default function Settings() {
       <section className="card">
         <div className="card-head pad"><div><h2>{api.isDesktop ? 'Dữ liệu trên máy' : 'Dữ liệu'}</h2><div className="sub num">{api.isDesktop ? info?.dataPath || '…' : 'Lưu trong trình duyệt và đồng bộ qua tài khoản'}</div></div>{api.isDesktop && <button className="btn sm" onClick={() => api.openDataFolder()}><FolderOpen /> Mở thư mục</button>}</div>
         <div className="setting"><div><div className="t">Xuất file sao lưu</div><div className="d">Lưu toàn bộ dữ liệu ra 1 file JSON (cất lên Drive, USB…)</div></div><button className="btn sm" onClick={() => api.exportData(data, `PThanh-Hub-${todayISO()}.json`).then((r) => r?.ok && toast('Đã xuất file.'))}><Download /> Xuất file</button></div>
-        <div className="setting"><div><div className="t">Nhập file</div><div className="d">File của app này, file dữ liệu ban đầu, hoặc file “Xuất backup” của app cũ (bản web) để chuyển tiền trọ, khoản vay, xe, pin sang</div></div><button className="btn sm" onClick={doImport}><Upload /> Chọn file…</button></div>
+        {!api.isDemo && <div className="setting"><div><div className="t">Nhập file</div><div className="d">File của app này, file dữ liệu ban đầu, hoặc file “Xuất backup” của app cũ (bản web) để chuyển tiền trọ, khoản vay, xe, pin sang</div></div><button className="btn sm" onClick={doImport}><Upload /> Chọn file…</button></div>}
+
         {api.isDesktop && <div className="setting" style={{ alignItems: 'flex-start' }}><div><div className="t">Bản sao lưu tự động</div><div className="d">Mỗi ngày tự lưu 1 bản, giữ 30 bản gần nhất</div></div>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 6, alignItems: 'flex-end' }}>
             <button className="btn sm" onClick={() => api.backupNow().then((r) => { if (r?.ok) { toast('Đã sao lưu.'); refresh(); } })} disabled={!api.isDesktop}><History /> Sao lưu ngay</button>
@@ -112,6 +119,9 @@ export default function Settings() {
           </div>
         </div>}
       </section>
+      {!api.isDemo && <section className="card">
+        <div className="setting"><div><div className="t">Xem dữ liệu mẫu</div><div className="d">Mở app với dữ liệu giả lập để thử tính năng. Dữ liệu của bạn giữ nguyên, thoát ra là quay lại.</div></div><button className="btn sm" onClick={enterDemo}>Xem dữ liệu mẫu</button></div>
+      </section>}
       <section className="card">
         <div className="setting"><div><div className="t" style={{ color: 'var(--er)' }}>Xóa toàn bộ dữ liệu</div><div className="d">{api.isDesktop ? 'App tự sao lưu trước khi xóa, khôi phục lại được ở trên.' : 'Nên xuất file trước.'} Nếu đang đăng nhập, dữ liệu trên mạng và các máy khác cũng bị xóa theo.</div></div><button className="btn sm danger" onClick={async () => { if (!ask('Xóa toàn bộ dữ liệu trong app?')) return; await api.backupNow(); replace({ ...emptyData(), settings: data.settings }); toast('Đã xóa. Có bản sao lưu ngay trước khi xóa.'); refresh(); }}><Trash2 /> Xóa sạch</button></div>
       </section>

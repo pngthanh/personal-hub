@@ -7,7 +7,7 @@ const errs = []; win.on('pageerror', (e) => errs.push(e.message)); win.on('conso
 await win.waitForSelector('text=Các khoản sắp tới');
 for (const n of ['Học tập', 'Chi tiêu', 'Nhà trọ', 'Bảo trì xe', 'Thiết bị & bảo hành', 'Cài đặt', 'Tổng quan']) { await win.getByRole('navigation').getByRole('button', { name: n }).click(); await win.waitForTimeout(150); }
 await win.getByRole('navigation').getByRole('button', { name: 'Học tập' }).click();
-await win.screenshot({ path: '/tmp/e2e-empty-study.png' });
+await win.screenshot({ path: (process.env.E2E_OUT || '/tmp') + '/e2e-empty-study.png' });
 const p = win.evaluate(() => window.hub.syncPortal());
 const child = await app.waitForEvent('window', { timeout: 10000 });
 await win.waitForTimeout(1500);

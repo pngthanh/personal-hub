@@ -67,7 +67,7 @@ export default function Overview({ go }) {
   return (
     <div className="page">
       <div className="page-head">
-        <div><div className="eyebrow">{now.toLocaleDateString('vi-VN', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}</div><h1>{hello}, Thanh</h1></div>
+        <div><div className="eyebrow">{now.toLocaleDateString('vi-VN', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}</div><h1>{hello}{data.settings.displayName ? `, ${data.settings.displayName}` : ''}</h1></div>
         <div className="actions"><button className="btn" onClick={() => setModal('km')}>Ghi số km</button><button className="btn primary" onClick={() => setModal('extra')}>+ Thêm khoản chi</button></div>
       </div>
       <div className="grid4">

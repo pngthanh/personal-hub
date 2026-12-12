@@ -10,7 +10,7 @@ win.on('console', (m) => { if (m.type() === 'error') errs.push(m.text()); });
 await win.waitForSelector('text=Các khoản sắp tới', { timeout: 15000 });
 const isDesk = await win.evaluate(() => window.hub?.isDesktop);
 console.log('desktop bridge:', isDesk);
-await win.screenshot({ path: '/tmp/e2e-home.png' });
+await win.screenshot({ path: (process.env.E2E_OUT || '/tmp') + '/e2e-home.png' });
 // Đánh dấu đã đóng khoản đầu tiên → phải ghi xuống file
 await win.locator('.pay-row .paid-btn').first().click();
 await win.waitForTimeout(900);
@@ -30,7 +30,7 @@ await win.waitForTimeout(300);
 const remTitle = await win.locator('h2:has-text("Các môn còn lại")').innerText();
 const hasKT = await win.locator('.tr .name', { hasText: 'Kiểm thử phần mềm' }).count();
 console.log(remTitle, '| Kiểm thử còn trong dự đoán:', hasKT);
-await win.screenshot({ path: '/tmp/e2e-forecast.png' });
+await win.screenshot({ path: (process.env.E2E_OUT || '/tmp') + '/e2e-forecast.png' });
 // Nhà trọ: số cũ tự điền
 await win.getByRole('navigation').getByRole('button', { name: 'Nhà trọ' }).click();
 const oldE = await win.getByLabel('Điện cũ (số)').inputValue();
@@ -40,7 +40,7 @@ await win.getByLabel('Nước mới (khối)').fill('314');
 await win.getByRole('button', { name: /Lưu tháng/ }).click();
 await win.waitForTimeout(300);
 console.log('sau khi lưu, điện cũ tháng sau:', await win.getByLabel('Điện cũ (số)').inputValue());
-await win.screenshot({ path: '/tmp/e2e-rent.png' });
+await win.screenshot({ path: (process.env.E2E_OUT || '/tmp') + '/e2e-rent.png' });
 await win.waitForTimeout(700);
 const s2 = JSON.parse(readFileSync(ud + '/data.json', 'utf8'));
 console.log('readings:', s2.rent.readings.map((r) => r.month + ':' + r.elecOld + '→' + r.elecNew).join(', '));

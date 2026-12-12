@@ -1,0 +1,36 @@
+// Kiểm thử chế độ dữ liệu mẫu trong app Windows (Electron): data.json thật và thư mục backups không bị đụng tới.
+import { _electron as electron } from 'playwright-core';
+import fs from 'node:fs';
+import crypto from 'node:crypto';
+const ud = '/tmp/pthub-demo-ud';
+fs.rmSync(ud, { recursive: true, force: true }); fs.mkdirSync(ud, { recursive: true });
+const real = { version: 7, settings: { theme: 'dark', displayName: 'Chủ máy' }, money: { loans: [{ id: 'r1', name: 'KHOAN-THAT-XYZ', installment: 111111, periods: 3, dueDay: 9, startMonth: '2026-11' }], fixed: [], subscriptions: [], extras: [], paid: {} } };
+fs.writeFileSync(ud + '/data.json', JSON.stringify(real));
+const app0 = await electron.launch({ args: ['.', '--no-sandbox'], env: { ...process.env, PTHUB_USERDATA: ud } });
+let win = await app0.firstWindow(); await win.waitForSelector('text=Các khoản sắp tới', { timeout: 15000 }); await win.waitForTimeout(1500);
+await app0.close(); // để app tự chuẩn hoá & ghi file 1 lần như dùng bình thường
+const snap = () => ({ hash: crypto.createHash('sha256').update(fs.readFileSync(ud + '/data.json')).digest('hex'), backups: fs.existsSync(ud + '/backups') ? fs.readdirSync(ud + '/backups').sort().join(',') : '' });
+const before = snap();
+const app = await electron.launch({ args: ['.', '--no-sandbox'], env: { ...process.env, PTHUB_USERDATA: ud } });
+win = await app.firstWindow(); const errs = []; win.on('pageerror', (e) => errs.push(e.message));
+await win.waitForSelector('text=Các khoản sắp tới', { timeout: 15000 });
+await win.getByRole('navigation').getByRole('button', { name: 'Cài đặt' }).click();
+await win.getByRole('button', { name: 'Xem dữ liệu mẫu' }).click();
+await win.waitForSelector('.demo-bar', { timeout: 10000 }); await win.waitForTimeout(1200);
+const t = await win.locator('main').innerText();
+console.log('vào chế độ mẫu trong app Windows:', await win.locator('.demo-bar').count() === 1, '| không thấy khoản thật:', !t.includes('KHOAN-THAT'));
+await win.screenshot({ path: (process.env.E2E_OUT || '/tmp') + '/demo-electron.png' });
+await win.getByRole('navigation').getByRole('button', { name: 'Cài đặt' }).click(); await win.waitForTimeout(300);
+console.log('ẩn đồng bộ cổng trường, thông báo, sao lưu:', !(await win.locator('text=Đồng bộ điểm').count()) && !(await win.locator('text=Thông báo Windows').count()) && !(await win.locator('text=Bản sao lưu tự động').count()));
+await win.getByRole('navigation').getByRole('button', { name: 'Tổng quan' }).click();
+await win.getByRole('button', { name: '+ Thêm khoản chi' }).click(); await win.locator('.modal input').first().fill('Thử trong demo'); await win.locator('.modal input[inputmode="decimal"], .modal input[inputmode="numeric"]').first().fill('50000');
+await win.locator('.modal').getByRole('button', { name: /Lưu|Thêm/ }).last().click(); await win.waitForTimeout(1500);
+const mid = snap();
+console.log('sửa trong chế độ mẫu → data.json & backups không đổi:', mid.hash === before.hash && mid.backups === before.backups);
+await win.locator('.demo-bar').getByRole('button', { name: 'Thoát' }).click();
+await win.waitForSelector('text=Các khoản sắp tới', { timeout: 15000 }); await win.waitForTimeout(1500);
+console.log('thoát → về dữ liệu thật:', (await win.locator('main').innerText()).includes('Chủ máy'), '| còn thanh báo:', await win.locator('.demo-bar').count());
+await app.close();
+const after = snap();
+console.log('sau khi tắt app: data.json không đổi:', after.hash === before.hash, '| backups không đổi:', after.backups === before.backups);
+console.log('lỗi:', errs.length ? errs : 'không');

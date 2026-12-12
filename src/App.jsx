@@ -1,6 +1,7 @@
 import React, { createContext, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import { LayoutDashboard, GraduationCap, WalletCards, House, Bike, BatteryMedium, Settings as SettingsIcon, Search, Cloud, CloudOff, Menu, X } from 'lucide-react';
 import { useData, api, useToast } from './lib/store.jsx';
+import { enterDemo, exitDemo, resetDemo } from './lib/demo.js';
 import { upcoming, fmtMoney } from './lib/money.js';
 import { applyPortal } from './lib/portal.js';
 import { sortSemesters, semesterName } from './lib/grading.js';
@@ -97,6 +98,16 @@ function CloudBadge({ go }) {
   );
 }
 
+function DemoBar() {
+  return (
+    <div className="demo-bar" role="status">
+      <span className="demo-tag">MẪU</span>
+      <span className="demo-txt">Đang xem <b>dữ liệu mẫu</b> · thay đổi chỉ lưu tạm trong tab này</span>
+      <span className="demo-act"><button className="btn sm" onClick={resetDemo}>Đặt lại</button><button className="btn sm primary" onClick={exitDemo}>Thoát</button></span>
+    </div>
+  );
+}
+
 function LoginScreen({ onSkip }) {
   return (
     <div className="login-screen">
@@ -104,7 +115,10 @@ function LoginScreen({ onSkip }) {
         <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 6 }}><div className="logo" style={{ width: 34, height: 34, fontSize: 14, borderRadius: 10 }}>PT</div><b style={{ fontSize: 18 }}>PThanh Hub</b></div>
         <div className="note" style={{ marginBottom: 16 }}>Đăng nhập để xem và sửa dữ liệu, đồng bộ với app trên laptop.</div>
         <LoginForm compact />
-        <button className="link" style={{ marginTop: 14 }} onClick={onSkip}>Dùng thử không đăng nhập</button>
+        <div className="login-or"><span>hoặc</span></div>
+        <button className="btn demo-btn" onClick={enterDemo}>Xem dữ liệu mẫu</button>
+        <div className="note" style={{ marginTop: 6, textAlign: 'center' }}>Dữ liệu giả lập, không cần tài khoản.</div>
+        <button className="link" style={{ marginTop: 12 }} onClick={onSkip}>Dùng không đăng nhập (dữ liệu lưu trong trình duyệt)</button>
       </div>
     </div>
   );
@@ -157,12 +171,13 @@ export default function App() {
   }
   return (
     <NavCtx.Provider value={{ route, go }}>
-      <div className={`app th-${theme} ${api.isDesktop ? 'desktop' : 'web'}`}>
-        <header className={`titlebar ${api.isDesktop ? '' : 'web'}`}>
+      <div className={`app th-${theme} ${api.isDesktop || api.isElectron ? 'desktop' : 'web'}${api.isDemo ? ' is-demo' : ''}`}>
+        <header className={`titlebar ${api.isDesktop || api.isElectron ? '' : 'web'}`}>
           <div className="brand"><div className="logo">PT</div>PThanh Hub</div>
           <SearchBox go={go} />
-          <div className="right"><CloudBadge go={go} /><span className="save-state"><span className={`save-dot ${saveState}`} />{saveState === 'saving' ? 'Đang lưu…' : saveState === 'error' ? 'Lỗi lưu file' : 'Đã lưu trên máy'}</span></div>
+          <div className="right"><CloudBadge go={go} /><span className="save-state"><span className={`save-dot ${saveState}`} />{api.isDemo ? 'Dữ liệu mẫu' : saveState === 'saving' ? 'Đang lưu…' : saveState === 'error' ? 'Lỗi lưu file' : 'Đã lưu trên máy'}</span></div>
         </header>
+        {api.isDemo && <DemoBar />}
         <div className="body">
           <nav className="nav" aria-label="Điều hướng chính">
             <span className="nav-label">Quản lý</span>
@@ -177,8 +192,8 @@ export default function App() {
               <div className="t"><span className={`dot ${sinceSync ? '' : 'off'}`} />Cổng sinh viên</div>
               <span className="note">{sinceSync ? `Đồng bộ ${sinceSync.toLocaleString('vi-VN', { hour: '2-digit', minute: '2-digit', day: '2-digit', month: '2-digit' })}` : 'Chưa đồng bộ lần nào'}</span>
               <button className="btn sm" disabled={sync.busy} onClick={sync.run}>{sync.busy ? 'Đang chờ đăng nhập…' : 'Đồng bộ điểm'}</button>
-            </div> : <div className="sync-card"><div className="t"><span className={`dot ${cloud?.user ? '' : 'off'}`} />{cloud?.user ? 'Đang đồng bộ online' : 'Chưa đăng nhập'}</div><span className="note">{cloud?.user ? cloud.user.email : 'Vào Cài đặt để đăng nhập'}</span></div>}
-            <div className="nav-foot">{cloud?.user ? 'Lưu trên máy · đồng bộ với thiết bị khác' : api.isDesktop ? 'Dữ liệu lưu trên máy · tự sao lưu mỗi ngày' : 'Dữ liệu lưu trong trình duyệt'}</div>
+            </div> : api.isDemo ? <div className="sync-card"><div className="t"><span className="dot demo" />Dữ liệu mẫu</div><span className="note">Không đồng bộ, không lưu lâu dài</span><button className="btn sm" onClick={exitDemo}>Thoát chế độ mẫu</button></div> : <div className="sync-card"><div className="t"><span className={`dot ${cloud?.user ? '' : 'off'}`} />{cloud?.user ? 'Đang đồng bộ online' : 'Chưa đăng nhập'}</div><span className="note">{cloud?.user ? cloud.user.email : 'Vào Cài đặt để đăng nhập'}</span></div>}
+            <div className="nav-foot">{api.isDemo ? 'Chế độ dữ liệu mẫu · không đụng dữ liệu thật' : cloud?.user ? 'Lưu trên máy · đồng bộ với thiết bị khác' : api.isDesktop ? 'Dữ liệu lưu trên máy · tự sao lưu mỗi ngày' : 'Dữ liệu lưu trong trình duyệt'}</div>
           </nav>
           <main className="main" key={route.page}><P route={route} go={go} sync={sync} /></main>
         </div>

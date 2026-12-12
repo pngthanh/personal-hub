@@ -5,7 +5,7 @@ import { todayISO } from './money.js';
 export const DATA_VERSION = 7;
 export const emptyData = () => ({
   version: DATA_VERSION,
-  settings: { theme: 'dark', notify: true, notifyDaysBefore: 1, runInBackground: true, launchAtStartup: false },
+  settings: { theme: 'dark', displayName: '', notify: true, notifyDaysBefore: 1, runInBackground: true, launchAtStartup: false },
   study: { profile: { program: 'Kỹ thuật phần mềm', totalCredits: 150, target: 3.2, hk9Path: 'thuc-tap', studentId: '', className: '' }, curriculum: [], semesters: [], forecast: { letters: {}, improvements: {} }, lastSync: null },
   money: { loans: [], fixed: [], subscriptions: [], extras: [], paid: {} },
   rent: { roomPrice: 0, elecPrice: 0, waterPrice: 0, extras: [], dueDay: 5, billOffset: 1, readings: [] },

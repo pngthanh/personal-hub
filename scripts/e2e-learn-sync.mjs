@@ -32,6 +32,6 @@ await win.locator('.pl-fab').click(); await win.waitForTimeout(300);
 console.log('bảng ☁ ghi:', (await win.locator('.pl-card .pl-small').last().innerText()).trim());
 await win.locator('[data-a="import"]').click(); await win.waitForTimeout(1500); await win.waitForLoadState('load'); await win.waitForTimeout(2500);
 console.log('máy chủ có:', [...rows.keys()].join(', '));
-await win.screenshot({ path: `/tmp/S-${id}.png` });
+await win.screenshot({ path: `${process.env.E2E_OUT || '/tmp'}/S-${id}.png` });
 console.log('lỗi:', errs.length ? errs : 'không');
 await app.close();

@@ -1,10 +1,11 @@
 import React, { createContext, useCallback, useContext, useEffect, useRef, useState } from 'react';
 import { emptyData, normalize } from './data.js';
 import { bumpStamp, changedSections } from './cloud.js';
+import { IS_DEMO, demoStore } from './demo.js';
 
 // Cầu nối với Electron (preload). Chạy trên trình duyệt (khi phát triển) thì dùng localStorage.
 const LS_KEY = 'pthanh-hub-v7';
-export const api = typeof window !== 'undefined' && window.hub ? window.hub : {
+const realApi = typeof window !== 'undefined' && window.hub ? window.hub : {
   isDesktop: false,
   load: async () => { try { return JSON.parse(localStorage.getItem(LS_KEY) || 'null'); } catch { return null; } },
   save: async (d) => { localStorage.setItem(LS_KEY, JSON.stringify(d)); return { ok: true }; },
@@ -15,6 +16,18 @@ export const api = typeof window !== 'undefined' && window.hub ? window.hub : {
   listBackups: async () => [], restoreBackup: async () => null, backupNow: async () => ({ ok: false }), openDataFolder: async () => {},
   setReminders: () => {}, applySettings: () => {}, setTheme: () => {}
 };
+const webExport = async (d, name) => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(d, null, 2)], { type: 'application/json' })); a.download = name; a.click(); return { ok: true }; };
+// Chế độ dữ liệu mẫu: không đụng tới localStorage/data.json thật, không sao lưu, không đồng bộ cổng trường, không thông báo.
+const demoApi = {
+  isDesktop: false, isDemo: true, isElectron: typeof window !== 'undefined' && !!window.hub,
+  load: demoStore.load, save: demoStore.save, exportData: webExport, importData: async () => null,
+  syncPortal: async () => ({ ok: false, error: 'Chế độ dữ liệu mẫu không đồng bộ cổng sinh viên.' }),
+  info: async () => ({ dataPath: 'Dữ liệu mẫu (chỉ trong tab này)', backupDir: '', version: 'demo' }),
+  listBackups: async () => [], restoreBackup: async () => null, backupNow: async () => ({ ok: false }), openDataFolder: async () => {},
+  setReminders: () => {}, applySettings: () => {}, setTheme: (t) => { if (typeof window !== 'undefined') window.hub?.setTheme?.(t); }
+};
+export const api = IS_DEMO ? demoApi : realApi;
+
 
 const Ctx = createContext(null);
 export function DataProvider({ children }) {
