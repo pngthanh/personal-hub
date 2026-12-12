@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import * as ResEdit from 'resedit';
 import * as PE from 'pe-library';
 const pkgVersion = JSON.parse(fs.readFileSync(new URL('../package.json', import.meta.url), 'utf8')).version;
-const [exe, ico, version = pkgVersion] = process.argv.slice(2);
+const [exe, ico, version = pkgVersion, name = 'PThanh Hub'] = process.argv.slice(2);
 const exeObj = PE.NtExecutable.from(fs.readFileSync(exe), { ignoreCert: true });
 const res = PE.NtExecutableResource.from(exeObj);
 const groups = res.entries.filter((e) => e.type === 14);
@@ -13,7 +13,7 @@ ResEdit.Resource.IconGroupEntry.replaceIconsForResource(res.entries, id, lang, i
 const vi = ResEdit.Resource.VersionInfo.fromEntries(res.entries)[0];
 const [a, b, c] = version.split('.').map(Number);
 const langs = vi.getAllLanguagesForStringValues();
-for (const l of langs.length ? langs : [{ lang: 1033, codepage: 1200 }]) vi.setStringValues(l, { FileDescription: 'PThanh Hub', ProductName: 'PThanh Hub', CompanyName: 'Pham Ngoc Thanh', LegalCopyright: '© 2026 Pham Ngoc Thanh', OriginalFilename: 'PThanh Hub.exe', InternalName: 'PThanh Hub', FileVersion: version, ProductVersion: version });
+for (const l of langs.length ? langs : [{ lang: 1033, codepage: 1200 }]) vi.setStringValues(l, { FileDescription: name, ProductName: name, CompanyName: 'Pham Ngoc Thanh', LegalCopyright: '© 2026 Pham Ngoc Thanh', OriginalFilename: exe.split(/[\\/]/).pop(), InternalName: name, FileVersion: version, ProductVersion: version });
 vi.setFileVersion(a, b, c, 0); vi.setProductVersion(a, b, c, 0);
 vi.outputToResourceEntries(res.entries);
 res.outputResource(exeObj);

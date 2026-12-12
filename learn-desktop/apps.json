@@ -1,0 +1,5 @@
+{
+  "toeic": { "productName": "Pre TOEIC", "exe": "PreTOEIC", "appId": "vn.pthanh.learn.toeic", "version": "1.0.0", "bg": "#F4F6FC", "desc": "Học TOEIC theo khoá IIG: từ vựng, ngữ pháp, phát âm, hội thoại. Tiến độ tự đồng bộ với bản web trên điện thoại." },
+  "av2":   { "productName": "Anh văn căn bản 2", "exe": "AnhVanCanBan2", "appId": "vn.pthanh.learn.av2", "version": "1.0.0", "bg": "#FFF8F3", "desc": "Ôn môn Anh văn căn bản 2 đến A+. Tiến độ tự đồng bộ với bản web trên điện thoại." },
+  "code":  { "productName": "Bơi Không Phao", "exe": "BoiKhongPhao", "appId": "vn.pthanh.learn.code", "version": "1.0.0", "bg": "#FFFFFF", "desc": "Lộ trình tự học lập trình đến lúc đi thực tập. Tiến độ tự đồng bộ với bản web trên điện thoại." }
+}
