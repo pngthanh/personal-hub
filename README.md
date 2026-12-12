@@ -1,10 +1,18 @@
 # PThanh Hub v7
 
-App quản lý cá nhân: học tập, chi tiêu, nhà trọ, bảo trì xe, thiết bị & bảo hành.
+Ứng dụng web và Windows giúp sinh viên theo dõi điểm học tập, chi tiêu, tiền trọ, lịch bảo trì xe và bảo hành thiết bị.
 
-- **Laptop (Windows):** app `.exe` (Electron). Dữ liệu lưu trong 1 file JSON trên máy (`%APPDATA%\PThanh Hub\data.json`), tự sao lưu mỗi ngày vào thư mục `backups` (giữ 30 bản).
-- **Điện thoại (iPhone):** bản web tại https://pngthanh.github.io/personal-hub/ — mở bằng Safari → Chia sẻ → *Thêm vào MH chính* để dùng như app.
-- **Đồng bộ:** đăng nhập cùng 1 tài khoản Supabase trên cả hai máy. Mỗi phần (Học tập, Chi tiêu, Nhà trọ, Xe, Thiết bị) được gộp riêng: phần nào sửa sau thì giữ phần đó. Mất mạng vẫn dùng được, có mạng lại tự đồng bộ. Cài đặt (giao diện, thông báo) giữ riêng từng máy.
+**JavaScript · Vite · Electron · Supabase**
+
+[Mở bản web](https://pngthanh.github.io/personal-hub/)
+
+Để thử nhanh, mở **Học tập**, chọn **Dự đoán & mục tiêu** và nhập điểm giả định cho một học phần để xem GPA dự kiến thay đổi thế nào.
+
+## Lưu trữ và đồng bộ
+
+- **Web** lưu dữ liệu trong `localStorage` của trình duyệt. Trên iPhone, mở bằng Safari, chọn Chia sẻ rồi chọn Thêm vào màn hình chính.
+- **Windows** lưu tại `%APPDATA%\PThanh Hub\data.json` và giữ tối đa 30 bản sao lưu hằng ngày trong thư mục `backups`.
+- **Đồng bộ tùy chọn** qua Supabase khi đăng nhập cùng tài khoản. Nếu hai thiết bị cùng sửa một mục như Chi tiêu, phiên bản sửa sau của cả mục đó được giữ lại. Cài đặt giao diện và thông báo được lưu riêng trên mỗi thiết bị.
 
 ## Tính năng chính
 
