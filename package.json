@@ -27,5 +27,14 @@
     "react-dom": "^19.3.1",
     "resedit": "^3.1.1",
     "vite": "^6.4.6"
+  },
+  "overrides": {
+    "tar": "^8.1.8",
+    "app-builder-lib": {
+      "minimatch": "^11.0.12"
+    },
+    "@electron/universal": {
+      "minimatch": "^11.0.12"
+    }
   }
 }
