@@ -1,44 +1,118 @@
 // Chế độ dữ liệu mẫu: cho người xem lần đầu thấy app hoạt động thế nào mà không cần đăng nhập.
 // Dữ liệu ở đây hoàn toàn giả lập (tên môn, điểm, số tiền đều tự tạo) và chỉ lưu trong sessionStorage
 // của tab đang mở: không đọc/ghi dữ liệu thật, không đồng bộ lên Supabase, đóng tab là mất.
+// Nếu trình duyệt chặn sessionStorage thì dùng bộ nhớ tạm trong RAM: vẫn ở chế độ mẫu,
+// tuyệt đối không quay sang luồng dữ liệu thật.
 import { emptyData, normalize } from './data.js';
 import { monthItems } from './money.js';
 
-const FLAG_KEY = 'pthanh-hub-demo-mode';
+export const FLAG_KEY = 'pthanh-hub-demo-mode';
 export const DEMO_DATA_KEY = 'pthanh-hub-demo-data';
+const PARAM = 'demo';
 
-const ss = () => { try { return window.sessionStorage; } catch { return null; } };
-
-/** Bật chế độ mẫu nếu URL có ?demo (rồi xoá tham số khỏi thanh địa chỉ) hoặc tab này đang ở chế độ mẫu. */
-export function detectDemo() {
-  if (typeof window === 'undefined') return false;
-  const s = ss(); if (!s) return false;
-  try {
-    const u = new URL(window.location.href);
-    if (u.searchParams.has('demo')) {
-      s.setItem(FLAG_KEY, '1');
-      u.searchParams.delete('demo');
-      window.history.replaceState(null, '', u.pathname + u.search + u.hash);
-    }
-  } catch { /* bỏ qua */ }
-  return s.getItem(FLAG_KEY) === '1';
+/** Bọc một Storage: mọi lỗi (bị chặn, đầy, ném ngoại lệ) đều thành kết quả an toàn, không văng lỗi. */
+function safeStorage(win) {
+  let s = null;
+  try { s = win.sessionStorage; } catch { s = null; }
+  return {
+    get(k) { try { return s ? s.getItem(k) : null; } catch { return null; } },
+    set(k, v) { try { if (!s) return false; s.setItem(k, v); return s.getItem(k) === String(v); } catch { return false; } },
+    del(k) { try { if (!s) return false; s.removeItem(k); return s.getItem(k) === null; } catch { return false; } }
+  };
 }
-export const IS_DEMO = detectDemo();
 
-// Khi đặt lại / thoát: chặn lần lưu cuối lúc tải lại trang (beforeunload) để dữ liệu mẫu cũ không bị ghi lại.
-let closing = false;
-export function enterDemo() { ss()?.setItem(FLAG_KEY, '1'); ss()?.removeItem(DEMO_DATA_KEY); window.location.reload(); }
-export function exitDemo() { closing = true; ss()?.removeItem(FLAG_KEY); ss()?.removeItem(DEMO_DATA_KEY); window.location.reload(); }
-export function resetDemo() { closing = true; ss()?.removeItem(DEMO_DATA_KEY); window.location.reload(); }
+function urlWith(win, value) {
+  const u = new URL(win.location.href);
+  if (value === null) u.searchParams.delete(PARAM); else u.searchParams.set(PARAM, value);
+  return u.pathname + u.search + u.hash;
+}
 
+/**
+ * Quyết định tab này có ở chế độ mẫu không.
+ * - URL có ?demo: LUÔN là chế độ mẫu. Ghi được cờ vào sessionStorage thì xoá ?demo khỏi thanh địa chỉ;
+ *   không ghi được thì giữ ?demo trên URL để tải lại trang vẫn ở chế độ mẫu, dữ liệu để trong RAM.
+ * - ?demo=fresh: bỏ qua dữ liệu mẫu cũ (dùng khi đặt lại mà không xoá được bộ nhớ).
+ * - Không có ?demo: chỉ là chế độ mẫu khi cờ trong sessionStorage là '1'.
+ */
+export function resolveDemo(win) {
+  const off = { demo: false, persistent: false, fresh: false };
+  if (!win) return off;
+  const st = safeStorage(win);
+  let u = null;
+  try { u = new URL(win.location.href); } catch { u = null; }
+  if (u && u.searchParams.has(PARAM)) {
+    const fresh = u.searchParams.get(PARAM) === 'fresh';
+    const persistent = st.set(FLAG_KEY, '1');
+    // Đặt lại: xoá được dữ liệu cũ thì như mở mới; không xoá được thì dùng RAM và giữ ?demo=fresh trên URL.
+    const stale = fresh && !(persistent && st.del(DEMO_DATA_KEY));
+    if (persistent && !stale) {
+      try { win.history.replaceState(null, '', urlWith(win, null)); } catch { /* bỏ qua */ }
+    }
+    return { demo: true, persistent, fresh: stale };
+  }
+  const on = st.get(FLAG_KEY) === '1';
+  return { demo: on, persistent: on, fresh: false };
+}
+
+/** Tạo bộ điều khiển chế độ mẫu cho một cửa sổ (tách riêng để test được trong Node). */
+export function createDemo(win) {
+  const mode = resolveDemo(win);
+  const st = win ? safeStorage(win) : null;
+  const memory = new Map();
+  let closing = false; // khi đặt lại / thoát: chặn lần lưu cuối lúc tải lại trang
+  let usingMemory = !mode.persistent || mode.fresh;
+
+  const go = (path) => { closing = true; win.location.replace(path); };
+
+  return {
+    mode,
+    get usingMemory() { return usingMemory; },
+    /** Vào chế độ mẫu: luôn đi qua ?demo nên kể cả khi bộ nhớ bị chặn cũng không lọt sang dữ liệu thật. */
+    enterDemo() { st?.del(DEMO_DATA_KEY); go(urlWith(win, '')); },
+    /** Đặt lại: bỏ dữ liệu mẫu đã sửa, giữ chế độ mẫu. */
+    resetDemo() {
+      memory.clear();
+      if (mode.persistent && st.del(DEMO_DATA_KEY)) go(urlWith(win, null));
+      else go(urlWith(win, 'fresh'));
+    },
+    /** Thoát: chỉ rời chế độ mẫu khi chắc chắn đã gỡ được cờ; không thì báo và ở lại chế độ mẫu. */
+    exitDemo() {
+      memory.clear();
+      st?.del(DEMO_DATA_KEY);
+      const cleared = st ? (st.del(FLAG_KEY) || st.set(FLAG_KEY, '0') || st.get(FLAG_KEY) !== '1') : true;
+      if (!cleared) {
+        try { win.alert('Trình duyệt đang chặn bộ nhớ của tab nên không thoát được chế độ mẫu. Hãy đóng tab này và mở lại trang.'); } catch { /* bỏ qua */ }
+        return false;
+      }
+      go(urlWith(win, null));
+      return true;
+    },
+    store: {
+      load: async () => {
+        const raw = usingMemory ? memory.get(DEMO_DATA_KEY) : st.get(DEMO_DATA_KEY);
+        try { const d = typeof raw === 'string' ? JSON.parse(raw) : null; if (d?.meta?.demo) return d; } catch { /* hỏng thì tạo lại */ }
+        return makeDemoData();
+      },
+      save: async (d) => {
+        if (closing) return { ok: true };
+        const json = JSON.stringify({ ...d, meta: { ...(d.meta || {}), demo: true } });
+        if (!usingMemory && st.set(DEMO_DATA_KEY, json)) return { ok: true };
+        usingMemory = true; // đầy hoặc bị chặn: chuyển sang RAM, vẫn là dữ liệu mẫu
+        memory.set(DEMO_DATA_KEY, json);
+        return { ok: true };
+      }
+    }
+  };
+}
+
+const DEMO = createDemo(typeof window === 'undefined' ? null : window);
+export const IS_DEMO = DEMO.mode.demo;
+export const demoMode = DEMO;
+export const enterDemo = () => DEMO.enterDemo();
+export const exitDemo = () => DEMO.exitDemo();
+export const resetDemo = () => DEMO.resetDemo();
 /** Bộ lưu trữ cho chế độ mẫu: thay cho localStorage / file data.json của dữ liệu thật. */
-export const demoStore = {
-  load: async () => {
-    try { const raw = JSON.parse(ss()?.getItem(DEMO_DATA_KEY) || 'null'); if (raw?.meta?.demo) return raw; } catch { /* hỏng thì tạo lại */ }
-    return makeDemoData();
-  },
-  save: async (d) => { if (closing) return { ok: true }; try { ss()?.setItem(DEMO_DATA_KEY, JSON.stringify({ ...d, meta: { ...(d.meta || {}), demo: true } })); return { ok: true }; } catch { return { ok: false }; } }
-};
+export const demoStore = DEMO.store;
 
 /* ---------------- tạo dữ liệu mẫu ---------------- */
 

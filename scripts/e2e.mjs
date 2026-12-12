@@ -1,4 +1,5 @@
 // Kiểm thử đầu-cuối trên Electron thật (chạy trong xvfb): mở app, lưu file, chuyển trang, nhập điểm tay.
+// Chuẩn bị: node scripts/make-sample.mjs /tmp/pthub-ud/data.json (dữ liệu giả lập), rồi chạy trong xvfb.
 import { _electron as electron } from 'playwright-core';
 import { readFileSync, readdirSync } from 'node:fs';
 const ud = '/tmp/pthub-ud';
@@ -17,9 +18,9 @@ await win.waitForTimeout(900);
 const saved = JSON.parse(readFileSync(ud + '/data.json', 'utf8'));
 console.log('paid keys after click:', Object.keys(saved.money.paid).length);
 console.log('backups:', readdirSync(ud + '/backups'));
-// Nhập điểm tay: cho Kiểm thử phần mềm điểm cuối kỳ 8.5 → phải rời danh sách dự đoán
+// Nhập điểm tay (dữ liệu mẫu): cho Bảo trì phần mềm điểm cuối kỳ 8.5 → phải rời danh sách dự đoán
 await win.getByRole('navigation').getByRole('button', { name: 'Học tập' }).click();
-await win.getByText('Kiểm thử phần mềm').first().click();
+await win.getByText('Bảo trì phần mềm').first().click();
 await win.getByLabel('Điểm cuối kỳ').fill('8.5');
 await win.waitForTimeout(200);
 const callout = await win.locator('.modal .callout').innerText();
@@ -28,8 +29,8 @@ await win.getByRole('button', { name: 'Lưu', exact: true }).click();
 await win.getByRole('tab', { name: 'Dự đoán & mục tiêu' }).click();
 await win.waitForTimeout(300);
 const remTitle = await win.locator('h2:has-text("Các môn còn lại")').innerText();
-const hasKT = await win.locator('.tr .name', { hasText: 'Kiểm thử phần mềm' }).count();
-console.log(remTitle, '| Kiểm thử còn trong dự đoán:', hasKT);
+const hasKT = await win.locator('.tr .name', { hasText: 'Bảo trì phần mềm' }).count();
+console.log(remTitle, '| Bảo trì còn trong dự đoán:', hasKT);
 await win.screenshot({ path: (process.env.E2E_OUT || '/tmp') + '/e2e-forecast.png' });
 // Nhà trọ: số cũ tự điền
 await win.getByRole('navigation').getByRole('button', { name: 'Nhà trọ' }).click();

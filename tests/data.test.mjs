@@ -60,12 +60,12 @@ test('lịch tháng: trả góp, tiền trọ tháng trước, gói năm', () =>
 });
 
 test('đọc số kiểu Việt Nam', () => {
-  assert.equal(parseNum('1.500.000'), 1500000);
-  assert.equal(parseNum('1500000'), 1500000);
+  assert.equal(parseNum('1.250.000'), 1250000);
+  assert.equal(parseNum('1250000'), 1250000);
   assert.equal(parseNum('8,5'), 8.5);
   assert.equal(parseNum('8.5'), 8.5);
   assert.equal(parseNum(''), null);
-  assert.equal(rentBill({ elecOld: 10, elecNew: 20, waterOld: 1, waterNew: 3, elecPrice: 3500, waterPrice: 15000, roomPrice: 100, extras: [{ amount: 5 }] }).total, 100 + 35000 + 30000 + 5);
+  assert.equal(rentBill({ elecOld: 10, elecNew: 20, waterOld: 1, waterNew: 3, elecPrice: 3500, waterPrice: 13000, roomPrice: 100, extras: [{ amount: 5 }] }).total, 100 + 35000 + 26000 + 5);
 });
 
 test('khoản vay mỗi kỳ một số tiền khác nhau', () => {

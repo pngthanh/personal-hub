@@ -1,5 +1,4 @@
 import React, { createContext, useCallback, useContext, useEffect, useRef, useState } from 'react';
-import { createClient } from '@supabase/supabase-js';
 import { useData, useToast, api } from './store.jsx';
 import { bumpStamp, resolveConfig, saveConfig, clearConfig, payloadOf, stampMissing, mergeRemote, sectionsToPush, isEmptyData, SYNC_SECTIONS, TABLE, MERGE_FN, OLD_TABLE } from './cloud.js';
 import { migrateV6 } from './data.js';
@@ -26,12 +25,16 @@ function RealCloudProvider({ children }) {
   useEffect(() => { resolveConfig().then((c) => { setCfg(c); setCfgLoaded(true); }); }, []);
   useEffect(() => {
     if (!cfg) { setClient(null); setStatus('off'); return; }
-    let c;
-    try { c = createClient(cfg.url, cfg.key, { auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: false } }); } catch (e) { setError(e.message); setStatus('error'); return; }
-    setClient(c);
-    c.auth.getSession().then(({ data }) => { setSession(data.session || null); setStatus(data.session ? 'syncing' : 'signed-out'); });
-    const { data: sub } = c.auth.onAuthStateChange((_e, s) => { setSession(s || null); if (!s) { ready.current = false; setStatus('signed-out'); } });
-    return () => { sub.subscription.unsubscribe(); c.removeAllChannels(); };
+    // Nạp thư viện Supabase khi cần (chỉ ở chế độ thật): chế độ mẫu không tải thư viện này.
+    let c, sub, gone = false;
+    import('@supabase/supabase-js').then(({ createClient }) => {
+      if (gone) return;
+      try { c = createClient(cfg.url, cfg.key, { auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: false } }); } catch (e) { setError(e.message); setStatus('error'); return; }
+      setClient(c);
+      c.auth.getSession().then(({ data }) => { setSession(data.session || null); setStatus(data.session ? 'syncing' : 'signed-out'); });
+      sub = c.auth.onAuthStateChange((_e, s) => { setSession(s || null); if (!s) { ready.current = false; setStatus('signed-out'); } }).data;
+    }).catch((e) => { if (!gone) { setError(e.message); setStatus('error'); } });
+    return () => { gone = true; sub?.subscription.unsubscribe(); c?.removeAllChannels(); };
   }, [cfg]);
 
   const applyRemote = useCallback((remote) => {

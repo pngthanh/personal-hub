@@ -1,7 +1,7 @@
 import React, { createContext, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import { LayoutDashboard, GraduationCap, WalletCards, House, Bike, BatteryMedium, Settings as SettingsIcon, Search, Cloud, CloudOff, Menu, X } from 'lucide-react';
 import { useData, api, useToast } from './lib/store.jsx';
-import { enterDemo, exitDemo, resetDemo } from './lib/demo.js';
+import { enterDemo, exitDemo, resetDemo, demoMode } from './lib/demo.js';
 import { upcoming, fmtMoney } from './lib/money.js';
 import { applyPortal } from './lib/portal.js';
 import { sortSemesters, semesterName } from './lib/grading.js';
@@ -102,7 +102,7 @@ function DemoBar() {
   return (
     <div className="demo-bar" role="status">
       <span className="demo-tag">MẪU</span>
-      <span className="demo-txt">Đang xem <b>dữ liệu mẫu</b> · thay đổi chỉ lưu tạm trong tab này</span>
+      <span className="demo-txt">Đang xem <b>dữ liệu mẫu</b> · {demoMode.usingMemory ? 'trình duyệt chặn bộ nhớ tab nên thay đổi mất khi tải lại' : 'thay đổi chỉ lưu tạm trong tab này'}</span>
       <span className="demo-act"><button className="btn sm" onClick={resetDemo}>Đặt lại</button><button className="btn sm primary" onClick={exitDemo}>Thoát</button></span>
     </div>
   );
@@ -149,7 +149,7 @@ export default function App() {
   const cloud = useCloud();
   const sysDark = useSystemDark();
   const [route, setRoute] = useState({ page: 'home' });
-  const [skipLogin, setSkipLogin] = useState(() => sessionStorage.getItem('pthanh-skip-login') === '1');
+  const [skipLogin, setSkipLogin] = useState(() => { try { return sessionStorage.getItem('pthanh-skip-login') === '1'; } catch { return false; } });
   const go = (r) => setRoute(typeof r === 'string' ? { page: r } : r);
   const theme = data.settings.theme === 'system' ? (sysDark ? 'dark' : 'light') : data.settings.theme;
   const sync = usePortalSync();
@@ -167,7 +167,7 @@ export default function App() {
   const P = { home: Overview, study: Study, money: Spending, rent: Rent, vehicle: Vehicle, devices: Devices, settings: Settings }[route.page] || Overview;
   const sinceSync = data.study.lastSync ? new Date(data.study.lastSync) : null;
   if (!api.isDesktop && cloud?.configured && cloud.status === 'signed-out' && !skipLogin) {
-    return <div className={`app th-${theme}`}><LoginScreen onSkip={() => { sessionStorage.setItem('pthanh-skip-login', '1'); setSkipLogin(true); }} /></div>;
+    return <div className={`app th-${theme}`}><LoginScreen onSkip={() => { try { sessionStorage.setItem('pthanh-skip-login', '1'); } catch { /* bị chặn: chỉ bỏ qua trong lần mở này */ } setSkipLogin(true); }} /></div>;
   }
   return (
     <NavCtx.Provider value={{ route, go }}>
