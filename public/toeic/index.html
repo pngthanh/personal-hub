@@ -226,11 +226,103 @@ th{font-size:13px;color:var(--mute);font-weight:700}
 .aopt .opt{flex:1}
 .course{margin-top:30px}
 .course>h2{margin-bottom:2px}
+/* ================= giao diện laptop (màn hình từ 1100px) ================= */
+#side,.week{display:none}
+:root{--bg2:#f3f5fc}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg2:#090c18}}
+:root[data-theme=dark]{--bg2:#090c18}
+@media (min-width:1100px){
+ body{padding-left:268px;background:var(--bg2)}
+ #side{display:flex;flex-direction:column;gap:20px;position:fixed;left:0;top:0;bottom:0;width:268px;padding:22px 16px 18px;background:var(--card);border-right:1px solid var(--line);overflow-y:auto;z-index:8}
+ .sb-brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);padding:2px 6px}
+ .sb-logo{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,#2347d6,#5b7bff);color:#fff;font-weight:800;font-size:22px;box-shadow:0 6px 16px rgba(35,71,214,.3)}
+ .sb-brand b{display:block;font-size:17px;line-height:1.2}.sb-brand small{color:var(--mute);font-size:13px}
+ .sb-nav{display:flex;flex-direction:column;gap:3px}
+ .sb-nav a{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:12px;color:var(--mute);text-decoration:none;font-weight:600;font-size:15px}
+ .sb-nav a svg{width:20px;height:20px}
+ .sb-nav a span:first-of-type{flex:1}
+ .sb-nav a:hover{background:var(--soft);color:var(--ink)}
+ .sb-nav a.on{background:var(--soft);color:var(--pri)}
+ .sb-badge{background:var(--acc);color:#fff;font-size:12px;font-weight:800;border-radius:99px;padding:1px 8px;flex:none}
+ .sb-count{color:var(--mute);font-size:12px;font-weight:700;flex:none}
+ .sb-sec{border-top:1px solid var(--line);padding-top:14px}
+ .sb-h{margin:0 6px 8px;font-size:12px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--mute)}
+ .sb-next{display:block;padding:10px 12px;border-radius:12px;border:1px solid var(--line);text-decoration:none;color:var(--ink);margin-bottom:8px;background:var(--bg)}
+ .sb-next:hover{border-color:var(--pri)}
+ .sb-next small{display:block;color:var(--mute);font-size:12px;line-height:1.35}
+ .sb-next b{display:block;font-size:14px;line-height:1.35;margin-top:2px}
+ .sb-next .meter{display:block;height:5px;margin-top:8px}
+ .sb-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+ .sb-stats div{background:var(--soft);border-radius:12px;padding:8px 8px 6px;text-align:center}
+ .sb-stats b{display:block;font-size:20px;line-height:1.15}
+ .sb-stats span{display:block;font-size:11px;color:var(--mute);line-height:1.25}
+ .sb-stats .fire svg{width:14px;height:14px;color:var(--acc);display:block;margin:0 auto 1px}
+ .sb-stats .fire b{color:var(--acc)}
+ .sb-foot{margin-top:auto;display:flex;flex-direction:column;gap:6px}
+ .sb-iig,.sb-sync{display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:12px;font-size:13px;font-weight:600;color:var(--mute);text-decoration:none;border:0;background:none;cursor:pointer;text-align:left}
+ .sb-iig svg{width:16px;height:16px}
+ .sb-iig:hover,.sb-sync:hover{background:var(--soft);color:var(--ink)}
+ .sb-sync i{width:9px;height:9px;border-radius:50%;background:#a2a8bf;flex:none;margin:0 4px}
+ .sb-sync i.ok{background:var(--ok)}
+ /* khung nội dung */
+ .wrap{max-width:920px;padding:26px 44px 90px}
+ .top{padding:10px 28px;background:color-mix(in srgb,var(--bg2) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+ .top .tt{font-size:17px}
+ .card,.row-link,.qcard,.flash,.sound,.bub,.ask{background:var(--card)}
+ h1{font-size:34px}
+ /* trang chủ */
+ .band{position:relative;overflow:hidden;margin:26px max(32px,calc((100% - 1176px) / 2)) 0;border-radius:28px;background:linear-gradient(135deg,#1d3cc4 0%,#2f55e8 55%,#5d7dff 100%);box-shadow:0 18px 40px -18px rgba(35,71,214,.55)}
+ .band::before,.band::after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.08);pointer-events:none}
+ .band::before{width:420px;height:420px;right:-120px;top:-210px}.band::after{width:260px;height:260px;right:260px;bottom:-170px}
+ .band .wrap{position:relative;max-width:none;padding:30px 38px 30px;display:grid;grid-template-columns:minmax(0,1fr) minmax(360px,440px);grid-template-areas:"hello hello" "today stats" "today week";column-gap:40px;row-gap:14px;align-items:end}
+ .band .hello{grid-area:hello;margin:0;font-size:15px}
+ .band .today{grid-area:today;align-self:center;flex-direction:column;align-items:flex-start;gap:18px}
+ .today .big{font-size:110px}
+ .today .lab{font-size:18px;display:block;margin-top:6px}
+ .band .stats{grid-area:stats;margin:0}
+ .stats div{background:rgba(255,255,255,.14);backdrop-filter:blur(4px)}
+ .week{grid-area:week;display:block;background:rgba(255,255,255,.12);border-radius:16px;padding:12px 14px 8px}
+ .wk-h{display:flex;justify-content:space-between;font-size:13px;opacity:.95}
+ .wk-bars{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;height:84px;margin-top:8px}
+ .wk-c{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:4px;height:100%}
+ .wk-c i{display:block;width:100%;max-width:26px;border-radius:7px 7px 4px 4px;background:rgba(255,255,255,.55);min-height:3px}
+ .wk-c.now i{background:#ffc58f}
+ .wk-c span{font-size:11px;opacity:.85;line-height:1}
+ main.home{max-width:1240px;padding:28px 32px 90px}
+ .home .h-next{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
+ .home .h-next .card{margin:0;padding:18px 20px}
+ .home .h-next .next .num{width:56px;height:56px;font-size:22px;background:linear-gradient(135deg,var(--soft),var(--card));border:1px solid var(--line)}
+ .home .h-courses{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;align-items:start;margin-top:8px}
+ .home .h-courses .course{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:6px 18px 18px;box-shadow:var(--shadow)}
+ .home .h-courses .row-link{background:var(--bg);min-height:56px}
+ .home .h-courses .course>h2{margin-top:14px}
+ .home .h-set{display:grid;grid-template-columns:minmax(0,1fr) 260px;column-gap:20px;align-items:start;margin-top:12px}
+ .home .h-set h2{grid-column:1/-1}
+ .home .h-set .card{margin:0}
+ .home .h-set .btns{flex-direction:column;margin:0}
+ .home .h-set .btns .btn{flex:none}
+ /* màn học & làm bài: cột giữa gọn, dễ tập trung */
+ .qcard{padding:28px 30px;border-radius:24px}
+ .opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .opt{min-height:62px}
+ .flash{padding:36px 32px;min-height:380px}
+ .fw{font-size:54px}
+ .mgrid{gap:12px}
+ .sticky{background:linear-gradient(transparent,var(--bg2) 30%)}
+ .inp{background:var(--card)}
+ #sheet{left:268px;max-width:760px}
+ #toast{left:calc(50% + 134px)}
+}
+@media (min-width:1500px){
+ #side{width:288px}body{padding-left:288px}#sheet{left:288px}#toast{left:calc(50% + 144px)}
+ .wrap{max-width:980px}
+}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 @media (max-width:420px){.stats b{font-size:20px}.qword{font-size:30px}.opt{font-size:16px}}
 </style>
 </head>
 <body>
+<aside id="side" aria-label="Điều hướng"></aside>
 <div id="app"><div class="wrap"><p class="muted">Đang tải bài học…</p></div></div>
 <div id="sheetBg" hidden></div><div id="sheet" hidden role="dialog" aria-modal="true"></div>
 <div id="toast" hidden></div>
@@ -269,7 +361,7 @@ const blank=()=>({v:1,t:0,items:{},done:{},iig:{},days:{},set:{rate:0.9,vi:true,
 const mergeS=s=>{const b=blank();return {...b,...s,set:{...b.set,...(s.set||{})}}};
 let S=(()=>{try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s&&s.v===1)return mergeS(s)}catch(e){}return blank()})();
 let dbRef=null,saveT=null,busy=false,again=false,synced=false,view='';
-function save(){S.t=Date.now();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}clearTimeout(saveT);saveT=setTimeout(push,1200)}
+function save(){S.t=Date.now();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}clearTimeout(saveT);saveT=setTimeout(push,1200);queueSide()}
 async function push(){if(!dbRef)return;if(busy){again=true;return}busy=true;try{await dbRef.set({t:S.t,json:JSON.stringify(S)})}catch(e){}busy=false;if(again){again=false;push()}}
 async function connect(){
  try{const c=window.claude;if(!c||!c.use)return;
@@ -280,7 +372,7 @@ async function connect(){
   dbRef=ref;synced=true;const d=snap.exists?snap.data():null;
   if(d&&d.t>S.t){try{S=mergeS(JSON.parse(d.json));localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}if(view==='home'||view==='unit')route()}
   else if(S.t&&(!d||S.t>d.t))push();
-  const el=$('#syncNote');if(el)el.textContent=syncText();
+  const el=$('#syncNote');if(el)el.textContent=syncText();queueSide();
  }catch(e){}
 }
 const syncText=()=>synced?'Tiến độ được lưu vào tài khoản đồng bộ của bạn: học trên điện thoại hay máy tính đều học tiếp được.':'Tiến độ đang được lưu trên thiết bị này. Bấm nút ☁ ở góc màn hình để đăng nhập và đồng bộ.';
@@ -586,14 +678,14 @@ function vHome(){
  view='home';const due=dueIds().length;const ws=Object.entries(S.items).filter(([k])=>isW(k));const learned=ws.length,mastered=ws.filter(([,it])=>it.b>=4).length;
  app.innerHTML=`<header class="band"><div class="wrap"><p class="hello">Chào Thanh! Mỗi ngày: ôn bài cũ trước, học bài mới sau.</p>
  <div class="today"><div><span class="big">${due}</span><span class="lab">${due?'mục cần ôn hôm nay':learned?'Hôm nay đã ôn xong':'Chưa có gì cần ôn. Bắt đầu học bên dưới nhé!'}</span></div>${due?`<a class="btn on" href="#review">Ôn tập ngay</a>`:''}</div>
- <div class="stats"><div class="fire"><b>${streak()}</b><span>ngày liên tiếp</span></div><div><b>${learned}</b><span>từ đã học</span></div><div><b>${mastered}</b><span>từ đã thuộc</span></div></div></div></header>
- <main class="wrap">${M.courses.map(nextCard).join('')}${M.courses.map(courseList).join('')}
- <h2>Cài đặt</h2><div class="card set">
+ <div class="stats"><div class="fire"><b>${streak()}</b><span>ngày liên tiếp</span></div><div><b>${learned}</b><span>từ đã học</span></div><div><b>${mastered}</b><span>từ đã thuộc</span></div></div>${weekChart()}</div></header>
+ <main class="wrap home"><section class="h-next">${M.courses.map(nextCard).join('')}</section><div class="h-courses">${M.courses.map(courseList).join('')}</div>
+ <section class="h-set"><h2>Cài đặt</h2><div class="card set">
   <label>Tốc độ đọc tiếng Anh<select id="rate">${[[.75,'Chậm'],[.9,'Vừa'],[1.05,'Bình thường']].map(([v,l])=>`<option value="${v}"${S.set.rate==v?' selected':''}>${l}</option>`).join('')}</select></label>
   <label>Luôn hiện nghĩa tiếng Việt dưới câu<input type="checkbox" id="vi"${S.set.vi?' checked':''}></label>
   <label>Tự đọc to khi làm bài<input type="checkbox" id="auto"${S.set.auto?' checked':''}></label>
   <p class="muted" id="syncNote">${syncText()}</p></div>
- <div class="btns"><a class="btn" href="#words">Sổ từ của bạn</a><a class="btn" href="#help">Cách dùng app</a></div></main>`;
+ <div class="btns"><a class="btn" href="#words">Sổ từ của bạn</a><a class="btn" href="#help">Cách dùng app</a></div></section></main>`;
  $('#rate').onchange=e=>{S.set.rate=+e.target.value;save();speak('This is the new speed.',{user:true})};
  $('#vi').onchange=e=>{S.set.vi=e.target.checked;save()};$('#auto').onchange=e=>{S.set.auto=e.target.checked;save()};
 }
@@ -796,6 +888,37 @@ function vHelp(){
 }
 
 /* ================= router ================= */
+/* ================= giao diện laptop: thanh bên + biểu đồ 7 ngày ================= */
+const SI={
+ review:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15.5 6.2L3 16"/><path d="M3 21v-5h5"/></svg>',
+ book:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5v14z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>',
+ help:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14"/><circle cx="12" cy="17.5" r=".6" fill="currentColor"/></svg>',
+ ext:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>',
+ fire:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c1 3.5-1.5 5-1.5 7.5 0 1.4 1 2.5 2.4 2.5 1.7 0 2.6-1.4 2.6-3.2C17.9 10.6 19 12.8 19 15a7 7 0 0 1-14 0c0-4.7 4.4-7.4 7-13z"/></svg>'
+};
+const WD=['CN','T2','T3','T4','T5','T6','T7'];
+function weekChart(){
+ const d=new Date();d.setDate(d.getDate()-6);const days=[];
+ for(let i=0;i<7;i++){const k=dayKey(d);days.push({k,n:S.days[k]||0,l:i===6?'Nay':WD[d.getDay()]});d.setDate(d.getDate()+1)}
+ const mx=Math.max(1,...days.map(x=>x.n));const tot=days.reduce((a,x)=>a+x.n,0);
+ return `<div class="week" aria-label="Hoạt động 7 ngày qua"><div class="wk-h"><span>7 ngày qua</span><b>${tot} lượt học</b></div><div class="wk-bars">${days.map(x=>`<div class="wk-c${x.k===today()?' now':''}" title="${x.l}: ${x.n} lượt"><i style="height:${x.n?Math.max(10,Math.round(x.n/mx*100)):4}%"></i><span>${x.l}</span></div>`).join('')}</div></div>`;
+}
+let sideQ=0;const queueSide=()=>{if(sideQ)return;sideQ=requestAnimationFrame(()=>{sideQ=0;renderSide()})};
+function renderSide(){
+ const el=document.getElementById('side');if(!el||!M)return;
+ const h=(location.hash||'#home').slice(1)||'home';const due=dueIds().length;
+ const ws=Object.entries(S.items).filter(([k])=>isW(k));const learned=ws.length,mastered=ws.filter(([,it])=>it.b>=4).length;
+ const nav=[['home','Trang chủ',I.home,''],['review','Ôn tập',SI.review,due?`<span class="sb-badge">${due}</span>`:''],['words','Sổ từ',SI.book,learned?`<span class="sb-count">${learned}</span>`:''],['help','Cách dùng',SI.help,'']];
+ const cur=M.courses.map(c=>{const ns=nextStep(c);if(!ns.st)return '';const u=U[ns.m.k];const st=steps(u);const idx=st.findIndex(x=>x.k===ns.st.k)+1;
+  return `<a class="sb-next" href="#u${ns.m.k}-${ns.st.k}"><small>${esc(c.short)} · Unit ${ns.m.n} · bước ${idx}/${st.length}</small><b>${esc(ns.st.l)}</b><span class="meter"><i style="width:${unitPct(ns.m)}%"></i></span></a>`}).join('');
+ el.innerHTML=`<a class="sb-brand" href="#home"><span class="sb-logo">T</span><span><b>Pre TOEIC</b><small>Học dễ, nhớ lâu</small></span></a>
+ <nav class="sb-nav">${nav.map(([k,l,ic,x])=>`<a href="#${k}"${h===k?' class="on" aria-current="page"':''}>${ic}<span>${l}</span>${x}</a>`).join('')}</nav>
+ ${cur?`<div class="sb-sec"><p class="sb-h">Đang học dở</p>${cur}</div>`:''}
+ <div class="sb-sec"><p class="sb-h">Tiến độ</p><div class="sb-stats"><div class="fire">${SI.fire}<b>${streak()}</b><span>ngày liên tiếp</span></div><div><b>${learned}</b><span>từ đã học</span></div><div><b>${mastered}</b><span>từ đã thuộc</span></div></div></div>
+ <div class="sb-foot"><a class="sb-iig" href="https://elearning.iigvietnam.com/vi/khoa-hoc-cua-toi" target="_blank" rel="noopener">${SI.ext}<span>Mở khoá học trên IIG</span></a>
+ <button class="sb-sync" data-sync type="button"><i class="${synced?'ok':''}"></i>${synced?'Đã đồng bộ tiến độ':'Chỉ lưu trên máy này'}</button></div>`;
+}
+
 async function route(){
  chainTok++;stopSpeak();closeSheet();const h=(location.hash||'#home').slice(1);let m;
  try{
@@ -808,7 +931,7 @@ async function route(){
    else if(/^g\d+$/.test(s))await vGram(k,s);else if(/^p\d+$/.test(s))await vPron(k,s);else if(/^d\d+$/.test(s))await vDlg(k,s);else if(/^iig\d$/.test(s))await vIig(k,+s.slice(3));else await vUnit(k)}
   else vHome();
  }catch(e){console.error(e);app.innerHTML=top('Có lỗi','#home')+`<main class="wrap"><p>Không tải được nội dung bài học. Kiểm tra mạng rồi bấm tải lại.</p><button class="btn pri" id="rl">Tải lại</button></main>`;$('#rl').onclick=()=>location.reload()}
- scrollTo(0,0);
+ scrollTo(0,0);renderSide();
 }
 addEventListener('hashchange',route);
 (async()=>{
