@@ -33,16 +33,33 @@ const ver = (req, name) => req(name + '/package.json').version;
     const ng = from('node-gyp');
     console.log(`tar ${ver(abl, 'tar')} (app-builder-lib) / ${ver(ng, 'tar')} (node-gyp): tạo, giải nén, gzip, filter, chặn ../ — đạt`);
 
-    // 2) minimatch qua app-builder-lib (fileMatcher.js: new Minimatch(pattern, options)) và @electron/universal
-    for (const pkg of ['app-builder-lib', '@electron/universal']) {
-      const { Minimatch, minimatch } = from(pkg)('minimatch');
-      const o = { dot: true };
-      assert.ok(new Minimatch('dist/**/*', o).match('dist/assets/a.js'));
-      assert.ok(new Minimatch('!**/*.map', { ...o, flipNegate: false }).negate);
-      assert.ok(!new Minimatch('electron/**/*', o).match('src/main.jsx'));
-      assert.ok(minimatch('Contents/Resources/app.asar', '**/*.asar', o));
-      console.log(`minimatch ${ver(from(pkg), 'minimatch')} (${pkg}): Minimatch, minimatch, negate, dot — đạt`);
+    // 2) minimatch: mỗi gói phải nhận đúng major mà nó khai báo (override chỉ áp cho chỗ khai báo ^10),
+    //    và API cũ (minimatch 3/5 là hàm gọi trực tiếp) phải còn dùng được.
+    const semver = from('app-builder-lib')('semver');
+    const consumers = [
+      ['app-builder-lib', '11'], // override minimatch@^10 -> ^11 (chọn file khi đóng gói)
+      ['@electron/universal', null], ['@electron/asar', null], ['glob', null], ['dir-compare', null], ['filelist', null]
+    ];
+    for (const [pkg, forced] of consumers) {
+      let req; try { req = from(pkg); } catch { continue; }
+      const declared = req(pkg + '/package.json').dependencies.minimatch;
+      const v = ver(req, 'minimatch');
+      const want = forced ? '^' + forced + '.0.0' : declared;
+      assert.ok(semver.satisfies(v, want), `${pkg}: minimatch ${v} không khớp ${want}`);
+      const mm = req('minimatch');
+      const fn = typeof mm === 'function' ? mm : mm.minimatch;
+      assert.ok(fn('dist/assets/a.js', 'dist/**/*.js') && !fn('src/a.js', 'dist/**'));
+      assert.ok(new (mm.Minimatch)('!**/*.map').negate);
+      console.log(`minimatch ${v} (${pkg}, khai báo ${declared}${forced ? ', ép ^' + forced : ''}): đúng phiên bản, API chạy — đạt`);
     }
+    // glob 7 (dùng minimatch 3) phải chạy thật, như @electron/asar và rimraf gọi
+    const glob = from('@electron/asar')('glob');
+    const gdir = path.join(tmp, 'g'); fs.mkdirSync(path.join(gdir, 'a'), { recursive: true });
+    fs.writeFileSync(path.join(gdir, 'a', 'x.js'), ''); fs.writeFileSync(path.join(gdir, 'y.map'), '');
+    assert.deepEqual(glob.sync('**/*', { cwd: gdir, nodir: true, dot: true }).sort(), ['a/x.js', 'y.map']);
+    await new Promise((ok, bad) => glob('**/*.js', { cwd: gdir }, (e, m) => (e ? bad(e) : (assert.deepEqual(m, ['a/x.js']), ok()))));
+    console.log(`glob ${ver(from('@electron/asar'), 'glob')} (@electron/asar): sync + callback — đạt`);
+
     // 3) cross-spawn qua builder-util
     const cs = from('builder-util')('cross-spawn');
     const r = cs.sync(process.execPath, ['-e', 'process.stdout.write("ok")']);

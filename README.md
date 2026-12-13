@@ -81,7 +81,11 @@ npm run dist:win         # bộ cài PThanh Hub: release/PThanh-Hub-Setup-<versi
 npm run dist:learn       # bộ cài 3 app học: release-learn/*-Setup-<version>.exe
 ```
 
-Bản Windows được build bằng `electron-builder --win dir`, gắn icon bằng `resedit` (không cần Wine), rồi đóng bộ cài bằng NSIS (`build/installer.nsi`, `build/installer-learn.nsi`).
+Bản Windows được build bằng `electron-builder --win dir`, gắn icon bằng `resedit` (không cần Wine), rồi đóng bộ cài bằng NSIS (`build/installer.nsi`, `build/installer-learn.nsi`). Cùng một lệnh chạy được trên Windows và Linux.
+
+- **Cần cài:** Node.js ≥ 22.12 (kèm npm) và Git. Không cần cài thêm gì khác: lần đóng gói đầu tiên, electron-builder tự tải NSIS 3.0.4.1 (có kiểm checksum) vào thư mục cache của nó, rồi `scripts/build-tools.mjs` chọn đúng `makensis` theo hệ điều hành (`Bin\makensis.exe` trên Windows, `linux/makensis` trên Linux).
+- **Máy không có mạng hoặc muốn dùng NSIS đã cài sẵn:** đặt `ELECTRON_BUILDER_NSIS_DIR` là thư mục NSIS (vd `C:\Program Files (x86)\NSIS`), hoặc `MAKENSIS` là đường dẫn tới `makensis.exe`.
+- Đường dẫn dự án có khoảng trắng hoặc tiếng Việt vẫn đóng gói bình thường.
 
 ## Cấu trúc
 

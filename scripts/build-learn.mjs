@@ -4,11 +4,12 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { build, Platform, Arch } from 'electron-builder';
+import { projectRoot, findMakensis, nsisEnv } from './build-tools.mjs';
 
-const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const root = projectRoot(import.meta.url);
 const apps = JSON.parse(fs.readFileSync(path.join(root, 'learn-desktop/apps.json'), 'utf8'));
 const list = process.argv.slice(2).length ? process.argv.slice(2) : Object.keys(apps);
-const nsisDir = fs.readdirSync(path.join(process.env.HOME, '.cache/electron-builder/nsis-3.0.4.1')).filter((d) => d.startsWith('nsis-3.0.4.1-')).map((d) => path.join(process.env.HOME, '.cache/electron-builder/nsis-3.0.4.1', d))[0];
+const nsis = await findMakensis(root);
 
 for (const id of list) {
   const m = apps[id]; if (!m) throw new Error('Không có app: ' + id);
@@ -30,12 +31,12 @@ for (const id of list) {
     }
   });
   const exe = path.join(out, 'win-unpacked', m.exe + '.exe');
-  execFileSync('node', [path.join(root, 'scripts/set-exe-icon.mjs'), exe, path.join(root, 'build/learn', id + '.ico'), m.version, m.productName], { stdio: 'inherit' });
+  execFileSync(process.execPath, [path.join(root, 'scripts', 'set-exe-icon.mjs'), exe, path.join(root, 'build/learn', id + '.ico'), m.version, m.productName], { stdio: 'inherit' });
   // Tên có dấu tiếng Việt: ghi ra file .nsh (UTF-8 có BOM) thay vì truyền qua dòng lệnh.
   const q = (v) => String(v).replace(/"/g, "'");
   const conf = path.join(root, 'build/learn', id + '.nsh');
   fs.writeFileSync(conf, '\ufeff' + [['APP', id], ['APPNAME', m.productName], ['EXE', m.exe + '.exe'], ['APPID', m.appId], ['VERSION', m.version], ['DESC', m.desc], ['OUTNAME', m.exe]].map(([k, v]) => `!define ${k} "${q(v)}"`).join('\n') + '\n', 'utf8');
-  execFileSync(path.join(nsisDir, 'linux/makensis'), ['-V2', `-DCONF=learn\\${id}.nsh`, 'installer-learn.nsi'],
-    { cwd: path.join(root, 'build'), env: { ...process.env, NSISDIR: nsisDir, LC_ALL: 'C.UTF-8', LANG: 'C.UTF-8' }, stdio: 'inherit' });
+  execFileSync(nsis.path, ['-V2', `-DCONF=learn\\${id}.nsh`, 'installer-learn.nsi'],
+    { cwd: path.join(root, 'build'), env: nsisEnv(nsis.env), stdio: 'inherit' });
   console.log('→', path.join(root, 'release-learn', `${m.exe}-Setup-${m.version}.exe`));
 }

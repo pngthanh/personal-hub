@@ -12,7 +12,7 @@
     "build": "vite build",
     "test": "node --test tests/*.test.mjs",
     "start": "vite build && electron .",
-    "dist:win": "vite build && electron-builder --win dir --x64 && node scripts/set-exe-icon.mjs \"release/win-unpacked/PThanh Hub.exe\" build/icon.ico && bash scripts/make-installer.sh",
+    "dist:win": "vite build && electron-builder --win dir --x64 && node scripts/set-exe-icon.mjs \"release/win-unpacked/PThanh Hub.exe\" build/icon.ico && node scripts/make-installer.mjs",
     "dist:learn": "vite build && node scripts/build-learn.mjs"
   },
   "devDependencies": {
@@ -30,11 +30,6 @@
   },
   "overrides": {
     "tar": "^8.1.8",
-    "app-builder-lib": {
-      "minimatch": "^11.0.12"
-    },
-    "@electron/universal": {
-      "minimatch": "^11.0.12"
-    }
+    "minimatch@^10.0.0": "^11.0.12"
   }
 }
